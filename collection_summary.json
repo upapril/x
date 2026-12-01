@@ -1,22 +1,26 @@
 {
-  "packaged_at_shanghai": "2026-12-01T22:02:05.549418+08:00",
-  "pass": "day4-final-five-handles",
+  "packaged_at_shanghai": "2026-12-01T22:11:54.360795+08:00",
+  "pass": "day5-final-five-handles",
   "claim_complete_retrieval": false,
-  "unique_total": 69766,
+  "unique_total": 69798,
   "added_day3": 18793,
   "added_day4": 16060,
-  "added_since_day1": 54396,
+  "added_day5": 32,
+  "added_since_day1": 54428,
   "day3_calls_ingested": 925,
   "day4_calls_ingested": 923,
+  "day5_calls_ingested": 7,
+  "day4_unique_total": 69766,
   "day2_unique_total": 34913,
   "day1_unique_total": 15370,
-  "last_collection_footer": "X reads left for this user: 28 of 30 this minute (resets at 2026-11-27T02:52:00.000Z), 75 of 1000 today (resets at 2026-11-28T00:00:00.000Z).",
-  "daily_remaining": 75,
+  "last_collection_footer": "X reads left for this user: 25 of 30 this minute (resets at 2026-12-01T14:10:00.000Z), 993 of 1000 today (resets at 2026-12-02T00:00:00.000Z).",
+  "daily_remaining": 993,
   "reserve": 75,
-  "usable_to_reserve": 0,
-  "stopping_reason": "Real live 75-read reserve reached on 2026-11-27 10:51:24 GMT+8 Asia/Shanghai; explicitly partial, not all windows exhausted. Collection stopped; no new X reads after this footer.",
-  "daily_reset_shanghai": "2026-11-28 08:00 Asia/Shanghai",
-  "remaining_jobs": "logs/remaining_jobs_day4.json",
+  "usable_to_reserve": 918,
+  "stopping_reason": "Remaining actionable calendar windows finished on 2026-12-01 evening Asia/Shanghai; not a 75-read reserve stop. Last footer daily 993 / usable 918. Explicitly partial: deferred timeline-recent, blocked SF 2026-11, stalled parents, and Wang 2012-2014 not_proven_exhausted remain.",
+  "daily_reset_shanghai": "2026-12-02 08:00 Asia/Shanghai",
+  "remaining_jobs": "logs/remaining_jobs_day5.json",
+  "day5_footer": "X reads left for this user: 25 of 30 this minute (resets at 2026-12-01T14:10:00.000Z), 993 of 1000 today (resets at 2026-12-02T00:00:00.000Z).",
   "day4_footer": "X reads left for this user: 28 of 30 this minute (resets at 2026-11-27T02:52:00.000Z), 75 of 1000 today (resets at 2026-11-28T00:00:00.000Z).",
   "day3_footer": "X reads left for this user: 29 of 30 this minute (resets at 2026-11-26T01:32:00.000Z), 75 of 1000 today (resets at 2026-11-27T00:00:00.000Z).",
   "day2_footer": "X reads left for this user: 22 of 30 this minute (resets at 2026-11-25T01:37:00.000Z), 75 of 1000 today (resets at 2026-11-26T00:00:00.000Z).",
@@ -95,9 +99,9 @@
       "profile_post_count_at_first_lookup": 19982
     },
     "taresky": {
-      "unique_posts": 33244,
+      "unique_posts": 33276,
       "years_utc": {
-        "2012": 538,
+        "2012": 570,
         "2013": 310,
         "2014": 1074,
         "2015": 957,
@@ -114,9 +118,9 @@
         "2026": 3122
       },
       "types": {
-        "repost": 924,
-        "reply": 18132,
-        "original": 11414,
+        "repost": 932,
+        "reply": 18139,
+        "original": 11431,
         "quote": 2774
       },
       "span_shanghai": [
@@ -151,41 +155,12 @@
   },
   "types": {
     "quote": 6615,
-    "reply": 34884,
-    "original": 25814,
-    "repost": 2453
+    "reply": 34891,
+    "original": 25831,
+    "repost": 2461
   },
   "open_work_after_reset": {
-    "open_dated": [
-      {
-        "handle": "taresky",
-        "user_id": "368245720",
-        "label": "2012-06",
-        "query": "from:taresky",
-        "start_time": "2012-06-01T00:00:00Z",
-        "end_time": "2012-07-01T00:00:00Z",
-        "next_token": "1jzu9lk96gu5npvzzanm3xv7nxvpxvpqi095bckztcvx",
-        "status": "open",
-        "pages_fetched": 12,
-        "posts_returned": 299,
-        "posts_added": 299,
-        "last_input_token": "1jzu9lk96gu5npvzzao158uyzgd8qu0oxkp1ukpijtdp",
-        "last_request": {
-          "query": "from:taresky",
-          "start_time": "2012-06-01T00:00:00Z",
-          "end_time": "2012-07-01T00:00:00Z",
-          "sort_order": "recency",
-          "max_results": 25,
-          "input_token": "1jzu9lk96gu5npvzzao158uyzgd8qu0oxkp1ukpijtdp",
-          "window_label": "2012-06"
-        },
-        "last_span": [
-          "2012-06-15T10:02:41.000Z",
-          "2012-06-17T10:11:57.000Z"
-        ],
-        "resume_note": "25-result mid-month page, oldest 2012-06-15T10:02:41.000Z. Follow next_token exactly after the 2026-11-28 08:00 Asia/Shanghai reset; do not restart the month; do not reuse last_input_token. This page is not terminal. June 2012 is dense."
-      }
-    ],
+    "open_dated": [],
     "deferred_timeline_recent": [
       {
         "handle": "taresky",
@@ -513,13 +488,14 @@
       }
     ],
     "job_counts": {
-      "open_dated": 1,
+      "open_dated": 0,
       "deferred_timeline_recent": 2,
       "actionable_pending": 0,
       "blocked_sf_2026_11": 1,
-      "exhausted": 360,
+      "exhausted": 577,
       "pagination_stalled": 3,
-      "no_job_calendar_windows": 210,
+      "not_proven_exhausted": 1,
+      "no_job_calendar_windows": 0,
       "excluded_precreation_wang_placeholders": 17
     }
   }

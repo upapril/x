@@ -1,6 +1,6 @@
-# @iiiinvest coverage — day4 reserve close
+# @iiiinvest coverage — day5 window close
 
-Written 2026-12-01T22:02:05.549418+08:00 (Asia/Shanghai). **Explicitly partial.** 4,853 unique posts. Profile lookup lifetime count 4,858 is not a missing-count proof. Profile not refreshed on day3 or day4.
+Written 2026-12-01T22:11:54.360795+08:00 (Asia/Shanghai). **Explicitly partial.** 4,853 unique posts. Profile lookup lifetime count 4,858 is not a missing-count proof. Profile not refreshed on day3 or day4.
 
 Stored span: 2022-11-22 16:48:28 GMT+8 → 2026-11-25 12:27:05 GMT+8.
 
@@ -24,10 +24,10 @@ Types: {'original': 1626, 'quote': 654, 'reply': 2529, 'repost': 44}.
 
 ## Notes
 
-- Explicitly partial. Day4 collection stopped at the true 75-read daily reserve (usable 0) on 2026-11-27 10:51:24 GMT+8. Not window exhaustion.
+- Explicitly partial. Day5 finished remaining actionable calendar windows on 2026-12-01 evening Asia/Shanghai (not a 75-read reserve stop; last footer daily 993 / usable 918).
 - Profile lookup lifetime counts are not missing-count proofs. Profiles were not refreshed on day3 or day4.
-- Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day4 packaging. Day-3 findings in analysis.md are retained; day-4 addenda cover only newly collected material.
+- Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day5 packaging. Day-3 and day-4 findings in analysis.md are retained; day-5 addenda cover only newly collected material.
 - Never reuse stalled 2026-08 parent tokens. Incremental day4-inc-2026-11-25T0035to2359 was exhausted (+3 posts). Previously walked monthly jobs remain exhausted.
 
-Machine-readable companion: `coverage_manifest.json`. Remaining-job authority: `../logs/remaining_jobs_day4.json`.
+Machine-readable companion: `coverage_manifest.json`. Remaining-job authority: `../logs/remaining_jobs_day5.json`.
 

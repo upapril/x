@@ -49,3 +49,10 @@ Day4 added **15,712** posts, almost all from previously unattempted calendar win
 This is a **coverage change**, not a newly discovered trading system. A keyword pass over the new slice found little averaging/risk language before 2020; most 2020–2022 hits are hardware, games, or passing uses of “平均,” not position rules. Two dated 2022 lines are worth logging and not generalizing: 4 Jan 2022 “一些外部信息，我加仓了,” and 12 Aug 2022 “说好的翻倍不玩要耍赖了，翻倍还想加仓.” Neither is a verified policy, a backtest, or a risk percent.
 
 **2012-06 remains open mid-month** at the day4 reserve stop (p12 +299, oldest already 2012-06-15T10:02:41Z, next_token `1jzu9lk96gu5npvzzanm3xv7nxvpxvpqi095bckztcvx`; do not reuse last_input_token `1jzu9lk96gu5npvzzao158uyzgd8qu0oxkp1ukpijtdp`). Four unattempted calendar windows remain (2011-12 back to 2011-09). The earliest stored post is now 2012-01-31. Treat 2012 as incomplete until 2012-06 is finished after the quota reset.
+
+
+## Day-5 addendum (1 Dec 2026, Asia/Shanghai)
+
+Day5 finished the still-open **2012-06** window (p15 +331 total; **+32** new posts in this pass, spanning 2012-06-08T00:18:21Z–2012-06-15T02:42:17Z UTC) after following a required 24-result p13 and a required 8-result p14 whose oldest was already 2012-06-08T00:18:21Z, then an empty terminal. The four remaining unattempted calendar windows **2011-12 through 2011-09** were then registered and each exhausted on a 0-result first page with no next_token. The earliest stored @taresky post is still 2012-01-31; those 2011 months returned no retrievable posts.
+
+This slice is personal and tech/culture commentary (VPN/Twitter access, jailbreak vs piracy, phones, food, exams, iOS tweaks, RSS). It does **not** add a trading rule, a sizing method, a backtest, or a risk percent. Day-3 qualifications and the day-4 coverage note about little averaging/risk language in the newly collected 2012–2022 slice are unchanged.

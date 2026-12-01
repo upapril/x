@@ -1,6 +1,8 @@
-> Day4 audit boundary (27 Nov 2026, Asia/Shanghai): no Meta page, Scale page, Reuters article, or profile was fetched or re-fetched on day4. The packaging-note versus leadership-page HTML discrepancy is not merged. No additional significant Meta fact is asserted. @alexandr_wang remains an operator, not a presumed trader.
+> Day5 audit boundary (1 Dec 2026, Asia/Shanghai): no Meta page, Scale page, Reuters article, or profile was fetched on day5. The packaging-note versus leadership-page HTML discrepancy is not merged. @alexandr_wang remains an operator, not a presumed trader.
 >
-> HTML captured from https://www.meta.com/about/leadership/alexandr-wang/ on 24 Nov 2026 (about 11:51 UTC and about 12:41 UTC) contains the title “Alexandr Wang, Chief AI Officer” and a short vision sentence. It does **not** contain “first-ever,” “June 2025,” or “Meta Superintelligence Labs.” The longer sentence in the table below remains the packaging note, not that captured HTML. The two versions are not combined.
+> HTML captured from https://www.meta.com/about/leadership/alexandr-wang/ on 24 Nov 2026 contains the title “Alexandr Wang, Chief AI Officer” and a short vision sentence. It does **not** contain “first-ever,” “June 2025,” or “Meta Superintelligence Labs.” The longer sentence in the table below remains the packaging note. The two versions are not combined.
+>
+> Day4 audit boundary (27 Nov 2026, Asia/Shanghai): no Meta page, Scale page, Reuters article, or profile was fetched or re-fetched on day4. The packaging-note versus leadership-page HTML discrepancy is not merged. No additional significant Meta fact is asserted. @alexandr_wang remains an operator, not a presumed trader.
 
 > Day3 audit boundary (26 Nov 2026, Asia/Shanghai): no Meta page, Scale page, Reuters article, or profile was fetched or re-fetched on day3. The following remain the 24 Nov 2026 captured-source notes (with the day2 boundary already recorded below). Packaging notes in analysis.md are not a substitute for the leadership-page HTML. No additional significant Meta fact is asserted.
 

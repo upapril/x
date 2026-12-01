@@ -43,3 +43,10 @@ Day4 collection added **16,060** unique posts (total **69,766**) after 923 inges
 4. **@thankUcrypto’s 25 Nov 2026 increment is dense with self-reported balances and trade stories.** Treat every figure as unverified. The account now has 0 remaining unattempted calendar windows; 2016-03 is a one-post stub, not a missing-year proof of earlier process.
 
 Limits that did not go away still apply. After the 2026-11-28 08:00 Asia/Shanghai reset, resume from the open taresky 2012-06 token only; do not burn a reserved read before then.
+
+
+## Day-5 addendum (1 Dec 2026, Asia/Shanghai)
+
+Day5 collected **32** new posts, all @taresky, finishing the open 2012-06 window and walking 2011-12 through 2011-09 (all empty terminals). Unique total is now **69,798** (+32 vs the day-4 packaged 69,766). No new posts were added for @silverfang88, @iiiinvest, @alexandr_wang, or @thankUcrypto.
+
+This is **not** a 75-read reserve stop. The last live footer was 993 of 1000 daily reads remaining (usable 918), resetting at 2026-12-02 08:00 Asia/Shanghai (2026-12-02T00:00:00.000Z). Remaining actionable calendar windows are finished. Timeline-recent cursors stay deferred; silverfang88 pending 2026-11 stays blocked; Wang 2012-2014 remains not_proven_exhausted; stalled parents were not reused. The archive is still explicitly partial. Day-3 and day-4 findings, including the SEPA “never average down” vs iiiinvest “越跌越买/越跌越补” disagreement, are unchanged. @alexandr_wang remains an operator, not a presumed trader. Self-reported P&L is not a verified edge.

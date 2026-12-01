@@ -1,6 +1,6 @@
-# @silverfang88 coverage — day4 reserve close
+# @silverfang88 coverage — day5 window close
 
-Written 2026-12-01T22:02:05.549418+08:00 (Asia/Shanghai). **Explicitly partial.** 19,857 unique posts. Profile lookup lifetime count 19,982 is not a missing-count proof. Profile not refreshed on day3 or day4.
+Written 2026-12-01T22:11:54.360795+08:00 (Asia/Shanghai). **Explicitly partial.** 19,857 unique posts. Profile lookup lifetime count 19,982 is not a missing-count proof. Profile not refreshed on day3 or day4.
 
 Stored span: 2021-09-13 14:35:07 GMT+8 → 2026-11-26 02:49:03 GMT+8.
 
@@ -29,10 +29,10 @@ Pending labels: 2026-11.
 
 ## Notes
 
-- Explicitly partial. Day4 collection stopped at the true 75-read daily reserve (usable 0) on 2026-11-27 10:51:24 GMT+8. Not window exhaustion.
+- Explicitly partial. Day5 finished remaining actionable calendar windows on 2026-12-01 evening Asia/Shanghai (not a 75-read reserve stop; last footer daily 993 / usable 918).
 - Profile lookup lifetime counts are not missing-count proofs. Profiles were not refreshed on day3 or day4.
-- Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day4 packaging. Day-3 findings in analysis.md are retained; day-4 addenda cover only newly collected material.
+- Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day5 packaging. Day-3 and day-4 findings in analysis.md are retained; day-5 addenda cover only newly collected material.
 - Never reuse stalled parents 2023-09 or 2026-07. Never open the blocked pending 2026-11 window. Incremental day4-inc-2026-11-25T0035to2359 was exhausted (+9 posts). Other previously walked monthly jobs remain exhausted.
 
-Machine-readable companion: `coverage_manifest.json`. Remaining-job authority: `../logs/remaining_jobs_day4.json`.
+Machine-readable companion: `coverage_manifest.json`. Remaining-job authority: `../logs/remaining_jobs_day5.json`.
 

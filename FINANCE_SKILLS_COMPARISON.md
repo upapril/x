@@ -75,4 +75,4 @@ Use the two sources as a **journal and a checklist**, not as signals.
 
 ## Day-4 addendum (27 Nov 2026, Asia/Shanghai)
 
-Vendor/finance-skills documents were **not executed or installed** on day4, same boundary as day3. This note is not a run log. The stored corpus is now **69,766** unique posts. The SEPA “never average down” versus “越跌越买/越跌越补” contrast in the captured posts is unchanged. No fabricated backtests or invented risk percents were added.
+Vendor/finance-skills documents were **not executed or installed** on day4 or day5. This note is not a run log. The stored corpus is now **69,798** unique posts. The SEPA “never average down” versus “越跌越买/越跌越补” contrast in the captured posts is unchanged. No fabricated backtests or invented risk percents were added.

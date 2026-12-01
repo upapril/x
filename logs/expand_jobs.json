@@ -2,7 +2,7 @@
   "started_at_utc": "2026-11-24T11:15:10Z",
   "strategy": "Fresh monthly search_posts_all windows, paginate each until no next_token. Dedup into existing JSONL. Do not modify firstpass.zip. Leave ~75 daily-read reserve.",
   "max_results": 25,
-  "calls_this_pass": 3664,
+  "calls_this_pass": 3671,
   "jobs": [
     {
       "handle": "silverfang88",
@@ -15607,24 +15607,24 @@
       "query": "from:taresky",
       "start_time": "2012-06-01T00:00:00Z",
       "end_time": "2012-07-01T00:00:00Z",
-      "next_token": "1jzu9lk96gu5npvzzanm3xv7nxvpxvpqi095bckztcvx",
-      "status": "open",
-      "pages_fetched": 12,
-      "posts_returned": 299,
-      "posts_added": 299,
-      "last_input_token": "1jzu9lk96gu5npvzzao158uyzgd8qu0oxkp1ukpijtdp",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 15,
+      "posts_returned": 331,
+      "posts_added": 331,
+      "last_input_token": "1jzu9lk96gu5npvzzamctiiy1d5h3xr834orjq50ndrx",
       "last_request": {
         "query": "from:taresky",
         "start_time": "2012-06-01T00:00:00Z",
         "end_time": "2012-07-01T00:00:00Z",
         "sort_order": "recency",
         "max_results": 25,
-        "input_token": "1jzu9lk96gu5npvzzao158uyzgd8qu0oxkp1ukpijtdp",
+        "input_token": "1jzu9lk96gu5npvzzamctiiy1d5h3xr834orjq50ndrx",
         "window_label": "2012-06"
       },
       "last_span": [
-        "2012-06-15T10:02:41.000Z",
-        "2012-06-17T10:11:57.000Z"
+        null,
+        null
       ]
     },
     {
@@ -15756,6 +15756,114 @@
         "max_results": 25,
         "input_token": "1jzu9lk96gu5npvzef8kqshxuocum2j0phhls2ralrp9",
         "window_label": "2012-01"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2011-12",
+      "query": "from:taresky",
+      "start_time": "2011-12-01T00:00:00Z",
+      "end_time": "2012-01-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 1,
+      "posts_returned": 0,
+      "posts_added": 0,
+      "last_input_token": null,
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2011-12-01T00:00:00Z",
+        "end_time": "2012-01-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": null,
+        "window_label": "2011-12"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2011-11",
+      "query": "from:taresky",
+      "start_time": "2011-11-01T00:00:00Z",
+      "end_time": "2011-12-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 1,
+      "posts_returned": 0,
+      "posts_added": 0,
+      "last_input_token": null,
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2011-11-01T00:00:00Z",
+        "end_time": "2011-12-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": null,
+        "window_label": "2011-11"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2011-10",
+      "query": "from:taresky",
+      "start_time": "2011-10-01T00:00:00Z",
+      "end_time": "2011-11-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 1,
+      "posts_returned": 0,
+      "posts_added": 0,
+      "last_input_token": null,
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2011-10-01T00:00:00Z",
+        "end_time": "2011-11-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": null,
+        "window_label": "2011-10"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2011-09",
+      "query": "from:taresky",
+      "start_time": "2011-09-01T00:00:00Z",
+      "end_time": "2011-10-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 1,
+      "posts_returned": 0,
+      "posts_added": 0,
+      "last_input_token": null,
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2011-09-01T00:00:00Z",
+        "end_time": "2011-10-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": null,
+        "window_label": "2011-09"
       },
       "last_span": [
         null,

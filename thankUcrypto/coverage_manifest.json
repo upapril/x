@@ -1,13 +1,14 @@
 {
   "handle": "thankUcrypto",
   "user_id": "705564530936418304",
-  "packaged_at_shanghai": "2026-12-01T22:02:05.549418+08:00",
+  "packaged_at_shanghai": "2026-12-01T22:11:54.360795+08:00",
   "claim_all_tweets": false,
   "unique_posts_stored": 8061,
   "profile_post_count_at_first_lookup": 8097,
   "profile_not_refetched_day2": true,
   "profile_not_refetched_day3": true,
   "profile_not_refetched_day4": true,
+  "profile_not_refetched_day5": true,
   "post_count_is_not_a_missing_count_proof": true,
   "span_utc": [
     "2016-03-05T08:51:53.000Z",
@@ -3733,13 +3734,14 @@
   "pending_window_labels": [],
   "calendar_windows_with_no_job_yet": [],
   "coverage_notes": [
-    "Explicitly partial. Day4 collection stopped at the true 75-read daily reserve (usable 0) on 2026-11-27 10:51:24 GMT+8. Not window exhaustion.",
+    "Explicitly partial. Day5 finished remaining actionable calendar windows on 2026-12-01 evening Asia/Shanghai (not a 75-read reserve stop; last footer daily 993 / usable 918).",
     "Profile lookup lifetime counts are not missing-count proofs. Profiles were not refreshed on day3 or day4.",
-    "Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day4 packaging. Day-3 findings in analysis.md are retained; day-4 addenda cover only newly collected material.",
+    "Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day5 packaging. Day-3 and day-4 findings in analysis.md are retained; day-5 addenda cover only newly collected material.",
     "thankUcrypto has 0 remaining unattempted calendar windows. Walked 2016-03 through 2022-11 (and already-exhausted 2018-12, 2022-12, 2016-12, 2016-11) are closed. Do not invent 2016-02, 2016-01, 2015 months, or 2019-01. The timeline-recent cursor stays deferred. Incremental day4-inc-2026-11-25T0035to2359 was exhausted (+31 posts)."
   ],
-  "stopping_reason": "true_75_read_reserve_reached",
-  "last_collection_footer": "X reads left for this user: 28 of 30 this minute (resets at 2026-11-27T02:52:00.000Z), 75 of 1000 today (resets at 2026-11-28T00:00:00.000Z).",
+  "stopping_reason": "remaining_actionable_calendar_windows_finished",
+  "last_collection_footer": "X reads left for this user: 25 of 30 this minute (resets at 2026-12-01T14:10:00.000Z), 993 of 1000 today (resets at 2026-12-02T00:00:00.000Z).",
   "day3_added_vs_day2": 984,
-  "day4_added_vs_day3": 210
+  "day4_added_vs_day3": 210,
+  "day5_added_vs_day4": 0
 }

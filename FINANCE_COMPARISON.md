@@ -62,3 +62,8 @@ Copy-trading is not frictionless publication of personal fills. thankUcrypto des
 ## Day-4 addendum (27 Nov 2026, Asia/Shanghai)
 
 No day-4 post changes the documented conflict between SEPA’s “never average down” iron rule and @iiiinvest’s “越跌越买/越跌越补.” Keep both wordings explicit. The new 25 Nov 2026 @iiiinvest notes are a self-reported stopped-out short and a tape of a semiconductor selloff, not a revised averaging doctrine and not a backtest. @silverfang88’s same-day “抄底就是搏杀了” is dated commentary, not a new iron rule. @thankUcrypto’s same-day balance and P&L claims are self-reported and unverified. No risk percents are invented here. @alexandr_wang is still not placed in the trader comparison.
+
+
+## Day-5 addendum (1 Dec 2026, Asia/Shanghai)
+
+No day-5 post changes the documented conflict between SEPA’s “never average down” iron rule and @iiiinvest’s “越跌越买/越跌越补.” Keep both wordings explicit. The only new material is 32 mid-June 2012 @taresky posts about access tools, devices, and daily commentary; none is a trading rule, a sizing method, a backtest, or a risk percent. @alexandr_wang is still not placed in the trader comparison. Self-reported P&L remains unverified. No risk percents are invented here.

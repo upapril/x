@@ -1,6 +1,6 @@
 # @taresky chronological index
 
-33244 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+33276 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
 - `2125385930412576946` | 2026-11-25 08:27:48 GMT+8 | repost | https://x.com/taresky/status/2125385930412576946 | RT @taresky: #Crypto  交易必备工具。  我用它来做各种价格监控，不管是脱锚套利，还是风控提醒。TradingView 在没有代码能力的情况下是最优解。  每年一次的最低价，唯一适合购买的时间点😭  🛒 https://t.co/xQJiGfCP1E
 - `2125265006828863991` | 2026-11-25 00:27:17 GMT+8 | reply | https://x.com/taresky/status/2125265006828863991 | @yourQuantGuy 听起来真魔幻啊
@@ -33245,4 +33245,36 @@
 - `213579653170995200` | 2012-06-15 18:32:12 GMT+8 | original | https://x.com/taresky/status/213579653170995200 | 大头飞机 http://t.co/OGBZf77v
 - `213572475806683136` | 2012-06-15 18:03:40 GMT+8 | original | https://x.com/taresky/status/213572475806683136 | 不动手是不可以的，所以就啪啪啪好了。RT @onlycup: 我在地铁上提醒那些开着声音玩手机游戏的sb已经上十几次了，你md
 - `213572227118018560` | 2012-06-15 18:02:41 GMT+8 | repost | https://x.com/taresky/status/213572227118018560 | RT @RTfocus: 热☞RT @Uh_huh_Philip 233 RT @lzaiting 233，坐等中枪的 QT @zmt0516 同样是loser，怨社会的成了民主斗士，怨自己的成了屌丝，谁都不怨，自暴自弃的，成了ACG众
+- `213461394740359169` | 2012-06-15 10:42:17 GMT+8 | original | https://x.com/taresky/status/213461394740359169 | 裁了张网上的iPad壁纸给iPhone用。 http://t.co/ANLW7uIR
+- `213437645697716225` | 2012-06-15 09:07:55 GMT+8 | original | https://x.com/taresky/status/213437645697716225 | dropbox的iOS客户端升级到1.5版本。添加了PC客户端的手机照片自动上传功能，和PC版无缝衔接了，不会重复上传。 http://t.co/ubnPEVQ3
+- `213294669617049600` | 2012-06-14 23:39:46 GMT+8 | original | https://x.com/taresky/status/213294669617049600 | 出口转内销也不少，一般关注的东西订阅了rss。现在google reader一般是我的信息来源，也便于管理。社交网络来获取资讯实在太杂了哇……RT @JimLee_zx: @taresky 推的一手资讯最快
+- `213293704570617858` | 2012-06-14 23:35:56 GMT+8 | original | https://x.com/taresky/status/213293704570617858 | 社交网络嘛，营养程度取决你怎么fo了。RT @JimLee_zx: 除了twitter，现在已经没有哪个程序能够真正吸引我了，同一个世界同一个界面。每天坚持上人人，上微博是因为里面有同学，有朋友，twitter上一大堆陌生人却强烈吸引我的理由是推能真正帮我解决一些问题。
+- `213290046583869440` | 2012-06-14 23:21:24 GMT+8 | original | https://x.com/taresky/status/213290046583869440 | 蝴蝶，懂？ http://t.co/MItjyL0Y
+- `213286539709530113` | 2012-06-14 23:07:28 GMT+8 | original | https://x.com/taresky/status/213286539709530113 | 这就是爱？RT @terIShannn: 啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊金在中啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊
+- `213286046694244353` | 2012-06-14 23:05:30 GMT+8 | repost | https://x.com/taresky/status/213286046694244353 | RT @WeiPhoneNews: RT @cxqn RT @atomid 「我有一个问题困扰很久，Siri。」 「Siri：知无不言，言无不尽。」 「什么样的节奏是最呀最摇摆，什么样的歌声才是最开怀。」 「Siri：农金摇滚最摇摆，凤凰传奇歌声最开怀。」 「好的，还有最 ...
+- `213268278829785088` | 2012-06-14 21:54:54 GMT+8 | original | https://x.com/taresky/status/213268278829785088 | 谁都知道共产党原有八千万。怕什么。RT @nanfangzhoumo: “到2015年每天要6万-7万人献血才能避免血荒”：专访卫生部医政司副司长郭燕红 http://t.co/yVShQjEL
+- `213231458125484032` | 2012-06-14 19:28:35 GMT+8 | repost | https://x.com/taresky/status/213231458125484032 | RT @newchen: 【段子】历年的口号：1985年，"计划生育好，政府来养老"；1995年，"计划生育好，政府帮养老"； 2005年，"养老不能靠政府！"； 2015年快到了，大家猜一下会喊什么呢？... 一网友回帖：再老也得养政府。
+- `213224901031632897` | 2012-06-14 19:02:32 GMT+8 | reply | https://x.com/taresky/status/213224901031632897 | @mmichaelize 确实贵哈。tsf插件里就觉得那个天气插件不错，其他两个不怎么样。
+- `213203366359216128` | 2012-06-14 17:36:58 GMT+8 | original | https://x.com/taresky/status/213203366359216128 | 我觉得国产的tsf非常不错，很炫，稳定性的话用了那么久也没崩溃过。 RT @mmichaelize: android什么桌面最好用啊
+- `213199851134005248` | 2012-06-14 17:23:00 GMT+8 | reply | https://x.com/taresky/status/213199851134005248 | @JimLee_zx ok
+- `213199160067891200` | 2012-06-14 17:20:15 GMT+8 | reply | https://x.com/taresky/status/213199160067891200 | @JimLee_zx 囧 申请id吧，公告id太多人用了
+- `213198256560275456` | 2012-06-14 17:16:40 GMT+8 | reply | https://x.com/taresky/status/213198256560275456 | @JimLee_zx unfold我用不行，unlockize一直ok呀。应该是别的冲突，511优化那么多有什么好犹豫的……
+- `213197162912292864` | 2012-06-14 17:12:19 GMT+8 | reply | https://x.com/taresky/status/213197162912292864 | @JimLee_zx 我这两个不冲突啊……
+- `213128804653215744` | 2012-06-14 12:40:41 GMT+8 | repost | https://x.com/taresky/status/213128804653215744 | RT @danhuaer: nikon啊nikon。。。识别系统还是有待提高哈。哈哈。。。 http://t.co/bYu02rx3
+- `212720357860327424` | 2012-06-13 09:37:40 GMT+8 | repost | https://x.com/taresky/status/212720357860327424 | RT @danhuaer: 女神发了一条状态。。。"男生最重要的三个字从来不是高帅富，是上进心。", 然后把所有转这条状态的男性好友都删了。。。 http://t.co/aCgYrUZI
+- `212519401210118144` | 2012-06-12 20:19:09 GMT+8 | original | https://x.com/taresky/status/212519401210118144 | 每次历史政治经济的考察科目考试，哥总是一个人孤独的写满六页答题纸并早早交卷。因为哥用的是instapaper抓取网页，舒适的排版抄起来特别顺手，岂是屌丝的诺基亚uc浏览器能比的？ http://t.co/jO7e0YVj
+- `212128059996909568` | 2012-06-11 18:24:05 GMT+8 | original | https://x.com/taresky/status/212128059996909568 | 好吃便宜，卫生不提。 http://t.co/sFg7Az2M
+- `212008945794031616` | 2012-06-11 10:30:46 GMT+8 | reply | https://x.com/taresky/status/212008945794031616 | @jason5ng32 试试wi输入法？
+- `211958308075077633` | 2012-06-11 07:09:33 GMT+8 | repost | https://x.com/taresky/status/211958308075077633 | RT @tenderkuma: 所以说网易是业界良心：iPad GAE翻墙教程 http://t.co/YVOPred0 // GAE在推上各位看来也许很菜很小白，但在如今的监管环境下能把这文章堂而皇之放在门户网站的数码频道，这本身已经碉堡了。
+- `211652301356662786` | 2012-06-10 10:53:35 GMT+8 | repost | https://x.com/taresky/status/211652301356662786 | RT @duanzi: Via chow大福：舌尖上的中国，硬盘中的日本。 @duanzi #段子
+- `211478595372195840` | 2012-06-09 23:23:20 GMT+8 | reply | https://x.com/taresky/status/211478595372195840 | @tataslow72 为什么只照半身都不到呀。。。
+- `211429691733716992` | 2012-06-09 20:09:01 GMT+8 | original | https://x.com/taresky/status/211429691733716992 | 以前魅族M8照的，其实白天的效果也不赖。晚上的话，哪怕4S也很渣。http://t.co/1qkwKhvR
+- `211425769069617153` | 2012-06-09 19:53:26 GMT+8 | original | https://x.com/taresky/status/211425769069617153 | @lostinabc 这个如果在预见的未来好像比较无望……
+- `211351969779027968` | 2012-06-09 15:00:10 GMT+8 | original | https://x.com/taresky/status/211351969779027968 | V2EX也同样不乏跟风脑瘫，把越狱和盗版划上等号，一副伪君子模样真让人恶心。越狱合理合法，我花钱cydia买插件，花钱appstore买软件，也用得着你来管？也就现实中猥琐长舌的渣渣在网络上会那副样子。
+- `211342032885653505` | 2012-06-09 14:20:41 GMT+8 | repost | https://x.com/taresky/status/211342032885653505 | RT @pearlher: 一个人为了64做了这么多年牢，出狱后，贫病交加，居无定所，他的朋友在推上呼吁募捐，那些民主斗士可曾伸出援手？人死后可曾自责？传播毫无事实的谣言的时候一群一群的，捐款的时候，人影不见一个！满口的正义自由骂共产党的时候，可曾蒙心自问：你是不是那些冷 ...
+- `211153992250691585` | 2012-06-09 01:53:29 GMT+8 | original | https://x.com/taresky/status/211153992250691585 | 不给力呀……睡觉去。
+- `211122871362256897` | 2012-06-08 23:49:49 GMT+8 | original | https://x.com/taresky/status/211122871362256897 | @vnline 话说国际版qq是没广告的。
+- `211069022094114816` | 2012-06-08 20:15:50 GMT+8 | original | https://x.com/taresky/status/211069022094114816 | @JimLee_zx 现在不用tweetbot吗？
+- `211068490419945474` | 2012-06-08 20:13:44 GMT+8 | original | https://x.com/taresky/status/211068490419945474 | 目前VPN和GAE都上不了twitter的网页版，其中G还要修改api为“http://t.co/M6NJoH2B”才能上twitter的客户端（iOS下要进设置取消twitter帐号使用才能重新设置） tweetbot倒是一切正常，你呢？ @JimLee_zx
+- `210888459043348480` | 2012-06-08 08:18:21 GMT+8 | repost | https://x.com/taresky/status/210888459043348480 | RT @aiww: RT @xhelin: RT @zonesan: 六月八日。今天是8个遇难学生的生日，他们是：陈平，陈玥洁，李长清，马建军，戚轩，张玉，赵康剑，刘梅。#512Birthday
 - `164244118246137856` | 2012-01-31 15:10:24 GMT+8 | original | https://x.com/taresky/status/164244118246137856 | test 补丁 http://t.co/kw35rGVJ

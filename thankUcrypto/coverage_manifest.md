@@ -1,6 +1,6 @@
-# @thankUcrypto coverage — day4 reserve close
+# @thankUcrypto coverage — day5 window close
 
-Written 2026-12-01T22:02:05.549418+08:00 (Asia/Shanghai). **Explicitly partial.** 8,061 unique posts. Profile lookup lifetime count 8,097 is not a missing-count proof. Profile not refreshed on day3 or day4.
+Written 2026-12-01T22:11:54.360795+08:00 (Asia/Shanghai). **Explicitly partial.** 8,061 unique posts. Profile lookup lifetime count 8,097 is not a missing-count proof. Profile not refreshed on day3 or day4.
 
 Stored span: 2016-03-05 16:51:53 GMT+8 → 2026-11-26 07:34:19 GMT+8.
 
@@ -26,10 +26,10 @@ Types: {'original': 3356, 'reply': 3903, 'quote': 736, 'repost': 66}.
 
 ## Notes
 
-- Explicitly partial. Day4 collection stopped at the true 75-read daily reserve (usable 0) on 2026-11-27 10:51:24 GMT+8. Not window exhaustion.
+- Explicitly partial. Day5 finished remaining actionable calendar windows on 2026-12-01 evening Asia/Shanghai (not a 75-read reserve stop; last footer daily 993 / usable 918).
 - Profile lookup lifetime counts are not missing-count proofs. Profiles were not refreshed on day3 or day4.
-- Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day4 packaging. Day-3 findings in analysis.md are retained; day-4 addenda cover only newly collected material.
+- Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day5 packaging. Day-3 and day-4 findings in analysis.md are retained; day-5 addenda cover only newly collected material.
 - thankUcrypto has 0 remaining unattempted calendar windows. Walked 2016-03 through 2022-11 (and already-exhausted 2018-12, 2022-12, 2016-12, 2016-11) are closed. Do not invent 2016-02, 2016-01, 2015 months, or 2019-01. The timeline-recent cursor stays deferred. Incremental day4-inc-2026-11-25T0035to2359 was exhausted (+31 posts).
 
-Machine-readable companion: `coverage_manifest.json`. Remaining-job authority: `../logs/remaining_jobs_day4.json`.
+Machine-readable companion: `coverage_manifest.json`. Remaining-job authority: `../logs/remaining_jobs_day5.json`.
 
