@@ -1,0 +1,1364 @@
+{
+  "collected_at_utc": "2026-11-27T01:11:40Z",
+  "collected_at_shanghai": "2026-11-27T09:11:40+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "/cursor/stores/user/grok-bot/agents/898997d6-7db9-4848-8f4f-e163f93ec083/assets/01M8D8XD2NY1PA8QFKV0Y79MBZ.txt",
+  "request": {
+    "query": "from:taresky",
+    "start_time": "2019-06-01T00:00:00Z",
+    "end_time": "2019-07-01T00:00:00Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": "b26v89c19zqg8o3fnlx0anmbkbwfipe57by3tlgt8eirh",
+    "window_label": "2019-06"
+  },
+  "data": [
+    {
+      "author_id": "368245720",
+      "conversation_id": "1143364125214384128",
+      "created_at": "2019-06-25T03:48:18.000Z",
+      "edit_history_tweet_ids": [
+        "1143365272738254848"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "197405973",
+            "start": 0,
+            "username": "Se7en_YXS"
+          }
+        ]
+      },
+      "id": "1143365272738254848",
+      "in_reply_to_user_id": "197405973",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1143364125214384128",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Se7en_YXS 曲库如何？",
+      "url": "https://x.com/taresky/status/1143365272738254848"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1143349923816992768",
+      "created_at": "2019-06-25T03:02:33.000Z",
+      "edit_history_tweet_ids": [
+        "1143353759868698624"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/taresky/status…",
+            "end": 113,
+            "expanded_url": "https://twitter.com/taresky/status/1143349923816992768",
+            "start": 90,
+            "url": "https://t.co/HRGAAY40QH"
+          }
+        ]
+      },
+      "id": "1143353759868698624",
+      "in_reply_to_user_id": "368245720",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1143349923816992768",
+          "type": "quoted"
+        },
+        {
+          "id": "1143349923816992768",
+          "type": "replied_to"
+        }
+      ],
+      "text": "空格键选词，而非确认，应该是老 iOS 用户的习惯，在某一 iOS 大版本变成非默认项。\n\n其实习惯了之后非常舒服，因为点选候选词是精准操作，狂按空格换到下一个候选词是无脑操作。 https://t.co/HRGAAY40QH",
+      "url": "https://x.com/taresky/status/1143353759868698624"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1143349923816992768",
+      "created_at": "2019-06-25T02:47:18.000Z",
+      "edit_history_tweet_ids": [
+        "1143349923816992768"
+      ],
+      "id": "1143349923816992768",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 1,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "iOS 13 中文输入法，当用空格键选中候选词，输入下一个文字时，会取消之前选中的候选词。\n\n而在 iOS 12 会直接确认这个候选词，处理新的输入。\n\n这么一小改，造成的体验损失很大，希望是个 BUG。",
+      "url": "https://x.com/taresky/status/1143349923816992768"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1141162109402615808",
+      "created_at": "2019-06-25T02:26:48.000Z",
+      "edit_history_tweet_ids": [
+        "1143344764294557697"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "89125864",
+            "start": 0,
+            "username": "perryyeh"
+          }
+        ]
+      },
+      "id": "1143344764294557697",
+      "in_reply_to_user_id": "89125864",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1143343924586483712",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@perryyeh 我换 mac 地址也没用，唯一变量就是开没开 server",
+      "url": "https://x.com/taresky/status/1143344764294557697"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1141162109402615808",
+      "created_at": "2019-06-25T02:20:34.000Z",
+      "edit_history_tweet_ids": [
+        "1143343194354044929"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/taresky/status…",
+            "end": 33,
+            "expanded_url": "https://twitter.com/taresky/status/1141162109402615808",
+            "start": 10,
+            "url": "https://t.co/H5zHTkx15c"
+          }
+        ]
+      },
+      "id": "1143343194354044929",
+      "in_reply_to_user_id": "368245720",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1141162109402615808",
+          "type": "quoted"
+        },
+        {
+          "id": "1141162109402615808",
+          "type": "replied_to"
+        }
+      ],
+      "text": "超过一周了，正常。 https://t.co/H5zHTkx15c",
+      "url": "https://x.com/taresky/status/1143343194354044929"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1123510130857746432",
+      "created_at": "2019-06-25T02:17:50.000Z",
+      "edit_history_tweet_ids": [
+        "1143342504718163968"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/taresky/status…",
+            "end": 125,
+            "expanded_url": "https://twitter.com/taresky/status/1123510130857746432",
+            "start": 102,
+            "url": "https://t.co/6DRUD3o0rW"
+          }
+        ]
+      },
+      "id": "1143342504718163968",
+      "in_reply_to_user_id": "368245720",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "1123510130857746432",
+          "type": "quoted"
+        },
+        {
+          "id": "1123510130857746432",
+          "type": "replied_to"
+        }
+      ],
+      "text": "这段时间我换了Android使用，也陆续登录过其他第三方客户端（没有继续登录过奇点），并没有出现类似的情况。\n\n做不了严谨测试，但我建议遇到这个问题的用户，重置密码和客户端后，一段时间不使用奇点试试看。 https://t.co/6DRUD3o0rW",
+      "url": "https://x.com/taresky/status/1143342504718163968"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1142996205724549120",
+      "created_at": "2019-06-24T14:39:10.000Z",
+      "edit_history_tweet_ids": [
+        "1143166681964900354"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 7,
+            "id": "1322076391",
+            "start": 0,
+            "username": "Tanrky"
+          }
+        ]
+      },
+      "id": "1143166681964900354",
+      "in_reply_to_user_id": "1322076391",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1143165436382416896",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Tanrky 那倒不至于，下次这个东西不会买了。",
+      "url": "https://x.com/taresky/status/1143166681964900354"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1142996205724549120",
+      "created_at": "2019-06-24T11:52:24.000Z",
+      "edit_history_tweet_ids": [
+        "1143124713595535360"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "1535588372",
+            "start": 0,
+            "username": "AndyLH8891"
+          }
+        ]
+      },
+      "id": "1143124713595535360",
+      "in_reply_to_user_id": "1535588372",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1143121645726343169",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@AndyLH8891 @gexiao2b 大众点评搜下（宠物乐园）？专门给狗子放肆跑的地方。",
+      "url": "https://x.com/taresky/status/1143124713595535360"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1143088191273984000",
+      "created_at": "2019-06-24T09:39:44.000Z",
+      "edit_history_tweet_ids": [
+        "1143091324733644800"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "111052252",
+            "start": 0,
+            "username": "1ittlecup"
+          }
+        ]
+      },
+      "id": "1143091324733644800",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@1ittlecup 我想到阿里云的缺点也就这个，而且用流媒体转发的服务，速度也不能保证……",
+      "url": "https://x.com/taresky/status/1143091324733644800"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1143088191273984000",
+      "created_at": "2019-06-24T09:32:24.000Z",
+      "edit_history_tweet_ids": [
+        "1143089482381455360"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "111052252",
+            "start": 0,
+            "username": "1ittlecup"
+          }
+        ]
+      },
+      "id": "1143089482381455360",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@1ittlecup 轻量服务器最高带宽有多少？",
+      "url": "https://x.com/taresky/status/1143089482381455360"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1142996205724549120",
+      "created_at": "2019-06-24T08:47:37.000Z",
+      "edit_history_tweet_ids": [
+        "1143078210160062464"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 7,
+            "id": "14550794",
+            "start": 0,
+            "username": "iSunya"
+          }
+        ]
+      },
+      "id": "1143078210160062464",
+      "in_reply_to_user_id": "14550794",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1143031443481751552",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@iSunya 还是不太好发现，烘干物的缝隙里。",
+      "url": "https://x.com/taresky/status/1143078210160062464"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1142996205724549120",
+      "created_at": "2019-06-24T03:59:43.000Z",
+      "edit_history_tweet_ids": [
+        "1143005757941530624"
+      ],
+      "id": "1143005757941530624",
+      "in_reply_to_user_id": "893331398",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1143004388077654016",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@gexiao2b 哈哈哈，挑个周末一起去乐园好了，很多狗子。",
+      "url": "https://x.com/taresky/status/1143005757941530624"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1142996205724549120",
+      "created_at": "2019-06-24T03:59:16.000Z",
+      "edit_history_tweet_ids": [
+        "1143005645454508032"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 7,
+            "id": "14550794",
+            "start": 0,
+            "username": "iSunya"
+          }
+        ]
+      },
+      "id": "1143005645454508032",
+      "in_reply_to_user_id": "14550794",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1143001869876264960",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@iSunya 没发现可不就惨了",
+      "url": "https://x.com/taresky/status/1143005645454508032"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1142996205724549120",
+      "created_at": "2019-06-24T03:21:45.000Z",
+      "edit_history_tweet_ids": [
+        "1142996205724549120"
+      ],
+      "id": "1142996205724549120",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 0
+      },
+      "text": "昨晚发现给狗子买的零食是坏的，塑封包装内都发霉了！\n\n语气严肃的要求了坏一罚十，商家同意了。\n\n我下次还来光顾啊。",
+      "url": "https://x.com/taresky/status/1142996205724549120"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1142944918215651328",
+      "created_at": "2019-06-24T00:17:43.000Z",
+      "edit_history_tweet_ids": [
+        "1142949892173602816"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 8,
+            "id": "1586998626223796224",
+            "start": 0,
+            "username": "Jellxyz"
+          }
+        ]
+      },
+      "id": "1142949892173602816",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@Jellxyz 我是运动短袖短裤，加拖鞋……",
+      "url": "https://x.com/taresky/status/1142949892173602816"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1142791342252122113",
+      "created_at": "2019-06-23T14:55:49.000Z",
+      "edit_history_tweet_ids": [
+        "1142808484255109123"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "28047501",
+            "start": 0,
+            "username": "haohailong"
+          }
+        ]
+      },
+      "id": "1142808484255109123",
+      "in_reply_to_user_id": "28047501",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1142804796291706886",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@haohailong 啊，只能遥遥祝好。我在累的时候做出的决定，醒来总被自己推翻，可以的话多休息一下吧。",
+      "url": "https://x.com/taresky/status/1142808484255109123"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1142806954139480069",
+      "created_at": "2019-06-23T14:55:35.000Z",
+      "edit_history_tweet_ids": [
+        "1142808423664250880"
+      ],
+      "id": "1142808423664250880",
+      "in_reply_to_user_id": "893331398",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1142806954139480069",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@gexiao2b 哎？iOS 我也没想到。 我目前给一加在用，android 有系统通知的权限。",
+      "url": "https://x.com/taresky/status/1142808423664250880"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1142791342252122113",
+      "created_at": "2019-06-23T14:39:01.000Z",
+      "edit_history_tweet_ids": [
+        "1142804256212185089"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "28047501",
+            "start": 0,
+            "username": "haohailong"
+          }
+        ]
+      },
+      "id": "1142804256212185089",
+      "in_reply_to_user_id": "28047501",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1142800162135220224",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@haohailong 应该是我的这件最重要的事不算太难，就是折磨人的一场恋爱。不过始终我还是抱着想要在一起的念头，哭着入睡第二天也要更努力一点。\n\n以至于后面我觉得工作上/社会上的压力，好像不算什么，并不能给我带上心理上的压力和行动上的困难。",
+      "url": "https://x.com/taresky/status/1142804256212185089"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1142791342252122113",
+      "created_at": "2019-06-23T14:21:50.000Z",
+      "edit_history_tweet_ids": [
+        "1142799932090277891"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "28047501",
+            "start": 0,
+            "username": "haohailong"
+          }
+        ]
+      },
+      "id": "1142799932090277891",
+      "in_reply_to_user_id": "28047501",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1142791342252122113",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@haohailong 目前是每回。\n\n无数次睡前起了放弃的念头，睡一觉又决定要继续。",
+      "url": "https://x.com/taresky/status/1142799932090277891"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1140942871974907906",
+      "created_at": "2019-06-23T10:31:26.000Z",
+      "edit_history_tweet_ids": [
+        "1142741947649445889"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 21,
+            "id": "40219604",
+            "start": 10,
+            "username": "lidashuang"
+          }
+        ]
+      },
+      "id": "1142741947649445889",
+      "in_reply_to_user_id": "893331398",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1142722970931957761",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@gexiao2b @lidashuang 黑苹果感觉正好？",
+      "url": "https://x.com/taresky/status/1142741947649445889"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1142697465201586181",
+      "created_at": "2019-06-23T07:56:46.000Z",
+      "edit_history_tweet_ids": [
+        "1142703025019969536"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "950344895398424576",
+            "start": 0,
+            "username": "kkamingchan"
+          }
+        ]
+      },
+      "id": "1142703025019969536",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@kkamingchan 摇到这个牌也很纠结吧",
+      "url": "https://x.com/taresky/status/1142703025019969536"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1142460196922380288",
+      "created_at": "2019-06-22T15:51:51.000Z",
+      "edit_history_tweet_ids": [
+        "1142460196922380288"
+      ],
+      "id": "1142460196922380288",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "试了下 iOS 13 的 Reminder：\n\n1. 无法实现“每月倒数第三天”\n2. 无法区分截止日和提醒日\n\n尝试到这里就放弃了，无法替代现有的 Things3。其实只是测试，哪怕能替代也不会换，毕竟迁移成本高。",
+      "url": "https://x.com/taresky/status/1142460196922380288"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1142419487267815425",
+      "created_at": "2019-06-22T13:15:59.000Z",
+      "edit_history_tweet_ids": [
+        "1142420972315656192"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 6,
+            "id": "2086677578992238592",
+            "start": 0,
+            "username": "ycxjq"
+          }
+        ]
+      },
+      "id": "1142420972315656192",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@ycxjq 我觉得还是买个机场吧，bwg我也出掉了",
+      "url": "https://x.com/taresky/status/1142420972315656192"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1141905800249503744",
+      "created_at": "2019-06-21T09:56:31.000Z",
+      "edit_history_tweet_ids": [
+        "1142008385686032384"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "1050803645036392448",
+            "start": 0,
+            "username": "STARTORO"
+          }
+        ]
+      },
+      "id": "1142008385686032384",
+      "in_reply_to_user_id": "1050803645036392448",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1142007954704519169",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@STARTORO 我用不着，所以没买",
+      "url": "https://x.com/taresky/status/1142008385686032384"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1142008300726128640",
+      "created_at": "2019-06-21T09:56:11.000Z",
+      "edit_history_tweet_ids": [
+        "1142008300726128640"
+      ],
+      "id": "1142008300726128640",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 5,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "再说一个沟通能力进阶：1 自己说得清楚； 2 对方听得清楚；3 哪怕对方说的不清楚你也能听清楚。",
+      "url": "https://x.com/taresky/status/1142008300726128640"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "author_id": "368245720",
+        "conversation_id": "1143349923816992768",
+        "created_at": "2019-06-25T02:47:18.000Z",
+        "edit_history_tweet_ids": [
+          "1143349923816992768"
+        ],
+        "id": "1143349923816992768",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "iOS 13 中文输入法，当用空格键选中候选词，输入下一个文字时，会取消之前选中的候选词。\n\n而在 iOS 12 会直接确认这个候选词，处理新的输入。\n\n这么一小改，造成的体验损失很大，希望是个 BUG。"
+      },
+      {
+        "author_id": "89125864",
+        "conversation_id": "1141162109402615808",
+        "created_at": "2019-06-25T02:23:28.000Z",
+        "edit_history_tweet_ids": [
+          "1143343924586483712"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "1143343924586483712",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1143343194354044929",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 之前也随机断 后来换mac下挂就好了 \n\n难道现在光猫上都看这个了😢"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "1141162109402615808",
+        "created_at": "2019-06-19T01:53:43.000Z",
+        "edit_history_tweet_ids": [
+          "1141162109402615808"
+        ],
+        "id": "1141162109402615808",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 0,
+          "like_count": 5,
+          "quote_count": 3,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "text": "上海电信断开的原因应该找到了：架设 SS-Server。\n\n症状：自 5月29日，WAN 口异常断开，每天数次数十次不等。已排除：光衰/光猫（桥接）网口/网线/路由网口/路由器问题。\n\n测试：只要路由器上或 DSM 上放了 SS-Server，就会出现断开。关闭 SS-Server 换成 Snell-Server，已经超过 48 小时，一切正常。"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_1123510119117885445"
+          ]
+        },
+        "author_id": "368245720",
+        "conversation_id": "1123510130857746432",
+        "created_at": "2019-05-01T08:51:03.000Z",
+        "edit_history_tweet_ids": [
+          "1123510130857746432"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/YMkdtvkoLY",
+              "end": 171,
+              "expanded_url": "https://x.com/taresky/status/1123510130857746432/photo/1",
+              "media_key": "3_1123510119117885445",
+              "start": 148,
+              "url": "https://t.co/YMkdtvkoLY"
+            }
+          ]
+        },
+        "id": "1123510130857746432",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 2,
+          "reply_count": 5,
+          "retweet_count": 4
+        },
+        "text": "最近几个月出现了网上流行的，微博账户被黑产拿去点赞、关注的情况。也和网上的情况一样，密码定期更换很安全、没有其他设备登录的记录。\n\n于是我修改密码并清空第三方微博的授权，只用官方客户端，一周没有出现任何问题。昨天登录了第三方客户端奇点 iPhone 端，没异常，今天又登录奇点 iPad，很快的 https://t.co/YMkdtvkoLY"
+      },
+      {
+        "author_id": "1322076391",
+        "conversation_id": "1142996205724549120",
+        "created_at": "2019-06-24T14:34:13.000Z",
+        "edit_history_tweet_ids": [
+          "1143165436382416896"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "1143165436382416896",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1142996205724549120",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 并期待着下一次还发坏了的货。然后继续索赔。"
+      },
+      {
+        "author_id": "1535588372",
+        "conversation_id": "1142996205724549120",
+        "created_at": "2019-06-24T11:40:13.000Z",
+        "edit_history_tweet_ids": [
+          "1143121645726343169"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "1143121645726343169",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1143005757941530624",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky @gexiao2b 请问哪个乐园？"
+      },
+      {
+        "author_id": "893331398",
+        "conversation_id": "1142996205724549120",
+        "created_at": "2019-06-24T03:54:16.000Z",
+        "edit_history_tweet_ids": [
+          "1143004388077654016"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "1143004388077654016",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1142996205724549120",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 得尽快安排一下撸狗事宜"
+      },
+      {
+        "author_id": "28047501",
+        "conversation_id": "1142791342252122113",
+        "created_at": "2019-06-23T14:41:10.000Z",
+        "edit_history_tweet_ids": [
+          "1142804796291706886"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "1142804796291706886",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1142804256212185089",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 我也有过和你同样的感觉和时刻，怎奈又到了此时此刻。"
+      },
+      {
+        "author_id": "893331398",
+        "conversation_id": "1142806954139480069",
+        "created_at": "2019-06-23T14:49:44.000Z",
+        "edit_history_tweet_ids": [
+          "1142806954139480069"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/taresky/status…",
+              "end": 70,
+              "expanded_url": "https://twitter.com/taresky/status/1141905800249503744",
+              "start": 47,
+              "url": "https://t.co/1gwaw560GF"
+            }
+          ]
+        },
+        "id": "1142806954139480069",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1141905800249503744",
+            "type": "quoted"
+          }
+        ],
+        "text": "必须请教一下了，看开箱评测这手环可以显示 iPhone 的来电和微信提醒，技术上怎么做到的？ https://t.co/1gwaw560GF"
+      },
+      {
+        "author_id": "28047501",
+        "conversation_id": "1142791342252122113",
+        "created_at": "2019-06-23T14:22:45.000Z",
+        "edit_history_tweet_ids": [
+          "1142800162135220224"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "1142800162135220224",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1142799932090277891",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 你真厉害，我十回里有两回就算是状态好的时候。"
+      },
+      {
+        "author_id": "28047501",
+        "conversation_id": "1142791342252122113",
+        "created_at": "2019-06-23T13:47:42.000Z",
+        "edit_history_tweet_ids": [
+          "1142791342252122113"
+        ],
+        "id": "1142791342252122113",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 0,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 2
+        },
+        "text": "你是否能够永远为自己认为最重要的事情付出最大的努力？十回里能有几回？"
+      },
+      {
+        "author_id": "893331398",
+        "conversation_id": "1140942871974907906",
+        "created_at": "2019-06-23T09:16:01.000Z",
+        "edit_history_tweet_ids": [
+          "1142722970931957761"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "40219604",
+              "start": 0,
+              "username": "lidashuang"
+            },
+            {
+              "end": 20,
+              "id": "368245720",
+              "start": 12,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "1142722970931957761",
+        "in_reply_to_user_id": "40219604",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1142722292444626944",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@lidashuang @taresky 我这已经有专门的软路由，太折腾，Surge 网关轻松很多"
+      },
+      {
+        "author_id": "1050803645036392448",
+        "conversation_id": "1141905800249503744",
+        "created_at": "2019-06-21T09:54:48.000Z",
+        "edit_history_tweet_ids": [
+          "1142007954704519169"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "1142007954704519169",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1141905800249503744",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 请问有必要上NFC版本的吗？"
+      }
+    ],
+    "users": [
+      {
+        "id": "368245720",
+        "name": "𝘁𝗮𝗿𝗲𝘀𝗸𝘆",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1218904499315564544/hdVJuLX-_normal.jpg",
+        "username": "taresky",
+        "verified": false
+      },
+      {
+        "id": "197405973",
+        "name": "松",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/732670755679272961/ksuXl1Yp_normal.jpg",
+        "username": "Se7en_YXS",
+        "verified": false
+      },
+      {
+        "id": "89125864",
+        "name": "叶子",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1761754549440909312/-Lj6hv-J_normal.jpg",
+        "username": "perryyeh",
+        "verified": false
+      },
+      {
+        "id": "1322076391",
+        "name": "木",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1064705433267392513/vcDI4IKI_normal.jpg",
+        "username": "Tanrky",
+        "verified": false
+      },
+      {
+        "id": "1535588372",
+        "name": "AndyLH",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/592599953945403393/7m4bLPtR_normal.jpg",
+        "username": "AndyLH8891",
+        "verified": false
+      },
+      {
+        "id": "14550794",
+        "name": "iSunya",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/721004705938190336/_XEoD5Gs_normal.jpg",
+        "username": "iSunya",
+        "verified": false
+      },
+      {
+        "id": "893331398",
+        "name": "Xiao",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/671330181693333504/TPWVKtXt_normal.jpg",
+        "username": "gxgexiao",
+        "verified": false
+      },
+      {
+        "id": "28047501",
+        "name": "海龍 · Hailong",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1748934141826195456/a1BoA_03_normal.jpg",
+        "username": "haohailong",
+        "verified": false
+      },
+      {
+        "id": "1050803645036392448",
+        "name": "STARTOR",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1098619818314412033/msrJD7Nu_normal.jpg",
+        "username": "STARTORO",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "1143365272738254848",
+    "next_token": "b26v89c19zqg8o3fnlwzvbkef7cus07f7mulvjqeqesfx",
+    "oldest_id": "1142008300726128640",
+    "result_count": 25
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1143364125214384128].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1143364125214384128",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "1143364125214384128"
+    },
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1143031443481751552].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1143031443481751552",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "1143031443481751552"
+    },
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1143001869876264960].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1143001869876264960",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "1143001869876264960"
+    }
+  ]
+}

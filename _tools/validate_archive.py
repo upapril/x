@@ -19,11 +19,11 @@ from zoneinfo import ZoneInfo
 
 HANDLES = ("alexandr_wang", "iiiinvest", "silverfang88", "taresky", "thankUcrypto")
 EXPECTED_POSTS = {
-    "alexandr_wang": 3625,
-    "iiiinvest": 4850,
-    "silverfang88": 19848,
-    "taresky": 17532,
-    "thankUcrypto": 7851,
+    "alexandr_wang": 3751,
+    "iiiinvest": 4853,
+    "silverfang88": 19857,
+    "taresky": 33244,
+    "thankUcrypto": 8061,
 }
 URL_LINE_RE = re.compile(r"^- url: https://x\.com/\S+/status/(\d+)\s*$", re.I | re.M)
 INDEX_LINE_RE = re.compile(r"^- `(\d+)` \|", re.M)
@@ -347,8 +347,8 @@ def validate(root: Path | None = None) -> dict:
         text = comparison.read_text(encoding="utf-8")
         if "never average down" not in text.lower() or "越跌越买" not in text:
             errors.append("comparison does not keep the average-down conflict explicit")
-        if "53,706" not in text:
-            errors.append("comparison does not state the day-3 total")
+        if "69,766" not in text:
+            errors.append("comparison does not state the day-4 total")
         if "只套利" not in text or "不马丁" not in text:
             errors.append("comparison does not ground taresky and thankUcrypto in their stated lines")
     for name in ("INSIGHTS.md", "METHODOLOGY.md", "public_sources_wang.md", "FINANCE_SKILLS_COMPARISON.md", "README.md"):
@@ -356,8 +356,8 @@ def validate(root: Path | None = None) -> dict:
         if missing:
             errors.append(f"{name} cites missing ids {missing[:8]}")
 
-    if summary["total_posts"] != 53706:
-        errors.append(f"total posts {summary['total_posts']} != 53706")
+    if summary["total_posts"] != 69766:
+        errors.append(f"total posts {summary['total_posts']} != 69766")
     return {"ok": not errors, "error_count": len(errors), "errors": errors, "summary": summary}
 
 

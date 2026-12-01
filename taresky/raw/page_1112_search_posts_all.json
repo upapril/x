@@ -1,0 +1,1641 @@
+{
+  "collected_at_utc": "2026-11-27T01:06:24Z",
+  "collected_at_shanghai": "2026-11-27T09:06:24+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "/cursor/stores/user/grok-bot/agents/898997d6-7db9-4848-8f4f-e163f93ec083/assets/01M8D8KRAG9SABT2JHW5YMYTW7.txt",
+  "request": {
+    "query": "from:taresky",
+    "start_time": "2019-11-01T00:00:00Z",
+    "end_time": "2019-12-01T00:00:00Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": "b26v89c19zqg8o3fnmc0fihzrikay62700pq5fvtkis8t",
+    "window_label": "2019-11"
+  },
+  "data": [
+    {
+      "author_id": "368245720",
+      "conversation_id": "1196274042254192640",
+      "created_at": "2019-11-18T04:13:32.000Z",
+      "edit_history_tweet_ids": [
+        "1196280253343125505"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 6,
+            "id": "6534392",
+            "start": 0,
+            "username": "cykor"
+          }
+        ]
+      },
+      "id": "1196280253343125505",
+      "in_reply_to_user_id": "6534392",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1196279169224544258",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@cykor 嗯，我没查到具体的原因。大概是从几年前开始只发行单标卡，同时限制了 V/M 的国内人民币收单。最终能不能刷可能和通道有关。",
+      "url": "https://x.com/taresky/status/1196280253343125505"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1196274042254192640",
+      "created_at": "2019-11-18T04:08:03.000Z",
+      "edit_history_tweet_ids": [
+        "1196278872616009728"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 6,
+            "id": "6534392",
+            "start": 0,
+            "username": "cykor"
+          }
+        ]
+      },
+      "id": "1196278872616009728",
+      "in_reply_to_user_id": "6534392",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1196278297979572225",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@cykor 国内不行。",
+      "url": "https://x.com/taresky/status/1196278872616009728"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1196274042254192640",
+      "created_at": "2019-11-18T03:48:52.000Z",
+      "edit_history_tweet_ids": [
+        "1196274042254192640"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/taresky/status…",
+            "end": 90,
+            "expanded_url": "https://twitter.com/taresky/status/1120635117263675393",
+            "start": 67,
+            "url": "https://t.co/7TXvO5HOvZ"
+          }
+        ]
+      },
+      "id": "1196274042254192640",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 0,
+        "like_count": 5,
+        "quote_count": 0,
+        "reply_count": 8,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1120635117263675393",
+          "type": "quoted"
+        }
+      ],
+      "text": "今天又续费了，苹果至今没有解决这个问题。\n\n中国早就不再发行银联+V/M双标卡，但是苹果只认双标卡，必须 V/M + RMB 扣款。 https://t.co/7TXvO5HOvZ",
+      "url": "https://x.com/taresky/status/1196274042254192640"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1195988483396947968",
+      "created_at": "2019-11-17T08:54:09.000Z",
+      "edit_history_tweet_ids": [
+        "1195988483396947968"
+      ],
+      "id": "1195988483396947968",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 3,
+        "impression_count": 0,
+        "like_count": 8,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 2
+      },
+      "text": "如果你的 macOS/Hackintosh 恢复备份后，遇到 Setapp 软件无法打开的问题：\n\n提示 The operation couldn’t be completed. (com.setapp.ProvisioningErrorDomain error -412001.)\n\n删除“/Library/Preferences/SystemConfiguration/NetworkInterfaces.plist” 并重启可以解决这个问题。",
+      "url": "https://x.com/taresky/status/1195988483396947968"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_1195497652923719680"
+        ],
+        "media_source_tweet_id": [
+          "1195497679821791232"
+        ]
+      },
+      "author_id": "368245720",
+      "conversation_id": "1195498146329088001",
+      "created_at": "2019-11-16T00:25:44.000Z",
+      "edit_history_tweet_ids": [
+        "1195498146329088001"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "122587419",
+            "start": 3,
+            "username": "unclenine"
+          },
+          {
+            "end": 23,
+            "id": "368245720",
+            "start": 15,
+            "username": "taresky"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/s9smk9WGF3",
+            "end": 72,
+            "expanded_url": "https://x.com/unclenine/status/1195497679821791232/photo/1",
+            "media_key": "3_1195497652923719680",
+            "start": 49,
+            "url": "https://t.co/s9smk9WGF3"
+          }
+        ]
+      },
+      "id": "1195498146329088001",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "1195497679821791232",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @unclenine: @taresky 豆子可以理财了。十代u的京东包销，线下统一限价。 https://t.co/s9smk9WGF3",
+      "url": "https://x.com/taresky/status/1195498146329088001"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1195273755968204800",
+      "created_at": "2019-11-16T00:25:29.000Z",
+      "edit_history_tweet_ids": [
+        "1195498085507465216"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "122587419",
+            "start": 0,
+            "username": "unclenine"
+          }
+        ]
+      },
+      "id": "1195498085507465216",
+      "in_reply_to_user_id": "122587419",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1195497679821791232",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@unclenine 原来如此",
+      "url": "https://x.com/taresky/status/1195498085507465216"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1195397890987814912",
+      "created_at": "2019-11-15T17:47:21.000Z",
+      "edit_history_tweet_ids": [
+        "1195397890987814912"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "21855954",
+            "start": 3,
+            "username": "CMGS1988"
+          },
+          {
+            "end": 22,
+            "id": "368245720",
+            "start": 14,
+            "username": "taresky"
+          },
+          {
+            "end": 34,
+            "id": "133731293",
+            "start": 23,
+            "username": "humiaozuzu"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "khronokernel-3.gitbook.io/catalina-gpu-b…",
+            "end": 77,
+            "expanded_url": "https://khronokernel-3.gitbook.io/catalina-gpu-buyers-guide/modern-gpus/amd-gpu",
+            "start": 54,
+            "url": "https://t.co/tia9tpfXXM"
+          }
+        ]
+      },
+      "id": "1195397890987814912",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "1195391335840153600",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @CMGS1988: @taresky @humiaozuzu 我看10.15.1默认带了驱动来着……https://t.co/tia9tpfXXM",
+      "url": "https://x.com/taresky/status/1195397890987814912"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1195299199119544321",
+      "created_at": "2019-11-15T17:45:46.000Z",
+      "edit_history_tweet_ids": [
+        "1195397492554096640"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "15592611",
+            "start": 0,
+            "username": "Shenhuizh"
+          }
+        ]
+      },
+      "id": "1195397492554096640",
+      "in_reply_to_user_id": "15592611",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1195323331953586176",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Shenhuizh 首发价才99，看到后我赶紧卖了小米的。",
+      "url": "https://x.com/taresky/status/1195397492554096640"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1195273755968204800",
+      "created_at": "2019-11-15T17:45:08.000Z",
+      "edit_history_tweet_ids": [
+        "1195397335712354304"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "122587419",
+            "start": 0,
+            "username": "unclenine"
+          }
+        ]
+      },
+      "id": "1195397335712354304",
+      "in_reply_to_user_id": "122587419",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1195345136013570050",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@unclenine 其实豆子峡谷已经涨了不少了，最低的时候 2100。冥王倒是渠道控制的很好，一直没跌下去过。",
+      "url": "https://x.com/taresky/status/1195397335712354304"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1195315806982197249",
+      "created_at": "2019-11-15T17:30:03.000Z",
+      "edit_history_tweet_ids": [
+        "1195393537191206914"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "21855954",
+            "start": 0,
+            "username": "CMGS1988"
+          },
+          {
+            "end": 21,
+            "id": "133731293",
+            "start": 10,
+            "username": "humiaozuzu"
+          }
+        ]
+      },
+      "id": "1195393537191206914",
+      "in_reply_to_user_id": "21855954",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1195391335840153600",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@CMGS1988 @humiaozuzu 哎？有可能支持了，最好先找案例吧。",
+      "url": "https://x.com/taresky/status/1195393537191206914"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1195315806982197249",
+      "created_at": "2019-11-15T16:49:42.000Z",
+      "edit_history_tweet_ids": [
+        "1195383385151066112"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "21855954",
+            "start": 0,
+            "username": "CMGS1988"
+          },
+          {
+            "end": 21,
+            "id": "133731293",
+            "start": 10,
+            "username": "humiaozuzu"
+          }
+        ]
+      },
+      "id": "1195383385151066112",
+      "in_reply_to_user_id": "21855954",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1195378442109251584",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@CMGS1988 @humiaozuzu 5700还不能驱动",
+      "url": "https://x.com/taresky/status/1195383385151066112"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1195315806982197249",
+      "created_at": "2019-11-15T16:11:03.000Z",
+      "edit_history_tweet_ids": [
+        "1195373657830223878"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "133731293",
+            "start": 0,
+            "username": "humiaozuzu"
+          }
+        ]
+      },
+      "id": "1195373657830223878",
+      "in_reply_to_user_id": "133731293",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1195356248348250114",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@humiaozuzu 是的，Z370/390平台最成熟，换东西也方便。",
+      "url": "https://x.com/taresky/status/1195373657830223878"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1195315806982197249",
+      "created_at": "2019-11-15T12:21:10.000Z",
+      "edit_history_tweet_ids": [
+        "1195315806982197249"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "osy.gitbook.io/hac-mini-guide/",
+            "end": 90,
+            "expanded_url": "https://osy.gitbook.io/hac-mini-guide/",
+            "start": 67,
+            "status": 200,
+            "unwound_url": "https://osy.gitbook.io/hac-mini-guide",
+            "url": "https://t.co/hNbxEtauk8"
+          },
+          {
+            "display_url": "youtu.be/KaSDjbeOlFc",
+            "end": 121,
+            "expanded_url": "https://youtu.be/KaSDjbeOlFc",
+            "start": 98,
+            "status": 200,
+            "unwound_url": "https://www.youtube.com/watch?v=KaSDjbeOlFc&feature=youtu.be",
+            "url": "https://t.co/qiphO5C8cX"
+          },
+          {
+            "display_url": "x.com/xihaha233/stat…",
+            "end": 145,
+            "expanded_url": "https://twitter.com/xihaha233/status/1195311901518880769",
+            "start": 122,
+            "url": "https://t.co/GBj9rzysRM"
+          }
+        ]
+      },
+      "id": "1195315806982197249",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 11,
+        "impression_count": 0,
+        "like_count": 57,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 6
+      },
+      "referenced_tweets": [
+        {
+          "id": "1195311901518880769",
+          "type": "quoted"
+        }
+      ],
+      "text": "参考国外osy86 大神的冥王峡谷NUC8i7HVK 完美黑苹果方案，全程软硬件安装只需要2小时左右。\n\n文字教程（英文 Only）：https://t.co/hNbxEtauk8\n更换网卡视频：https://t.co/qiphO5C8cX https://t.co/GBj9rzysRM",
+      "url": "https://x.com/taresky/status/1195315806982197249"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1195299199119544321",
+      "created_at": "2019-11-15T12:19:59.000Z",
+      "edit_history_tweet_ids": [
+        "1195315508905574401"
+      ],
+      "id": "1195315508905574401",
+      "in_reply_to_user_id": "2382933186",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1195306635658268672",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@miluoZ wox 型号忘记了 99人民币",
+      "url": "https://x.com/taresky/status/1195315508905574401"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1195299199119544321",
+      "created_at": "2019-11-15T11:17:26.000Z",
+      "edit_history_tweet_ids": [
+        "1195299767951085568"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "355443398",
+            "start": 0,
+            "username": "_tutong_"
+          }
+        ]
+      },
+      "id": "1195299767951085568",
+      "in_reply_to_user_id": "355443398",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1195299411338727424",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@_tutong_ 哈哈，提前收到了就开始吧，顺利今晚就搞定，不顺利等周一再说。",
+      "url": "https://x.com/taresky/status/1195299767951085568"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1195273755968204800",
+      "created_at": "2019-11-15T11:16:46.000Z",
+      "edit_history_tweet_ids": [
+        "1195299599117766656"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "566130093",
+            "start": 0,
+            "username": "aymagnolia"
+          }
+        ]
+      },
+      "id": "1195299599117766656",
+      "in_reply_to_user_id": "566130093",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1195290843025833984",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@aymagnolia 这台难度很低，国外有大神写好了完整的教程，直接照做就行了。",
+      "url": "https://x.com/taresky/status/1195299599117766656"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_1195299191133618177"
+        ]
+      },
+      "author_id": "368245720",
+      "conversation_id": "1195299199119544321",
+      "created_at": "2019-11-15T11:15:11.000Z",
+      "edit_history_tweet_ids": [
+        "1195299199119544321"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "osy.gitbook.io/hac-mini-guide…",
+            "end": 84,
+            "expanded_url": "https://osy.gitbook.io/hac-mini-guide/post-installation/support",
+            "start": 61,
+            "url": "https://t.co/02mC8peAhl"
+          },
+          {
+            "display_url": "pic.x.com/d4dyxM7LRo",
+            "end": 108,
+            "expanded_url": "https://x.com/taresky/status/1195299199119544321/photo/1",
+            "media_key": "3_1195299191133618177",
+            "start": 85,
+            "url": "https://t.co/d4dyxM7LRo"
+          },
+          {
+            "display_url": "",
+            "end": 132,
+            "expanded_url": "",
+            "start": 109,
+            "url": "https://t.co/PWj8A9M2YI"
+          }
+        ]
+      },
+      "id": "1195299199119544321",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 0,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1195273755968204800",
+          "type": "quoted"
+        }
+      ],
+      "text": "还算顺利。没有自动跳转，在 Getting into boot picker menu 这里卡了几十分钟排查其他问题。\n\nhttps://t.co/02mC8peAhl https://t.co/d4dyxM7LRo https://t.co/PWj8A9M2YI",
+      "url": "https://x.com/taresky/status/1195299199119544321"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_1195273735743213568",
+          "3_1195273735743262721"
+        ]
+      },
+      "author_id": "368245720",
+      "conversation_id": "1195273755968204800",
+      "created_at": "2019-11-15T09:34:05.000Z",
+      "edit_history_tweet_ids": [
+        "1195273755968204800"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/346UmVJyku",
+            "end": 83,
+            "expanded_url": "https://x.com/taresky/status/1195273755968204800/photo/1",
+            "media_key": "3_1195273735743213568",
+            "start": 60,
+            "url": "https://t.co/346UmVJyku"
+          },
+          {
+            "display_url": "pic.x.com/346UmVJyku",
+            "end": 83,
+            "expanded_url": "https://x.com/taresky/status/1195273755968204800/photo/2",
+            "media_key": "3_1195273735743262721",
+            "start": 60,
+            "url": "https://t.co/346UmVJyku"
+          }
+        ]
+      },
+      "id": "1195273755968204800",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 0,
+        "like_count": 17,
+        "quote_count": 1,
+        "reply_count": 3,
+        "retweet_count": 1
+      },
+      "text": "冥王峡谷黑苹果，换网卡弄完了，这是唯一需要改装硬件的部分。\n\n图中的十字螺丝刀，尖嘴钳，尖嘴镊子，绝缘胶带最好都备着。 https://t.co/346UmVJyku",
+      "url": "https://x.com/taresky/status/1195273755968204800"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1194907057444413440",
+      "created_at": "2019-11-15T07:28:32.000Z",
+      "edit_history_tweet_ids": [
+        "1195242162620780544"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "133731293",
+            "start": 0,
+            "username": "humiaozuzu"
+          },
+          {
+            "end": 21,
+            "id": "21855954",
+            "start": 12,
+            "username": "CMGS1988"
+          }
+        ]
+      },
+      "id": "1195242162620780544",
+      "in_reply_to_user_id": "133731293",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1195241417720778752",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@humiaozuzu @CMGS1988 嗯，寒霜还是豆子的升级款，还有一款泄漏的Ghost Canyon，带骷髅头，应该是独显升级款。",
+      "url": "https://x.com/taresky/status/1195242162620780544"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1194907057444413440",
+      "created_at": "2019-11-15T07:18:54.000Z",
+      "edit_history_tweet_ids": [
+        "1195239736119422977"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "21855954",
+            "start": 0,
+            "username": "CMGS1988"
+          },
+          {
+            "end": 21,
+            "id": "133731293",
+            "start": 10,
+            "username": "humiaozuzu"
+          },
+          {
+            "end": 30,
+            "id": "284965609",
+            "start": 22,
+            "username": "FradSer"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "d.pr/eswYYF",
+            "end": 120,
+            "expanded_url": "https://d.pr/eswYYF",
+            "start": 97,
+            "url": "https://t.co/XyvRVDOFrm"
+          }
+        ]
+      },
+      "id": "1195239736119422977",
+      "in_reply_to_user_id": "21855954",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1195238905416564736",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@CMGS1988 @humiaozuzu @FradSer 你们问冥王峡谷还是他的MacBook？\n\n冥王峡谷现在就这一款18Q1的，新的是 itx 结构还没发布，而且等黑完美又要一阵了。\n\nhttps://t.co/XyvRVDOFrm",
+      "url": "https://x.com/taresky/status/1195239736119422977"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1195219445255294976",
+      "created_at": "2019-11-15T07:12:10.000Z",
+      "edit_history_tweet_ids": [
+        "1195238040718852096"
+      ],
+      "id": "1195238040718852096",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@weksomnus 看着好小，啥型号？",
+      "url": "https://x.com/taresky/status/1195238040718852096"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1195150255051833344",
+      "created_at": "2019-11-15T01:39:58.000Z",
+      "edit_history_tweet_ids": [
+        "1195154442082910209"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 7,
+            "id": "79451388",
+            "start": 0,
+            "username": "BUGWOR"
+          }
+        ]
+      },
+      "id": "1195154442082910209",
+      "in_reply_to_user_id": "79451388",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1195150255051833344",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@BUGWOR 太惨了…",
+      "url": "https://x.com/taresky/status/1195154442082910209"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1194915922542116864",
+      "created_at": "2019-11-14T10:00:07.000Z",
+      "edit_history_tweet_ids": [
+        "1194917922570792961"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 6,
+            "id": "54083844",
+            "start": 0,
+            "username": "G_Z_Y"
+          }
+        ]
+      },
+      "id": "1194917922570792961",
+      "in_reply_to_user_id": "54083844",
+      "lang": "ja",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1194915922542116864",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@G_Z_Y 赞",
+      "url": "https://x.com/taresky/status/1194917922570792961"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1194907057444413440",
+      "created_at": "2019-11-14T09:23:21.000Z",
+      "edit_history_tweet_ids": [
+        "1194908667134402561"
+      ],
+      "id": "1194908667134402561",
+      "in_reply_to_user_id": "893331398",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1194907811114881024",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@gexiao2b Affinity Photo 这样支持显卡硬件加速的 App ，菊花时间少很多。",
+      "url": "https://x.com/taresky/status/1194908667134402561"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "author_id": "6534392",
+        "conversation_id": "1196274042254192640",
+        "created_at": "2019-11-18T04:09:14.000Z",
+        "edit_history_tweet_ids": [
+          "1196279169224544258"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "1196279169224544258",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "@taresky 国内是线下要找收外单的，线上没问题吧？我的单标卡线上刷过人民币"
+      },
+      {
+        "author_id": "6534392",
+        "conversation_id": "1196274042254192640",
+        "created_at": "2019-11-18T04:05:46.000Z",
+        "edit_history_tweet_ids": [
+          "1196278297979572225"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "1196278297979572225",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "@taresky Visa或者Master单标卡也可以刷人民币吧"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "1120635117263675393",
+        "created_at": "2019-04-23T10:26:47.000Z",
+        "edit_history_tweet_ids": [
+          "1120635117263675393"
+        ],
+        "id": "1120635117263675393",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "text": "提前问大家一个问题，企业开发者续费（不是公司）现在只支持 Visa 和 Master 了，并且是扣人民币。那么当你手上的单标双币卡都过期的时候，还怎么续费呢？\n\n今天刚续费，我到 2021 年就会遇到这个问题了！"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_1195497652923719680"
+          ]
+        },
+        "author_id": "122587419",
+        "conversation_id": "1195273755968204800",
+        "created_at": "2019-11-16T00:23:52.000Z",
+        "edit_history_tweet_ids": [
+          "1195497679821791232"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/s9smk9WGF3",
+              "end": 57,
+              "expanded_url": "https://x.com/unclenine/status/1195497679821791232/photo/1",
+              "media_key": "3_1195497652923719680",
+              "start": 34,
+              "url": "https://t.co/s9smk9WGF3"
+            }
+          ]
+        },
+        "id": "1195497679821791232",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 0,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "1195397335712354304",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 豆子可以理财了。十代u的京东包销，线下统一限价。 https://t.co/s9smk9WGF3"
+      },
+      {
+        "author_id": "21855954",
+        "conversation_id": "1195315806982197249",
+        "created_at": "2019-11-15T17:21:18.000Z",
+        "edit_history_tweet_ids": [
+          "1195391335840153600"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            },
+            {
+              "end": 20,
+              "id": "133731293",
+              "start": 9,
+              "username": "humiaozuzu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "khronokernel-3.gitbook.io/catalina-gpu-b…",
+              "end": 63,
+              "expanded_url": "https://khronokernel-3.gitbook.io/catalina-gpu-buyers-guide/modern-gpus/amd-gpu",
+              "start": 40,
+              "url": "https://t.co/tia9tpfXXM"
+            }
+          ]
+        },
+        "id": "1195391335840153600",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "1195383385151066112",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky @humiaozuzu 我看10.15.1默认带了驱动来着……https://t.co/tia9tpfXXM"
+      },
+      {
+        "author_id": "15592611",
+        "conversation_id": "1195299199119544321",
+        "created_at": "2019-11-15T12:51:05.000Z",
+        "edit_history_tweet_ids": [
+          "1195323331953586176"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "1195323331953586176",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "@taresky 比我的手枪型好看😃"
+      },
+      {
+        "author_id": "122587419",
+        "conversation_id": "1195273755968204800",
+        "created_at": "2019-11-15T14:17:43.000Z",
+        "edit_history_tweet_ids": [
+          "1195345136013570050"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "1195345136013570050",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "@taresky nuc全线要涨价了"
+      },
+      {
+        "author_id": "21855954",
+        "conversation_id": "1195315806982197249",
+        "created_at": "2019-11-15T16:30:04.000Z",
+        "edit_history_tweet_ids": [
+          "1195378442109251584"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "133731293",
+              "start": 0,
+              "username": "humiaozuzu"
+            },
+            {
+              "end": 20,
+              "id": "368245720",
+              "start": 12,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "1195378442109251584",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "text": "@humiaozuzu @taresky 我看了看我的 NCASE，里面一片 8700K，一张 Z370，就是显卡是 1700TI，要换机箱组黑苹果的话得买张 5700…"
+      },
+      {
+        "author_id": "255024802",
+        "conversation_id": "1195299199119544321",
+        "created_at": "2019-11-15T12:05:39.000Z",
+        "edit_history_tweet_ids": [
+          "1195311901518880769"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            },
+            {
+              "end": 18,
+              "id": "355443398",
+              "start": 9,
+              "username": "_tutong_"
+            }
+          ]
+        },
+        "id": "1195311901518880769",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1195299767951085568",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky @_tutong_ 用什么方法安装的？"
+      },
+      {
+        "author_id": "2382933186",
+        "conversation_id": "1195299199119544321",
+        "created_at": "2019-11-15T11:44:44.000Z",
+        "edit_history_tweet_ids": [
+          "1195306635658268672"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "1195306635658268672",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "@taresky 螺丝刀啥牌子？"
+      },
+      {
+        "author_id": "566130093",
+        "conversation_id": "1195273755968204800",
+        "created_at": "2019-11-15T10:41:59.000Z",
+        "edit_history_tweet_ids": [
+          "1195290843025833984"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "1195290843025833984",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "@taresky 每个字都能看懂，合起来就晕了，先收藏，等以后有钱了再来请教呀😂"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_1195273735743213568",
+            "3_1195273735743262721"
+          ]
+        },
+        "author_id": "368245720",
+        "conversation_id": "1195273755968204800",
+        "created_at": "2019-11-15T09:34:05.000Z",
+        "edit_history_tweet_ids": [
+          "1195273755968204800"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/346UmVJyku",
+              "end": 83,
+              "expanded_url": "https://x.com/taresky/status/1195273755968204800/photo/1",
+              "media_key": "3_1195273735743213568",
+              "start": 60,
+              "url": "https://t.co/346UmVJyku"
+            },
+            {
+              "display_url": "pic.x.com/346UmVJyku",
+              "end": 83,
+              "expanded_url": "https://x.com/taresky/status/1195273755968204800/photo/2",
+              "media_key": "3_1195273735743262721",
+              "start": 60,
+              "url": "https://t.co/346UmVJyku"
+            }
+          ]
+        },
+        "id": "1195273755968204800",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 0,
+          "like_count": 17,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "text": "冥王峡谷黑苹果，换网卡弄完了，这是唯一需要改装硬件的部分。\n\n图中的十字螺丝刀，尖嘴钳，尖嘴镊子，绝缘胶带最好都备着。 https://t.co/346UmVJyku"
+      },
+      {
+        "author_id": "21855954",
+        "conversation_id": "1194907057444413440",
+        "created_at": "2019-11-15T07:15:36.000Z",
+        "edit_history_tweet_ids": [
+          "1195238905416564736"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "133731293",
+              "start": 0,
+              "username": "humiaozuzu"
+            },
+            {
+              "end": 20,
+              "id": "284965609",
+              "start": 12,
+              "username": "FradSer"
+            },
+            {
+              "end": 29,
+              "id": "368245720",
+              "start": 21,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "1195238905416564736",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "@humiaozuzu @FradSer @taresky 那款ia合作的么"
+      },
+      {
+        "author_id": "54083844",
+        "conversation_id": "1194915922542116864",
+        "created_at": "2019-11-14T09:52:11.000Z",
+        "edit_history_tweet_ids": [
+          "1194915922542116864"
+        ],
+        "id": "1194915922542116864",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "text": "多抓鱼的缺货提醒，让我尝到了电视购物限量促销的快感，买到比看完还要有快感…"
+      },
+      {
+        "author_id": "893331398",
+        "conversation_id": "1194907057444413440",
+        "created_at": "2019-11-14T09:19:57.000Z",
+        "edit_history_tweet_ids": [
+          "1194907811114881024"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "1194907811114881024",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1194907057444413440",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 独显是什么用途"
+      }
+    ],
+    "users": [
+      {
+        "id": "368245720",
+        "name": "𝘁𝗮𝗿𝗲𝘀𝗸𝘆",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1218904499315564544/hdVJuLX-_normal.jpg",
+        "username": "taresky",
+        "verified": false
+      },
+      {
+        "id": "6534392",
+        "name": "WANG Zhuo",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/414776993654120448/YqZF2JD7_normal.jpeg",
+        "username": "cykor",
+        "verified": false
+      },
+      {
+        "id": "122587419",
+        "name": "九叔",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1588309222143717376/a1zNh9OG_normal.jpg",
+        "username": "unclenine",
+        "verified": false
+      },
+      {
+        "id": "15592611",
+        "name": "Mickey",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1185031210806009858/XDRy1_EW_normal.jpg",
+        "username": "Shenhuizh",
+        "verified": false
+      },
+      {
+        "id": "21855954",
+        "name": "CMGS",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1620065651552567299/jsDz8bjQ_normal.jpg",
+        "username": "CMGS1988",
+        "verified": false
+      },
+      {
+        "id": "2382933186",
+        "name": "林登万米罗",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1873405090738081792/Igp84Qpd_normal.jpg",
+        "username": "_paleFire_",
+        "verified": false
+      },
+      {
+        "id": "355443398",
+        "name": "do",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1146657871158845440/AM0LzfwL_normal.jpg",
+        "username": "_tutong_",
+        "verified": false
+      },
+      {
+        "id": "566130093",
+        "name": "aymaco",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1597810055105376256/Ra5c_eGY_normal.png",
+        "username": "aymagnolia",
+        "verified": false
+      },
+      {
+        "id": "79451388",
+        "name": "BUGWOR",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1185913436712001536/HqwchXCc_normal.jpg",
+        "username": "BUGWOR",
+        "verified": false
+      },
+      {
+        "id": "54083844",
+        "name": "Shawn_0",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2048297928461262850/LCIdIHc6_normal.jpg",
+        "username": "G_Z_Y",
+        "verified": false
+      },
+      {
+        "id": "893331398",
+        "name": "Xiao",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/671330181693333504/TPWVKtXt_normal.jpg",
+        "username": "gxgexiao",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "1196280253343125505",
+    "next_token": "b26v89c19zqg8o3fnmbzlm4swetgnewag8d6shq98g6f1",
+    "oldest_id": "1194908667134402561",
+    "result_count": 24
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [133731293].",
+      "parameter": "in_reply_to_user_id",
+      "resource_id": "133731293",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "133731293"
+    },
+    {
+      "detail": "User has been suspended: [133731293].",
+      "parameter": "in_reply_to_user_id",
+      "resource_id": "133731293",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "133731293"
+    },
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1195356248348250114].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1195356248348250114",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "1195356248348250114"
+    },
+    {
+      "detail": "Could not find tweet with referenced_tweets.id: [1195299411338727424].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1195299411338727424",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1195299411338727424"
+    },
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1195241417720778752].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1195241417720778752",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "1195241417720778752"
+    },
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1195150255051833344].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1195150255051833344",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "1195150255051833344"
+    }
+  ]
+}

@@ -1,0 +1,1365 @@
+{
+  "collected_at_utc": "2026-11-27T01:05:43Z",
+  "collected_at_shanghai": "2026-11-27T09:05:43+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "/cursor/stores/user/grok-bot/agents/898997d6-7db9-4848-8f4f-e163f93ec083/assets/01M8D8JEH9R5PV9X29DV0RQC4D.txt",
+  "request": {
+    "query": "from:taresky",
+    "start_time": "2019-12-01T00:00:00Z",
+    "end_time": "2020-01-01T00:00:00Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": "b26v89c19zqg8o3fo6vi1tm788h1zywxagzublcymlw1p",
+    "window_label": "2019-12"
+  },
+  "data": [
+    {
+      "author_id": "368245720",
+      "conversation_id": "1205297262584156160",
+      "created_at": "2019-12-24T03:35:04.000Z",
+      "edit_history_tweet_ids": [
+        "1209316534801195016"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/taresky/status…",
+            "end": 54,
+            "expanded_url": "https://twitter.com/taresky/status/1205297262584156160",
+            "start": 31,
+            "url": "https://t.co/gQntVwkUB2"
+          }
+        ]
+      },
+      "id": "1209316534801195016",
+      "in_reply_to_user_id": "368245720",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 6,
+        "quote_count": 0,
+        "reply_count": 7,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1205297262584156160",
+          "type": "quoted"
+        },
+        {
+          "id": "1205297262584156160",
+          "type": "replied_to"
+        }
+      ],
+      "text": "那什么… 由于 Elpass 好用太多，现在已经付费双持了。 https://t.co/gQntVwkUB2",
+      "url": "https://x.com/taresky/status/1209316534801195016"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1208917682822602752",
+      "created_at": "2019-12-23T10:37:32.000Z",
+      "edit_history_tweet_ids": [
+        "1209060463574540289"
+      ],
+      "id": "1209060463574540289",
+      "in_reply_to_user_id": "368245720",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1209059893568606208",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@huajie1984 刚才测了下，4K HDR 没问题。",
+      "url": "https://x.com/taresky/status/1209060463574540289"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1208917682822602752",
+      "created_at": "2019-12-23T10:35:16.000Z",
+      "edit_history_tweet_ids": [
+        "1209059893568606208"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/taresky/status…",
+            "end": 191,
+            "expanded_url": "https://twitter.com/taresky/status/1208917682822602752",
+            "start": 168,
+            "url": "https://t.co/YClBGYxKH9"
+          }
+        ]
+      },
+      "id": "1209059893568606208",
+      "in_reply_to_user_id": "368245720",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 8,
+        "quote_count": 1,
+        "reply_count": 5,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1208917682822602752",
+          "type": "quoted"
+        },
+        {
+          "id": "1208917682822602752",
+          "type": "replied_to"
+        }
+      ],
+      "text": "总结一下，一共三种串流方式：\n\n1. 原始文件串流：Plex 只进行数据传输，不参与解码。解码由播放器本机完成。4K HDR 需要保障带宽30Mbps。\n2. 转码串流，此时 Plex Server 所在机参与解码。NUC8的HD630支持硬解，此时消耗GPU资源。\n3. 显卡不支持则由CPU 软解，转1080P 没问题，4K不行。 https://t.co/YClBGYxKH9",
+      "url": "https://x.com/taresky/status/1209059893568606208"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1208917682822602752",
+      "created_at": "2019-12-23T03:07:01.000Z",
+      "edit_history_tweet_ids": [
+        "1208947086416171008"
+      ],
+      "id": "1208947086416171008",
+      "in_reply_to_user_id": "65776376",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1208941695259144194",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@huajie1984 4K 试过没问题。HDR 不好确认。另外在外面用的时候上传带宽是瓶颈。",
+      "url": "https://x.com/taresky/status/1208947086416171008"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1208917682822602752",
+      "created_at": "2019-12-23T01:10:10.000Z",
+      "edit_history_tweet_ids": [
+        "1208917682822602752"
+      ],
+      "id": "1208917682822602752",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 0,
+        "like_count": 6,
+        "quote_count": 1,
+        "reply_count": 4,
+        "retweet_count": 0
+      },
+      "text": "Plex TV 25% off 折扣码 PLEXIVUS2019。\n\n于是家庭 Mac Server 又多了一个 Plex 服务器的作用，集显参与硬解码。",
+      "url": "https://x.com/taresky/status/1208917682822602752"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1208702688071864321",
+      "created_at": "2019-12-22T12:58:05.000Z",
+      "edit_history_tweet_ids": [
+        "1208733447327346689"
+      ],
+      "id": "1208733447327346689",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "@Running1982 那优先音乐音响。看电影有80分。而电影音响听音乐是20分。",
+      "url": "https://x.com/taresky/status/1208733447327346689"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1208702688071864321",
+      "created_at": "2019-12-22T11:31:05.000Z",
+      "edit_history_tweet_ids": [
+        "1208711552464912384"
+      ],
+      "id": "1208711552464912384",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "@Running1982 听音乐和看电影设备要分开，完全不同。",
+      "url": "https://x.com/taresky/status/1208711552464912384"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1208607639497625600",
+      "created_at": "2019-12-22T06:35:18.000Z",
+      "edit_history_tweet_ids": [
+        "1208637117313667073"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 6,
+            "id": "54083844",
+            "start": 0,
+            "username": "G_Z_Y"
+          }
+        ]
+      },
+      "id": "1208637117313667073",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@G_Z_Y 更新说明里竟然不提这一点…\n\n我很难相信作者会想不到99.99%的墨客用户是不知道iTunes图标和包图标是两回事，从而引起误会。",
+      "url": "https://x.com/taresky/status/1208637117313667073"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_1208391639745662977",
+          "3_1208391650289958912",
+          "3_1208391640798203904"
+        ]
+      },
+      "author_id": "368245720",
+      "conversation_id": "1208391678169690113",
+      "created_at": "2019-12-21T14:20:01.000Z",
+      "edit_history_tweet_ids": [
+        "1208391678169690113"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/X0o1cSVYsc",
+            "end": 58,
+            "expanded_url": "https://x.com/taresky/status/1208391678169690113/photo/1",
+            "media_key": "3_1208391639745662977",
+            "start": 35,
+            "url": "https://t.co/X0o1cSVYsc"
+          },
+          {
+            "display_url": "pic.x.com/X0o1cSVYsc",
+            "end": 58,
+            "expanded_url": "https://x.com/taresky/status/1208391678169690113/photo/2",
+            "media_key": "3_1208391650289958912",
+            "start": 35,
+            "url": "https://t.co/X0o1cSVYsc"
+          },
+          {
+            "display_url": "pic.x.com/X0o1cSVYsc",
+            "end": 58,
+            "expanded_url": "https://x.com/taresky/status/1208391678169690113/photo/3",
+            "media_key": "3_1208391640798203904",
+            "start": 35,
+            "url": "https://t.co/X0o1cSVYsc"
+          }
+        ]
+      },
+      "id": "1208391678169690113",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 11,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "去年救回来那支快死的小猫，在新主人那里过得很好。样子真是一点也没变。 https://t.co/X0o1cSVYsc",
+      "url": "https://x.com/taresky/status/1208391678169690113"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1208245643136790531",
+      "created_at": "2019-12-21T04:39:44.000Z",
+      "edit_history_tweet_ids": [
+        "1208245643136790531"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/oasisfeng/stat…",
+            "end": 42,
+            "expanded_url": "https://twitter.com/oasisfeng/status/1208233389561544706",
+            "start": 19,
+            "url": "https://t.co/9vSkL1PVj0"
+          }
+        ]
+      },
+      "id": "1208245643136790531",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1208233389561544706",
+          "type": "quoted"
+        }
+      ],
+      "text": "幸好有消费力的那一批用户已经明白了。 https://t.co/9vSkL1PVj0",
+      "url": "https://x.com/taresky/status/1208245643136790531"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1207965242736533505",
+      "created_at": "2019-12-20T11:44:52.000Z",
+      "edit_history_tweet_ids": [
+        "1207990243313377280"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "89125864",
+            "start": 0,
+            "username": "perryyeh"
+          }
+        ]
+      },
+      "id": "1207990243313377280",
+      "in_reply_to_user_id": "89125864",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1207988329024643072",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@perryyeh 嗯，主要对国内本来就 7*24 小时开着代理的人来说，是无缝体验。我自己就一直连接国外/家里/公司/老家。",
+      "url": "https://x.com/taresky/status/1207990243313377280"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1207965242736533505",
+      "created_at": "2019-12-20T10:38:43.000Z",
+      "edit_history_tweet_ids": [
+        "1207973598784155648"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "89125864",
+            "start": 0,
+            "username": "perryyeh"
+          }
+        ]
+      },
+      "id": "1207973598784155648",
+      "in_reply_to_user_id": "368245720",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1207970800873005057",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@perryyeh orz … 我突然发现你不用随时开启VPN",
+      "url": "https://x.com/taresky/status/1207973598784155648"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1207965242736533505",
+      "created_at": "2019-12-20T10:27:36.000Z",
+      "edit_history_tweet_ids": [
+        "1207970800873005057"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "89125864",
+            "start": 0,
+            "username": "perryyeh"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "d.pr/0rRudT",
+            "end": 41,
+            "expanded_url": "https://d.pr/0rRudT",
+            "start": 18,
+            "url": "https://t.co/KukHu0VD6C"
+          }
+        ]
+      },
+      "id": "1207970800873005057",
+      "in_reply_to_user_id": "89125864",
+      "lang": "ja",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 0,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1207966497408045056",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@perryyeh 有最完美的方案 https://t.co/KukHu0VD6C",
+      "url": "https://x.com/taresky/status/1207970800873005057"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1207965242736533505",
+      "created_at": "2019-12-20T10:07:43.000Z",
+      "edit_history_tweet_ids": [
+        "1207965795302559744"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "89125864",
+            "start": 0,
+            "username": "perryyeh"
+          }
+        ]
+      },
+      "id": "1207965795302559744",
+      "in_reply_to_user_id": "89125864",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1207965599202041857",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@perryyeh 是内网IP，没有公网IP？",
+      "url": "https://x.com/taresky/status/1207965795302559744"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1207965242736533505",
+      "created_at": "2019-12-20T10:06:30.000Z",
+      "edit_history_tweet_ids": [
+        "1207965489848127488"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "89125864",
+            "start": 0,
+            "username": "perryyeh"
+          }
+        ]
+      },
+      "id": "1207965489848127488",
+      "in_reply_to_user_id": "89125864",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1207965242736533505",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@perryyeh 内网？",
+      "url": "https://x.com/taresky/status/1207965489848127488"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1207935498691305472",
+      "created_at": "2019-12-20T08:07:19.000Z",
+      "edit_history_tweet_ids": [
+        "1207935498691305472"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/im_wower/statu…",
+            "end": 42,
+            "expanded_url": "https://twitter.com/im_wower/status/1207932824117886977",
+            "start": 19,
+            "url": "https://t.co/Faci0qR1PR"
+          }
+        ]
+      },
+      "id": "1207935498691305472",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1207932824117886977",
+          "type": "quoted"
+        }
+      ],
+      "text": "原Po 比较典型的只要立场不要逻辑。 https://t.co/Faci0qR1PR",
+      "url": "https://x.com/taresky/status/1207935498691305472"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1207935425026805761",
+      "created_at": "2019-12-20T08:07:02.000Z",
+      "edit_history_tweet_ids": [
+        "1207935425026805761"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "174858924",
+            "start": 3,
+            "username": "im_wower"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "x.com/24Says/status/…",
+            "end": 76,
+            "expanded_url": "https://x.com/24Says/status/1207855955028762624",
+            "start": 53,
+            "url": "https://t.co/E5K027jJ3i"
+          }
+        ]
+      },
+      "id": "1207935425026805761",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 4
+      },
+      "referenced_tweets": [
+        {
+          "id": "1207932824117886977",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @im_wower: 人家靠这个版权来收入的，关泄漏什么事……虽然点播费很恶心，但是黑点不对啊…… https://t.co/E5K027jJ3i",
+      "url": "https://x.com/taresky/status/1207935425026805761"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1207912391712759808",
+      "created_at": "2019-12-20T06:46:48.000Z",
+      "edit_history_tweet_ids": [
+        "1207915232292528128"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "89125864",
+            "start": 0,
+            "username": "perryyeh"
+          }
+        ]
+      },
+      "id": "1207915232292528128",
+      "in_reply_to_user_id": "89125864",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1207914796659556352",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@perryyeh 对，直接信用卡",
+      "url": "https://x.com/taresky/status/1207915232292528128"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1207912391712759808",
+      "created_at": "2019-12-20T06:38:23.000Z",
+      "edit_history_tweet_ids": [
+        "1207913115465084930"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "89125864",
+            "start": 0,
+            "username": "perryyeh"
+          }
+        ]
+      },
+      "id": "1207913115465084930",
+      "in_reply_to_user_id": "89125864",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1207912391712759808",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@perryyeh 我之前已经扣款，并且买了一年礼品卡成功了。",
+      "url": "https://x.com/taresky/status/1207913115465084930"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1207496568128933888",
+      "created_at": "2019-12-19T03:11:44.000Z",
+      "edit_history_tweet_ids": [
+        "1207498722784841735"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "383277065",
+            "start": 0,
+            "username": "Somkanel"
+          }
+        ]
+      },
+      "id": "1207498722784841735",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "@Somkanel 对外卖党来说 1奖励金=0.5RMB 😂",
+      "url": "https://x.com/taresky/status/1207498722784841735"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1207496568128933888",
+      "created_at": "2019-12-19T03:09:34.000Z",
+      "edit_history_tweet_ids": [
+        "1207498178024505345"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "383277065",
+            "start": 0,
+            "username": "Somkanel"
+          }
+        ]
+      },
+      "id": "1207498178024505345",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "@Somkanel 我这里是超级会员送红包，奖励金必须买外卖才有 = - emm 永远不够用",
+      "url": "https://x.com/taresky/status/1207498178024505345"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1207496568128933888",
+      "created_at": "2019-12-19T03:05:17.000Z",
+      "edit_history_tweet_ids": [
+        "1207497098800746496"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "383277065",
+            "start": 0,
+            "username": "Somkanel"
+          }
+        ]
+      },
+      "id": "1207497098800746496",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "@Somkanel 怎么来的？",
+      "url": "https://x.com/taresky/status/1207497098800746496"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1207200241289592832",
+      "created_at": "2019-12-18T07:25:40.000Z",
+      "edit_history_tweet_ids": [
+        "1207200241289592832"
+      ],
+      "id": "1207200241289592832",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "请问各位是如何解决 Sketch 鼠标滚轮逻辑和系统相反的问题？",
+      "url": "https://x.com/taresky/status/1207200241289592832"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1206875782531837952",
+      "created_at": "2019-12-17T09:56:23.000Z",
+      "edit_history_tweet_ids": [
+        "1206875782531837952"
+      ],
+      "id": "1206875782531837952",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "最近开车慢慢变佛系了，你们可能看不到我美式截停别人的视频了。",
+      "url": "https://x.com/taresky/status/1206875782531837952"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1206784893255962627",
+      "created_at": "2019-12-17T06:03:44.000Z",
+      "edit_history_tweet_ids": [
+        "1206817231276888064"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "221743698",
+            "start": 0,
+            "username": "Mr_Desperation"
+          }
+        ]
+      },
+      "id": "1206817231276888064",
+      "in_reply_to_user_id": "157550302",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1206784893255962627",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Mr_Desperation 五笔输入法，不是女生。",
+      "url": "https://x.com/taresky/status/1206817231276888064"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "author_id": "368245720",
+        "conversation_id": "1205297262584156160",
+        "created_at": "2019-12-13T01:23:55.000Z",
+        "edit_history_tweet_ids": [
+          "1205297262584156160"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/geekdada/statu…",
+              "end": 60,
+              "expanded_url": "https://twitter.com/geekdada/status/1205090644563091456",
+              "start": 37,
+              "url": "https://t.co/WF5kwWxJY4"
+            }
+          ]
+        },
+        "id": "1205297262584156160",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1205090644563091456",
+            "type": "quoted"
+          }
+        ],
+        "text": "是的，在支持 Windows 之前，不会付费使用。迁移成本实在是太高了。 https://t.co/WF5kwWxJY4"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "1208917682822602752",
+        "created_at": "2019-12-23T10:35:16.000Z",
+        "edit_history_tweet_ids": [
+          "1209059893568606208"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/taresky/status…",
+              "end": 191,
+              "expanded_url": "https://twitter.com/taresky/status/1208917682822602752",
+              "start": 168,
+              "url": "https://t.co/YClBGYxKH9"
+            }
+          ]
+        },
+        "id": "1209059893568606208",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 8,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1208917682822602752",
+            "type": "quoted"
+          },
+          {
+            "id": "1208917682822602752",
+            "type": "replied_to"
+          }
+        ],
+        "text": "总结一下，一共三种串流方式：\n\n1. 原始文件串流：Plex 只进行数据传输，不参与解码。解码由播放器本机完成。4K HDR 需要保障带宽30Mbps。\n2. 转码串流，此时 Plex Server 所在机参与解码。NUC8的HD630支持硬解，此时消耗GPU资源。\n3. 显卡不支持则由CPU 软解，转1080P 没问题，4K不行。 https://t.co/YClBGYxKH9"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "1208917682822602752",
+        "created_at": "2019-12-23T01:10:10.000Z",
+        "edit_history_tweet_ids": [
+          "1208917682822602752"
+        ],
+        "id": "1208917682822602752",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 0,
+          "like_count": 6,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "text": "Plex TV 25% off 折扣码 PLEXIVUS2019。\n\n于是家庭 Mac Server 又多了一个 Plex 服务器的作用，集显参与硬解码。"
+      },
+      {
+        "author_id": "65776376",
+        "conversation_id": "1208917682822602752",
+        "created_at": "2019-12-23T02:45:35.000Z",
+        "edit_history_tweet_ids": [
+          "1208941695259144194"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "1208941695259144194",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "@taresky 能流媒体硬解4K HDR吗？"
+      },
+      {
+        "author_id": "5382142",
+        "conversation_id": "1208233389561544706",
+        "created_at": "2019-12-21T03:51:02.000Z",
+        "edit_history_tweet_ids": [
+          "1208233389561544706"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/oasisfeng/stat…",
+              "end": 135,
+              "expanded_url": "https://twitter.com/oasisfeng/status/1208231614485938176",
+              "start": 112,
+              "url": "https://t.co/cRWgdk8oNi"
+            }
+          ]
+        },
+        "id": "1208233389561544706",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 0,
+          "like_count": 20,
+          "quote_count": 2,
+          "reply_count": 2,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "1208231614485938176",
+            "type": "quoted"
+          }
+        ],
+        "text": "作为 app 开发者，其实挺佩服和羡慕 Tesla 这一举措的。\n\n如果哪一天 app 也能普遍采取像这样为功能升级和新特性收费的模式，app 的世界将会变得更加美好。\n\n可惜并不是所有的用户都能理解这其中的经济学原理…… https://t.co/cRWgdk8oNi"
+      },
+      {
+        "author_id": "89125864",
+        "conversation_id": "1207965242736533505",
+        "created_at": "2019-12-20T11:37:15.000Z",
+        "edit_history_tweet_ids": [
+          "1207988329024643072"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "1207988329024643072",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1207970800873005057",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 这个借助ss的办法挺好的，比切vpn方便的多。"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "1207965242736533505",
+        "created_at": "2019-12-20T10:27:36.000Z",
+        "edit_history_tweet_ids": [
+          "1207970800873005057"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "89125864",
+              "start": 0,
+              "username": "perryyeh"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "d.pr/0rRudT",
+              "end": 41,
+              "expanded_url": "https://d.pr/0rRudT",
+              "start": 18,
+              "url": "https://t.co/KukHu0VD6C"
+            }
+          ]
+        },
+        "id": "1207970800873005057",
+        "in_reply_to_user_id": "89125864",
+        "lang": "ja",
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 0,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1207966497408045056",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@perryyeh 有最完美的方案 https://t.co/KukHu0VD6C"
+      },
+      {
+        "author_id": "89125864",
+        "conversation_id": "1207965242736533505",
+        "created_at": "2019-12-20T10:10:30.000Z",
+        "edit_history_tweet_ids": [
+          "1207966497408045056"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "1207966497408045056",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1207965795302559744",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 啊，我理解错你意思了。\n\n家里宽带有公网ip。"
+      },
+      {
+        "author_id": "89125864",
+        "conversation_id": "1207965242736533505",
+        "created_at": "2019-12-20T10:06:56.000Z",
+        "edit_history_tweet_ids": [
+          "1207965599202041857"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "1207965599202041857",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "@taresky 对，连回内网"
+      },
+      {
+        "author_id": "89125864",
+        "conversation_id": "1207965242736533505",
+        "created_at": "2019-12-20T10:05:31.000Z",
+        "edit_history_tweet_ids": [
+          "1207965242736533505"
+        ],
+        "id": "1207965242736533505",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "给家里路由器上加了个l2tp server，外面直接连回去。\n\n但总觉得使用不便，回头试试frp。"
+      },
+      {
+        "author_id": "174858924",
+        "conversation_id": "1207932824117886977",
+        "created_at": "2019-12-20T07:56:42.000Z",
+        "edit_history_tweet_ids": [
+          "1207932824117886977"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/24Says/status/…",
+              "end": 62,
+              "expanded_url": "https://twitter.com/24Says/status/1207855955028762624",
+              "start": 39,
+              "url": "https://t.co/E5K027jJ3i"
+            }
+          ]
+        },
+        "id": "1207932824117886977",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 9,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "1207855955028762624",
+            "type": "quoted"
+          }
+        ],
+        "text": "人家靠这个版权来收入的，关泄漏什么事……虽然点播费很恶心，但是黑点不对啊…… https://t.co/E5K027jJ3i"
+      },
+      {
+        "author_id": "89125864",
+        "conversation_id": "1207912391712759808",
+        "created_at": "2019-12-20T06:45:04.000Z",
+        "edit_history_tweet_ids": [
+          "1207914796659556352"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "1207914796659556352",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1207913115465084930",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 你不是paypal吧？ 信用卡才让选国家……"
+      },
+      {
+        "author_id": "89125864",
+        "conversation_id": "1207912391712759808",
+        "created_at": "2019-12-20T06:35:30.000Z",
+        "edit_history_tweet_ids": [
+          "1207912391712759808"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "",
+              "end": 104,
+              "expanded_url": "",
+              "start": 81,
+              "url": "https://t.co/60obTHAAya"
+            }
+          ]
+        },
+        "id": "1207912391712759808",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1205415559057178625",
+            "type": "quoted"
+          }
+        ],
+        "text": "evernote土耳其区没有对paypal扣款，虽然evernote上显示捆绑成功，但是读取了paypal的账单地址，之后发了个mail告知要去更新付款信息…… https://t.co/60obTHAAya"
+      },
+      {
+        "author_id": "157550302",
+        "conversation_id": "1206784893255962627",
+        "created_at": "2019-12-17T03:55:14.000Z",
+        "edit_history_tweet_ids": [
+          "1206784893255962627"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "",
+              "end": 69,
+              "expanded_url": "",
+              "start": 46,
+              "url": "https://t.co/Hf5zJWQWWB"
+            }
+          ]
+        },
+        "id": "1206784893255962627",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 0,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1206592452766793728",
+            "type": "quoted"
+          }
+        ],
+        "text": "这薛定谔的条件居然还有下一页…🌝\n全都达标的人，基本上看不上写出这玩意儿的女生…🤷🏻‍♂️ https://t.co/Hf5zJWQWWB"
+      }
+    ],
+    "users": [
+      {
+        "id": "368245720",
+        "name": "𝘁𝗮𝗿𝗲𝘀𝗸𝘆",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1218904499315564544/hdVJuLX-_normal.jpg",
+        "username": "taresky",
+        "verified": false
+      },
+      {
+        "id": "65776376",
+        "name": "Interstellar",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054824264147337216/xM7042yT_normal.jpg",
+        "username": "onelepol",
+        "verified": false
+      },
+      {
+        "id": "89125864",
+        "name": "叶子",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1761754549440909312/-Lj6hv-J_normal.jpg",
+        "username": "perryyeh",
+        "verified": false
+      },
+      {
+        "id": "157550302",
+        "name": "反叛的钟",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089917612490997760/LNT6dcYd_normal.jpg",
+        "username": "RebelliousClock",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "1209316534801195016",
+    "next_token": "b26v89c19zqg8o3fo6vgsnfpjtpd9pxat11mf2i4o2p31",
+    "oldest_id": "1206817231276888064",
+    "result_count": 25
+  },
+  "errors": []
+}

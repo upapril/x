@@ -38,3 +38,10 @@ The earlier day1 narrative is a **historical snapshot** in `../logs/historical_n
 ## Coverage
 
 UTC year counts: 2022=2, 2023=584, 2024=877, 2025=4,779, 2026=1,609. All thankUcrypto 2023 monthly jobs, and the previously walked 2024–2026 monthly jobs through captured bounds, remain exhausted. The timeline-recent cursor stays deferred (do not rewalk finished months). 79 calendar windows still have no job. Incremental 2026-11-25T00:35:00Z–2026-11-25T23:59:00Z is unstarted. His self-description about moving platforms does not prove X silence before 2025. This package has no complete cross-platform history.
+
+
+## Day-4 addendum (27 Nov 2026, Asia/Shanghai)
+
+Day4 added **210** posts: 1 from 2016-03-05 (a stub “zz” plus a link), 9 from 2021, 169 from 2022, and 31 from the exhausted 2026-11-25 incremental window. There are **0 remaining unattempted thankUcrypto calendar windows**; do not invent 2016-02, 2016-01, 2015 months, or 2019-01. The day3 2023–2026 process tensions, including “越跌越买” beside “不马丁,” remain the current reading. The timeline-recent cursor stays deferred.
+
+The 25 Nov 2026 posts include detailed **self-reported** balances and trade stories (account/house/cash figures; a RAVE short and a later doge line; “现在打开聪明钱会是 30D PNL TOP1”). Those figures are the author’s statements. **Self-reported P&L is not a verified edge** and is not a backtest. The same session also says “不提现哪敢这么大力梭哈操作” and “嘴巴上都说防守要防守，真出行情就我梭的最大” — dated tensions, not a new iron rule.

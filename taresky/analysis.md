@@ -40,3 +40,12 @@ The earlier day1 narrative is a **historical snapshot** in `../logs/historical_n
 ## Coverage and next work
 
 UTC year counts: 2016=67, 2021=94, 2022=170, 2023=5,117, 2024=5,168, 2025=3,794, 2026=3,122. All attempted 2023 and 2024 monthly jobs are now exhausted, as are the previously terminal 2025 and 2026 monthly jobs. The recent timeline cursor overlaps completed monthly searches and should not be wastefully rewalked (defer). 131 calendar windows still have no job (mostly pre-2023 gaps). Incremental 2026-11-25T00:35:00Z–2026-11-25T23:59:00Z is unstarted. **No complete-history claim.**
+
+
+## Day-4 addendum (27 Nov 2026, Asia/Shanghai)
+
+Day4 added **15,712** posts, almost all from previously unattempted calendar windows **2012-01-31 through 2022-11-30** (UTC years: 2012=538 … 2022=3109 in the new slice; some 2016/2021/2022 posts were already in the day3 package). The 17,532 day3 posts, including the January 2023 “利润部分的风险敞口” qualifications documented on day3, are retained.
+
+This is a **coverage change**, not a newly discovered trading system. A keyword pass over the new slice found little averaging/risk language before 2020; most 2020–2022 hits are hardware, games, or passing uses of “平均,” not position rules. Two dated 2022 lines are worth logging and not generalizing: 4 Jan 2022 “一些外部信息，我加仓了,” and 12 Aug 2022 “说好的翻倍不玩要耍赖了，翻倍还想加仓.” Neither is a verified policy, a backtest, or a risk percent.
+
+**2012-06 remains open mid-month** at the day4 reserve stop (p12 +299, oldest already 2012-06-15T10:02:41Z, next_token `1jzu9lk96gu5npvzzanm3xv7nxvpxvpqi095bckztcvx`; do not reuse last_input_token `1jzu9lk96gu5npvzzao158uyzgd8qu0oxkp1ukpijtdp`). Four unattempted calendar windows remain (2011-12 back to 2011-09). The earliest stored post is now 2012-01-31. Treat 2012 as incomplete until 2012-06 is finished after the quota reset.

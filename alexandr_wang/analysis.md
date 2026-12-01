@@ -42,3 +42,12 @@ For a trader, the only transferable idea is **a study analogy we propose, not Wa
 “Act quickly” and later safety/delay language need not contradict: different decisions have different costs of reversal. Authenticity is not evidence that a quantitative public claim is true. Product, policy and recruitment posts are interested first-party speech, not neutral evaluations of a competitor or industry.
 
 2016 December and all 2017 monthly jobs remain terminal. 2012–2014 remains not-proven-exhausted with a lost historical empty-page input token; do not reopen that parent blindly. Of the 35 monthly jobs for 2024-01..2026-11, 34 are exhausted; **2026-09 remains open** at page 23, +536 uniques so far, next_token `b26v89c19zqg8o3juezidpc17rh8q611r4x6m7qlzhd31` (2026-09-01T00:00:00Z–2026-10-01T00:00:00Z), after a 25-result Full-text pointer page — follow that token after the reset; do not treat it as terminal. The 2026-11 monthly bound ends 2026-11-25T00:00:00Z and is exhausted. Seventeen inherited no-job calendar months before account creation are excluded from actionable work, not counted as missing posts. See the machine-readable manifest for every exact bound.
+
+
+## Day-4 addendum (27 Nov 2026, Asia/Shanghai)
+
+Day4 added **126** posts, all from 2026-09-01 to 2026-09-08. The 2026-09 monthly job that was still open at the day3 reserve close is now **exhausted** (p30 +662, of which 126 were new). Incremental 2026-11-25 added 0 new Wang posts. The prior 3,625 day3 posts remain.
+
+The new month-opening slice is still operator/product speech: a “muse voice transcribe” real-time audio model “already powering dictation in the meta desktop app,” and later a Muse security / bug-bounty thread (“up to $300,000”). **@alexandr_wang remains an operator, not a presumed trader.** These posts do not authorize a trading book.
+
+No Meta page, Scale page, Reuters article, or profile was fetched or re-fetched on day4. The [public_sources_wang.md](../public_sources_wang.md) notes and the day3 packaging-note versus leadership-page HTML discrepancy are **not merged** and are not refreshed here. 2012–2014 remains not_proven_exhausted; 17 pre-creation placeholders stay excluded, not missing posts.

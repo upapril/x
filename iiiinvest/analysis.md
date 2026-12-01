@@ -44,3 +44,10 @@ Keep the disagreement with SEPA’s documented “never average down” iron rul
 ## Coverage
 
 UTC year counts: 2022=408, 2023=37, 2024=21, 2025=207, 2026=4,177. 2026 July/September and the saved Aug01–27 child window remain terminal; the stalled August parent stays blocked and must never be reused. Previously pending 2024-06..12 and 2025-01..07 monthly jobs are exhausted. Earlier years remain uneven. Empty attempted months do not establish year-long inactivity. Incremental 2026-11-25T00:35:00Z–2026-11-25T23:59:00Z is unstarted. **No complete-history claim.**
+
+
+## Day-4 addendum (27 Nov 2026, Asia/Shanghai)
+
+Day4 added **3** posts, all from the exhausted 2026-11-25 incremental window. The 4,850 day3 posts and the documented “越跌越买 / 越跌越补” language stay in force; none of the three new posts restates or retracts that slogan.
+
+The new posts describe a 25 Nov 2026 semiconductor selloff (SOXL “从盘前42跌到30”) and a self-reported earlier short: he says he started shorting SOXL around 150 in early October and “最后一天受不了损在了几乎这轮下跌的起点.” That is **self-reported P&L, not a verified edge**, and it is not a new averaging rule. Keep the day3 contrast with SEPA’s “never average down” explicit; do not declare a winner.

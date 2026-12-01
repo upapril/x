@@ -1,40 +1,49 @@
 {
   "handle": "taresky",
   "user_id": "368245720",
-  "packaged_at_shanghai": "2026-11-26T09:39:36.364018+08:00",
+  "packaged_at_shanghai": "2026-12-01T22:02:05.549418+08:00",
   "claim_all_tweets": false,
-  "unique_posts_stored": 17532,
+  "unique_posts_stored": 33244,
   "profile_post_count_at_first_lookup": 34003,
   "profile_not_refetched_day2": true,
   "profile_not_refetched_day3": true,
+  "profile_not_refetched_day4": true,
   "post_count_is_not_a_missing_count_proof": true,
   "span_utc": [
-    "2016-12-01T10:37:37.000Z",
+    "2012-01-31T07:10:24.000Z",
     "2026-11-25T00:27:48.000Z"
   ],
   "span_shanghai": [
-    "2016-12-01 18:37:37 GMT+8",
+    "2012-01-31 15:10:24 GMT+8",
     "2026-11-25 08:27:48 GMT+8"
   ],
   "years_utc": {
-    "2016": 67,
-    "2021": 94,
-    "2022": 170,
+    "2012": 538,
+    "2013": 310,
+    "2014": 1074,
+    "2015": 957,
+    "2016": 1413,
+    "2017": 1805,
+    "2018": 1146,
+    "2019": 1823,
+    "2020": 2010,
+    "2021": 1688,
+    "2022": 3279,
     "2023": 5117,
     "2024": 5168,
     "2025": 3794,
     "2026": 3122
   },
   "types": {
-    "repost": 250,
-    "reply": 11275,
-    "original": 4349,
-    "quote": 1658
+    "repost": 924,
+    "reply": 18132,
+    "original": 11414,
+    "quote": 2774
   },
   "earliest": {
-    "id": "804273238675066880",
-    "created_at_utc": "2016-12-01T10:37:37.000Z",
-    "created_at_shanghai": "2016-12-01 18:37:37 GMT+8"
+    "id": "164244118246137856",
+    "created_at_utc": "2012-01-31T07:10:24.000Z",
+    "created_at_shanghai": "2012-01-31 15:10:24 GMT+8"
   },
   "latest": {
     "id": "2125385930412576946",
@@ -42,8 +51,8 @@
     "created_at_shanghai": "2026-11-25 08:27:48 GMT+8"
   },
   "expand_job_status_counts": {
-    "exhausted": 51,
-    "open": 1
+    "exhausted": 179,
+    "open": 2
   },
   "windows": [
     {
@@ -84,6 +93,16 @@
         "reply": 19,
         "original": 5,
         "quote": 1
+      },
+      "last_input_token": null,
+      "last_request": {
+        "query": null,
+        "start_time": null,
+        "end_time": null,
+        "sort_order": null,
+        "max_results": 25,
+        "input_token": null,
+        "window_label": "timeline-recent"
       }
     },
     {
@@ -106,6 +125,16 @@
         "reply": 19,
         "original": 5,
         "quote": 1
+      },
+      "last_input_token": "b26v89c19zqg8o3juzly3cakz581henxrsp8atriroxa5",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2026-11-01T00:00:00Z",
+        "end_time": "2026-11-25T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juzly3cakz581henxrsp8atriroxa5",
+        "window_label": "2026-11"
       }
     },
     {
@@ -129,6 +158,16 @@
         "quote": 2,
         "repost": 1,
         "reply": 10
+      },
+      "last_input_token": "b26v89c19zqg8o3juzixw6de4bv1zwiw914xyat64x27x",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2026-10-01T00:00:00Z",
+        "end_time": "2026-11-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juzixw6de4bv1zwiw914xyat64x27x",
+        "window_label": "2026-10"
       }
     },
     {
@@ -151,6 +190,16 @@
         "reply": 17,
         "original": 6,
         "quote": 2
+      },
+      "last_input_token": "b26v89c19zqg8o3jueqgizdfpkf7jsxkbfj7pugd159bx",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2026-06-01T00:00:00Z",
+        "end_time": "2026-07-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3jueqgizdfpkf7jsxkbfj7pugd159bx",
+        "window_label": "2026-06"
       }
     },
     {
@@ -173,6 +222,16 @@
         "reply": 17,
         "original": 5,
         "quote": 3
+      },
+      "last_input_token": "b26v89c19zqg8o3fscn6moxs66aa4dq0vazyg3i3sdsal",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2025-12-01T00:00:00Z",
+        "end_time": "2026-01-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fscn6moxs66aa4dq0vazyg3i3sdsal",
+        "window_label": "2025-12"
       }
     },
     {
@@ -196,6 +255,16 @@
         "original": 6,
         "repost": 2,
         "quote": 2
+      },
+      "last_input_token": "b26v89c19zqg8o3fsc29hcfpzstt20kq9f8hhi9qlshod",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2025-06-01T00:00:00Z",
+        "end_time": "2025-07-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fsc29hcfpzstt20kq9f8hhi9qlshod",
+        "window_label": "2025-06"
       }
     },
     {
@@ -218,6 +287,16 @@
         "reply": 17,
         "original": 5,
         "quote": 3
+      },
+      "last_input_token": "b26v89c19zqg8o3frr3s4ux9qx03a6o7kma8w3ayw19x9",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2024-12-01T00:00:00Z",
+        "end_time": "2025-01-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3frr3s4ux9qx03a6o7kma8w3ayw19x9",
+        "window_label": "2024-12"
       }
     },
     {
@@ -241,6 +320,16 @@
         "original": 4,
         "repost": 3,
         "quote": 1
+      },
+      "last_input_token": "b26v89c19zqg8o3fpzhn012mujl0bd5cr0vibgr6mxh19",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2022-12-01T00:00:00Z",
+        "end_time": "2023-01-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fpzhn012mujl0bd5cr0vibgr6mxh19",
+        "window_label": "2022-12"
       }
     },
     {
@@ -264,6 +353,16 @@
         "original": 4,
         "repost": 1,
         "quote": 2
+      },
+      "last_input_token": "b26v89c19zqg8o3foshtdr058x6007psx45g81dpj8nst",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2021-01-01T00:00:00Z",
+        "end_time": "2021-02-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3foshtdr058x6007psx45g81dpj8nst",
+        "window_label": "2021-01"
       }
     },
     {
@@ -287,6 +386,16 @@
         "reply": 8,
         "repost": 4,
         "original": 7
+      },
+      "last_input_token": "1jzu9lk96gu5npw3iy27y5qa9l480iheedy97j4bm7b1",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2016-12-01T00:00:00Z",
+        "end_time": "2017-01-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw3iy27y5qa9l480iheedy97j4bm7b1",
+        "window_label": "2016-12"
       }
     },
     {
@@ -305,7 +414,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3juezh4apbss5ewivrn4fklkkg1mkcd",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2026-09-01T00:00:00Z",
+        "end_time": "2026-10-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juezh4apbss5ewivrn4fklkkg1mkcd",
+        "window_label": "2026-09"
+      }
     },
     {
       "handle": "taresky",
@@ -323,7 +442,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3juewgx4rj72tvndhzk9k419nt3xshp",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2026-08-01T00:00:00Z",
+        "end_time": "2026-09-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juewgx4rj72tvndhzk9k419nt3xshp",
+        "window_label": "2026-08"
+      }
     },
     {
       "handle": "taresky",
@@ -341,7 +470,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3juetgpyucibylmzxvwjabx9r8l5i7x",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2026-07-01T00:00:00Z",
+        "end_time": "2026-08-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juetgpyucibylmzxvwjabx9r8l5i7x",
+        "window_label": "2026-07"
+      }
     },
     {
       "handle": "taresky",
@@ -359,7 +498,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3juengbvlkhwj0f4x1ohitsbflc7qm5",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2026-05-01T00:00:00Z",
+        "end_time": "2026-06-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juengbvlkhwj0f4x1ohitsbflc7qm5",
+        "window_label": "2026-05"
+      }
     },
     {
       "handle": "taresky",
@@ -377,7 +526,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3juehkki0ydvm25vj2wg2va100x7at9",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2026-04-01T00:00:00Z",
+        "end_time": "2026-05-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juehkki0ydvm25vj2wg2va100x7at9",
+        "window_label": "2026-04"
+      }
     },
     {
       "handle": "taresky",
@@ -395,7 +554,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3jueejyrtdxaxfqvvxjlbchaxzs51tp",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2026-03-01T00:00:00Z",
+        "end_time": "2026-04-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3jueejyrtdxaxfqvvxjlbchaxzs51tp",
+        "window_label": "2026-03"
+      }
     },
     {
       "handle": "taresky",
@@ -413,7 +582,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3juebk6ri4y2nk1u5q7oy8nvo9ifa0t",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2026-02-01T00:00:00Z",
+        "end_time": "2026-03-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juebk6ri4y2nk1u5q7oy8nvo9ifa0t",
+        "window_label": "2026-02"
+      }
     },
     {
       "handle": "taresky",
@@ -431,7 +610,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3jue8jzlmfzwluwrjt1kywbx1ghfd6l",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2026-01-01T00:00:00Z",
+        "end_time": "2026-02-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3jue8jzlmfzwluwrjt1kywbx1ghfd6l",
+        "window_label": "2026-01"
+      }
     },
     {
       "handle": "taresky",
@@ -449,7 +638,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3frr6sc0tuq8ecv5usrdu07x8r3va7x",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2025-01-01T00:00:00Z",
+        "end_time": "2025-02-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3frr6sc0tuq8ecv5usrdu07x8r3va7x",
+        "window_label": "2025-01"
+      }
     },
     {
       "handle": "taresky",
@@ -467,7 +666,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3frr9sj4o47s16a3rynjarih4uzwz25",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2025-02-01T00:00:00Z",
+        "end_time": "2025-03-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3frr9sj4o47s16a3rynjarih4uzwz25",
+        "window_label": "2025-02"
+      }
     },
     {
       "handle": "taresky",
@@ -485,7 +694,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3frrcsb72airmhr2fyffio9l2dav7gd",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2025-03-01T00:00:00Z",
+        "end_time": "2025-04-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3frrcsb72airmhr2fyffio9l2dav7gd",
+        "window_label": "2025-03"
+      }
     },
     {
       "handle": "taresky",
@@ -503,7 +722,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3fsbw9393nc86c5xed9xmavs8vwt37h",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2025-04-01T00:00:00Z",
+        "end_time": "2025-05-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fsbw9393nc86c5xed9xmavs8vwt37h",
+        "window_label": "2025-04"
+      }
     },
     {
       "handle": "taresky",
@@ -521,7 +750,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3fsbz9a6ij0h3exvqcjyqn8i2wxipa5",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2025-05-01T00:00:00Z",
+        "end_time": "2025-06-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fsbz9a6ij0h3exvqcjyqn8i2wxipa5",
+        "window_label": "2025-05"
+      }
     },
     {
       "handle": "taresky",
@@ -539,7 +778,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3fsc59obyfbkknux0hn136gp6shqmil",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2025-07-01T00:00:00Z",
+        "end_time": "2025-08-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fsc59obyfbkknux0hn136gp6shqmil",
+        "window_label": "2025-07"
+      }
     },
     {
       "handle": "taresky",
@@ -557,7 +806,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3fscb5ug8i59edrsyg4qvg9gyeoxq4d",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2025-08-01T00:00:00Z",
+        "end_time": "2025-09-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fscb5ug8i59edrsyg4qvg9gyeoxq4d",
+        "window_label": "2025-08"
+      }
     },
     {
       "handle": "taresky",
@@ -575,7 +834,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3fsce61m3wazumw4a1p78ewfb41zy4d",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2025-09-01T00:00:00Z",
+        "end_time": "2025-10-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fsce61m3wazumw4a1p78ewfb41zy4d",
+        "window_label": "2025-09"
+      }
     },
     {
       "handle": "taresky",
@@ -593,7 +862,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3fsch68w9c1ngs99sexn9zalpww3wjh",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2025-10-01T00:00:00Z",
+        "end_time": "2025-11-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fsch68w9c1ngs99sexn9zalpww3wjh",
+        "window_label": "2025-10"
+      }
     },
     {
       "handle": "taresky",
@@ -611,7 +890,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3fsck6frhzyl64vn1ouxcec8w8zbce5",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2025-11-01T00:00:00Z",
+        "end_time": "2025-12-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fsck6frhzyl64vn1ouxcec8w8zbce5",
+        "window_label": "2025-11"
+      }
     },
     {
       "handle": "taresky",
@@ -629,7 +918,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3fr5ndfbxfhi4bbxuxuuiovsammrm9p",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2024-01-01T00:00:00Z",
+        "end_time": "2024-02-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fr5ndfbxfhi4bbxuxuuiovsammrm9p",
+        "window_label": "2024-01"
+      }
     },
     {
       "handle": "taresky",
@@ -647,7 +946,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3fr5qdmfqhusqq0mbm5cq19ch1y8l19",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2024-02-01T00:00:00Z",
+        "end_time": "2024-03-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fr5qdmfqhusqq0mbm5cq19ch1y8l19",
+        "window_label": "2024-02"
+      }
     },
     {
       "handle": "taresky",
@@ -665,7 +974,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3fr5tdt6q09ijc1sblxyc899b3r0iv1",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2024-03-01T00:00:00Z",
+        "end_time": "2024-04-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fr5tdt6q09ijc1sblxyc899b3r0iv1",
+        "window_label": "2024-03"
+      }
     },
     {
       "handle": "taresky",
@@ -683,7 +1002,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3fr5we0cnhs5p09tjjk86sek4dva0sd",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2024-04-01T00:00:00Z",
+        "end_time": "2024-05-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fr5we0cnhs5p09tjjk86sek4dva0sd",
+        "window_label": "2024-04"
+      }
     },
     {
       "handle": "taresky",
@@ -701,7 +1030,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3fr5ze7c5lwp0cfnsskmxl8z7hrqw71",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2024-05-01T00:00:00Z",
+        "end_time": "2024-06-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fr5ze7c5lwp0cfnsskmxl8z7hrqw71",
+        "window_label": "2024-05"
+      }
     },
     {
       "handle": "taresky",
@@ -719,7 +1058,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3fr62eek5fauj2p6hotyulh3916eq9p",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2024-06-01T00:00:00Z",
+        "end_time": "2024-07-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fr62eek5fauj2p6hotyulh3916eq9p",
+        "window_label": "2024-06"
+      }
     },
     {
       "handle": "taresky",
@@ -737,7 +1086,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3frqlv6fthpf2cwpa5nzvzorwalf7gd",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2024-07-01T00:00:00Z",
+        "end_time": "2024-08-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3frqlv6fthpf2cwpa5nzvzorwalf7gd",
+        "window_label": "2024-07"
+      }
     },
     {
       "handle": "taresky",
@@ -755,7 +1114,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3frqovdlrl0j5d7xn3u6cfbel1g6kcd",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2024-08-01T00:00:00Z",
+        "end_time": "2024-09-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3frqovdlrl0j5d7xn3u6cfbel1g6kcd",
+        "window_label": "2024-08"
+      }
     },
     {
       "handle": "taresky",
@@ -773,7 +1142,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3frqurjnw0uxgwf4zng95aq83otk8l9",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2024-09-01T00:00:00Z",
+        "end_time": "2024-10-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3frqurjnw0uxgwf4zng95aq83otk8l9",
+        "window_label": "2024-09"
+      }
     },
     {
       "handle": "taresky",
@@ -791,7 +1170,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3frqxrc33rdqiy2p9gs612q55zz8prx",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2024-10-01T00:00:00Z",
+        "end_time": "2024-11-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3frqxrc33rdqiy2p9gs612q55zz8prx",
+        "window_label": "2024-10"
+      }
     },
     {
       "handle": "taresky",
@@ -809,7 +1198,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3frr0rxtbbubn41jahj0tbk73i5x56l",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2024-11-01T00:00:00Z",
+        "end_time": "2024-12-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3frr0rxtbbubn41jahj0tbk73i5x56l",
+        "window_label": "2024-11"
+      }
     },
     {
       "handle": "taresky",
@@ -827,7 +1226,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3fqk13d3vwzbzz9r707l9ucdwh6shvh",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2023-01-01T00:00:00Z",
+        "end_time": "2023-02-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fqk13d3vwzbzz9r707l9ucdwh6shvh",
+        "window_label": "2023-01"
+      }
     },
     {
       "handle": "taresky",
@@ -845,7 +1254,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3fqk6z4hj8etoojwitfaztdxvf2v3i5",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2023-02-01T00:00:00Z",
+        "end_time": "2023-03-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fqk6z4hj8etoojwitfaztdxvf2v3i5",
+        "window_label": "2023-02"
+      }
     },
     {
       "handle": "taresky",
@@ -863,7 +1282,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3fqk9ywjw77wvmftzr4j8zizqobvngd",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2023-03-01T00:00:00Z",
+        "end_time": "2023-04-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fqk9ywjw77wvmftzr4j8zizqobvngd",
+        "window_label": "2023-03"
+      }
     },
     {
       "handle": "taresky",
@@ -881,7 +1310,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3fqkczic8i2xooao9tg3r65d2qbimwt",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2023-04-01T00:00:00Z",
+        "end_time": "2023-05-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fqkczic8i2xooao9tg3r65d2qbimwt",
+        "window_label": "2023-04"
+      }
     },
     {
       "handle": "taresky",
@@ -899,7 +1338,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3fqkfzan731y2uimhgoaglmtzx95ke5",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2023-05-01T00:00:00Z",
+        "end_time": "2023-06-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fqkfzan731y2uimhgoaglmtzx95ke5",
+        "window_label": "2023-05"
+      }
     },
     {
       "handle": "taresky",
@@ -917,7 +1366,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3fqkizwfjohsxrrzkclcgfb72cozvr1",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2023-06-01T00:00:00Z",
+        "end_time": "2023-07-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fqkizwfjohsxrrzkclcgfb72cozvr1",
+        "window_label": "2023-06"
+      }
     },
     {
       "handle": "taresky",
@@ -935,7 +1394,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3fqklzosmz8i42l3rbdhgrhhsq4s4fx",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2023-07-01T00:00:00Z",
+        "end_time": "2023-08-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fqklzosmz8i42l3rbdhgrhhsq4s4fx",
+        "window_label": "2023-07"
+      }
     },
     {
       "handle": "taresky",
@@ -953,7 +1422,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3fqkp0aiv5ei21xftwfh0ff9795kjnh",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2023-08-01T00:00:00Z",
+        "end_time": "2023-09-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fqkp0aiv5ei21xftwfh0ff9795kjnh",
+        "window_label": "2023-08"
+      }
     },
     {
       "handle": "taresky",
@@ -971,7 +1450,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3fqks0hquz06retmdgx16duajxdbipp",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2023-09-01T00:00:00Z",
+        "end_time": "2023-10-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fqks0hquz06retmdgx16duajxdbipp",
+        "window_label": "2023-09"
+      }
     },
     {
       "handle": "taresky",
@@ -989,7 +1478,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3fr5bh9mjc15ob78tjrtdsbsj4f48e5",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2023-10-01T00:00:00Z",
+        "end_time": "2023-11-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fr5bh9mjc15ob78tjrtdsbsj4f48e5",
+        "window_label": "2023-10"
+      }
     },
     {
       "handle": "taresky",
@@ -1007,7 +1506,17 @@
         null,
         null
       ],
-      "last_types": null
+      "last_types": null,
+      "last_input_token": "b26v89c19zqg8o3fr5ehgsfmq8qr7mq0gpvuojltk9u2l",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2023-11-01T00:00:00Z",
+        "end_time": "2023-12-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fr5ehgsfmq8qr7mq0gpvuojltk9u2l",
+        "window_label": "2023-11"
+      }
     },
     {
       "handle": "taresky",
@@ -1021,11 +1530,3515 @@
       "pages_fetched": 2,
       "posts_returned": 2,
       "posts_added": 2,
+      "note": "New day2 incremental window, does not reopen exhausted monthly parents; overlaps day1 capture tail for safe dedup.",
+      "last_input_token": "b26v89c19zqg8o3juzoxfu6bzm883x558jpglw41tjr0d",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2026-11-24T12:00:00Z",
+        "end_time": "2026-11-25T00:35:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juzoxfu6bzm883x558jpglw41tjr0d",
+        "window_label": "day2-new-2026-11-24T12to25T0035"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "day4-inc-2026-11-25T0035to2359",
+      "query": "from:taresky",
+      "start_time": "2026-11-25T00:35:00Z",
+      "end_time": "2026-11-25T23:59:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 1,
+      "posts_returned": 0,
+      "posts_added": 0,
+      "last_input_token": null,
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2026-11-25T00:35:00Z",
+        "end_time": "2026-11-25T23:59:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": null,
+        "window_label": "day4-inc-2026-11-25T0035to2359"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2022-11",
+      "query": "from:taresky",
+      "start_time": "2022-11-01T00:00:00Z",
+      "end_time": "2022-12-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 10,
+      "posts_returned": 212,
+      "posts_added": 212,
+      "last_input_token": "b26v89c19zqg8o3fpzemdy304abfh7ve5bwvxtcv8ppx9",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2022-11-01T00:00:00Z",
+        "end_time": "2022-12-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fpzemdy304abfh7ve5bwvxtcv8ppx9",
+        "window_label": "2022-11"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2022-10",
+      "query": "from:taresky",
+      "start_time": "2022-10-01T00:00:00Z",
+      "end_time": "2022-11-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 13,
+      "posts_returned": 296,
+      "posts_added": 296,
+      "last_input_token": "b26v89c19zqg8o3fpzbm6s57xspr57cxytto6yg0hz4al",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2022-10-01T00:00:00Z",
+        "end_time": "2022-11-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fpzbm6s57xspr57cxytto6yg0hz4al",
+        "window_label": "2022-10"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2022-09",
+      "query": "from:taresky",
+      "start_time": "2022-09-01T00:00:00Z",
+      "end_time": "2022-10-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 12,
+      "posts_returned": 258,
+      "posts_added": 258,
+      "last_input_token": "b26v89c19zqg8o3fpz8lzsn3lml0yev6k6r9cx623n1j1",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2022-09-01T00:00:00Z",
+        "end_time": "2022-10-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fpz8lzsn3lml0yev6k6r9cx623n1j1",
+        "window_label": "2022-09"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2022-08",
+      "query": "from:taresky",
+      "start_time": "2022-08-01T00:00:00Z",
+      "end_time": "2022-09-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 18,
+      "posts_returned": 412,
+      "posts_added": 412,
+      "last_input_token": "b26v89c19zqg8o3fpz5le2hmu35seb93gv2fmf8upcnzx",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2022-08-01T00:00:00Z",
+        "end_time": "2022-09-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fpz5le2hmu35seb93gv2fmf8upcnzx",
+        "window_label": "2022-08"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2022-07",
+      "query": "from:taresky",
+      "start_time": "2022-07-01T00:00:00Z",
+      "end_time": "2022-08-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 19,
+      "posts_returned": 428,
+      "posts_added": 428,
+      "last_input_token": "b26v89c19zqg8o3fpz2l6ug0qzffnj51q6a6pkx0su8ot",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2022-07-01T00:00:00Z",
+        "end_time": "2022-08-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fpz2l6ug0qzffnj51q6a6pkx0su8ot",
+        "window_label": "2022-07"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2022-06",
+      "query": "from:taresky",
+      "start_time": "2022-06-01T00:00:00Z",
+      "end_time": "2022-07-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 16,
+      "posts_returned": 360,
+      "posts_added": 360,
       "last_span": [
         null,
         null
       ],
-      "last_types": null
+      "last_input_token": "b26v89c19zqg8o3fpyzkzx0izo2nimhz5chogda2hlkl9",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2022-06-01T00:00:00Z",
+        "end_time": "2022-07-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fpyzkzx0izo2nimhz5chogda2hlkl9",
+        "window_label": "2022-06"
+      }
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2022-05",
+      "query": "from:taresky",
+      "start_time": "2022-05-01T00:00:00Z",
+      "end_time": "2022-06-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 12,
+      "posts_returned": 255,
+      "posts_added": 255,
+      "last_span": [
+        null,
+        null
+      ],
+      "last_input_token": "b26v89c19zqg8o3fpywkst82d7hubcjf993enbgcc8r5p",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2022-05-01T00:00:00Z",
+        "end_time": "2022-06-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fpywkst82d7hubcjf993enbgcc8r5p",
+        "window_label": "2022-05"
+      }
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2022-04",
+      "query": "from:taresky",
+      "start_time": "2022-04-01T00:00:00Z",
+      "end_time": "2022-05-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 12,
+      "posts_returned": 269,
+      "posts_added": 269,
+      "last_span": [
+        null,
+        null
+      ],
+      "last_input_token": "b26v89c19zqg8o3fpyqp1foybwlkewgmrrnhhvyop4j99",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2022-04-01T00:00:00Z",
+        "end_time": "2022-05-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fpyqp1foybwlkewgmrrnhhvyop4j99",
+        "window_label": "2022-04"
+      }
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2022-03",
+      "query": "from:taresky",
+      "start_time": "2022-03-01T00:00:00Z",
+      "end_time": "2022-04-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 14,
+      "posts_returned": 315,
+      "posts_added": 315,
+      "last_span": [
+        null,
+        null
+      ],
+      "last_input_token": "b26v89c19zqg8o3fpe789m5m139gzmczx86fx2f7vt7ct",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2022-03-01T00:00:00Z",
+        "end_time": "2022-04-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fpe789m5m139gzmczx86fx2f7vt7ct",
+        "window_label": "2022-03"
+      }
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2022-02",
+      "query": "from:taresky",
+      "start_time": "2022-02-01T00:00:00Z",
+      "end_time": "2022-03-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 7,
+      "posts_returned": 124,
+      "posts_added": 124,
+      "last_span": [
+        null,
+        null
+      ],
+      "last_input_token": "b26v89c19zqg8o3fpe48hdbgmkko2ecmsvy3jx5yvhdod",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2022-02-01T00:00:00Z",
+        "end_time": "2022-03-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fpe48hdbgmkko2ecmsvy3jx5yvhdod",
+        "window_label": "2022-02"
+      }
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2022-01",
+      "query": "from:taresky",
+      "start_time": "2022-01-01T00:00:00Z",
+      "end_time": "2022-02-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 9,
+      "posts_returned": 180,
+      "posts_added": 180,
+      "last_span": [
+        null,
+        null
+      ],
+      "last_input_token": "b26v89c19zqg8o3fpe18a9khqq3oa0sl2daqym78iw1vh",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2022-01-01T00:00:00Z",
+        "end_time": "2022-02-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fpe18a9khqq3oa0sl2daqym78iw1vh",
+        "window_label": "2022-01"
+      }
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2021-12",
+      "query": "from:taresky",
+      "start_time": "2021-12-01T00:00:00Z",
+      "end_time": "2022-01-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 10,
+      "posts_returned": 206,
+      "posts_added": 206,
+      "last_span": [
+        null,
+        null
+      ],
+      "last_input_token": "b26v89c19zqg8o3fpdy83gf240anyzrbswv3ieqqjyd19",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2021-12-01T00:00:00Z",
+        "end_time": "2022-01-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fpdy83gf240anyzrbswv3ieqqjyd19",
+        "window_label": "2021-12"
+      }
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2021-11",
+      "query": "from:taresky",
+      "start_time": "2021-11-01T00:00:00Z",
+      "end_time": "2021-12-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 9,
+      "posts_returned": 195,
+      "posts_added": 195,
+      "last_span": [
+        null,
+        null
+      ],
+      "last_input_token": "b26v89c19zqg8o3fpdv7w1y2f6js1huo9hm0uwcmtbdz1",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2021-11-01T00:00:00Z",
+        "end_time": "2021-12-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fpdv7w1y2f6js1huo9hm0uwcmtbdz1",
+        "window_label": "2021-11"
+      }
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2021-10",
+      "query": "from:taresky",
+      "start_time": "2021-10-01T00:00:00Z",
+      "end_time": "2021-11-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 12,
+      "posts_returned": 254,
+      "posts_added": 254,
+      "last_input_token": "b26v89c19zqg8o3fpds7a9nv65yulfjcuojky4phlvo1p",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2021-10-01T00:00:00Z",
+        "end_time": "2021-11-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fpds7a9nv65yulfjcuojky4phlvo1p",
+        "window_label": "2021-10"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2021-09",
+      "query": "from:taresky",
+      "start_time": "2021-09-01T00:00:00Z",
+      "end_time": "2021-10-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 5,
+      "posts_returned": 95,
+      "posts_added": 95,
+      "last_input_token": "b26v89c19zqg8o3fpdp73a5gf94okmg4cocvqjwfufeyl",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2021-09-01T00:00:00Z",
+        "end_time": "2021-10-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fpdp73a5gf94okmg4cocvqjwfufeyl",
+        "window_label": "2021-09"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2021-08",
+      "query": "from:taresky",
+      "start_time": "2021-08-01T00:00:00Z",
+      "end_time": "2021-09-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 4,
+      "posts_returned": 65,
+      "posts_added": 65,
+      "last_input_token": "b26v89c19zqg8o3fpdm7ax193pkdsrgzex812t7zmimbh",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2021-08-01T00:00:00Z",
+        "end_time": "2021-09-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fpdm7ax193pkdsrgzex812t7zmimbh",
+        "window_label": "2021-08"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2021-07",
+      "query": "from:taresky",
+      "start_time": "2021-07-01T00:00:00Z",
+      "end_time": "2021-08-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 6,
+      "posts_returned": 100,
+      "posts_added": 100,
+      "last_input_token": "b26v89c19zqg8o3fpdj6p2l4rakdi3njw0tyu2djum931",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2021-07-01T00:00:00Z",
+        "end_time": "2021-08-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fpdj6p2l4rakdi3njw0tyu2djum931",
+        "window_label": "2021-07"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2021-06",
+      "query": "from:taresky",
+      "start_time": "2021-06-01T00:00:00Z",
+      "end_time": "2021-07-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 6,
+      "posts_returned": 121,
+      "posts_added": 121,
+      "last_input_token": "b26v89c19zqg8o3foswucqq4vpmemtidp7rinqm71ldod",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2021-06-01T00:00:00Z",
+        "end_time": "2021-07-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3foswucqq4vpmemtidp7rinqm71ldod",
+        "window_label": "2021-06"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2021-05",
+      "query": "from:taresky",
+      "start_time": "2021-05-01T00:00:00Z",
+      "end_time": "2021-06-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 7,
+      "posts_returned": 135,
+      "posts_added": 135,
+      "last_input_token": "b26v89c19zqg8o3fostu5ksn2fw1olgqpcswk02lgx37h",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2021-05-01T00:00:00Z",
+        "end_time": "2021-06-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fostu5ksn2fw1olgqpcswk02lgx37h",
+        "window_label": "2021-05"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2021-04",
+      "query": "from:taresky",
+      "start_time": "2021-04-01T00:00:00Z",
+      "end_time": "2021-05-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 9,
+      "posts_returned": 196,
+      "posts_added": 196,
+      "last_input_token": "b26v89c19zqg8o3fosqtyne20khqn78p5r571yzw9ekcd",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2021-04-01T00:00:00Z",
+        "end_time": "2021-05-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fosqtyne20khqn78p5r571yzw9ekcd",
+        "window_label": "2021-04"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2021-03",
+      "query": "from:taresky",
+      "start_time": "2021-03-01T00:00:00Z",
+      "end_time": "2021-04-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 6,
+      "posts_returned": 122,
+      "posts_added": 122,
+      "last_input_token": "b26v89c19zqg8o3fosntrdaf0fmukocymoxraihaek8zh",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2021-03-01T00:00:00Z",
+        "end_time": "2021-04-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fosntrdaf0fmukocymoxraihaek8zh",
+        "window_label": "2021-03"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2021-02",
+      "query": "from:taresky",
+      "start_time": "2021-02-01T00:00:00Z",
+      "end_time": "2021-03-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 6,
+      "posts_returned": 105,
+      "posts_added": 105,
+      "last_input_token": "b26v89c19zqg8o3fosktzf2zt9u6k9hebrcujeqhigosd",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2021-02-01T00:00:00Z",
+        "end_time": "2021-03-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fosktzf2zt9u6k9hebrcujeqhigosd",
+        "window_label": "2021-02"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2020-12",
+      "query": "from:taresky",
+      "start_time": "2020-12-01T00:00:00Z",
+      "end_time": "2021-01-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 11,
+      "posts_returned": 249,
+      "posts_added": 249,
+      "last_input_token": "b26v89c19zqg8o3foset6ixxqyekfxceeotyiegzrvb7h",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2020-12-01T00:00:00Z",
+        "end_time": "2021-01-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3foset6ixxqyekfxceeotyiegzrvb7h",
+        "window_label": "2020-12"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2020-11",
+      "query": "from:taresky",
+      "start_time": "2020-11-01T00:00:00Z",
+      "end_time": "2020-12-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 12,
+      "posts_returned": 272,
+      "posts_added": 272,
+      "last_input_token": "b26v89c19zqg8o3fosbszjhm5efinqyau5buwpwp2ht31",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2020-11-01T00:00:00Z",
+        "end_time": "2020-12-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fosbszjhm5efinqyau5buwpwp2ht31",
+        "window_label": "2020-11"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2020-10",
+      "query": "from:taresky",
+      "start_time": "2020-10-01T00:00:00Z",
+      "end_time": "2020-11-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 9,
+      "posts_returned": 192,
+      "posts_added": 192,
+      "last_input_token": "b26v89c19zqg8o3fos8ssfo9bskd8hknvghx3818w8a65",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2020-10-01T00:00:00Z",
+        "end_time": "2020-11-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fos8ssfo9bskd8hknvghx3818w8a65",
+        "window_label": "2020-10"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2020-09",
+      "query": "from:taresky",
+      "start_time": "2020-09-01T00:00:00Z",
+      "end_time": "2020-10-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 5,
+      "posts_returned": 76,
+      "posts_added": 76,
+      "last_input_token": "b26v89c19zqg8o3fos5sle143dxpdmhvc54907jwsmovx",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2020-09-01T00:00:00Z",
+        "end_time": "2020-10-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fos5sle143dxpdmhvc54907jwsmovx",
+        "window_label": "2020-09"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2020-08",
+      "query": "from:taresky",
+      "start_time": "2020-08-01T00:00:00Z",
+      "end_time": "2020-09-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 5,
+      "posts_returned": 85,
+      "posts_added": 85,
+      "last_input_token": "b26v89c19zqg8o3fo7jg927bpoyxh93dejb272t8ez2il",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2020-08-01T00:00:00Z",
+        "end_time": "2020-09-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fo7jg927bpoyxh93dejb272t8ez2il",
+        "window_label": "2020-08"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2020-07",
+      "query": "from:taresky",
+      "start_time": "2020-07-01T00:00:00Z",
+      "end_time": "2020-08-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 8,
+      "posts_returned": 166,
+      "posts_added": 166,
+      "last_input_token": "b26v89c19zqg8o3fo7gg1s0dtb59l2vm5qtjugqf2ngql",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2020-07-01T00:00:00Z",
+        "end_time": "2020-08-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fo7gg1s0dtb59l2vm5qtjugqf2ngql",
+        "window_label": "2020-07"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2020-06",
+      "query": "from:taresky",
+      "start_time": "2020-06-01T00:00:00Z",
+      "end_time": "2020-07-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 15,
+      "posts_returned": 329,
+      "posts_added": 329,
+      "last_input_token": "b26v89c19zqg8o3fo7dfushdejlb9bb3gaja3xwjnehdp",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2020-06-01T00:00:00Z",
+        "end_time": "2020-07-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fo7dfushdejlb9bb3gaja3xwjnehdp",
+        "window_label": "2020-06"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2020-05",
+      "query": "from:taresky",
+      "start_time": "2020-05-01T00:00:00Z",
+      "end_time": "2020-06-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 9,
+      "posts_returned": 191,
+      "posts_added": 191,
+      "last_input_token": "b26v89c19zqg8o3fo7afnv4kvlmkzc15pamdir6z8vt6l",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2020-05-01T00:00:00Z",
+        "end_time": "2020-06-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fo7afnv4kvlmkzc15pamdir6z8vt6l",
+        "window_label": "2020-05"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2020-04",
+      "query": "from:taresky",
+      "start_time": "2020-04-01T00:00:00Z",
+      "end_time": "2020-05-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 6,
+      "posts_returned": 112,
+      "posts_added": 112,
+      "last_input_token": "b26v89c19zqg8o3fo77fgn2ynw40f229hcbrdbwyef919",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2020-04-01T00:00:00Z",
+        "end_time": "2020-05-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fo77fgn2ynw40f229hcbrdbwyef919",
+        "window_label": "2020-04"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2020-03",
+      "query": "from:taresky",
+      "start_time": "2020-03-01T00:00:00Z",
+      "end_time": "2020-04-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 10,
+      "posts_returned": 203,
+      "posts_added": 203,
+      "last_input_token": "b26v89c19zqg8o3fo74f9pns780tkmda0zd9xrapa0pz1",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2020-03-01T00:00:00Z",
+        "end_time": "2020-04-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fo74f9pns780tkmda0zd9xrapa0pz1",
+        "window_label": "2020-03"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2020-02",
+      "query": "from:taresky",
+      "start_time": "2020-02-01T00:00:00Z",
+      "end_time": "2020-03-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 5,
+      "posts_returned": 100,
+      "posts_added": 100,
+      "last_input_token": "b26v89c19zqg8o3fo71fhrir3uekjk9phuo5pmz6n7b7h",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2020-02-01T00:00:00Z",
+        "end_time": "2020-03-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fo71fhrir3uekjk9phuo5pmz6n7b7h",
+        "window_label": "2020-02"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2020-01",
+      "query": "from:taresky",
+      "start_time": "2020-01-01T00:00:00Z",
+      "end_time": "2020-02-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 3,
+      "posts_returned": 35,
+      "posts_added": 35,
+      "last_input_token": "b26v89c19zqg8o3fo6yevi6g6etyzfycs3et0vyabwby5",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2020-01-01T00:00:00Z",
+        "end_time": "2020-02-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fo6yevi6g6etyzfycs3et0vyabwby5",
+        "window_label": "2020-01"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2019-12",
+      "query": "from:taresky",
+      "start_time": "2019-12-01T00:00:00Z",
+      "end_time": "2020-01-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 6,
+      "posts_returned": 117,
+      "posts_added": 117,
+      "last_input_token": "b26v89c19zqg8o3fo6veoebvqeenppoivz45ojx0wpoql",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2019-12-01T00:00:00Z",
+        "end_time": "2020-01-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fo6veoebvqeenppoivz45ojx0wpoql",
+        "window_label": "2019-12"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2019-11",
+      "query": "from:taresky",
+      "start_time": "2019-11-01T00:00:00Z",
+      "end_time": "2019-12-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 8,
+      "posts_returned": 154,
+      "posts_added": 154,
+      "last_input_token": "b26v89c19zqg8o3fnmbxwgkw62hbjpxko818x7mkai8vx",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2019-11-01T00:00:00Z",
+        "end_time": "2019-12-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fnmbxwgkw62hbjpxko818x7mkai8vx",
+        "window_label": "2019-11"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2019-10",
+      "query": "from:taresky",
+      "start_time": "2019-10-01T00:00:00Z",
+      "end_time": "2019-11-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 9,
+      "posts_returned": 189,
+      "posts_added": 189,
+      "last_input_token": "b26v89c19zqg8o3fnm61qefjp9nscwg8ba1nr2zkq63y5",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2019-10-01T00:00:00Z",
+        "end_time": "2019-11-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fnm61qefjp9nscwg8ba1nr2zkq63y5",
+        "window_label": "2019-10"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2019-09",
+      "query": "from:taresky",
+      "start_time": "2019-09-01T00:00:00Z",
+      "end_time": "2019-10-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 10,
+      "posts_returned": 224,
+      "posts_added": 224,
+      "last_input_token": "b26v89c19zqg8o3fnm31jexq8ma2kffxewegxp9t7sol9",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2019-09-01T00:00:00Z",
+        "end_time": "2019-10-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fnm31jexq8ma2kffxewegxp9t7sol9",
+        "window_label": "2019-09"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2019-08",
+      "query": "from:taresky",
+      "start_time": "2019-08-01T00:00:00Z",
+      "end_time": "2019-09-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 6,
+      "posts_returned": 105,
+      "posts_added": 105,
+      "last_input_token": "b26v89c19zqg8o3fnm01r1tj7o80rosvylo8lm760lojh",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2019-08-01T00:00:00Z",
+        "end_time": "2019-09-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fnm01r1tj7o80rosvylo8lm760lojh",
+        "window_label": "2019-08"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2019-07",
+      "query": "from:taresky",
+      "start_time": "2019-07-01T00:00:00Z",
+      "end_time": "2019-08-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 6,
+      "posts_returned": 119,
+      "posts_added": 119,
+      "last_input_token": "b26v89c19zqg8o3fnlx1532r8so3fyy7mbg8ry9abxgn1",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2019-07-01T00:00:00Z",
+        "end_time": "2019-08-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fnlx1532r8so3fyy7mbg8ry9abxgn1",
+        "window_label": "2019-07"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2019-06",
+      "query": "from:taresky",
+      "start_time": "2019-06-01T00:00:00Z",
+      "end_time": "2019-07-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 10,
+      "posts_returned": 200,
+      "posts_added": 200,
+      "last_input_token": "b26v89c19zqg8o3fnlu1cwd114pc49sdie5bka3mzn2bh",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2019-06-01T00:00:00Z",
+        "end_time": "2019-07-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fnlu1cwd114pc49sdie5bka3mzn2bh",
+        "window_label": "2019-06"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2019-05",
+      "query": "from:taresky",
+      "start_time": "2019-05-01T00:00:00Z",
+      "end_time": "2019-06-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 9,
+      "posts_returned": 189,
+      "posts_added": 189,
+      "last_input_token": "b26v89c19zqg8o3fnlr0qxn5e0ng9hhrmdixnrnrogcjh",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2019-05-01T00:00:00Z",
+        "end_time": "2019-06-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fnlr0qxn5e0ng9hhrmdixnrnrogcjh",
+        "window_label": "2019-05"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2019-04",
+      "query": "from:taresky",
+      "start_time": "2019-04-01T00:00:00Z",
+      "end_time": "2019-05-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 7,
+      "posts_returned": 142,
+      "posts_added": 142,
+      "last_input_token": "b26v89c19zqg8o3fnlo0k6nxwbdljeab9422n5gpzqm4d",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2019-04-01T00:00:00Z",
+        "end_time": "2019-05-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fnlo0k6nxwbdljeab9422n5gpzqm4d",
+        "window_label": "2019-04"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2019-03",
+      "query": "from:taresky",
+      "start_time": "2019-03-01T00:00:00Z",
+      "end_time": "2019-04-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 5,
+      "posts_returned": 100,
+      "posts_added": 100,
+      "last_input_token": "b26v89c19zqg8o3fnll0cs7ueo6s3a5a8a8ler9lsf7gd",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2019-03-01T00:00:00Z",
+        "end_time": "2019-04-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fnll0cs7ueo6s3a5a8a8ler9lsf7gd",
+        "window_label": "2019-03"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2019-02",
+      "query": "from:taresky",
+      "start_time": "2019-02-01T00:00:00Z",
+      "end_time": "2019-03-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 6,
+      "posts_returned": 114,
+      "posts_added": 114,
+      "last_input_token": "b26v89c19zqg8o3fn11jzvtn33vbx18aok5kh2393gnel",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2019-02-01T00:00:00Z",
+        "end_time": "2019-03-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fn11jzvtn33vbx18aok5kh2393gnel",
+        "window_label": "2019-02"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2019-01",
+      "query": "from:taresky",
+      "start_time": "2019-01-01T00:00:00Z",
+      "end_time": "2019-02-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 8,
+      "posts_returned": 170,
+      "posts_added": 170,
+      "last_input_token": "b26v89c19zqg8o3fn0yjsyegpiiz3bbt4r4ww5kescu4d",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2019-01-01T00:00:00Z",
+        "end_time": "2019-02-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fn0yjsyegpiiz3bbt4r4ww5kescu4d",
+        "window_label": "2019-01"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2018-12",
+      "query": "from:taresky",
+      "start_time": "2018-12-01T00:00:00Z",
+      "end_time": "2019-01-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 3,
+      "posts_returned": 50,
+      "posts_added": 50,
+      "last_input_token": "b26v89c19zqg8o3fn0so1mzrwimykrtunalivld7sfiwt",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2018-12-01T00:00:00Z",
+        "end_time": "2019-01-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fn0so1mzrwimykrtunalivld7sfiwt",
+        "window_label": "2018-12"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2018-11",
+      "query": "from:taresky",
+      "start_time": "2018-11-01T00:00:00Z",
+      "end_time": "2018-12-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 4,
+      "posts_returned": 72,
+      "posts_added": 72,
+      "last_input_token": "b26v89c19zqg8o3fn0pnfo8eftku8e3mmahz7m3m34ynx",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2018-11-01T00:00:00Z",
+        "end_time": "2018-12-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fn0pnfo8eftku8e3mmahz7m3m34ynx",
+        "window_label": "2018-11"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2018-10",
+      "query": "from:taresky",
+      "start_time": "2018-10-01T00:00:00Z",
+      "end_time": "2018-11-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 5,
+      "posts_returned": 100,
+      "posts_added": 100,
+      "last_input_token": "b26v89c19zqg8o3fn0mnndaesk703q67lnkmvj7aexgfx",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2018-10-01T00:00:00Z",
+        "end_time": "2018-11-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fn0mnndaesk703q67lnkmvj7aexgfx",
+        "window_label": "2018-10"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2018-09",
+      "query": "from:taresky",
+      "start_time": "2018-09-01T00:00:00Z",
+      "end_time": "2018-10-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 5,
+      "posts_returned": 84,
+      "posts_added": 84,
+      "last_input_token": "b26v89c19zqg8o3fn0jn1ite1a3e6ifxkdlmk9gybwnzx",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2018-09-01T00:00:00Z",
+        "end_time": "2018-10-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fn0jn1ite1a3e6ifxkdlmk9gybwnzx",
+        "window_label": "2018-09"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2018-08",
+      "query": "from:taresky",
+      "start_time": "2018-08-01T00:00:00Z",
+      "end_time": "2018-09-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 4,
+      "posts_returned": 68,
+      "posts_added": 68,
+      "last_input_token": "b26v89c19zqg8o3fn0gmuf24s61ue7y3u5u8z6rxhwjul",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2018-08-01T00:00:00Z",
+        "end_time": "2018-09-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fn0gmuf24s61ue7y3u5u8z6rxhwjul",
+        "window_label": "2018-08"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2018-07",
+      "query": "from:taresky",
+      "start_time": "2018-07-01T00:00:00Z",
+      "end_time": "2018-08-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 5,
+      "posts_returned": 78,
+      "posts_added": 78,
+      "last_input_token": "b26v89c19zqg8o3fn0dmn6yphs5rieoj8ho55s5ifjjwd",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2018-07-01T00:00:00Z",
+        "end_time": "2018-08-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fn0dmn6yphs5rieoj8ho55s5ifjjwd",
+        "window_label": "2018-07"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2018-06",
+      "query": "from:taresky",
+      "start_time": "2018-06-01T00:00:00Z",
+      "end_time": "2018-07-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 7,
+      "posts_returned": 138,
+      "posts_added": 138,
+      "last_input_token": "b26v89c19zqg8o3fn0amg5dyyfp1k5zz2gfuk0ugj76nx",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2018-06-01T00:00:00Z",
+        "end_time": "2018-07-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fn0amg5dyyfp1k5zz2gfuk0ugj76nx",
+        "window_label": "2018-06"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2018-05",
+      "query": "from:taresky",
+      "start_time": "2018-05-01T00:00:00Z",
+      "end_time": "2018-06-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 8,
+      "posts_returned": 167,
+      "posts_added": 167,
+      "last_input_token": "1jzu9lk96gu5npw44zd9a4l9wuw3rpz4euy6puo9cosd",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2018-05-01T00:00:00Z",
+        "end_time": "2018-06-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw44zd9a4l9wuw3rpz4euy6puo9cosd",
+        "window_label": "2018-05"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2018-04",
+      "query": "from:taresky",
+      "start_time": "2018-04-01T00:00:00Z",
+      "end_time": "2018-05-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 6,
+      "posts_returned": 106,
+      "posts_added": 106,
+      "last_input_token": "1jzu9lk96gu5npw44wd2h01ufz993bj8ut09qvdukhh9",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2018-04-01T00:00:00Z",
+        "end_time": "2018-05-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw44wd2h01ufz993bj8ut09qvdukhh9",
+        "window_label": "2018-04"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2018-03",
+      "query": "from:taresky",
+      "start_time": "2018-03-01T00:00:00Z",
+      "end_time": "2018-04-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 4,
+      "posts_returned": 57,
+      "posts_added": 57,
+      "last_input_token": "1jzu9lk96gu5npw44qhaqlw0w9i0lwhsjtgecdsi06m5",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2018-03-01T00:00:00Z",
+        "end_time": "2018-04-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw44qhaqlw0w9i0lwhsjtgecdsi06m5",
+        "window_label": "2018-03"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2018-02",
+      "query": "from:taresky",
+      "start_time": "2018-02-01T00:00:00Z",
+      "end_time": "2018-03-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 4,
+      "posts_returned": 69,
+      "posts_added": 69,
+      "last_input_token": "1jzu9lk96gu5npw44nh486h75j7p9k25yto60f8tqkcd",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2018-02-01T00:00:00Z",
+        "end_time": "2018-03-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw44nh486h75j7p9k25yto60f8tqkcd",
+        "window_label": "2018-02"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2018-01",
+      "query": "from:taresky",
+      "start_time": "2018-01-01T00:00:00Z",
+      "end_time": "2018-02-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 8,
+      "posts_returned": 157,
+      "posts_added": 157,
+      "last_input_token": "1jzu9lk96gu5npw44kgx04v0zhkie00vue9lzjjvrjp9",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2018-01-01T00:00:00Z",
+        "end_time": "2018-02-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw44kgx04v0zhkie00vue9lzjjvrjp9",
+        "window_label": "2018-01"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2017-12",
+      "query": "from:taresky",
+      "start_time": "2017-12-01T00:00:00Z",
+      "end_time": "2018-01-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 8,
+      "posts_returned": 161,
+      "posts_added": 161,
+      "last_input_token": "1jzu9lk96gu5npw44hgpu72vz8b3xni4i7i2i7waahz1",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2017-12-01T00:00:00Z",
+        "end_time": "2018-01-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw44hgpu72vz8b3xni4i7i2i7waahz1",
+        "window_label": "2017-12"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2017-11",
+      "query": "from:taresky",
+      "start_time": "2017-11-01T00:00:00Z",
+      "end_time": "2017-12-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 11,
+      "posts_returned": 226,
+      "posts_added": 226,
+      "last_input_token": "1jzu9lk96gu5npw44egiup9c9jjhjhivrqq4lqvhysfx",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2017-11-01T00:00:00Z",
+        "end_time": "2017-12-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw44egiup9c9jjhjhivrqq4lqvhysfx",
+        "window_label": "2017-11"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2017-10",
+      "query": "from:taresky",
+      "start_time": "2017-10-01T00:00:00Z",
+      "end_time": "2017-11-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 8,
+      "posts_returned": 160,
+      "posts_added": 160,
+      "last_input_token": "1jzu9lk96gu5npw44bgbmpfv4p257rotcq619e3y848t",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2017-10-01T00:00:00Z",
+        "end_time": "2017-11-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw44bgbmpfv4p257rotcq619e3y848t",
+        "window_label": "2017-10"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2017-09",
+      "query": "from:taresky",
+      "start_time": "2017-09-01T00:00:00Z",
+      "end_time": "2017-10-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 8,
+      "posts_returned": 171,
+      "posts_added": 171,
+      "last_input_token": "1jzu9lk96gu5npw448g4pa96unfymzbwm4q7bs9ldp4t",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2017-09-01T00:00:00Z",
+        "end_time": "2017-10-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw448g4pa96unfymzbwm4q7bs9ldp4t",
+        "window_label": "2017-09"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2017-08",
+      "query": "from:taresky",
+      "start_time": "2017-08-01T00:00:00Z",
+      "end_time": "2017-09-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 6,
+      "posts_returned": 119,
+      "posts_added": 119,
+      "last_input_token": "1jzu9lk96gu5npw3jozcl3w3x5gsss0gv6tob52y7ou5",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2017-08-01T00:00:00Z",
+        "end_time": "2017-09-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw3jozcl3w3x5gsss0gv6tob52y7ou5",
+        "window_label": "2017-08"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2017-07",
+      "query": "from:taresky",
+      "start_time": "2017-07-01T00:00:00Z",
+      "end_time": "2017-08-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 9,
+      "posts_returned": 182,
+      "posts_added": 182,
+      "last_input_token": "1jzu9lk96gu5npw3jlz5hatlzghcfti5omemu14aqet9",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2017-07-01T00:00:00Z",
+        "end_time": "2017-08-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw3jlz5hatlzghcfti5omemu14aqet9",
+        "window_label": "2017-07"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2017-06",
+      "query": "from:taresky",
+      "start_time": "2017-06-01T00:00:00Z",
+      "end_time": "2017-07-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 10,
+      "posts_returned": 205,
+      "posts_added": 205,
+      "last_input_token": "1jzu9lk96gu5npw3jiyyhs3wlm0mmxryyxdpsmguuhz1",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2017-06-01T00:00:00Z",
+        "end_time": "2017-07-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw3jiyyhs3wlm0mmxryyxdpsmguuhz1",
+        "window_label": "2017-06"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2017-05",
+      "query": "from:taresky",
+      "start_time": "2017-05-01T00:00:00Z",
+      "end_time": "2017-06-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 8,
+      "posts_returned": 174,
+      "posts_added": 174,
+      "last_input_token": "1jzu9lk96gu5npw3jd2sfn2kcprhs6n49qcxae1pahrx",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2017-05-01T00:00:00Z",
+        "end_time": "2017-06-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw3jd2sfn2kcprhs6n49qcxae1pahrx",
+        "window_label": "2017-05"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2017-04",
+      "query": "from:taresky",
+      "start_time": "2017-04-01T00:00:00Z",
+      "end_time": "2017-05-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 8,
+      "posts_returned": 158,
+      "posts_added": 158,
+      "last_input_token": "1jzu9lk96gu5npw3ja2le20uychhytzrodwpauunjvct",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2017-04-01T00:00:00Z",
+        "end_time": "2017-05-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw3ja2le20uychhytzrodwpauunjvct",
+        "window_label": "2017-04"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2017-03",
+      "query": "from:taresky",
+      "start_time": "2017-03-01T00:00:00Z",
+      "end_time": "2017-04-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 6,
+      "posts_returned": 107,
+      "posts_added": 107,
+      "last_input_token": "1jzu9lk96gu5npw3j72e84u4qk8wfhqsujk3re14lnct",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2017-03-01T00:00:00Z",
+        "end_time": "2017-04-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw3j72e84u4qk8wfhqsujk3re14lnct",
+        "window_label": "2017-03"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2017-02",
+      "query": "from:taresky",
+      "start_time": "2017-02-01T00:00:00Z",
+      "end_time": "2017-03-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 7,
+      "posts_returned": 142,
+      "posts_added": 142,
+      "last_input_token": "1jzu9lk96gu5npw3j42me69qd1rct002vnsdi9otg7lp",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2017-02-01T00:00:00Z",
+        "end_time": "2017-03-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw3j42me69qd1rct002vnsdi9otg7lp",
+        "window_label": "2017-02"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2016-11",
+      "query": "from:taresky",
+      "start_time": "2016-11-01T00:00:00Z",
+      "end_time": "2016-12-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 6,
+      "posts_returned": 102,
+      "posts_added": 102,
+      "last_span": [
+        null,
+        null
+      ],
+      "last_types": {},
+      "last_input_token": "1jzu9lk96gu5npw2yelg0bfwrveulvu7uvngy8toomf1",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2016-11-01T00:00:00Z",
+        "end_time": "2016-12-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw2yelg0bfwrveulvu7uvngy8toomf1",
+        "window_label": "2016-11"
+      }
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2016-10",
+      "query": "from:taresky",
+      "start_time": "2016-10-01T00:00:00Z",
+      "end_time": "2016-11-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 4,
+      "posts_returned": 64,
+      "posts_added": 64,
+      "last_span": [
+        null,
+        null
+      ],
+      "last_types": {},
+      "last_input_token": "1jzu9lk96gu5npw2ybl8ynefnu3u31a6m6n66zqfenwd",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2016-10-01T00:00:00Z",
+        "end_time": "2016-11-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw2ybl8ynefnu3u31a6m6n66zqfenwd",
+        "window_label": "2016-10"
+      }
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2016-09",
+      "query": "from:taresky",
+      "start_time": "2016-09-01T00:00:00Z",
+      "end_time": "2016-10-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 5,
+      "posts_returned": 96,
+      "posts_added": 96,
+      "last_span": [
+        null,
+        null
+      ],
+      "last_types": {},
+      "last_input_token": "1jzu9lk96gu5npw2y8l1ux1c73cky07lzow3ff6iejct",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2016-09-01T00:00:00Z",
+        "end_time": "2016-10-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw2y8l1ux1c73cky07lzow3ff6iejct",
+        "window_label": "2016-09"
+      }
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2016-08",
+      "query": "from:taresky",
+      "start_time": "2016-08-01T00:00:00Z",
+      "end_time": "2016-09-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 7,
+      "posts_returned": 143,
+      "posts_added": 143,
+      "last_span": [
+        null,
+        null
+      ],
+      "last_types": {},
+      "last_input_token": "1jzu9lk96gu5npw2y2ovsq70bx9888yp5rmmx3gk9r3x",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2016-08-01T00:00:00Z",
+        "end_time": "2016-09-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw2y2ovsq70bx9888yp5rmmx3gk9r3x",
+        "window_label": "2016-08"
+      }
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2016-07",
+      "query": "from:taresky",
+      "start_time": "2016-07-01T00:00:00Z",
+      "end_time": "2016-08-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 7,
+      "posts_returned": 126,
+      "posts_added": 126,
+      "last_span": [
+        null,
+        null
+      ],
+      "last_types": {},
+      "last_input_token": "1jzu9lk96gu5npw2xzoomui87b1fpijsl8bzhtxgz1q5",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2016-07-01T00:00:00Z",
+        "end_time": "2016-08-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw2xzoomui87b1fpijsl8bzhtxgz1q5",
+        "window_label": "2016-07"
+      }
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2016-06",
+      "query": "from:taresky",
+      "start_time": "2016-06-01T00:00:00Z",
+      "end_time": "2016-07-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 8,
+      "posts_returned": 167,
+      "posts_added": 167,
+      "last_span": [
+        null,
+        null
+      ],
+      "last_types": {},
+      "last_input_token": "1jzu9lk96gu5npw2xwohnc3564gw7yikebnc92rl1unx",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2016-06-01T00:00:00Z",
+        "end_time": "2016-07-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw2xwohnc3564gw7yikebnc92rl1unx",
+        "window_label": "2016-06"
+      }
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2016-05",
+      "query": "from:taresky",
+      "start_time": "2016-05-01T00:00:00Z",
+      "end_time": "2016-06-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 7,
+      "posts_returned": 131,
+      "posts_added": 131,
+      "last_span": [
+        null,
+        null
+      ],
+      "last_types": {},
+      "last_input_token": "1jzu9lk96gu5npw2xtopaavmun3wkty05pb6lk6fbtkt",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2016-05-01T00:00:00Z",
+        "end_time": "2016-06-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw2xtopaavmun3wkty05pb6lk6fbtkt",
+        "window_label": "2016-05"
+      }
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2016-04",
+      "query": "from:taresky",
+      "start_time": "2016-04-01T00:00:00Z",
+      "end_time": "2016-05-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 7,
+      "posts_returned": 137,
+      "posts_added": 137,
+      "last_span": [
+        null,
+        null
+      ],
+      "last_types": {},
+      "last_input_token": "1jzu9lk96gu5npw2xqo3hwhpiuf0wo2bfshs45z8px8d",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2016-04-01T00:00:00Z",
+        "end_time": "2016-05-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw2xqo3hwhpiuf0wo2bfshs45z8px8d",
+        "window_label": "2016-04"
+      }
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2016-03",
+      "query": "from:taresky",
+      "start_time": "2016-03-01T00:00:00Z",
+      "end_time": "2016-04-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 9,
+      "posts_returned": 176,
+      "posts_added": 176,
+      "last_span": [
+        null,
+        null
+      ],
+      "last_types": {},
+      "last_input_token": "1jzu9lk96gu5npw2xnnw9wo9xwpepca48n1vbojibwcd",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2016-03-01T00:00:00Z",
+        "end_time": "2016-04-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw2xnnw9wo9xwpepca48n1vbojibwcd",
+        "window_label": "2016-03"
+      }
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2016-02",
+      "query": "from:taresky",
+      "start_time": "2016-02-01T00:00:00Z",
+      "end_time": "2016-03-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 6,
+      "posts_returned": 118,
+      "posts_added": 118,
+      "last_span": [
+        null,
+        null
+      ],
+      "last_types": {},
+      "last_input_token": "1jzu9lk96gu5npw2d474mri90h2arynq3oh4yxlh6av1",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2016-02-01T00:00:00Z",
+        "end_time": "2016-03-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw2d474mri90h2arynq3oh4yxlh6av1",
+        "window_label": "2016-02"
+      }
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2016-01",
+      "query": "from:taresky",
+      "start_time": "2016-01-01T00:00:00Z",
+      "end_time": "2016-02-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 5,
+      "posts_returned": 86,
+      "posts_added": 86,
+      "last_span": [
+        null,
+        null
+      ],
+      "last_types": {},
+      "last_input_token": "1jzu9lk96gu5npw2d17cqo7sdb7opk02q2lxedumnngd",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2016-01-01T00:00:00Z",
+        "end_time": "2016-02-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw2d17cqo7sdb7opk02q2lxedumnngd",
+        "window_label": "2016-01"
+      }
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2015-12",
+      "query": "from:taresky",
+      "start_time": "2015-12-01T00:00:00Z",
+      "end_time": "2016-01-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 5,
+      "posts_returned": 92,
+      "posts_added": 92,
+      "last_input_token": "1jzu9lk96gu5npw2cy75ee1iqzfcvvn8wlkmn2fjvzp9",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2015-12-01T00:00:00Z",
+        "end_time": "2016-01-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw2cy75ee1iqzfcvvn8wlkmn2fjvzp9",
+        "window_label": "2015-12"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2015-11",
+      "query": "from:taresky",
+      "start_time": "2015-11-01T00:00:00Z",
+      "end_time": "2015-12-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 7,
+      "posts_returned": 130,
+      "posts_added": 130,
+      "last_input_token": "1jzu9lk96gu5npw2cv6jdjfuuu8tar87s44ghuhiyx6l",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2015-11-01T00:00:00Z",
+        "end_time": "2015-12-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw2cv6jdjfuuu8tar87s44ghuhiyx6l",
+        "window_label": "2015-11"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2015-10",
+      "query": "from:taresky",
+      "start_time": "2015-10-01T00:00:00Z",
+      "end_time": "2015-11-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 17,
+      "posts_returned": 385,
+      "posts_added": 385,
+      "last_input_token": "1jzu9lk96gu5npw2cparrgtka6eppsmx6bk3ziqj81h9",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2015-10-01T00:00:00Z",
+        "end_time": "2015-11-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw2cparrgtka6eppsmx6bk3ziqj81h9",
+        "window_label": "2015-10"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2015-09",
+      "query": "from:taresky",
+      "start_time": "2015-09-01T00:00:00Z",
+      "end_time": "2015-10-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 10,
+      "posts_returned": 222,
+      "posts_added": 222,
+      "last_input_token": "1jzu9lk96gu5npw2cmakw7v1131i5cpfjrjahs8kssql",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2015-09-01T00:00:00Z",
+        "end_time": "2015-10-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw2cmakw7v1131i5cpfjrjahs8kssql",
+        "window_label": "2015-09"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2015-08",
+      "query": "from:taresky",
+      "start_time": "2015-08-01T00:00:00Z",
+      "end_time": "2015-09-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 4,
+      "posts_returned": 63,
+      "posts_added": 63,
+      "last_input_token": "1jzu9lk96gu5npw2cjadqadca5hcw0byidvnlb02pawt",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2015-08-01T00:00:00Z",
+        "end_time": "2015-09-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw2cjadqadca5hcw0byidvnlb02pawt",
+        "window_label": "2015-08"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2015-07",
+      "query": "from:taresky",
+      "start_time": "2015-07-01T00:00:00Z",
+      "end_time": "2015-08-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 3,
+      "posts_returned": 46,
+      "posts_added": 46,
+      "last_input_token": "1jzu9lk96gu5npw2cga6mjpjgrvsw0r7jf4tr4mioz25",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2015-07-01T00:00:00Z",
+        "end_time": "2015-08-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw2cga6mjpjgrvsw0r7jf4tr4mioz25",
+        "window_label": "2015-07"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2015-06",
+      "query": "from:taresky",
+      "start_time": "2015-06-01T00:00:00Z",
+      "end_time": "2015-07-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 18,
+      "posts_added": 18,
+      "last_input_token": "1jzu9lk96gu5npw2cg82q65dm9nbp8grh4qlgitstbwd",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2015-06-01T00:00:00Z",
+        "end_time": "2015-07-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw2cg82q65dm9nbp8grh4qlgitstbwd",
+        "window_label": "2015-06"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2015-05",
+      "query": "from:taresky",
+      "start_time": "2015-05-01T00:00:00Z",
+      "end_time": "2015-06-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 1,
+      "posts_returned": 0,
+      "posts_added": 0,
+      "last_input_token": null,
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2015-05-01T00:00:00Z",
+        "end_time": "2015-06-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": null,
+        "window_label": "2015-05"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2015-04",
+      "query": "from:taresky",
+      "start_time": "2015-04-01T00:00:00Z",
+      "end_time": "2015-05-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 1,
+      "posts_returned": 0,
+      "posts_added": 0,
+      "last_input_token": null,
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2015-04-01T00:00:00Z",
+        "end_time": "2015-05-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": null,
+        "window_label": "2015-04"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2015-03",
+      "query": "from:taresky",
+      "start_time": "2015-03-01T00:00:00Z",
+      "end_time": "2015-04-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 1,
+      "posts_returned": 0,
+      "posts_added": 0,
+      "last_input_token": null,
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2015-03-01T00:00:00Z",
+        "end_time": "2015-04-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": null,
+        "window_label": "2015-03"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2015-02",
+      "query": "from:taresky",
+      "start_time": "2015-02-01T00:00:00Z",
+      "end_time": "2015-03-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 1,
+      "posts_returned": 0,
+      "posts_added": 0,
+      "last_input_token": null,
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2015-02-01T00:00:00Z",
+        "end_time": "2015-03-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": null,
+        "window_label": "2015-02"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2015-01",
+      "query": "from:taresky",
+      "start_time": "2015-01-01T00:00:00Z",
+      "end_time": "2015-02-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 1,
+      "posts_added": 1,
+      "last_input_token": "1jzu9lk96gu5npw1rhu4fpjqqfncn7mov6fdkdhne4cd",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2015-01-01T00:00:00Z",
+        "end_time": "2015-02-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw1rhu4fpjqqfncn7mov6fdkdhne4cd",
+        "window_label": "2015-01"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2014-12",
+      "query": "from:taresky",
+      "start_time": "2014-12-01T00:00:00Z",
+      "end_time": "2015-01-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 5,
+      "posts_added": 5,
+      "last_input_token": "1jzu9lk96gu5npw1reur87vx24c3binkts6e5ojas41p",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2014-12-01T00:00:00Z",
+        "end_time": "2015-01-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw1reur87vx24c3binkts6e5ojas41p",
+        "window_label": "2014-12"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2014-11",
+      "query": "from:taresky",
+      "start_time": "2014-11-01T00:00:00Z",
+      "end_time": "2014-12-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 7,
+      "posts_returned": 145,
+      "posts_added": 145,
+      "last_input_token": "1jzu9lk96gu5npw1r8wh3di4dhkqwgmgikbavrxdpy0t",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2014-11-01T00:00:00Z",
+        "end_time": "2014-12-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw1r8wh3di4dhkqwgmgikbavrxdpy0t",
+        "window_label": "2014-11"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2014-10",
+      "query": "from:taresky",
+      "start_time": "2014-10-01T00:00:00Z",
+      "end_time": "2014-11-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 11,
+      "posts_returned": 239,
+      "posts_added": 239,
+      "last_input_token": "1jzu9lk96gu5npw1r5w9vcrzao1o1m2xfdv4jzt1gxod",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2014-10-01T00:00:00Z",
+        "end_time": "2014-11-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw1r5w9vcrzao1o1m2xfdv4jzt1gxod",
+        "window_label": "2014-10"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2014-09",
+      "query": "from:taresky",
+      "start_time": "2014-09-01T00:00:00Z",
+      "end_time": "2014-10-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 4,
+      "posts_returned": 71,
+      "posts_added": 71,
+      "last_input_token": "1jzu9lk96gu5npw1r2w3as1z4dyz0oasjows8j6q2kql",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2014-09-01T00:00:00Z",
+        "end_time": "2014-10-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw1r2w3as1z4dyz0oasjows8j6q2kql",
+        "window_label": "2014-09"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2014-08",
+      "query": "from:taresky",
+      "start_time": "2014-08-01T00:00:00Z",
+      "end_time": "2014-09-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 5,
+      "posts_added": 5,
+      "last_input_token": "1jzu9lk96gu5npw16jfats4casgn4kbpt32k79tv14sd",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2014-08-01T00:00:00Z",
+        "end_time": "2014-09-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw16jfats4casgn4kbpt32k79tv14sd",
+        "window_label": "2014-08"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2014-07",
+      "query": "from:taresky",
+      "start_time": "2014-07-01T00:00:00Z",
+      "end_time": "2014-08-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 13,
+      "posts_added": 13,
+      "last_input_token": "1jzu9lk96gu5npw16gf40ohsbhu4dy4qvowy0pswao3h",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2014-07-01T00:00:00Z",
+        "end_time": "2014-08-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw16gf40ohsbhu4dy4qvowy0pswao3h",
+        "window_label": "2014-07"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2014-06",
+      "query": "from:taresky",
+      "start_time": "2014-06-01T00:00:00Z",
+      "end_time": "2014-07-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 4,
+      "posts_added": 4,
+      "last_input_token": "1jzu9lk96gu5npw16dhfo4axx8nc24lfxz6okfthp9q5",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2014-06-01T00:00:00Z",
+        "end_time": "2014-07-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw16dhfo4axx8nc24lfxz6okfthp9q5",
+        "window_label": "2014-06"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2014-05",
+      "query": "from:taresky",
+      "start_time": "2014-05-01T00:00:00Z",
+      "end_time": "2014-06-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 1,
+      "posts_returned": 0,
+      "posts_added": 0,
+      "last_input_token": null,
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2014-05-01T00:00:00Z",
+        "end_time": "2014-06-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": null,
+        "window_label": "2014-05"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2014-04",
+      "query": "from:taresky",
+      "start_time": "2014-04-01T00:00:00Z",
+      "end_time": "2014-05-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 4,
+      "posts_returned": 73,
+      "posts_added": 73,
+      "last_input_token": "1jzu9lk96gu5npw167e3wj0jg6f6m4qkrmvssz83mh6l",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2014-04-01T00:00:00Z",
+        "end_time": "2014-05-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw167e3wj0jg6f6m4qkrmvssz83mh6l",
+        "window_label": "2014-04"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2014-03",
+      "query": "from:taresky",
+      "start_time": "2014-03-01T00:00:00Z",
+      "end_time": "2014-04-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 18,
+      "posts_returned": 408,
+      "posts_added": 408,
+      "last_input_token": "1jzu9lk96gu5npw164ebrwi9x2dqaz8qc0h49luly0e5",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2014-03-01T00:00:00Z",
+        "end_time": "2014-04-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw164ebrwi9x2dqaz8qc0h49luly0e5",
+        "window_label": "2014-03"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2014-02",
+      "query": "from:taresky",
+      "start_time": "2014-02-01T00:00:00Z",
+      "end_time": "2014-03-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 3,
+      "posts_returned": 41,
+      "posts_added": 41,
+      "last_input_token": "1jzu9lk96gu5npw15yikgj0sob5d858om5p49g5uyyrh",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2014-02-01T00:00:00Z",
+        "end_time": "2014-03-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw15yikgj0sob5d858om5p49g5uyyrh",
+        "window_label": "2014-02"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2014-01",
+      "query": "from:taresky",
+      "start_time": "2014-01-01T00:00:00Z",
+      "end_time": "2014-02-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 4,
+      "posts_returned": 70,
+      "posts_added": 70,
+      "last_input_token": "1jzu9lk96gu5npw15vidakxg28l9ytph7pcye8p3d27x",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2014-01-01T00:00:00Z",
+        "end_time": "2014-02-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw15vidakxg28l9ytph7pcye8p3d27x",
+        "window_label": "2014-01"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2013-12",
+      "query": "from:taresky",
+      "start_time": "2013-12-01T00:00:00Z",
+      "end_time": "2014-01-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 3,
+      "posts_returned": 25,
+      "posts_added": 25,
+      "last_input_token": "1jzu9lk96gu5npw15sj0k533oeik2z9kxv18pz63s519",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2013-12-01T00:00:00Z",
+        "end_time": "2014-01-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw15sj0k533oeik2z9kxv18pz63s519",
+        "window_label": "2013-12"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2013-11",
+      "query": "from:taresky",
+      "start_time": "2013-11-01T00:00:00Z",
+      "end_time": "2013-12-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 3,
+      "posts_returned": 41,
+      "posts_added": 41,
+      "last_input_token": "1jzu9lk96gu5npw0l91e8ys3zxuxyras6x3mt53j5awt",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2013-11-01T00:00:00Z",
+        "end_time": "2013-12-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw0l91e8ys3zxuxyras6x3mt53j5awt",
+        "window_label": "2013-11"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2013-10",
+      "query": "from:taresky",
+      "start_time": "2013-10-01T00:00:00Z",
+      "end_time": "2013-11-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 20,
+      "posts_added": 20,
+      "last_input_token": "1jzu9lk96gu5npw0l62gqa6zp8bq6br0vwu9kk8sa4jh",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2013-10-01T00:00:00Z",
+        "end_time": "2013-11-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw0l62gqa6zp8bq6br0vwu9kk8sa4jh",
+        "window_label": "2013-10"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2013-09",
+      "query": "from:taresky",
+      "start_time": "2013-09-01T00:00:00Z",
+      "end_time": "2013-10-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 1,
+      "posts_returned": 0,
+      "posts_added": 0,
+      "last_input_token": null,
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2013-09-01T00:00:00Z",
+        "end_time": "2013-10-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": null,
+        "window_label": "2013-09"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2013-08",
+      "query": "from:taresky",
+      "start_time": "2013-08-01T00:00:00Z",
+      "end_time": "2013-09-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 22,
+      "posts_added": 22,
+      "last_input_token": "1jzu9lk96gu5npw0l00edeazgigp8oqgarb2r5ronjb1",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2013-08-01T00:00:00Z",
+        "end_time": "2013-09-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw0l00edeazgigp8oqgarb2r5ronjb1",
+        "window_label": "2013-08"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2013-07",
+      "query": "from:taresky",
+      "start_time": "2013-07-01T00:00:00Z",
+      "end_time": "2013-08-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 17,
+      "posts_added": 17,
+      "last_input_token": "1jzu9lk96gu5npw0kx0m2fpyy4w4x7fa3zw1sybbtocd",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2013-07-01T00:00:00Z",
+        "end_time": "2013-08-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw0kx0m2fpyy4w4x7fa3zw1sybbtocd",
+        "window_label": "2013-07"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2013-06",
+      "query": "from:taresky",
+      "start_time": "2013-06-01T00:00:00Z",
+      "end_time": "2013-07-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 4,
+      "posts_added": 4,
+      "last_input_token": "1jzu9lk96gu5npw0ku0u6cqc84goqogdqc8lzp9k3khp",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2013-06-01T00:00:00Z",
+        "end_time": "2013-07-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw0ku0u6cqc84goqogdqc8lzp9k3khp",
+        "window_label": "2013-06"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2013-05",
+      "query": "from:taresky",
+      "start_time": "2013-05-01T00:00:00Z",
+      "end_time": "2013-06-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 13,
+      "posts_added": 13,
+      "last_input_token": "1jzu9lk96gu5npw0ko48q4bxki0l45xvbblfdv7nfkal",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2013-05-01T00:00:00Z",
+        "end_time": "2013-06-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw0ko48q4bxki0l45xvbblfdv7nfkal",
+        "window_label": "2013-05"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2013-04",
+      "query": "from:taresky",
+      "start_time": "2013-04-01T00:00:00Z",
+      "end_time": "2013-05-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 13,
+      "posts_added": 13,
+      "last_input_token": "1jzu9lk96gu5npw0kl4gw927wbk5s2txnmbidp5a2oal",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2013-04-01T00:00:00Z",
+        "end_time": "2013-05-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw0kl4gw927wbk5s2txnmbidp5a2oal",
+        "window_label": "2013-04"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2013-03",
+      "query": "from:taresky",
+      "start_time": "2013-03-01T00:00:00Z",
+      "end_time": "2013-04-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 19,
+      "posts_added": 19,
+      "last_input_token": "1jzu9lk96gu5npw0ki3uoz2zu9ikfmeqceps8ynys1a5",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2013-03-01T00:00:00Z",
+        "end_time": "2013-04-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npw0ki3uoz2zu9ikfmeqceps8ynys1a5",
+        "window_label": "2013-03"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2013-02",
+      "query": "from:taresky",
+      "start_time": "2013-02-01T00:00:00Z",
+      "end_time": "2013-03-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 4,
+      "posts_returned": 71,
+      "posts_added": 71,
+      "last_input_token": "1jzu9lk96gu5npvzzynhm4lsboeql3ufouteitqh6dtp",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2013-02-01T00:00:00Z",
+        "end_time": "2013-03-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npvzzynhm4lsboeql3ufouteitqh6dtp",
+        "window_label": "2013-02"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2013-01",
+      "query": "from:taresky",
+      "start_time": "2013-01-01T00:00:00Z",
+      "end_time": "2013-02-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 4,
+      "posts_returned": 65,
+      "posts_added": 65,
+      "last_input_token": "1jzu9lk96gu5npvzzvnaoq0tg8yiyammpk6awb9szc71",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2013-01-01T00:00:00Z",
+        "end_time": "2013-02-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npvzzvnaoq0tg8yiyammpk6awb9szc71",
+        "window_label": "2013-01"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2012-12",
+      "query": "from:taresky",
+      "start_time": "2012-12-01T00:00:00Z",
+      "end_time": "2013-01-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 8,
+      "posts_returned": 150,
+      "posts_added": 150,
+      "last_input_token": "1jzu9lk96gu5npvzzsn3xq7jawaa2af5er0ttf8oktbx",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2012-12-01T00:00:00Z",
+        "end_time": "2013-01-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npvzzsn3xq7jawaa2af5er0ttf8oktbx",
+        "window_label": "2012-12"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2012-11",
+      "query": "from:taresky",
+      "start_time": "2012-11-01T00:00:00Z",
+      "end_time": "2012-12-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 6,
+      "posts_added": 6,
+      "last_input_token": "1jzu9lk96gu5npvzzpmwf0d7p04s7z44kdi2db0il01p",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2012-11-01T00:00:00Z",
+        "end_time": "2012-12-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npvzzpmwf0d7p04s7z44kdi2db0il01p",
+        "window_label": "2012-11"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2012-10",
+      "query": "from:taresky",
+      "start_time": "2012-10-01T00:00:00Z",
+      "end_time": "2012-11-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 8,
+      "posts_added": 8,
+      "last_input_token": "1jzu9lk96gu5npvzzmn4j1kif7xp5cdm9kajcacxe8hp",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2012-10-01T00:00:00Z",
+        "end_time": "2012-11-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npvzzmn4j1kif7xp5cdm9kajcacxe8hp",
+        "window_label": "2012-10"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2012-09",
+      "query": "from:taresky",
+      "start_time": "2012-09-01T00:00:00Z",
+      "end_time": "2012-10-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 11,
+      "posts_added": 11,
+      "last_input_token": "1jzu9lk96gu5npvzzjmxlmdu5t4hkwrf5m5w5o4azy4d",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2012-09-01T00:00:00Z",
+        "end_time": "2012-10-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npvzzjmxlmdu5t4hkwrf5m5w5o4azy4d",
+        "window_label": "2012-09"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2012-08",
+      "query": "from:taresky",
+      "start_time": "2012-08-01T00:00:00Z",
+      "end_time": "2012-09-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 19,
+      "posts_added": 19,
+      "last_input_token": "1jzu9lk96gu5npvzzglwf4n1ywk8dwwsckrhixqiyoal",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2012-08-01T00:00:00Z",
+        "end_time": "2012-09-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npvzzglwf4n1ywk8dwwsckrhixqiyoal",
+        "window_label": "2012-08"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2012-07",
+      "query": "from:taresky",
+      "start_time": "2012-07-01T00:00:00Z",
+      "end_time": "2012-08-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 3,
+      "posts_returned": 44,
+      "posts_added": 44,
+      "last_input_token": "1jzu9lk96gu5npvzzaq4v658vpikf0x2uulkg7c4hmkd",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2012-07-01T00:00:00Z",
+        "end_time": "2012-08-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npvzzaq4v658vpikf0x2uulkg7c4hmkd",
+        "window_label": "2012-07"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2012-06",
+      "query": "from:taresky",
+      "start_time": "2012-06-01T00:00:00Z",
+      "end_time": "2012-07-01T00:00:00Z",
+      "next_token": "1jzu9lk96gu5npvzzanm3xv7nxvpxvpqi095bckztcvx",
+      "status": "open",
+      "pages_fetched": 12,
+      "posts_returned": 299,
+      "posts_added": 299,
+      "last_input_token": "1jzu9lk96gu5npvzzao158uyzgd8qu0oxkp1ukpijtdp",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2012-06-01T00:00:00Z",
+        "end_time": "2012-07-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npvzzao158uyzgd8qu0oxkp1ukpijtdp",
+        "window_label": "2012-06"
+      },
+      "last_span": [
+        "2012-06-15T10:02:41.000Z",
+        "2012-06-17T10:11:57.000Z"
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2012-05",
+      "query": "from:taresky",
+      "start_time": "2012-05-01T00:00:00Z",
+      "end_time": "2012-06-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 1,
+      "posts_returned": 0,
+      "posts_added": 0,
+      "last_input_token": null,
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2012-05-01T00:00:00Z",
+        "end_time": "2012-06-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": null,
+        "window_label": "2012-05"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2012-04",
+      "query": "from:taresky",
+      "start_time": "2012-04-01T00:00:00Z",
+      "end_time": "2012-05-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 1,
+      "posts_returned": 0,
+      "posts_added": 0,
+      "last_input_token": null,
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2012-04-01T00:00:00Z",
+        "end_time": "2012-05-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": null,
+        "window_label": "2012-04"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2012-03",
+      "query": "from:taresky",
+      "start_time": "2012-03-01T00:00:00Z",
+      "end_time": "2012-04-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 1,
+      "posts_returned": 0,
+      "posts_added": 0,
+      "last_input_token": null,
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2012-03-01T00:00:00Z",
+        "end_time": "2012-04-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": null,
+        "window_label": "2012-03"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2012-02",
+      "query": "from:taresky",
+      "start_time": "2012-02-01T00:00:00Z",
+      "end_time": "2012-03-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 1,
+      "posts_returned": 0,
+      "posts_added": 0,
+      "last_input_token": null,
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2012-02-01T00:00:00Z",
+        "end_time": "2012-03-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": null,
+        "window_label": "2012-02"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2012-01",
+      "query": "from:taresky",
+      "start_time": "2012-01-01T00:00:00Z",
+      "end_time": "2012-02-01T00:00:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 1,
+      "posts_added": 1,
+      "last_input_token": "1jzu9lk96gu5npvzef8kqshxuocum2j0phhls2ralrp9",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2012-01-01T00:00:00Z",
+        "end_time": "2012-02-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npvzef8kqshxuocum2j0phhls2ralrp9",
+        "window_label": "2012-01"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     }
   ],
   "open_or_blocked_windows": [
@@ -1060,6 +5073,33 @@
         "input_token": null,
         "window_label": "timeline-recent"
       }
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "2012-06",
+      "query": "from:taresky",
+      "start_time": "2012-06-01T00:00:00Z",
+      "end_time": "2012-07-01T00:00:00Z",
+      "next_token": "1jzu9lk96gu5npvzzanm3xv7nxvpxvpqi095bckztcvx",
+      "status": "open",
+      "pages_fetched": 12,
+      "posts_returned": 299,
+      "posts_added": 299,
+      "last_input_token": "1jzu9lk96gu5npvzzao158uyzgd8qu0oxkp1ukpijtdp",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2012-06-01T00:00:00Z",
+        "end_time": "2012-07-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npvzzao158uyzgd8qu0oxkp1ukpijtdp",
+        "window_label": "2012-06"
+      },
+      "last_span": [
+        "2012-06-15T10:02:41.000Z",
+        "2012-06-17T10:11:57.000Z"
+      ]
     }
   ],
   "pending_window_labels": [],
@@ -1103,1285 +5143,16 @@
       "next_token": null,
       "status": "no_job_yet",
       "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2012-01",
-      "query": "from:taresky",
-      "start_time": "2012-01-01T00:00:00Z",
-      "end_time": "2012-02-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2012-02",
-      "query": "from:taresky",
-      "start_time": "2012-02-01T00:00:00Z",
-      "end_time": "2012-03-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2012-03",
-      "query": "from:taresky",
-      "start_time": "2012-03-01T00:00:00Z",
-      "end_time": "2012-04-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2012-04",
-      "query": "from:taresky",
-      "start_time": "2012-04-01T00:00:00Z",
-      "end_time": "2012-05-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2012-05",
-      "query": "from:taresky",
-      "start_time": "2012-05-01T00:00:00Z",
-      "end_time": "2012-06-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2012-06",
-      "query": "from:taresky",
-      "start_time": "2012-06-01T00:00:00Z",
-      "end_time": "2012-07-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2012-07",
-      "query": "from:taresky",
-      "start_time": "2012-07-01T00:00:00Z",
-      "end_time": "2012-08-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2012-08",
-      "query": "from:taresky",
-      "start_time": "2012-08-01T00:00:00Z",
-      "end_time": "2012-09-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2012-09",
-      "query": "from:taresky",
-      "start_time": "2012-09-01T00:00:00Z",
-      "end_time": "2012-10-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2012-10",
-      "query": "from:taresky",
-      "start_time": "2012-10-01T00:00:00Z",
-      "end_time": "2012-11-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2012-11",
-      "query": "from:taresky",
-      "start_time": "2012-11-01T00:00:00Z",
-      "end_time": "2012-12-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2012-12",
-      "query": "from:taresky",
-      "start_time": "2012-12-01T00:00:00Z",
-      "end_time": "2013-01-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2013-01",
-      "query": "from:taresky",
-      "start_time": "2013-01-01T00:00:00Z",
-      "end_time": "2013-02-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2013-02",
-      "query": "from:taresky",
-      "start_time": "2013-02-01T00:00:00Z",
-      "end_time": "2013-03-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2013-03",
-      "query": "from:taresky",
-      "start_time": "2013-03-01T00:00:00Z",
-      "end_time": "2013-04-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2013-04",
-      "query": "from:taresky",
-      "start_time": "2013-04-01T00:00:00Z",
-      "end_time": "2013-05-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2013-05",
-      "query": "from:taresky",
-      "start_time": "2013-05-01T00:00:00Z",
-      "end_time": "2013-06-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2013-06",
-      "query": "from:taresky",
-      "start_time": "2013-06-01T00:00:00Z",
-      "end_time": "2013-07-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2013-07",
-      "query": "from:taresky",
-      "start_time": "2013-07-01T00:00:00Z",
-      "end_time": "2013-08-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2013-08",
-      "query": "from:taresky",
-      "start_time": "2013-08-01T00:00:00Z",
-      "end_time": "2013-09-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2013-09",
-      "query": "from:taresky",
-      "start_time": "2013-09-01T00:00:00Z",
-      "end_time": "2013-10-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2013-10",
-      "query": "from:taresky",
-      "start_time": "2013-10-01T00:00:00Z",
-      "end_time": "2013-11-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2013-11",
-      "query": "from:taresky",
-      "start_time": "2013-11-01T00:00:00Z",
-      "end_time": "2013-12-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2013-12",
-      "query": "from:taresky",
-      "start_time": "2013-12-01T00:00:00Z",
-      "end_time": "2014-01-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2014-01",
-      "query": "from:taresky",
-      "start_time": "2014-01-01T00:00:00Z",
-      "end_time": "2014-02-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2014-02",
-      "query": "from:taresky",
-      "start_time": "2014-02-01T00:00:00Z",
-      "end_time": "2014-03-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2014-03",
-      "query": "from:taresky",
-      "start_time": "2014-03-01T00:00:00Z",
-      "end_time": "2014-04-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2014-04",
-      "query": "from:taresky",
-      "start_time": "2014-04-01T00:00:00Z",
-      "end_time": "2014-05-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2014-05",
-      "query": "from:taresky",
-      "start_time": "2014-05-01T00:00:00Z",
-      "end_time": "2014-06-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2014-06",
-      "query": "from:taresky",
-      "start_time": "2014-06-01T00:00:00Z",
-      "end_time": "2014-07-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2014-07",
-      "query": "from:taresky",
-      "start_time": "2014-07-01T00:00:00Z",
-      "end_time": "2014-08-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2014-08",
-      "query": "from:taresky",
-      "start_time": "2014-08-01T00:00:00Z",
-      "end_time": "2014-09-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2014-09",
-      "query": "from:taresky",
-      "start_time": "2014-09-01T00:00:00Z",
-      "end_time": "2014-10-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2014-10",
-      "query": "from:taresky",
-      "start_time": "2014-10-01T00:00:00Z",
-      "end_time": "2014-11-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2014-11",
-      "query": "from:taresky",
-      "start_time": "2014-11-01T00:00:00Z",
-      "end_time": "2014-12-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2014-12",
-      "query": "from:taresky",
-      "start_time": "2014-12-01T00:00:00Z",
-      "end_time": "2015-01-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2015-01",
-      "query": "from:taresky",
-      "start_time": "2015-01-01T00:00:00Z",
-      "end_time": "2015-02-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2015-02",
-      "query": "from:taresky",
-      "start_time": "2015-02-01T00:00:00Z",
-      "end_time": "2015-03-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2015-03",
-      "query": "from:taresky",
-      "start_time": "2015-03-01T00:00:00Z",
-      "end_time": "2015-04-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2015-04",
-      "query": "from:taresky",
-      "start_time": "2015-04-01T00:00:00Z",
-      "end_time": "2015-05-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2015-05",
-      "query": "from:taresky",
-      "start_time": "2015-05-01T00:00:00Z",
-      "end_time": "2015-06-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2015-06",
-      "query": "from:taresky",
-      "start_time": "2015-06-01T00:00:00Z",
-      "end_time": "2015-07-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2015-07",
-      "query": "from:taresky",
-      "start_time": "2015-07-01T00:00:00Z",
-      "end_time": "2015-08-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2015-08",
-      "query": "from:taresky",
-      "start_time": "2015-08-01T00:00:00Z",
-      "end_time": "2015-09-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2015-09",
-      "query": "from:taresky",
-      "start_time": "2015-09-01T00:00:00Z",
-      "end_time": "2015-10-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2015-10",
-      "query": "from:taresky",
-      "start_time": "2015-10-01T00:00:00Z",
-      "end_time": "2015-11-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2015-11",
-      "query": "from:taresky",
-      "start_time": "2015-11-01T00:00:00Z",
-      "end_time": "2015-12-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2015-12",
-      "query": "from:taresky",
-      "start_time": "2015-12-01T00:00:00Z",
-      "end_time": "2016-01-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2016-01",
-      "query": "from:taresky",
-      "start_time": "2016-01-01T00:00:00Z",
-      "end_time": "2016-02-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2016-02",
-      "query": "from:taresky",
-      "start_time": "2016-02-01T00:00:00Z",
-      "end_time": "2016-03-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2016-03",
-      "query": "from:taresky",
-      "start_time": "2016-03-01T00:00:00Z",
-      "end_time": "2016-04-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2016-04",
-      "query": "from:taresky",
-      "start_time": "2016-04-01T00:00:00Z",
-      "end_time": "2016-05-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2016-05",
-      "query": "from:taresky",
-      "start_time": "2016-05-01T00:00:00Z",
-      "end_time": "2016-06-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2016-06",
-      "query": "from:taresky",
-      "start_time": "2016-06-01T00:00:00Z",
-      "end_time": "2016-07-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2016-07",
-      "query": "from:taresky",
-      "start_time": "2016-07-01T00:00:00Z",
-      "end_time": "2016-08-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2016-08",
-      "query": "from:taresky",
-      "start_time": "2016-08-01T00:00:00Z",
-      "end_time": "2016-09-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2016-09",
-      "query": "from:taresky",
-      "start_time": "2016-09-01T00:00:00Z",
-      "end_time": "2016-10-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2016-10",
-      "query": "from:taresky",
-      "start_time": "2016-10-01T00:00:00Z",
-      "end_time": "2016-11-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2016-11",
-      "query": "from:taresky",
-      "start_time": "2016-11-01T00:00:00Z",
-      "end_time": "2016-12-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2017-02",
-      "query": "from:taresky",
-      "start_time": "2017-02-01T00:00:00Z",
-      "end_time": "2017-03-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2017-03",
-      "query": "from:taresky",
-      "start_time": "2017-03-01T00:00:00Z",
-      "end_time": "2017-04-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2017-04",
-      "query": "from:taresky",
-      "start_time": "2017-04-01T00:00:00Z",
-      "end_time": "2017-05-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2017-05",
-      "query": "from:taresky",
-      "start_time": "2017-05-01T00:00:00Z",
-      "end_time": "2017-06-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2017-06",
-      "query": "from:taresky",
-      "start_time": "2017-06-01T00:00:00Z",
-      "end_time": "2017-07-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2017-07",
-      "query": "from:taresky",
-      "start_time": "2017-07-01T00:00:00Z",
-      "end_time": "2017-08-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2017-08",
-      "query": "from:taresky",
-      "start_time": "2017-08-01T00:00:00Z",
-      "end_time": "2017-09-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2017-09",
-      "query": "from:taresky",
-      "start_time": "2017-09-01T00:00:00Z",
-      "end_time": "2017-10-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2017-10",
-      "query": "from:taresky",
-      "start_time": "2017-10-01T00:00:00Z",
-      "end_time": "2017-11-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2017-11",
-      "query": "from:taresky",
-      "start_time": "2017-11-01T00:00:00Z",
-      "end_time": "2017-12-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2017-12",
-      "query": "from:taresky",
-      "start_time": "2017-12-01T00:00:00Z",
-      "end_time": "2018-01-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2018-01",
-      "query": "from:taresky",
-      "start_time": "2018-01-01T00:00:00Z",
-      "end_time": "2018-02-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2018-02",
-      "query": "from:taresky",
-      "start_time": "2018-02-01T00:00:00Z",
-      "end_time": "2018-03-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2018-03",
-      "query": "from:taresky",
-      "start_time": "2018-03-01T00:00:00Z",
-      "end_time": "2018-04-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2018-04",
-      "query": "from:taresky",
-      "start_time": "2018-04-01T00:00:00Z",
-      "end_time": "2018-05-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2018-05",
-      "query": "from:taresky",
-      "start_time": "2018-05-01T00:00:00Z",
-      "end_time": "2018-06-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2018-06",
-      "query": "from:taresky",
-      "start_time": "2018-06-01T00:00:00Z",
-      "end_time": "2018-07-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2018-07",
-      "query": "from:taresky",
-      "start_time": "2018-07-01T00:00:00Z",
-      "end_time": "2018-08-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2018-08",
-      "query": "from:taresky",
-      "start_time": "2018-08-01T00:00:00Z",
-      "end_time": "2018-09-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2018-09",
-      "query": "from:taresky",
-      "start_time": "2018-09-01T00:00:00Z",
-      "end_time": "2018-10-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2018-10",
-      "query": "from:taresky",
-      "start_time": "2018-10-01T00:00:00Z",
-      "end_time": "2018-11-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2018-11",
-      "query": "from:taresky",
-      "start_time": "2018-11-01T00:00:00Z",
-      "end_time": "2018-12-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2018-12",
-      "query": "from:taresky",
-      "start_time": "2018-12-01T00:00:00Z",
-      "end_time": "2019-01-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2019-01",
-      "query": "from:taresky",
-      "start_time": "2019-01-01T00:00:00Z",
-      "end_time": "2019-02-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2019-02",
-      "query": "from:taresky",
-      "start_time": "2019-02-01T00:00:00Z",
-      "end_time": "2019-03-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2019-03",
-      "query": "from:taresky",
-      "start_time": "2019-03-01T00:00:00Z",
-      "end_time": "2019-04-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2019-04",
-      "query": "from:taresky",
-      "start_time": "2019-04-01T00:00:00Z",
-      "end_time": "2019-05-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2019-05",
-      "query": "from:taresky",
-      "start_time": "2019-05-01T00:00:00Z",
-      "end_time": "2019-06-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2019-06",
-      "query": "from:taresky",
-      "start_time": "2019-06-01T00:00:00Z",
-      "end_time": "2019-07-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2019-07",
-      "query": "from:taresky",
-      "start_time": "2019-07-01T00:00:00Z",
-      "end_time": "2019-08-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2019-08",
-      "query": "from:taresky",
-      "start_time": "2019-08-01T00:00:00Z",
-      "end_time": "2019-09-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2019-09",
-      "query": "from:taresky",
-      "start_time": "2019-09-01T00:00:00Z",
-      "end_time": "2019-10-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2019-10",
-      "query": "from:taresky",
-      "start_time": "2019-10-01T00:00:00Z",
-      "end_time": "2019-11-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2019-11",
-      "query": "from:taresky",
-      "start_time": "2019-11-01T00:00:00Z",
-      "end_time": "2019-12-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2019-12",
-      "query": "from:taresky",
-      "start_time": "2019-12-01T00:00:00Z",
-      "end_time": "2020-01-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2020-01",
-      "query": "from:taresky",
-      "start_time": "2020-01-01T00:00:00Z",
-      "end_time": "2020-02-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2020-02",
-      "query": "from:taresky",
-      "start_time": "2020-02-01T00:00:00Z",
-      "end_time": "2020-03-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2020-03",
-      "query": "from:taresky",
-      "start_time": "2020-03-01T00:00:00Z",
-      "end_time": "2020-04-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2020-04",
-      "query": "from:taresky",
-      "start_time": "2020-04-01T00:00:00Z",
-      "end_time": "2020-05-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2020-05",
-      "query": "from:taresky",
-      "start_time": "2020-05-01T00:00:00Z",
-      "end_time": "2020-06-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2020-06",
-      "query": "from:taresky",
-      "start_time": "2020-06-01T00:00:00Z",
-      "end_time": "2020-07-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2020-07",
-      "query": "from:taresky",
-      "start_time": "2020-07-01T00:00:00Z",
-      "end_time": "2020-08-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2020-08",
-      "query": "from:taresky",
-      "start_time": "2020-08-01T00:00:00Z",
-      "end_time": "2020-09-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2020-09",
-      "query": "from:taresky",
-      "start_time": "2020-09-01T00:00:00Z",
-      "end_time": "2020-10-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2020-10",
-      "query": "from:taresky",
-      "start_time": "2020-10-01T00:00:00Z",
-      "end_time": "2020-11-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2020-11",
-      "query": "from:taresky",
-      "start_time": "2020-11-01T00:00:00Z",
-      "end_time": "2020-12-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2020-12",
-      "query": "from:taresky",
-      "start_time": "2020-12-01T00:00:00Z",
-      "end_time": "2021-01-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2021-03",
-      "query": "from:taresky",
-      "start_time": "2021-03-01T00:00:00Z",
-      "end_time": "2021-04-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2021-04",
-      "query": "from:taresky",
-      "start_time": "2021-04-01T00:00:00Z",
-      "end_time": "2021-05-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2021-05",
-      "query": "from:taresky",
-      "start_time": "2021-05-01T00:00:00Z",
-      "end_time": "2021-06-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2021-06",
-      "query": "from:taresky",
-      "start_time": "2021-06-01T00:00:00Z",
-      "end_time": "2021-07-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2021-07",
-      "query": "from:taresky",
-      "start_time": "2021-07-01T00:00:00Z",
-      "end_time": "2021-08-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2021-08",
-      "query": "from:taresky",
-      "start_time": "2021-08-01T00:00:00Z",
-      "end_time": "2021-09-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2021-09",
-      "query": "from:taresky",
-      "start_time": "2021-09-01T00:00:00Z",
-      "end_time": "2021-10-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2021-10",
-      "query": "from:taresky",
-      "start_time": "2021-10-01T00:00:00Z",
-      "end_time": "2021-11-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2021-11",
-      "query": "from:taresky",
-      "start_time": "2021-11-01T00:00:00Z",
-      "end_time": "2021-12-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2021-12",
-      "query": "from:taresky",
-      "start_time": "2021-12-01T00:00:00Z",
-      "end_time": "2022-01-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2022-01",
-      "query": "from:taresky",
-      "start_time": "2022-01-01T00:00:00Z",
-      "end_time": "2022-02-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2022-02",
-      "query": "from:taresky",
-      "start_time": "2022-02-01T00:00:00Z",
-      "end_time": "2022-03-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2022-03",
-      "query": "from:taresky",
-      "start_time": "2022-03-01T00:00:00Z",
-      "end_time": "2022-04-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2022-04",
-      "query": "from:taresky",
-      "start_time": "2022-04-01T00:00:00Z",
-      "end_time": "2022-05-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2022-05",
-      "query": "from:taresky",
-      "start_time": "2022-05-01T00:00:00Z",
-      "end_time": "2022-06-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2022-06",
-      "query": "from:taresky",
-      "start_time": "2022-06-01T00:00:00Z",
-      "end_time": "2022-07-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2022-07",
-      "query": "from:taresky",
-      "start_time": "2022-07-01T00:00:00Z",
-      "end_time": "2022-08-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2022-08",
-      "query": "from:taresky",
-      "start_time": "2022-08-01T00:00:00Z",
-      "end_time": "2022-09-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2022-09",
-      "query": "from:taresky",
-      "start_time": "2022-09-01T00:00:00Z",
-      "end_time": "2022-10-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2022-10",
-      "query": "from:taresky",
-      "start_time": "2022-10-01T00:00:00Z",
-      "end_time": "2022-11-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
-    },
-    {
-      "handle": "taresky",
-      "label": "2022-11",
-      "query": "from:taresky",
-      "start_time": "2022-11-01T00:00:00Z",
-      "end_time": "2022-12-01T00:00:00Z",
-      "next_token": null,
-      "status": "no_job_yet",
-      "note": "Structural unattempted calendar window, not evidence posts exist; may include months before account creation inherited from day1 enumeration."
     }
   ],
   "coverage_notes": [
-    "Explicitly partial. Day3 collection stopped at the true 75-read daily reserve (usable 0). Not window exhaustion.",
-    "Profile lookup lifetime counts are not missing-count proofs. Profiles were not refreshed on day3.",
-    "Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day3 packaging.",
-    "All 2023 and 2024 monthly jobs are exhausted. The timeline-recent cursor stays deferred (do not rewalk finished months). 131 calendar windows still have no job. Incremental 2026-11-25T00:35:00Z–2026-11-25T23:59:00Z is unstarted for all handles."
+    "Explicitly partial. Day4 collection stopped at the true 75-read daily reserve (usable 0) on 2026-11-27 10:51:24 GMT+8. Not window exhaustion.",
+    "Profile lookup lifetime counts are not missing-count proofs. Profiles were not refreshed on day3 or day4.",
+    "Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day4 packaging. Day-3 findings in analysis.md are retained; day-4 addenda cover only newly collected material.",
+    "All walked 2013–2015 windows and 2016-01 through 2022-11 (plus already-exhausted 2022-12, 2021-01, 2016-12), and 2012-12 through 2012-07 plus 2012-05 through 2012-01, are exhausted. The still-open window is the 2012-06 mid-month cursor (p12 +299, next_token 1jzu9lk96gu5npvzzanm3xv7nxvpxvpqi095bckztcvx; do not reuse last_input_token 1jzu9lk96gu5npvzzao158uyzgd8qu0oxkp1ukpijtdp). Four unattempted calendar windows remain (2011-12 back to 2011-09). The timeline-recent cursor stays deferred. Incremental day4-inc-2026-11-25T0035to2359 was exhausted (0 new taresky posts)."
   ],
   "stopping_reason": "true_75_read_reserve_reached",
-  "last_collection_footer": "X reads left for this user: 29 of 30 this minute (resets at 2026-11-26T01:32:00.000Z), 75 of 1000 today (resets at 2026-11-27T00:00:00.000Z).",
-  "day3_added_vs_day2": 8981
+  "last_collection_footer": "X reads left for this user: 28 of 30 this minute (resets at 2026-11-27T02:52:00.000Z), 75 of 1000 today (resets at 2026-11-28T00:00:00.000Z).",
+  "day3_added_vs_day2": 8981,
+  "day4_added_vs_day3": 15712
 }

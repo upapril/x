@@ -62,3 +62,12 @@ NEW artifact stem `/workspace/x-research-day3-final`. If split, independently ex
 ## Integration boundary
 
 No GitHub writes from this work. PR1 and PR2 are already merged into main (PR2 merge `e21cbe0c18d98b2d2fe460a838ed643833e086ef`). Later parent opens a **NEW PR from current main**. No merge authorization is granted here. Upstream finance skills were not executed.
+
+
+## Day-4 addendum (27 Nov 2026, Asia/Shanghai)
+
+Day4 public collection (27 Nov 2026) used the same shared `x.search_posts_all` method (max_results 25, recency, `from:<handle>`, established fields/expansions, write_to_file and disk ingest). 923 data-chunk calls were ingested on top of the 2,741 day3 `calls_this_pass` baseline (calls_this_pass 3,664). Collection stopped when a live footer showed **75 of 1000** daily reads remaining at 2026-11-27 10:51:24 GMT+8: `X reads left for this user: 28 of 30 this minute (resets at 2026-11-27T02:52:00.000Z), 75 of 1000 today (resets at 2026-11-28T00:00:00.000Z).` Usable = 0. No further X reads were taken after that footer.
+
+Validation at packaging: string IDs, author-folder match, global dedup, and **retention of every packaged id from the day-1, day-2, and day-3 final zips** all passed (`logs/day4_package_validation.json`). Prior immutable zip hashes, including day3-final and its parts, were unchanged. Profiles were not refreshed. Unusual `1jzu9lk...` pagination prefixes were followed exactly; short pages with a next_token were not treated as terminal.
+
+Remaining after this reserve stop (exact tokens in `logs/remaining_jobs_day4.json`): open taresky 2012-06 mid-month `1jzu9lk96gu5npvzzanm3xv7nxvpxvpqi095bckztcvx` (do not reuse last_input_token `1jzu9lk96gu5npvzzao158uyzgd8qu0oxkp1ukpijtdp`); four unattempted taresky calendar windows 2011-12 through 2011-09; deferred taresky and thankUcrypto timeline-recent cursors; blocked silverfang88 2026-11; stalled parents listed there must never be reused. thankUcrypto has 0 remaining unattempted calendar windows. Wang 2012–2014 remains not_proven_exhausted. Resume collection only after 2026-11-28 08:00 Asia/Shanghai. The parent handles any quota-reset routine and any new PR; none was created or opened in this packaging pass.

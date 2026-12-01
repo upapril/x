@@ -28,3 +28,18 @@ Collection reached the **real 75-read daily reserve** at **26 Nov 2026 09:31:16 
 Exact unfinished work after reset (do not walk in this packaging pass): **1 open dated cursor** — Wang 2026-09 p23 +536, next_token `b26v89c19zqg8o3juezidpc17rh8q611r4x6m7qlzhd31` (2026-09-01T00:00:00Z–2026-10-01T00:00:00Z), still open after a 25-result Full-text pointer page; then unstarted incremental **2026-11-25T00:35:00Z–2026-11-25T23:59:00Z** (prior increment through 2026-11-25T00:35:00Z stays terminal). **2 deferred** timeline-recent cursors (taresky, thankUcrypto). **0 actionable pending.** **1 blocked** SF 2026-11. **360 exhausted.** **3 pagination_stalled.** **210 no-job calendar windows.** **17 excluded** pre-creation Wang placeholders. Wang 2012–2014 remains not_proven_exhausted. Never reuse SF 2023-09, SF 2026-07 parent, or III 2026-08 parents; never open SF 2026-11.
 
 Prior ZIPs are immutable. Live job authority remains `logs/remaining_jobs_day3.json` + `logs/expand_jobs.json` + `logs/live_budget.json`. This package freezes those job tokens as of the 09:31 reserve close; it does not rewrite day2 remaining-job files.
+
+
+## Day-4 addendum (27 Nov 2026, Asia/Shanghai)
+
+Day4 collection added **16,060** unique posts (total **69,766**) after 923 ingested day-4 data-chunk calls, then stopped at the true 75-read reserve (usable 0). Reset: 2026-11-28 08:00 Asia/Shanghai. Day3 findings above are kept. These remain evidence-led readings, not proven edges and not investment advice. Self-reported profit is not a verified edge. @alexandr_wang is an operator, not a presumed trader.
+
+1. **Most of the new volume is @taresky 2012–2022 history, not a rewrite of the 2023–2026 qualifications.** 15,712 new taresky posts fill previously unattempted months from 2012-01-31 through 2022-11-30. The day3 point that the Dec 2022 “no exposure” manifesto was already qualified in January 2023 still stands. A keyword pass on the new historical slice did not surface a new standing averaging rule; leave 2012 incomplete because **2012-06 is still open mid-month** at the reserve stop.
+
+2. **The SEPA “never average down” versus iiiinvest “越跌越买/越跌越补” disagreement is unchanged.** The three new @iiiinvest posts (25 Nov 2026) describe a semiconductor/SOXL selloff and a self-reported short that was stopped near the start of the decline. They do not restate or retract “越跌越买.” @silverfang88’s nine new posts include “目前抄底就是搏杀了,” which is dated commentary beside the older slogan, not a replacement for it. Do not declare a winner.
+
+3. **@alexandr_wang 2026-09 is now exhausted and is still not a trading book.** 126 new posts (1–8 Sep 2026) add Muse Voice Transcribe and Muse security/bug-bounty operator speech. No Meta/Scale leadership HTML was fetched on day4; the packaging-note versus leadership-page discrepancy is not merged.
+
+4. **@thankUcrypto’s 25 Nov 2026 increment is dense with self-reported balances and trade stories.** Treat every figure as unverified. The account now has 0 remaining unattempted calendar windows; 2016-03 is a one-post stub, not a missing-year proof of earlier process.
+
+Limits that did not go away still apply. After the 2026-11-28 08:00 Asia/Shanghai reset, resume from the open taresky 2012-06 token only; do not burn a reserved read before then.

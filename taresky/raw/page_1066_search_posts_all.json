@@ -1,0 +1,925 @@
+{
+  "collected_at_utc": "2026-11-27T00:58:20Z",
+  "collected_at_shanghai": "2026-11-27T08:58:20+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "/cursor/stores/user/grok-bot/agents/898997d6-7db9-4848-8f4f-e163f93ec083/assets/01M8D84X3P82HYR6YK7K43E2D5.txt",
+  "request": {
+    "query": "from:taresky",
+    "start_time": "2020-05-01T00:00:00Z",
+    "end_time": "2020-06-01T00:00:00Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": "b26v89c19zqg8o3fo7ddbsooyejxztfwvmmt6j0l5jhbx",
+    "window_label": "2020-05"
+  },
+  "data": [
+    {
+      "author_id": "368245720",
+      "created_at": "2020-05-14T18:05:07.000Z",
+      "edit_history_tweet_ids": [
+        "1260994566041161728"
+      ],
+      "id": "1260994566041161728",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 0,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 4,
+        "retweet_count": 0
+      },
+      "text": "请问各位，买若饭有什么优惠渠道吗？\n\n或者有其他推荐吗？",
+      "url": "https://x.com/taresky/status/1260994566041161728"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-05-13T14:37:12.000Z",
+      "edit_history_tweet_ids": [
+        "1260579855722299392"
+      ],
+      "id": "1260579855722299392",
+      "in_reply_to_user_id": "21855954",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@CMGS1988 https://t.co/X205fw0K5W",
+      "url": "https://x.com/taresky/status/1260579855722299392"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-05-13T10:48:21.000Z",
+      "edit_history_tweet_ids": [
+        "1260522264925097984"
+      ],
+      "id": "1260522264925097984",
+      "in_reply_to_user_id": "31415834",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1260517450942042112",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@skyb52 我也没找到来路。猜测黑卡。",
+      "url": "https://x.com/taresky/status/1260522264925097984"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-05-13T03:27:17.000Z",
+      "edit_history_tweet_ids": [
+        "1260411265232646144"
+      ],
+      "id": "1260411265232646144",
+      "in_reply_to_user_id": "136057066",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1260410864689131521",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@MagisDing 用不上了。不需要。",
+      "url": "https://x.com/taresky/status/1260411265232646144"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-05-13T03:14:19.000Z",
+      "edit_history_tweet_ids": [
+        "1260408001829064704"
+      ],
+      "id": "1260408001829064704",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 0
+      },
+      "text": "出Lifetime Plex Pass，价格 600 元。官网平日 120USD，历史最低应该是 90USD。",
+      "url": "https://x.com/taresky/status/1260408001829064704"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-05-12T04:22:02.000Z",
+      "edit_history_tweet_ids": [
+        "1260062657098379269"
+      ],
+      "id": "1260062657098379269",
+      "in_reply_to_user_id": "130818618",
+      "public_metrics": {
+        "bookmark_count": 3,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1260060473174618112",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Lynx_0C 应该是我对基础概念名词理解不对。\n\n网上能查到的 1. Surge 网关模式 2. openclash 旁路由模式 3. openwrt 旁路由 4. exsi 下 ros + openwrt 旁路由。\n\n这几种我看配置方式都大同小异，所以把他们都认为是旁路由模式。他们应该是叫做什么？",
+      "url": "https://x.com/taresky/status/1260062657098379269"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-05-12T03:58:23.000Z",
+      "edit_history_tweet_ids": [
+        "1260056703195725825"
+      ],
+      "id": "1260056703195725825",
+      "in_reply_to_user_id": "130818618",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1260051019225915392",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Lynx_0C 我始终是默认DHCP是最普通的，保持主线路绝对的稳定性。需要走代理的设备连旁路由。\n\n如果偏好全局透明代理，感觉应该用 Surge 这种方便及时编辑和排查问题的客户端来做。\n\n之前用 openwrt 的 ss 实现，每周都有至少一次可感知的网络异常。",
+      "url": "https://x.com/taresky/status/1260056703195725825"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-05-12T03:31:21.000Z",
+      "edit_history_tweet_ids": [
+        "1260049899652960256"
+      ],
+      "id": "1260049899652960256",
+      "in_reply_to_user_id": "130818618",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1260049261724647430",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Lynx_0C 简单点好",
+      "url": "https://x.com/taresky/status/1260049899652960256"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-05-11T15:36:51.000Z",
+      "edit_history_tweet_ids": [
+        "1259870088905150477"
+      ],
+      "id": "1259870088905150477",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "1259853116268326914",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @geekdada: 美股就像瑞幸的财报：排除掉送钱的活动支出，我们是盈利的。",
+      "url": "https://x.com/taresky/status/1259870088905150477"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-05-11T15:36:07.000Z",
+      "edit_history_tweet_ids": [
+        "1259869904670298117"
+      ],
+      "id": "1259869904670298117",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 2
+      },
+      "referenced_tweets": [
+        {
+          "id": "1259848745954541568",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @disinfeqt: 你哭着对我说，盘前都是骗人的。",
+      "url": "https://x.com/taresky/status/1259869904670298117"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-05-11T08:26:34.000Z",
+      "edit_history_tweet_ids": [
+        "1259761807935201280"
+      ],
+      "id": "1259761807935201280",
+      "in_reply_to_user_id": "130818618",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1259760376448614402",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Lynx_0C 哈哈哈还真是，我需求都是其他的往 Onedrive 转，没发现这点。",
+      "url": "https://x.com/taresky/status/1259761807935201280"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-05-11T08:12:41.000Z",
+      "edit_history_tweet_ids": [
+        "1259758314256121856"
+      ],
+      "id": "1259758314256121856",
+      "public_metrics": {
+        "bookmark_count": 11,
+        "impression_count": 0,
+        "like_count": 55,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 7
+      },
+      "text": "推荐 Mover，（纯云端的）各大网盘互相迁移和备份工具。可以设置定时任务。\n\n实测9Gb的大小文件，从 Dropbox 到Onedrive 仅耗时 4分钟。\n\nhttps://t.co/7E3s9NyWys",
+      "url": "https://x.com/taresky/status/1259758314256121856"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-05-11T02:39:45.000Z",
+      "edit_history_tweet_ids": [
+        "1259674529032400897"
+      ],
+      "id": "1259674529032400897",
+      "in_reply_to_user_id": "2937980100",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1259667505481568256",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@goodluckwl 买买买",
+      "url": "https://x.com/taresky/status/1259674529032400897"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-05-10T13:27:14.000Z",
+      "edit_history_tweet_ids": [
+        "1259475081832443904"
+      ],
+      "id": "1259475081832443904",
+      "in_reply_to_user_id": "21855954",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1259440410079817728",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@CMGS1988 等下代吧，国内也就五千多人民币",
+      "url": "https://x.com/taresky/status/1259475081832443904"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-05-10T04:56:53.000Z",
+      "edit_history_tweet_ids": [
+        "1259346651581276160"
+      ],
+      "id": "1259346651581276160",
+      "in_reply_to_user_id": "130818618",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1259345066633510913",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Lynx_0C 懂了，我也去注册一个 🙏",
+      "url": "https://x.com/taresky/status/1259346651581276160"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-05-10T04:29:12.000Z",
+      "edit_history_tweet_ids": [
+        "1259339682371923968"
+      ],
+      "id": "1259339682371923968",
+      "in_reply_to_user_id": "130818618",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1259338234405875712",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Lynx_0C 等于毕业后还能一直用？",
+      "url": "https://x.com/taresky/status/1259339682371923968"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-05-08T13:41:07.000Z",
+      "edit_history_tweet_ids": [
+        "1258753801214820358"
+      ],
+      "id": "1258753801214820358",
+      "in_reply_to_user_id": "14261763",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1258729758042382336",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@tonyq0802 和 OLED 电视比的话，20万也垃圾呀",
+      "url": "https://x.com/taresky/status/1258753801214820358"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-05-08T12:04:59.000Z",
+      "edit_history_tweet_ids": [
+        "1258729608049856512"
+      ],
+      "id": "1258729608049856512",
+      "in_reply_to_user_id": "14261763",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1258726054505537536",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@tonyq0802 大就是最大的优点。五万元级别的投影仪参数是不是垃圾的一塌糊涂？大就行了。",
+      "url": "https://x.com/taresky/status/1258729608049856512"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-05-08T02:56:21.000Z",
+      "edit_history_tweet_ids": [
+        "1258591538981990400"
+      ],
+      "id": "1258591538981990400",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "Wooden Desktop PC Build - All Custom Liquid Cooled https://t.co/TDSZz4hqG1 来自 @YouTube",
+      "url": "https://x.com/taresky/status/1258591538981990400"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-05-06T12:13:34.000Z",
+      "edit_history_tweet_ids": [
+        "1258006995354783744"
+      ],
+      "id": "1258006995354783744",
+      "in_reply_to_user_id": "347236287",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1258006154254270465",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@acgotaku311 @humiaozuzu @bgm38 不要独显的话，有很多 9980HK 的迷你主机。\n\n在意性能的话，最好还是 ITX 起步。",
+      "url": "https://x.com/taresky/status/1258006995354783744"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-05-06T10:47:24.000Z",
+      "edit_history_tweet_ids": [
+        "1257985310241124353"
+      ],
+      "id": "1257985310241124353",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 6,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 2
+      },
+      "text": "最近 Hackintosh 值得关注的补丁：https://t.co/Fa4Tt4M4JV",
+      "url": "https://x.com/taresky/status/1257985310241124353"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-05-06T09:09:55.000Z",
+      "edit_history_tweet_ids": [
+        "1257960776985268224"
+      ],
+      "id": "1257960776985268224",
+      "in_reply_to_user_id": "3198568069",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1257958901644816385",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@xinxiaoliang @iiiioioi 60hz 太卡了",
+      "url": "https://x.com/taresky/status/1257960776985268224"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-05-06T03:45:20.000Z",
+      "edit_history_tweet_ids": [
+        "1257879093397221376"
+      ],
+      "id": "1257879093397221376",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Tweetbot 3 (macOS) 试用到期了，确实不如 Tweetbot 2 好用。",
+      "url": "https://x.com/taresky/status/1257879093397221376"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-05-05T14:18:27.000Z",
+      "edit_history_tweet_ids": [
+        "1257676034322755585"
+      ],
+      "id": "1257676034322755585",
+      "in_reply_to_user_id": "893331398",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1257675707733495809",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@gexiao2b 舍不得吧，小孔农随身叼着的",
+      "url": "https://x.com/taresky/status/1257676034322755585"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-05-05T14:08:25.000Z",
+      "edit_history_tweet_ids": [
+        "1257673509083287553"
+      ],
+      "id": "1257673509083287553",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1257138405990756352",
+          "type": "quoted"
+        }
+      ],
+      "text": "垫子已经拆了😠 https://t.co/4jsj0jDL1w",
+      "url": "https://x.com/taresky/status/1257673509083287553"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "author_id": "31415834",
+        "created_at": "2020-05-13T10:29:14.000Z",
+        "edit_history_tweet_ids": [
+          "1260517450942042112"
+        ],
+        "id": "1260517450942042112",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "@taresky 淘宝有一家很便宜的不知道啥来路。"
+      },
+      {
+        "author_id": "136057066",
+        "created_at": "2020-05-13T03:25:42.000Z",
+        "edit_history_tweet_ids": [
+          "1260410864689131521"
+        ],
+        "id": "1260410864689131521",
+        "in_reply_to_user_id": "368245720",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1260408001829064704",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 咋啦？这个之外 ios 需要付费购买 app 吗？"
+      },
+      {
+        "author_id": "147518762",
+        "created_at": "2020-05-11T14:29:24.000Z",
+        "edit_history_tweet_ids": [
+          "1259853116268326914"
+        ],
+        "id": "1259853116268326914",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "text": "美股就像瑞幸的财报：排除掉送钱的活动支出，我们是盈利的。"
+      },
+      {
+        "author_id": "15286850",
+        "created_at": "2020-05-11T14:12:02.000Z",
+        "edit_history_tweet_ids": [
+          "1259848745954541568"
+        ],
+        "id": "1259848745954541568",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "text": "你哭着对我说，盘前都是骗人的。"
+      },
+      {
+        "author_id": "21855954",
+        "created_at": "2020-05-10T11:09:27.000Z",
+        "edit_history_tweet_ids": [
+          "1259440410079817728"
+        ],
+        "id": "1259440410079817728",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "text": "坡县又有3950x历史最低价了……妈的比正常价格少1000太鸡儿想买了……但我刚给 8700k 装了海妖 X53 苟住了……下不了口啊- - https://t.co/BlYHKyBs94"
+      },
+      {
+        "author_id": "347236287",
+        "created_at": "2020-05-06T12:10:14.000Z",
+        "edit_history_tweet_ids": [
+          "1258006154254270465"
+        ],
+        "id": "1258006154254270465",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "text": "@humiaozuzu @bgm38 nuci7hvk  这款可以 其他的小盒子都是不能的"
+      },
+      {
+        "author_id": "3198568069",
+        "created_at": "2020-05-06T09:02:28.000Z",
+        "edit_history_tweet_ids": [
+          "1257958901644816385"
+        ],
+        "id": "1257958901644816385",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "@iiiioioi @taresky 27 4k不算吧，一直用27 5k"
+      },
+      {
+        "author_id": "893331398",
+        "created_at": "2020-05-05T14:17:09.000Z",
+        "edit_history_tweet_ids": [
+          "1257675707733495809"
+        ],
+        "id": "1257675707733495809",
+        "in_reply_to_user_id": "368245720",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1257673509083287553",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 坐等拆恐龙。"
+      },
+      {
+        "author_id": "368245720",
+        "created_at": "2020-05-04T02:42:07.000Z",
+        "edit_history_tweet_ids": [
+          "1257138405990756352"
+        ],
+        "id": "1257138405990756352",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 5,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "喜欢新垫子，喜欢小恐龙，喜欢靠腿睡 https://t.co/gdKmie14Fh"
+      }
+    ],
+    "users": [
+      {
+        "id": "368245720",
+        "name": "𝘁𝗮𝗿𝗲𝘀𝗸𝘆",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1218904499315564544/hdVJuLX-_normal.jpg",
+        "username": "taresky",
+        "verified": false
+      },
+      {
+        "id": "21855954",
+        "name": "CMGS",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1620065651552567299/jsDz8bjQ_normal.jpg",
+        "username": "CMGS1988",
+        "verified": false
+      },
+      {
+        "id": "31415834",
+        "name": "善战",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/753047420083122176/CW9G77Nn_normal.jpg",
+        "username": "skyb52",
+        "verified": false
+      },
+      {
+        "id": "136057066",
+        "name": "Colin Ding",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/702318293936246784/9qPAV-Ij_normal.jpg",
+        "username": "MagisDing",
+        "verified": false
+      },
+      {
+        "id": "130818618",
+        "name": "Lynx",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1151582155782402048/94qwkLJQ_normal.jpg",
+        "username": "Lynx_0C",
+        "verified": false
+      },
+      {
+        "id": "2937980100",
+        "name": "MrLucky",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1761812771044519936/iRAJP7zI_normal.jpg",
+        "username": "Lucky_____Mr___",
+        "verified": false
+      },
+      {
+        "id": "14261763",
+        "name": "拖泥",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1122144763547922432/nYiEk5Y-_normal.png",
+        "username": "tonyq0802",
+        "verified": false
+      },
+      {
+        "id": "347236287",
+        "name": "雪月秋水",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/961220672750993409/eydEabgV_normal.jpg",
+        "username": "acgotaku311",
+        "verified": false
+      },
+      {
+        "id": "3198568069",
+        "name": "一个过客",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1823270304619393024/uxFHacYF_normal.jpg",
+        "username": "yigeguoke01",
+        "verified": false
+      },
+      {
+        "id": "893331398",
+        "name": "Xiao",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/671330181693333504/TPWVKtXt_normal.jpg",
+        "username": "gxgexiao",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "1260994566041161728",
+    "next_token": "b26v89c19zqg8o3fo7ag34zz1tcines9gvio9jb4zh471",
+    "oldest_id": "1257673509083287553",
+    "result_count": 25
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with referenced_tweets.id: [1260060473174618112].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1260060473174618112",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1260060473174618112"
+    },
+    {
+      "detail": "Could not find tweet with referenced_tweets.id: [1260051019225915392].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1260051019225915392",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1260051019225915392"
+    },
+    {
+      "detail": "Could not find tweet with referenced_tweets.id: [1260049261724647430].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1260049261724647430",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1260049261724647430"
+    },
+    {
+      "detail": "Could not find tweet with referenced_tweets.id: [1259760376448614402].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1259760376448614402",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1259760376448614402"
+    },
+    {
+      "detail": "Could not find tweet with referenced_tweets.id: [1259667505481568256].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1259667505481568256",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1259667505481568256"
+    },
+    {
+      "detail": "Could not find tweet with referenced_tweets.id: [1259345066633510913].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1259345066633510913",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1259345066633510913"
+    },
+    {
+      "detail": "Could not find tweet with referenced_tweets.id: [1259338234405875712].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1259338234405875712",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1259338234405875712"
+    },
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1258729758042382336].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1258729758042382336",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "1258729758042382336"
+    },
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1258726054505537536].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1258726054505537536",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "1258726054505537536"
+    }
+  ]
+}

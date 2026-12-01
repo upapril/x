@@ -1,0 +1,438 @@
+{
+  "collected_at_utc": "2026-11-27T02:09:05Z",
+  "collected_at_shanghai": "2026-11-27T10:09:05+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "/cursor/stores/user/grok-bot/agents/898997d6-7db9-4848-8f4f-e163f93ec083/assets/01M8DC6JQTTZEG0F7DPN1RHN5P.txt",
+  "request": {
+    "query": "from:taresky",
+    "start_time": "2016-03-01T00:00:00Z",
+    "end_time": "2016-04-01T00:00:00Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": "1jzu9lk96gu5npw2xnnwc076i1ywv8hi5lluhlgtqvzx",
+    "window_label": "2016-03"
+  },
+  "data": [
+    {
+      "author_id": "368245720",
+      "conversation_id": "704523716214935552",
+      "created_at": "2016-03-01T04:28:38.000Z",
+      "edit_history_tweet_ids": [
+        "704523716214935552"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/ea1107/status/…",
+            "end": 27,
+            "expanded_url": "https://x.com/ea1107/status/704523409015767040",
+            "start": 4,
+            "url": "https://t.co/7W9SQUyGUt"
+          }
+        ]
+      },
+      "id": "704523716214935552",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "704523409015767040",
+          "type": "quoted"
+        }
+      ],
+      "text": "干得好 https://t.co/7W9SQUyGUt",
+      "url": "https://x.com/taresky/status/704523716214935552"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "704516662490374144",
+      "created_at": "2016-03-01T04:07:49.000Z",
+      "edit_history_tweet_ids": [
+        "704518478955327488"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 7,
+            "id": "10065202",
+            "start": 0,
+            "username": "leaskh"
+          }
+        ]
+      },
+      "id": "704518478955327488",
+      "in_reply_to_user_id": "10065202",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "704516662490374144",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@leaskh 盗版的企业证书泛滥，反倒是测试平台的企业证书封的勤快。",
+      "url": "https://x.com/taresky/status/704518478955327488"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "704516851930271744",
+      "created_at": "2016-03-01T04:05:20.000Z",
+      "edit_history_tweet_ids": [
+        "704517852947050497"
+      ],
+      "id": "704517852947050497",
+      "in_reply_to_user_id": "2333157259",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "704516851930271744",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@gongziheng1995 晚八点试试。",
+      "url": "https://x.com/taresky/status/704517852947050497"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "704515606880452608",
+      "created_at": "2016-03-01T03:56:24.000Z",
+      "edit_history_tweet_ids": [
+        "704515606880452608"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "10065202",
+            "start": 3,
+            "username": "Leaskh"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "t.co/P",
+            "end": 139,
+            "start": 125,
+            "url": "https://t.co/P"
+          }
+        ]
+      },
+      "id": "704515606880452608",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 4
+      },
+      "referenced_tweets": [
+        {
+          "id": "704514715431534592",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @Leaskh: 我觉得那些人压根就是变态SB，很多人以为做软件就是PS画个图，神笔马良一样，软件自动直接就跑了。他们不知道这里面包含多少辛勤的劳动，然而这些劳动是有价格的。这和很多人用拆解算成本的方法来评价一个手机的价格一样，SB就是SB。 https://t.co/P…",
+      "url": "https://x.com/taresky/status/704515606880452608"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "704474161435938816",
+      "created_at": "2016-03-01T02:03:51.000Z",
+      "edit_history_tweet_ids": [
+        "704487283789967360"
+      ],
+      "id": "704487283789967360",
+      "in_reply_to_user_id": "1171027489",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "704474161435938816",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@ljl024 当时买的主板也不支持新的固态啊，没办法",
+      "url": "https://x.com/taresky/status/704487283789967360"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "704467756603699200",
+      "created_at": "2016-03-01T00:55:03.000Z",
+      "edit_history_tweet_ids": [
+        "704469968461520897"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "779507667760914432",
+            "start": 0,
+            "username": "Hazel_Zhu"
+          }
+        ]
+      },
+      "id": "704469968461520897",
+      "in_reply_to_user_id": "217689128",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "704467756603699200",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Hazel_Zhu @btcdtc NVMe 太爽了，买了不到一年的准系统又想换…",
+      "url": "https://x.com/taresky/status/704469968461520897"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "author_id": "10065202",
+        "conversation_id": "704516662490374144",
+        "created_at": "2016-03-01T04:00:36.000Z",
+        "edit_history_tweet_ids": [
+          "704516662490374144"
+        ],
+        "id": "704516662490374144",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 11,
+          "retweet_count": 15
+        },
+        "text": "最近才知道国内有一些iOS的盗版APP Store是用企业证书签名的，里面好多收费软件都直接重新签名破解ipa放上去，能实现不越狱直接安装，而且由于服务器在中国，下载飞快。下载后信任证书就能用。我很奇怪为什么Apple不吊销这些证书。例如什么“同步推”等等，有好几个。太可耻了。"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_704516840853106689"
+          ]
+        },
+        "author_id": "2333157259",
+        "conversation_id": "704516851930271744",
+        "created_at": "2016-03-01T04:01:21.000Z",
+        "edit_history_tweet_ids": [
+          "704516851930271744"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/cvYNL5UlMQ",
+              "end": 47,
+              "expanded_url": "https://x.com/gongziheng1995/status/704516851930271744/photo/1",
+              "media_key": "3_704516840853106689",
+              "start": 24,
+              "url": "https://t.co/cvYNL5UlMQ"
+            }
+          ]
+        },
+        "id": "704516851930271744",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "上行带宽大的出乎我意料… 小 ISP 真是良心 https://t.co/cvYNL5UlMQ"
+      },
+      {
+        "author_id": "10065202",
+        "conversation_id": "704514715431534592",
+        "created_at": "2016-03-01T03:52:52.000Z",
+        "edit_history_tweet_ids": [
+          "704514715431534592"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/luosheng/statu…",
+              "end": 136,
+              "expanded_url": "https://x.com/luosheng/status/704486772177108992",
+              "start": 113,
+              "url": "https://t.co/PbVPCl1Ud0"
+            }
+          ]
+        },
+        "id": "704514715431534592",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "704486772177108992",
+            "type": "quoted"
+          }
+        ],
+        "text": "我觉得那些人压根就是变态SB，很多人以为做软件就是PS画个图，神笔马良一样，软件自动直接就跑了。他们不知道这里面包含多少辛勤的劳动，然而这些劳动是有价格的。这和很多人用拆解算成本的方法来评价一个手机的价格一样，SB就是SB。 https://t.co/PbVPCl1Ud0"
+      },
+      {
+        "author_id": "1171027489",
+        "conversation_id": "704474161435938816",
+        "created_at": "2016-03-01T01:11:43.000Z",
+        "edit_history_tweet_ids": [
+          "704474161435938816"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            },
+            {
+              "end": 19,
+              "id": "779507667760914432",
+              "start": 9,
+              "username": "Hazel_Zhu"
+            }
+          ]
+        },
+        "id": "704474161435938816",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "@taresky @Hazel_Zhu @btcdtc \n3秒好爽，只有MSATA表示没法那么快\n我也想换准系统了TAT\n14年买了之后才意识到自己根本用不上6GB的870M\n早知道省点钱买更好的固态和U了"
+      },
+      {
+        "author_id": "217689128",
+        "conversation_id": "704467756603699200",
+        "created_at": "2016-03-01T00:46:16.000Z",
+        "edit_history_tweet_ids": [
+          "704467756603699200"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 4,
+              "start": 0,
+              "tag": "已感受"
+            }
+          ]
+        },
+        "id": "704467756603699200",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "text": "#已感受 poi RT @btcdtc: NVMe 950Pro 512G 从按电源到进系统用时3s"
+      }
+    ],
+    "users": [
+      {
+        "id": "368245720",
+        "name": "𝘁𝗮𝗿𝗲𝘀𝗸𝘆",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1218904499315564544/hdVJuLX-_normal.jpg",
+        "username": "taresky",
+        "verified": false
+      },
+      {
+        "id": "10065202",
+        "name": "Sixia \"Leask\" Huang",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114070670447345664/RPFSlTCf_normal.jpg",
+        "username": "LeaskH",
+        "verified": false
+      },
+      {
+        "id": "2333157259",
+        "name": "Oscar Gong",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1644481765300482048/X6Tzs3Oj_normal.jpg",
+        "username": "oscargong1995",
+        "verified": false
+      },
+      {
+        "id": "1171027489",
+        "name": "KaloneLee",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/954491078446481408/eUSGgQs1_normal.jpg",
+        "username": "kalonelee",
+        "verified": false
+      },
+      {
+        "id": "217689128",
+        "name": "轻飏",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096601303011282944/uZsoBLK9_normal.jpg",
+        "username": "q1ngyang",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "704523716214935552",
+    "next_token": "1jzu9lk96gu5npw2xnnw9wo9xwpepca48n1vbojibwcd",
+    "oldest_id": "704469968461520897",
+    "result_count": 6
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with referenced_tweets.id: [704523409015767040].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "704523409015767040",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "704523409015767040"
+    }
+  ]
+}

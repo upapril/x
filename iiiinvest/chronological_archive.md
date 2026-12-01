@@ -1,7 +1,10 @@
 # @iiiinvest chronological index
 
-4850 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+4853 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2125446148202893365` | 2026-11-25 12:27:05 GMT+8 | original | https://x.com/iiiinvest/status/2125446148202893365 | 最难的时候  现在应该是多头几乎崩溃的时候了，特别是在半导体的兄弟，难，真的难。  说点自己感受，我上次很难受的时候，是10月初SOXL在160的时候，我早几天介入150开始做空，最后一天受不了损在了几乎这轮下跌的起点。
+- `2125413518744887595` | 2026-11-25 10:17:25 GMT+8 | quote | https://x.com/iiiinvest/status/2125413518744887595 | 周三计划  昨天夜盘还比较正常，盘前开始出现第一波下跌到2%左右，开盘纳指其实也还算稳。最大抛售来源于半导体，半导体SOXL直接从盘前42跌到30，很惨烈。  从消息面，还是黄仁勋回归事件，但市场选择了见光死，今天半导体已经回吐昨日涨幅，纳指还算坚挺。  下跌的核心原因： https://t.co/eOHcDjJQfL
+- `2125388286847832148` | 2026-11-25 08:37:10 GMT+8 | original | https://x.com/iiiinvest/status/2125388286847832148 | 兄弟们，还顶得住吗
 - `2125165053078839443` | 2026-11-24 17:50:06 GMT+8 | reply | https://x.com/iiiinvest/status/2125165053078839443 | @Joe_pkuer 小群
 - `2125158673203048455` | 2026-11-24 17:24:45 GMT+8 | quote | https://x.com/iiiinvest/status/2125158673203048455 | 盘前下跌了些，我继续39买了 5000 SOXL，按照计划越跌越买。  另外，不用一直盯盘，关键时间看一眼，只要有计划就按照计划操作，别焦虑，别害怕。❤️ https://t.co/eOHcDjJQfL
 - `2125059909528260783` | 2026-11-24 10:52:18 GMT+8 | reply | https://x.com/iiiinvest/status/2125059909528260783 | @AISolomonAI 😂

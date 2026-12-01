@@ -1,0 +1,1457 @@
+{
+  "collected_at_utc": "2026-11-27T00:35:14Z",
+  "collected_at_shanghai": "2026-11-27T08:35:14+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "/cursor/stores/user/grok-bot/agents/898997d6-7db9-4848-8f4f-e163f93ec083/assets/01M8D6TP4BA1HAAJ9V1DFTMWCW.txt",
+  "request": {
+    "query": "from:taresky",
+    "start_time": "2022-02-01T00:00:00Z",
+    "end_time": "2022-03-01T00:00:00Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": "b26v89c19zqg8o3fpe765jfo8vn9voyslh5qxodrrl9bx",
+    "window_label": "2022-02"
+  },
+  "data": [
+    {
+      "author_id": "368245720",
+      "conversation_id": "1493458451061948417",
+      "created_at": "2022-02-15T05:37:08.000Z",
+      "edit_history_tweet_ids": [
+        "1493459339365195776"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "994918961362939904",
+            "start": 0,
+            "username": "steffanwithfan"
+          }
+        ]
+      },
+      "id": "1493459339365195776",
+      "in_reply_to_user_id": "994918961362939904",
+      "lang": "ja",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1493458892793479171",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@steffanwithfan 靠，我看麻了",
+      "url": "https://x.com/taresky/status/1493459339365195776"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_1493458437023629315"
+        ]
+      },
+      "author_id": "368245720",
+      "conversation_id": "1493458451061948417",
+      "created_at": "2022-02-15T05:33:36.000Z",
+      "edit_history_tweet_ids": [
+        "1493458451061948417"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 7,
+            "start": 0,
+            "tag": "Crypto"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/9e2MrO6BF4",
+            "end": 84,
+            "expanded_url": "https://x.com/taresky/status/1493458451061948417/photo/1",
+            "media_key": "3_1493458437023629315",
+            "start": 61,
+            "url": "https://t.co/9e2MrO6BF4"
+          }
+        ]
+      },
+      "id": "1493458451061948417",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 4,
+        "impression_count": 0,
+        "like_count": 9,
+        "quote_count": 0,
+        "reply_count": 5,
+        "retweet_count": 1
+      },
+      "text": "#Crypto\n\nX2Y2 添加流动性让科学家赚麻了，最低的一位平均成本 $0.54，已经出货 6 次，在减仓锁定利润。 https://t.co/9e2MrO6BF4",
+      "url": "https://x.com/taresky/status/1493458451061948417"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1493422394207207427",
+      "created_at": "2022-02-15T03:22:57.000Z",
+      "edit_history_tweet_ids": [
+        "1493425571975479298"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1640628802895085569",
+            "start": 0,
+            "username": "NocturneMia"
+          }
+        ]
+      },
+      "id": "1493425571975479298",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@NocturneMia “你不要被骗了”——“网上都是卖的假货，实体店才有真货”",
+      "url": "https://x.com/taresky/status/1493425571975479298"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1493408170181464066",
+      "created_at": "2022-02-15T02:13:48.000Z",
+      "edit_history_tweet_ids": [
+        "1493408170181464066"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/BTCdayu/status…",
+            "end": 156,
+            "expanded_url": "https://twitter.com/BTCdayu/status/1493399999215923201",
+            "start": 133,
+            "url": "https://t.co/CncEFVbzdV"
+          }
+        ]
+      },
+      "id": "1493408170181464066",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 7,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1493399999215923201",
+          "type": "quoted"
+        }
+      ],
+      "text": "用爱发电永远行不通 —— 如何吸引有能力的人参与社区/项目建设（有能力是指这个人哪怕不参与 DAO，在现实工作的能力也很高） —— 还是利益 —— 最理想状态是把原本属于资本的利益，分配给建设者 —— 大部分实际情况是：原来大家都想做那个资本，其他的技能并不会 😂 https://t.co/CncEFVbzdV",
+      "url": "https://x.com/taresky/status/1493408170181464066"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1493284114338058240",
+      "created_at": "2022-02-14T18:00:51.000Z",
+      "edit_history_tweet_ids": [
+        "1493284114338058240"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1341480776018227201",
+            "start": 3,
+            "username": "lukewei8"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "t.co/aC2",
+            "end": 139,
+            "start": 123,
+            "url": "https://t.co/aC2"
+          }
+        ]
+      },
+      "id": "1493284114338058240",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 103
+      },
+      "referenced_tweets": [
+        {
+          "id": "1493283698648616968",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @lukewei8: 很多NFT教程都在关注合约怎么写，metadata如何部署。但是在 NFT 项目的发售过程中还有很多额外的开发工作，尤其是想要做到公平发售。一周前写了这篇文章，想要通过这个系列和大家分享我所理解的 NFT 发售流程。\nhttps://t.co/aC2…",
+      "url": "https://x.com/taresky/status/1493284114338058240"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1493283922104692736",
+      "created_at": "2022-02-14T18:00:05.000Z",
+      "edit_history_tweet_ids": [
+        "1493283922104692736"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 7,
+            "start": 0,
+            "tag": "Crypto"
+          }
+        ]
+      },
+      "id": "1493283922104692736",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 0,
+        "like_count": 9,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "#Crypto\n\n还是 DeFi 圈子那句老话，如果你不知道自己在挖什么矿，你就是被挖的那个矿。\n\n务必做好，每当自己挖矿/套利/投资的时候，都清楚的知道利润来源是谁，风险边界在哪。",
+      "url": "https://x.com/taresky/status/1493283922104692736"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1493279575979458560",
+      "created_at": "2022-02-14T17:51:29.000Z",
+      "edit_history_tweet_ids": [
+        "1493281755985776640"
+      ],
+      "id": "1493281755985776640",
+      "in_reply_to_user_id": "368245720",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1493281754232553472",
+          "type": "replied_to"
+        }
+      ],
+      "text": "23）补充信息：\n\n团队和社区金库的代币也是逐步排放的，所以最初的供应量对种子支持者和空投的比重要大很多。（种子投资者赚更多了）",
+      "url": "https://x.com/taresky/status/1493281755985776640"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1493279575979458560",
+      "created_at": "2022-02-14T17:51:28.000Z",
+      "edit_history_tweet_ids": [
+        "1493281754232553472"
+      ],
+      "id": "1493281754232553472",
+      "in_reply_to_user_id": "368245720",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1493281751967617024",
+          "type": "replied_to"
+        }
+      ],
+      "text": "22）\n我不认为早期的支持者做错了什么（除非有任何未披露的促销活动），而且每个社区拥有的项目都必须以某种方式进行分配，我认为团队接受美元（接受融资 or 私募）是公平的，至少他们（已经）告诉你它（LOOKS 经济模型）是如何运作的（你只是没有阅读它）！\"。",
+      "url": "https://x.com/taresky/status/1493281754232553472"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1493279575979458560",
+      "created_at": "2022-02-14T17:51:28.000Z",
+      "edit_history_tweet_ids": [
+        "1493281751967617024"
+      ],
+      "id": "1493281751967617024",
+      "in_reply_to_user_id": "368245720",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1493281750306684928",
+          "type": "replied_to"
+        }
+      ],
+      "text": "21）（赚取） WETH 费用。\n\n再次重申，这不是一个骗局，实际上是对关于团队龙卷风兑现的骗局的回应。这只是对围绕代币的机制/激励结构的解释，从第一天起（在官方文档中）就可以阅读了。",
+      "url": "https://x.com/taresky/status/1493281751967617024"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1493279575979458560",
+      "created_at": "2022-02-14T17:51:27.000Z",
+      "edit_history_tweet_ids": [
+        "1493281750306684928"
+      ],
+      "entities": {
+        "cashtags": [
+          {
+            "end": 129,
+            "start": 123,
+            "tag": "LOOKS"
+          }
+        ]
+      },
+      "id": "1493281750306684928",
+      "in_reply_to_user_id": "368245720",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1493281748612186112",
+          "type": "replied_to"
+        }
+      ],
+      "text": "20）\n如果我在写了 948498 字的推文后（发现我自己）误解了文件，说别人不看文件是文盲，那（对我来说）就太讽刺了。会说这是行为艺术之类的。\n\nBTW 我想补充的一点是，似乎有一种机制可以阻止种子阶段的支持者（可能还有团队）累积 18% 的 $LOOKS 社区质押奖励 -- 但这种机制并不妨碍相同的代币累积",
+      "url": "https://x.com/taresky/status/1493281750306684928"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1493279575979458560",
+      "created_at": "2022-02-14T17:51:27.000Z",
+      "edit_history_tweet_ids": [
+        "1493281748612186112"
+      ],
+      "entities": {
+        "cashtags": [
+          {
+            "end": 21,
+            "start": 15,
+            "tag": "LOOKS"
+          }
+        ]
+      },
+      "id": "1493281748612186112",
+      "in_reply_to_user_id": "368245720",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1493281747089649664",
+          "type": "replied_to"
+        }
+      ],
+      "text": "19）最后说明：如果你今天对 $LOOKS 的代币设计感到生气，可能不是因为代币设计，而是因为价格下跌。（哈哈哈哈哈哈）\n\n如果你（当初）阅读了文档，你可能在不久前就对它生气了。\n\n所以我想，你是在为自己的文盲而生气。（我喜欢作者）\ngm",
+      "url": "https://x.com/taresky/status/1493281748612186112"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1493279575979458560",
+      "created_at": "2022-02-14T17:51:26.000Z",
+      "edit_history_tweet_ids": [
+        "1493281747089649664"
+      ],
+      "id": "1493281747089649664",
+      "in_reply_to_user_id": "368245720",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1493281745411907585",
+          "type": "replied_to"
+        }
+      ],
+      "text": "18）许多人说这是一个骗局的话题。其实不然，它只是对系统中的激励机制进行了细分，在文档中向所有人开放。\n希望更多的人能够花时间了解代币设计背后的激励机制，然后再对明显的问题感到愤怒。\n\n如果我搞砸了什么或犯了什么错误，请让我知道，以便我可以纠正。）",
+      "url": "https://x.com/taresky/status/1493281747089649664"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1493279575979458560",
+      "created_at": "2022-02-14T17:51:26.000Z",
+      "edit_history_tweet_ids": [
+        "1493281745411907585"
+      ],
+      "id": "1493281745411907585",
+      "in_reply_to_user_id": "368245720",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1493281743490920448",
+          "type": "replied_to"
+        }
+      ],
+      "text": "17）（交易产生的）手续费显然为团队提供了大量的 ETH，所以他们可以（做事）很长的时间。而早期的支持者可能不太愿意出售，因为他们已经通过质押挖矿奖励获得了数倍的投资回报。\n此外，（人们的）注意力是非常宝贵的。这（LOOKS 这套机制）可能是值得的。",
+      "url": "https://x.com/taresky/status/1493281745411907585"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1493279575979458560",
+      "created_at": "2022-02-14T17:51:26.000Z",
+      "edit_history_tweet_ids": [
+        "1493281743490920448"
+      ],
+      "id": "1493281743490920448",
+      "in_reply_to_user_id": "368245720",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1493281741779652608",
+          "type": "replied_to"
+        }
+      ],
+      "text": "16）当你用代币排放（挖矿的方式）来激励东西时，你是在花代币（LOOKS）来买东西。\n\n在这种情况下，LooksRare 购买了交易量（手续费）和（大家的）注意力。\n\n但我不知道这个（这种）交易量的 \"粘性 \"有多大（激励结束后（粘性）还有多少？）",
+      "url": "https://x.com/taresky/status/1493281743490920448"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1493279575979458560",
+      "created_at": "2022-02-14T17:51:25.000Z",
+      "edit_history_tweet_ids": [
+        "1493281741779652608"
+      ],
+      "id": "1493281741779652608",
+      "in_reply_to_user_id": "368245720",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1493281740059979776",
+          "type": "replied_to"
+        }
+      ],
+      "text": "15）我真的不知道这种模式是 \"好 \"还是 \"坏\"。这当然是一个创新的金融游戏。\n\n空投是庞氏骗局的一个很好的广告，反对 OpenSea 是一种流行的说法（口号），而用 \"代币换量的 ico \"来激励交易量，奖励投机者是聪明的。（意思是 交易挖矿的方式是聪明的）",
+      "url": "https://x.com/taresky/status/1493281741779652608"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1493279575979458560",
+      "created_at": "2022-02-14T17:51:25.000Z",
+      "edit_history_tweet_ids": [
+        "1493281740059979776"
+      ],
+      "entities": {
+        "cashtags": [
+          {
+            "end": 52,
+            "start": 46,
+            "tag": "LOOKS"
+          }
+        ]
+      },
+      "id": "1493281740059979776",
+      "in_reply_to_user_id": "368245720",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1493281738336120832",
+          "type": "replied_to"
+        }
+      ],
+      "text": "14）\n而且显然对团队来说非常有利可图，对空投接收者来说也是好事。\n\n我知道有些人买了很多 $LOOKS 并押注它，并在合约上做空了同等数量的钱，以获得 delta-neutral 的奖励。对他们来说也是相当不错的。（这里说的是 买入 LOOKS，然后等量做空对冲，赚挖矿的钱，😂 我也这么干）",
+      "url": "https://x.com/taresky/status/1493281740059979776"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1493279575979458560",
+      "created_at": "2022-02-14T17:51:24.000Z",
+      "edit_history_tweet_ids": [
+        "1493281738336120832"
+      ],
+      "entities": {
+        "cashtags": [
+          {
+            "end": 75,
+            "start": 69,
+            "tag": "LOOKS"
+          }
+        ]
+      },
+      "id": "1493281738336120832",
+      "in_reply_to_user_id": "368245720",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1493281736612270080",
+          "type": "replied_to"
+        }
+      ],
+      "text": "13）如果他们（项目方和早期投资者）投资了 10 个ETH，他们已经赚取了大约 130 个 ETH 的质押挖矿奖励。\n\n而且他们仍然持有 $LOOKS 的核心仓位（现在的价值可能超过 10 ETH，我不知道 Looks 的种子伦价格是多少）。\n\n对于种子支持者（早期投资者）来说，这是相当好的投资。",
+      "url": "https://x.com/taresky/status/1493281738336120832"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1493279575979458560",
+      "created_at": "2022-02-14T17:51:24.000Z",
+      "edit_history_tweet_ids": [
+        "1493281736612270080"
+      ],
+      "entities": {
+        "cashtags": [
+          {
+            "end": 144,
+            "start": 138,
+            "tag": "LOOKS"
+          }
+        ]
+      },
+      "id": "1493281736612270080",
+      "in_reply_to_user_id": "368245720",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1493281734603194368",
+          "type": "replied_to"
+        }
+      ],
+      "text": "12）但一开始，这就是分配（方式）。\n\n因此，在（早期的）一段时间内，团队和早期支持者从 \"初始供应量\" 中获得 ~（约） 65% 的奖励。\n\n这看起来像什么，大致是：\n\n一个种子投资者的投资从他们的质押挖矿份额中获得了大约 13 倍的 ETH 回报 – （还）不包括他们的 $LOOKS （代币本身的）增值。",
+      "url": "https://x.com/taresky/status/1493281736612270080"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1493279575979458560",
+      "created_at": "2022-02-14T17:51:24.000Z",
+      "edit_history_tweet_ids": [
+        "1493281734603194368"
+      ],
+      "id": "1493281734603194368",
+      "in_reply_to_user_id": "368245720",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1493281732938047489",
+          "type": "replied_to"
+        }
+      ],
+      "text": "11）(Btw 有谁知道战略销售的硬币是否可以质押挖矿？我知道它们被锁定（锁仓）了。我一直以为它们是可以质押挖矿的)\n\n随着人们用费用/数量购买硬币（用交易刷量的方式来“购买” LOOKS），这些赚来的（挖出来的）硬币（LOOKS）将稀释早期投资者和团队的抵押供应（抵押挖矿占比）。",
+      "url": "https://x.com/taresky/status/1493281734603194368"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1493279575979458560",
+      "created_at": "2022-02-14T17:51:23.000Z",
+      "edit_history_tweet_ids": [
+        "1493281732938047489"
+      ],
+      "id": "1493281732938047489",
+      "in_reply_to_user_id": "368245720",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1493281731193217024",
+          "type": "replied_to"
+        }
+      ],
+      "text": "10）\n12% - 空投\n19% - 赌注奖励\n44% - 数量奖励\n\n这意味着早期的 \"可质押挖矿\" 的供应与该信息图非常不同。\n\n这意味着 \"流动性\" 和 \"可质押挖矿\" 的供应看起来更像这样。\n\n9% 的战略销售（融资）\n28% 团队\n28% 金库\n34% 空投",
+      "url": "https://x.com/taresky/status/1493281732938047489"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1493279575979458560",
+      "created_at": "2022-02-14T17:51:23.000Z",
+      "edit_history_tweet_ids": [
+        "1493281731193217024"
+      ],
+      "id": "1493281731193217024",
+      "in_reply_to_user_id": "368245720",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1493281729502932993",
+          "type": "replied_to"
+        }
+      ],
+      "text": "9）在 CobieSwap 这个虚构的案例中，至少在最初的几周里，这 66% 将是我的（项目方的）。\n\n现在，让我们来看看 LooksRare。\n\n75％ 的（代币分配给）社区，只有 25％ 的（代币分配给）内部人员！伟大的（棒棒哒），对吗？\n（看起来）很好吧？\n\n但社区的75%是这样分解（分配）的：",
+      "url": "https://x.com/taresky/status/1493281731193217024"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1493279575979458560",
+      "created_at": "2022-02-14T17:51:22.000Z",
+      "edit_history_tweet_ids": [
+        "1493281729502932993"
+      ],
+      "id": "1493281729502932993",
+      "in_reply_to_user_id": "368245720",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1493281727833579521",
+          "type": "replied_to"
+        }
+      ],
+      "text": "8）最终，如果每个人都质押他们的硬币，我（确实）就能赚到20%。但在一开始，这是不可能的。（一开始项目方收益更高）\n\n所以这有点像一个永久的 ICO，代币购买者用他们的费用支出购买（刷交易量买低价的 LOOKS），而这些费用支出的 ETH 则归所有代币持有者所有。",
+      "url": "https://x.com/taresky/status/1493281729502932993"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1493279575979458560",
+      "created_at": "2022-02-14T17:51:22.000Z",
+      "edit_history_tweet_ids": [
+        "1493281727833579521"
+      ],
+      "id": "1493281727833579521",
+      "in_reply_to_user_id": "368245720",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1493281725916807169",
+          "type": "replied_to"
+        }
+      ],
+      "text": "7）当人们通过清洗交易（虚假刷量）来赚取他们的 CobieSwap 代币时，我实际上收到了他们 66% 的费用。尽管tokenomics 可能看起来我只赚了20%。（也就是经济模型所宣传的 20% 毫无意义，因为在初期实际上是 66% 的收益分成）",
+      "url": "https://x.com/taresky/status/1493281727833579521"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1493279575979458560",
+      "created_at": "2022-02-14T17:51:21.000Z",
+      "edit_history_tweet_ids": [
+        "1493281725916807169"
+      ],
+      "id": "1493281725916807169",
+      "in_reply_to_user_id": "368245720",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1493281724159389697",
+          "type": "replied_to"
+        }
+      ],
+      "text": "6）嗯，不是（不对）。你必须质押 Token（LOOKS）才能获得这些费用（奖励）。而那 70% 将被耕种的硬币还不能被抵押。（意思是 70% 的代币还没有被挖出来，所以当然不能被抵押）\n\n因此，我（项目方）不是拥有 20% 的供应量，而是实际上拥有 66% 的流动供应量。（ 20% / 30% = 66% ）",
+      "url": "https://x.com/taresky/status/1493281725916807169"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1493279575979458560",
+      "created_at": "2022-02-14T17:51:21.000Z",
+      "edit_history_tweet_ids": [
+        "1493281724159389697"
+      ],
+      "id": "1493281724159389697",
+      "in_reply_to_user_id": "368245720",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1493281722460680199",
+          "type": "replied_to"
+        }
+      ],
+      "text": "5）\n人们可能会虚假交易他们的硬币（刷交易量）。实际上，他们会花一些钱在费用上（指 ETH 和交易手续费） -- 但会从 CobieSwap 代币得到补偿。\n\n因此，他们是在用他们的（刷交易量的）费用支出 \"购买 \"它们（LOOKS）。\n\n但是，这些费用是支付给代币持有者的。而代币持有者是 80% （是来自）社区，对吗",
+      "url": "https://x.com/taresky/status/1493281724159389697"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "author_id": "994918961362939904",
+        "conversation_id": "1493458451061948417",
+        "created_at": "2022-02-15T05:35:21.000Z",
+        "edit_history_tweet_ids": [
+          "1493458892793479171"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "1493458892793479171",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "@taresky 老哥又发财了"
+      },
+      {
+        "author_id": "1403881130802225152",
+        "conversation_id": "1493394147188752385",
+        "created_at": "2022-02-15T01:41:20.000Z",
+        "edit_history_tweet_ids": [
+          "1493399999215923201"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1463930881643466764",
+              "start": 0,
+              "username": "The_PeopleDAO"
+            }
+          ]
+        },
+        "id": "1493399999215923201",
+        "in_reply_to_user_id": "1403881130802225152",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 14,
+          "quote_count": 2,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "1493399278336675842",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@The_PeopleDAO 9）大宇社区和 peopleDAO社区一开始就进行不同的探索，大宇社区类似试验场，动作快、中心化，不谋私利，作好示范，希望形成一股人人作建设的氛围。\n\n但实际中发现行不通，愿意没有利益为爱发电的只有寥寥几人，而且大多数人把我这个普通的建设者当成了理所应当的义务兵。\n\n投机者成不了建设者。"
+      },
+      {
+        "author_id": "1341480776018227201",
+        "conversation_id": "1493283698648616968",
+        "created_at": "2022-02-14T17:59:12.000Z",
+        "edit_history_tweet_ids": [
+          "1493283698648616968"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "mirror.xyz/jacobwei.eth/s…",
+              "end": 132,
+              "expanded_url": "https://mirror.xyz/jacobwei.eth/sVHD_5KxnN7Bgp77_Y7x0Arl3ugezz08ot7ynZ7iTeg",
+              "start": 109,
+              "url": "https://t.co/aC2hj7TMxe"
+            }
+          ]
+        },
+        "id": "1493283698648616968",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 60,
+          "impression_count": 0,
+          "like_count": 213,
+          "quote_count": 12,
+          "reply_count": 17,
+          "retweet_count": 103
+        },
+        "text": "很多NFT教程都在关注合约怎么写，metadata如何部署。但是在 NFT 项目的发售过程中还有很多额外的开发工作，尤其是想要做到公平发售。一周前写了这篇文章，想要通过这个系列和大家分享我所理解的 NFT 发售流程。\nhttps://t.co/aC2hj7TMxe"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "1493279575979458560",
+        "created_at": "2022-02-14T17:51:28.000Z",
+        "edit_history_tweet_ids": [
+          "1493281754232553472"
+        ],
+        "id": "1493281754232553472",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1493281751967617024",
+            "type": "replied_to"
+          }
+        ],
+        "text": "22）\n我不认为早期的支持者做错了什么（除非有任何未披露的促销活动），而且每个社区拥有的项目都必须以某种方式进行分配，我认为团队接受美元（接受融资 or 私募）是公平的，至少他们（已经）告诉你它（LOOKS 经济模型）是如何运作的（你只是没有阅读它）！\"。"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "1493279575979458560",
+        "created_at": "2022-02-14T17:51:28.000Z",
+        "edit_history_tweet_ids": [
+          "1493281751967617024"
+        ],
+        "id": "1493281751967617024",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1493281750306684928",
+            "type": "replied_to"
+          }
+        ],
+        "text": "21）（赚取） WETH 费用。\n\n再次重申，这不是一个骗局，实际上是对关于团队龙卷风兑现的骗局的回应。这只是对围绕代币的机制/激励结构的解释，从第一天起（在官方文档中）就可以阅读了。"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "1493279575979458560",
+        "created_at": "2022-02-14T17:51:27.000Z",
+        "edit_history_tweet_ids": [
+          "1493281750306684928"
+        ],
+        "entities": {
+          "cashtags": [
+            {
+              "end": 129,
+              "start": 123,
+              "tag": "LOOKS"
+            }
+          ]
+        },
+        "id": "1493281750306684928",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1493281748612186112",
+            "type": "replied_to"
+          }
+        ],
+        "text": "20）\n如果我在写了 948498 字的推文后（发现我自己）误解了文件，说别人不看文件是文盲，那（对我来说）就太讽刺了。会说这是行为艺术之类的。\n\nBTW 我想补充的一点是，似乎有一种机制可以阻止种子阶段的支持者（可能还有团队）累积 18% 的 $LOOKS 社区质押奖励 -- 但这种机制并不妨碍相同的代币累积"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "1493279575979458560",
+        "created_at": "2022-02-14T17:51:27.000Z",
+        "edit_history_tweet_ids": [
+          "1493281748612186112"
+        ],
+        "entities": {
+          "cashtags": [
+            {
+              "end": 21,
+              "start": 15,
+              "tag": "LOOKS"
+            }
+          ]
+        },
+        "id": "1493281748612186112",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1493281747089649664",
+            "type": "replied_to"
+          }
+        ],
+        "text": "19）最后说明：如果你今天对 $LOOKS 的代币设计感到生气，可能不是因为代币设计，而是因为价格下跌。（哈哈哈哈哈哈）\n\n如果你（当初）阅读了文档，你可能在不久前就对它生气了。\n\n所以我想，你是在为自己的文盲而生气。（我喜欢作者）\ngm"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "1493279575979458560",
+        "created_at": "2022-02-14T17:51:26.000Z",
+        "edit_history_tweet_ids": [
+          "1493281747089649664"
+        ],
+        "id": "1493281747089649664",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1493281745411907585",
+            "type": "replied_to"
+          }
+        ],
+        "text": "18）许多人说这是一个骗局的话题。其实不然，它只是对系统中的激励机制进行了细分，在文档中向所有人开放。\n希望更多的人能够花时间了解代币设计背后的激励机制，然后再对明显的问题感到愤怒。\n\n如果我搞砸了什么或犯了什么错误，请让我知道，以便我可以纠正。）"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "1493279575979458560",
+        "created_at": "2022-02-14T17:51:26.000Z",
+        "edit_history_tweet_ids": [
+          "1493281745411907585"
+        ],
+        "id": "1493281745411907585",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1493281743490920448",
+            "type": "replied_to"
+          }
+        ],
+        "text": "17）（交易产生的）手续费显然为团队提供了大量的 ETH，所以他们可以（做事）很长的时间。而早期的支持者可能不太愿意出售，因为他们已经通过质押挖矿奖励获得了数倍的投资回报。\n此外，（人们的）注意力是非常宝贵的。这（LOOKS 这套机制）可能是值得的。"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "1493279575979458560",
+        "created_at": "2022-02-14T17:51:26.000Z",
+        "edit_history_tweet_ids": [
+          "1493281743490920448"
+        ],
+        "id": "1493281743490920448",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1493281741779652608",
+            "type": "replied_to"
+          }
+        ],
+        "text": "16）当你用代币排放（挖矿的方式）来激励东西时，你是在花代币（LOOKS）来买东西。\n\n在这种情况下，LooksRare 购买了交易量（手续费）和（大家的）注意力。\n\n但我不知道这个（这种）交易量的 \"粘性 \"有多大（激励结束后（粘性）还有多少？）"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "1493279575979458560",
+        "created_at": "2022-02-14T17:51:25.000Z",
+        "edit_history_tweet_ids": [
+          "1493281741779652608"
+        ],
+        "id": "1493281741779652608",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1493281740059979776",
+            "type": "replied_to"
+          }
+        ],
+        "text": "15）我真的不知道这种模式是 \"好 \"还是 \"坏\"。这当然是一个创新的金融游戏。\n\n空投是庞氏骗局的一个很好的广告，反对 OpenSea 是一种流行的说法（口号），而用 \"代币换量的 ico \"来激励交易量，奖励投机者是聪明的。（意思是 交易挖矿的方式是聪明的）"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "1493279575979458560",
+        "created_at": "2022-02-14T17:51:25.000Z",
+        "edit_history_tweet_ids": [
+          "1493281740059979776"
+        ],
+        "entities": {
+          "cashtags": [
+            {
+              "end": 52,
+              "start": 46,
+              "tag": "LOOKS"
+            }
+          ]
+        },
+        "id": "1493281740059979776",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1493281738336120832",
+            "type": "replied_to"
+          }
+        ],
+        "text": "14）\n而且显然对团队来说非常有利可图，对空投接收者来说也是好事。\n\n我知道有些人买了很多 $LOOKS 并押注它，并在合约上做空了同等数量的钱，以获得 delta-neutral 的奖励。对他们来说也是相当不错的。（这里说的是 买入 LOOKS，然后等量做空对冲，赚挖矿的钱，😂 我也这么干）"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "1493279575979458560",
+        "created_at": "2022-02-14T17:51:24.000Z",
+        "edit_history_tweet_ids": [
+          "1493281738336120832"
+        ],
+        "entities": {
+          "cashtags": [
+            {
+              "end": 75,
+              "start": 69,
+              "tag": "LOOKS"
+            }
+          ]
+        },
+        "id": "1493281738336120832",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1493281736612270080",
+            "type": "replied_to"
+          }
+        ],
+        "text": "13）如果他们（项目方和早期投资者）投资了 10 个ETH，他们已经赚取了大约 130 个 ETH 的质押挖矿奖励。\n\n而且他们仍然持有 $LOOKS 的核心仓位（现在的价值可能超过 10 ETH，我不知道 Looks 的种子伦价格是多少）。\n\n对于种子支持者（早期投资者）来说，这是相当好的投资。"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "1493279575979458560",
+        "created_at": "2022-02-14T17:51:24.000Z",
+        "edit_history_tweet_ids": [
+          "1493281736612270080"
+        ],
+        "entities": {
+          "cashtags": [
+            {
+              "end": 144,
+              "start": 138,
+              "tag": "LOOKS"
+            }
+          ]
+        },
+        "id": "1493281736612270080",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1493281734603194368",
+            "type": "replied_to"
+          }
+        ],
+        "text": "12）但一开始，这就是分配（方式）。\n\n因此，在（早期的）一段时间内，团队和早期支持者从 \"初始供应量\" 中获得 ~（约） 65% 的奖励。\n\n这看起来像什么，大致是：\n\n一个种子投资者的投资从他们的质押挖矿份额中获得了大约 13 倍的 ETH 回报 – （还）不包括他们的 $LOOKS （代币本身的）增值。"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "1493279575979458560",
+        "created_at": "2022-02-14T17:51:24.000Z",
+        "edit_history_tweet_ids": [
+          "1493281734603194368"
+        ],
+        "id": "1493281734603194368",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1493281732938047489",
+            "type": "replied_to"
+          }
+        ],
+        "text": "11）(Btw 有谁知道战略销售的硬币是否可以质押挖矿？我知道它们被锁定（锁仓）了。我一直以为它们是可以质押挖矿的)\n\n随着人们用费用/数量购买硬币（用交易刷量的方式来“购买” LOOKS），这些赚来的（挖出来的）硬币（LOOKS）将稀释早期投资者和团队的抵押供应（抵押挖矿占比）。"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "1493279575979458560",
+        "created_at": "2022-02-14T17:51:23.000Z",
+        "edit_history_tweet_ids": [
+          "1493281732938047489"
+        ],
+        "id": "1493281732938047489",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1493281731193217024",
+            "type": "replied_to"
+          }
+        ],
+        "text": "10）\n12% - 空投\n19% - 赌注奖励\n44% - 数量奖励\n\n这意味着早期的 \"可质押挖矿\" 的供应与该信息图非常不同。\n\n这意味着 \"流动性\" 和 \"可质押挖矿\" 的供应看起来更像这样。\n\n9% 的战略销售（融资）\n28% 团队\n28% 金库\n34% 空投"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "1493279575979458560",
+        "created_at": "2022-02-14T17:51:23.000Z",
+        "edit_history_tweet_ids": [
+          "1493281731193217024"
+        ],
+        "id": "1493281731193217024",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1493281729502932993",
+            "type": "replied_to"
+          }
+        ],
+        "text": "9）在 CobieSwap 这个虚构的案例中，至少在最初的几周里，这 66% 将是我的（项目方的）。\n\n现在，让我们来看看 LooksRare。\n\n75％ 的（代币分配给）社区，只有 25％ 的（代币分配给）内部人员！伟大的（棒棒哒），对吗？\n（看起来）很好吧？\n\n但社区的75%是这样分解（分配）的："
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "1493279575979458560",
+        "created_at": "2022-02-14T17:51:22.000Z",
+        "edit_history_tweet_ids": [
+          "1493281729502932993"
+        ],
+        "id": "1493281729502932993",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1493281727833579521",
+            "type": "replied_to"
+          }
+        ],
+        "text": "8）最终，如果每个人都质押他们的硬币，我（确实）就能赚到20%。但在一开始，这是不可能的。（一开始项目方收益更高）\n\n所以这有点像一个永久的 ICO，代币购买者用他们的费用支出购买（刷交易量买低价的 LOOKS），而这些费用支出的 ETH 则归所有代币持有者所有。"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "1493279575979458560",
+        "created_at": "2022-02-14T17:51:22.000Z",
+        "edit_history_tweet_ids": [
+          "1493281727833579521"
+        ],
+        "id": "1493281727833579521",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1493281725916807169",
+            "type": "replied_to"
+          }
+        ],
+        "text": "7）当人们通过清洗交易（虚假刷量）来赚取他们的 CobieSwap 代币时，我实际上收到了他们 66% 的费用。尽管tokenomics 可能看起来我只赚了20%。（也就是经济模型所宣传的 20% 毫无意义，因为在初期实际上是 66% 的收益分成）"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "1493279575979458560",
+        "created_at": "2022-02-14T17:51:21.000Z",
+        "edit_history_tweet_ids": [
+          "1493281725916807169"
+        ],
+        "id": "1493281725916807169",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1493281724159389697",
+            "type": "replied_to"
+          }
+        ],
+        "text": "6）嗯，不是（不对）。你必须质押 Token（LOOKS）才能获得这些费用（奖励）。而那 70% 将被耕种的硬币还不能被抵押。（意思是 70% 的代币还没有被挖出来，所以当然不能被抵押）\n\n因此，我（项目方）不是拥有 20% 的供应量，而是实际上拥有 66% 的流动供应量。（ 20% / 30% = 66% ）"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "1493279575979458560",
+        "created_at": "2022-02-14T17:51:21.000Z",
+        "edit_history_tweet_ids": [
+          "1493281724159389697"
+        ],
+        "id": "1493281724159389697",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1493281722460680199",
+            "type": "replied_to"
+          }
+        ],
+        "text": "5）\n人们可能会虚假交易他们的硬币（刷交易量）。实际上，他们会花一些钱在费用上（指 ETH 和交易手续费） -- 但会从 CobieSwap 代币得到补偿。\n\n因此，他们是在用他们的（刷交易量的）费用支出 \"购买 \"它们（LOOKS）。\n\n但是，这些费用是支付给代币持有者的。而代币持有者是 80% （是来自）社区，对吗"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "1493279575979458560",
+        "created_at": "2022-02-14T17:51:21.000Z",
+        "edit_history_tweet_ids": [
+          "1493281722460680199"
+        ],
+        "id": "1493281722460680199",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1493281720686489600",
+            "type": "replied_to"
+          }
+        ],
+        "text": "4）而且它有一个很好的钩子（话题性）：我们都讨厌 Paraswap 的垃圾空投，对吗？就像我们都讨厌Opensea 一样!\n\n（属于）未来用户的 70% 的供应量将在 3 个月内根据交易量/（产品）使用情况进行分配。"
+      }
+    ],
+    "users": [
+      {
+        "id": "368245720",
+        "name": "𝘁𝗮𝗿𝗲𝘀𝗸𝘆",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1218904499315564544/hdVJuLX-_normal.jpg",
+        "username": "taresky",
+        "verified": false
+      },
+      {
+        "id": "994918961362939904",
+        "name": "SF",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1550548934262915072/CyDqZQy1_normal.jpg",
+        "username": "steffanwithfan",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "1493459339365195776",
+    "next_token": "b26v89c19zqg8o3fpe765f6t9yb9qhwvqu0o4tmsi7hj1",
+    "oldest_id": "1493281724159389697",
+    "result_count": 25
+  },
+  "errors": []
+}

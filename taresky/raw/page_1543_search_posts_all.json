@@ -1,0 +1,135 @@
+{
+  "collected_at_utc": "2026-11-27T02:38:59Z",
+  "collected_at_shanghai": "2026-11-27T10:38:59+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "/cursor/stores/user/grok-bot/agents/898997d6-7db9-4848-8f4f-e163f93ec083/assets/01M8DDX9P5RZ5C75W74P8FCT2X.txt",
+  "request": {
+    "query": "from:taresky",
+    "start_time": "2013-06-01T00:00:00Z",
+    "end_time": "2013-07-01T00:00:00Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": null,
+    "window_label": "2013-06"
+  },
+  "data": [
+    {
+      "author_id": "368245720",
+      "conversation_id": "350599570138468356",
+      "created_at": "2013-06-28T13:00:26.000Z",
+      "edit_history_tweet_ids": [
+        "350599570138468356"
+      ],
+      "id": "350599570138468356",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "别在意",
+      "url": "https://x.com/taresky/status/350599570138468356"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "349018633969741824",
+      "created_at": "2013-06-24T04:18:21.000Z",
+      "edit_history_tweet_ids": [
+        "349018633969741824"
+      ],
+      "id": "349018633969741824",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "啊哈 ，新头像",
+      "url": "https://x.com/taresky/status/349018633969741824"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "348253172915126275",
+      "created_at": "2013-06-22T01:36:41.000Z",
+      "edit_history_tweet_ids": [
+        "348253172915126275"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 20,
+            "id": "779507667760914432",
+            "start": 10,
+            "username": "Hazel_Zhu"
+          }
+        ]
+      },
+      "id": "348253172915126275",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "…… 这都墙 RT @Hazel_Zhu: Win8 Windows Defender的更新服务器居然被墙了，TG我操你妈！！",
+      "url": "https://x.com/taresky/status/348253172915126275"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "342107092490002433",
+      "created_at": "2013-06-05T02:34:21.000Z",
+      "edit_history_tweet_ids": [
+        "342107092490002433"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "1282705228442202113",
+            "start": 0,
+            "username": "Cattyhouse"
+          }
+        ]
+      },
+      "id": "342107092490002433",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@Cattyhouse 曝光和对焦独立，这点很多时候用得到啊。",
+      "url": "https://x.com/taresky/status/342107092490002433"
+    }
+  ],
+  "includes": {
+    "users": [
+      {
+        "id": "368245720",
+        "name": "𝘁𝗮𝗿𝗲𝘀𝗸𝘆",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1218904499315564544/hdVJuLX-_normal.jpg",
+        "username": "taresky",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "350599570138468356",
+    "next_token": "1jzu9lk96gu5npw0ku0u6cqc84goqogdqc8lzp9k3khp",
+    "oldest_id": "342107092490002433",
+    "result_count": 4
+  },
+  "errors": []
+}

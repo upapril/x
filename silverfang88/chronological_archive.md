@@ -1,7 +1,16 @@
 # @silverfang88 chronological index
 
-19848 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+19857 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2125663069963686187` | 2026-11-26 02:49:03 GMT+8 | quote | https://x.com/silverfang88/status/2125663069963686187 | 算力市场上线了 @polymarket 开始博弈芯片预期和远期价格  😂 传统金融和预测市场的完美融合 https://t.co/WiXtxHkVq1
+- `2125640200110170221` | 2026-11-26 01:18:10 GMT+8 | original | https://x.com/silverfang88/status/2125640200110170221 | FCC批准了SpaceX的太空数据中心 魔幻，这也是创造了历史  政府机构正式走向星辰大海😂 https://t.co/7ATOMrnhlS
+- `2125619713527177717` | 2026-11-25 23:56:46 GMT+8 | original | https://x.com/silverfang88/status/2125619713527177717 | 这里是个底部平台其实对谁都好 这里跌破了不就是大满输剧本吗  😂
+- `2125584243262906450` | 2026-11-25 21:35:49 GMT+8 | original | https://x.com/silverfang88/status/2125584243262906450 | 美股盘前  如果现在全部AI跌破砸归零 泡沫彻底破裂  我们又回到2022年的冬天 一个长达三年多的熊市  如果Leopold是Su Zhu 那黄仁勋就是Do Kwon 谁是SBF？
+- `2125548429669695889` | 2026-11-25 19:13:31 GMT+8 | quote | https://x.com/silverfang88/status/2125548429669695889 | 以后比赛更有意思了 Zeus回归 陪神王战到退役  飞天帝晚年要面对多个准帝强者 多年的连番围剿 最终是否可以守护自己的荣誉 https://t.co/iKwtvSjilS
+- `2125531224651497487` | 2026-11-25 18:05:09 GMT+8 | original | https://x.com/silverfang88/status/2125531224651497487 | 谁在做AWSB的？ 想请教一些问题  一般本地销售都要求企业什么资质啊？
+- `2125460786932007132` | 2026-11-25 13:25:15 GMT+8 | original | https://x.com/silverfang88/status/2125460786932007132 | OpenAI 发布了一份 111 页的证明 矩阵乘法指数ω等于 9/4 这个问题在算法领域 可以说仅次于 P = NP  AI在这样加速发展下去 我们将在两个月后见证新的一年
+- `2125459920359506011` | 2026-11-25 13:21:48 GMT+8 | original | https://x.com/silverfang88/status/2125459920359506011 | 达里奥在ANT上市后 已经立刻乘坐私人飞机 前往意大利南部豪华度假村 开启了自己的假期⛱️
+- `2125458479838368146` | 2026-11-25 13:16:05 GMT+8 | original | https://x.com/silverfang88/status/2125458479838368146 | 美股观察  目前争论不休的就是 内存价格是否再次周期见顶 债权恶化明年新云能不能活着 NVDA、ANT如何重新定价  其实二级价格已经给答案了 存储就是已经定价了价格崩盘 回归出货周期了 这么果决的出货和砸盘 主力已经心里有答案了  只是散户不相信罢了 我之前也不信 但是杀估值太狠了 这已经只可能是杀盈利的逻辑了  目
 - `2125261591897870535` | 2026-11-25 00:13:43 GMT+8 | original | https://x.com/silverfang88/status/2125261591897870535 | Anthropic走的和山寨数码币子似的… 对美股大盘和指数的恶劣影响 还要持续一个季度  带崩一切的流动性抽取泵
 - `2125167165569655181` | 2026-11-24 17:58:30 GMT+8 | original | https://x.com/silverfang88/status/2125167165569655181 | 皇爷爷是大美第一猞猁孙 奸臣贝森特其实写了两个推荐信 一个是推荐Jensen，另一个… 猞猁孙支持哪个 他拿出来哪个  接下来大半年 还要闹出来多少夺嫡丑闻 敬请期待 https://t.co/CYAagN2f3j
 - `2125104075134144694` | 2026-11-24 13:47:48 GMT+8 | original | https://x.com/silverfang88/status/2125104075134144694 | 人家黄仁勋回归 你搁着又唱又跳的 穿得跟个鸡毛掸子似的 https://t.co/9Ix5ViC0rn

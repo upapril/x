@@ -1,7 +1,38 @@
 # @thankUcrypto chronological index
 
-7851 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+8061 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2125734858022658524` | 2026-11-26 07:34:19 GMT+8 | original | https://x.com/thankUcrypto/status/2125734858022658524 | 我自己上的海力士。 今天感恩节美股不开盘，海力士更好操作。公开账户英伟达是因为用户能跟满。 https://t.co/PJCxnbnp08
+- `2125656117061857666` | 2026-11-26 02:21:25 GMT+8 | original | https://x.com/thankUcrypto/status/2125656117061857666 | 应该算是最好最恐慌最杀追涨止损的位置了，启动时刻追了点。 看看市场判断这里是不是绝对底部了。 https://t.co/0TgoW8w1OW
+- `2125624614202294474` | 2026-11-26 00:16:14 GMT+8 | reply | https://x.com/thankUcrypto/status/2125624614202294474 | 我自己叨叨这一个月防守我自己却一直在新高。。。
+- `2125624454336413856` | 2026-11-26 00:15:36 GMT+8 | original | https://x.com/thankUcrypto/status/2125624454336413856 | 嘴巴上都说防守要防守，真出行情就我梭的最大。。🥲
+- `2125606464601624815` | 2026-11-25 23:04:07 GMT+8 | original | https://x.com/thankUcrypto/status/2125606464601624815 | 神秘力量这时候护盘，难道美股有救了？
+- `2125585392997151104` | 2026-11-25 21:40:23 GMT+8 | reply | https://x.com/thankUcrypto/status/2125585392997151104 | @LIZHIGE2026 我那时候回去就深呼吸了十分钟，我不抽烟，亏多了主要靠深呼吸调节。
+- `2125574331514372372` | 2026-11-25 20:56:26 GMT+8 | reply | https://x.com/thankUcrypto/status/2125574331514372372 | @XXAntiWar 我先跑一步🥲那晚英伟达就损了。 要是那晚财报前黄仁勋就回归，咱们得赚多少🥲
+- `2125573449867522225` | 2026-11-25 20:52:56 GMT+8 | reply | https://x.com/thankUcrypto/status/2125573449867522225 | @0xKevin00 说实话，我的群没要求一点交易量，纯粹过个门槛就能进。 我要是收群费，现在一年两个亿都能收得出来，我的交易不是分析师哦
+- `2125572812622762466` | 2026-11-25 20:50:24 GMT+8 | reply | https://x.com/thankUcrypto/status/2125572812622762466 | https://t.co/Do25OhlfSz
+- `2125572112970916201` | 2026-11-25 20:47:37 GMT+8 | original | https://x.com/thankUcrypto/status/2125572112970916201 | 人性就是这样的。手里 1 万美金开始带单的时候，评论区都在骂我嫌我拿出来做交易的钱太少了，说我要割韭菜吃粉丝分润带粉丝爆仓了。 做到大几千万了，随便开一单不带杠杆赚几百万了，又说我本金太多了，他要是有这么多本金他赚的比我还多。  这种人我真想不明白为什么会活在这个市场上，可能我赚的就是这些人的钱吧。
+- `2125559708119658635` | 2026-11-25 19:58:20 GMT+8 | reply | https://x.com/thankUcrypto/status/2125559708119658635 | @BlockBeatsAsia 说实在的，你这个做的确实好。比生搬个观点好多了。现在还有好多傻逼说看我62000抄底被套了找我赔钱呢
+- `2125530800863232259` | 2026-11-25 18:03:28 GMT+8 | reply | https://x.com/thankUcrypto/status/2125530800863232259 | @uniswap12 不提现哪敢这么大力梭哈操作，又归零了这次我直接跳楼，自己不是纯傻逼了么
+- `2125496697489084423` | 2026-11-25 15:47:57 GMT+8 | reply | https://x.com/thankUcrypto/status/2125496697489084423 | @luckybb88 我太菜了不敢去
+- `2125487306824110530` | 2026-11-25 15:10:38 GMT+8 | reply | https://x.com/thankUcrypto/status/2125487306824110530 | @tsexiao 提不了就自己先看公告或者问客服。。 https://t.co/GJ1WYsN0qO
+- `2125486841977860505` | 2026-11-25 15:08:47 GMT+8 | reply | https://x.com/thankUcrypto/status/2125486841977860505 | @ksuhd180975 有钱谁几把直播
+- `2125470598801629572` | 2026-11-25 14:04:14 GMT+8 | reply | https://x.com/thankUcrypto/status/2125470598801629572 | @0xVeryBigOrange 如果微策略自己市值比他持有的比特币价值还低。 不一定是他股价低了，而是比特币价格贵了。。
+- `2125466622991405235` | 2026-11-25 13:48:26 GMT+8 | reply | https://x.com/thankUcrypto/status/2125466622991405235 | @Btc_kking 都一样，只差一趟顺风车。
+- `2125465271091843498` | 2026-11-25 13:43:04 GMT+8 | reply | https://x.com/thankUcrypto/status/2125465271091843498 | @El1venC @ppzxaqqp 庆幸自己 26 年赚的钱。27 年要是这几个交易所开始 接 CRS，那 27 年开始这批人就惨了。
+- `2125463260048826812` | 2026-11-25 13:35:05 GMT+8 | quote | https://x.com/thankUcrypto/status/2125463260048826812 | 谢谢支持， 我自己都没留 25 万美金翻倍到 50 万美金那单doge，你居然留了😂 https://t.co/9uLwTWDV6D
+- `2125463127244607761` | 2026-11-25 13:34:33 GMT+8 | quote | https://x.com/thankUcrypto/status/2125463127244607761 | 谢谢支持， 我自己都没留 25 万美金翻倍到 50 要美金那单doge，你居然留了😂 https://t.co/9uLwTWDV6D
+- `2125462499499892897` | 2026-11-25 13:32:03 GMT+8 | reply | https://x.com/thankUcrypto/status/2125462499499892897 | @ppzxaqqp 房是每一轮赚上千万的时候买的，防止自己归零。这一轮赚 3000 万我立马买 1850 万的房防止返贫。。币圈就留了 100 万美金。
+- `2125460334937006417` | 2026-11-25 13:23:27 GMT+8 | reply | https://x.com/thankUcrypto/status/2125460334937006417 | @EnriquezHa46572 挺多的，感谢信收不过来，老外比国人还多。。。
+- `2125459001915945156` | 2026-11-25 13:18:09 GMT+8 | reply | https://x.com/thankUcrypto/status/2125459001915945156 | @kaspa003210 谢谢❤️
+- `2125458457054916647` | 2026-11-25 13:15:59 GMT+8 | reply | https://x.com/thankUcrypto/status/2125458457054916647 | @guo22050 算进去了
+- `2125457309149331569` | 2026-11-25 13:11:26 GMT+8 | reply | https://x.com/thankUcrypto/status/2125457309149331569 | 我记得 4.19 那天 zachxbt曝光rave控盘，我是最积极的一个，立马参与互动回复引用，我那条引用也是中文区浏览量最多的一条，然后BG CEO和币安CEOrichteng 关注了那个事，这RAVE 也就一路砸，我就一路空。也算是借了事件的东风了。 直播的时候还让粉丝们一起互动转发，促成了这事。。
+- `2125455970709176511` | 2026-11-25 13:06:07 GMT+8 | original | https://x.com/thankUcrypto/status/2125455970709176511 | 可惜，广场直播回放每场最多八小时。我之前平均每天直播时长13小时，就纯拿这1万美金做。 4.19号吧，给机会了，RAVE做空底部再做多1 万-25 万。然后后面做了doge 到了 50 万，把信心做回来了。 这还是全程直播有录像的，没录像的部分就是超过八小时最高时长了。  再往后兜兜转转 最后剩几万u 提了一半去买车。
+- `2125453288783184059` | 2026-11-25 12:55:27 GMT+8 | reply | https://x.com/thankUcrypto/status/2125453288783184059 | 现在打开聪明钱会是 30D PNL TOP1。 。
+- `2125452886713004256` | 2026-11-25 12:53:51 GMT+8 | reply | https://x.com/thankUcrypto/status/2125452886713004256 | @0xCzyan 其实半年。。4.19 号开始起飞的
+- `2125452445782577659` | 2026-11-25 12:52:06 GMT+8 | reply | https://x.com/thankUcrypto/status/2125452445782577659 | @dylanwyc 我三套房全款，其实 2400 万是有的。但是卖估计卖不上这个价，折个中。
+- `2125445338215694389` | 2026-11-25 12:23:52 GMT+8 | original | https://x.com/thankUcrypto/status/2125445338215694389 | 其实也没啥，不加小号只是这个交易账号现在 4800 万，股票放了1400万，现金1200万，房子2000万。 毛算差600万，房子算点折旧应该是800万。  昨天算完，这和1亿其实没啥区别了，熊一段时间抄底，可能就1.5-2亿了。  现在的账户这7M是这个月纯利润，周一把九月份放在币圈的本金提了，因为有朋友需要，还多提
+- `2125439942860144935` | 2026-11-25 12:02:25 GMT+8 | original | https://x.com/thankUcrypto/status/2125439942860144935 | 还差800万。
 - `2125251545931681949` | 2026-11-24 23:33:48 GMT+8 | original | https://x.com/thankUcrypto/status/2125251545931681949 | 牛市赚钱不兴奋，因为自己心里也怕熊市的时候死了。 熊市有钱是真的狠爽，等着遍地黄金就可以了。  空仓，等风来。
 - `2125238828441227455` | 2026-11-24 22:43:16 GMT+8 | original | https://x.com/thankUcrypto/status/2125238828441227455 | 走早了。 https://t.co/mqm8mDC2tI
 - `2125183975757119963` | 2026-11-24 19:05:18 GMT+8 | original | https://x.com/thankUcrypto/status/2125183975757119963 | 我炒 a 股真是一窍不通，只能选哥美股强关联的产业。 但是一路，300-700-1000-1400-2000，一路相当于马丁一直加仓。才加到这时候解套跑的。 不准备买大 A 个股了，等着便宜了买股指。
@@ -7853,3 +7884,182 @@
 - `1625043590899707904` | 2023-02-13 16:05:58 GMT+8 | reply | https://x.com/thankUcrypto/status/1625043590899707904 | @wublockchain12 非常有针对性
 - `1608771876050055168` | 2022-12-30 18:27:59 GMT+8 | reply | https://x.com/thankUcrypto/status/1608771876050055168 | @xcl2022 请问3万亿外汇不翼而飞是哪里的信息，有出处吗，我想深入了解一下，我搜了几个引擎“3万亿”没检索到对应的数据。
 - `1608763604010176512` | 2022-12-30 17:55:07 GMT+8 | reply | https://x.com/thankUcrypto/status/1608763604010176512 | @yonghaochen168 加P受害者之一吧
+- `1595618827932270593` | 2022-11-24 11:22:28 GMT+8 | reply | https://x.com/thankUcrypto/status/1595618827932270593 | @maid_crypto 且APE原定在10月的大额解锁也被延期了，具体时间未知，估计在等质押量上来以后解锁去砸盘
+- `1595618363979374592` | 2022-11-24 11:20:37 GMT+8 | reply | https://x.com/thankUcrypto/status/1595618363979374592 | @maid_crypto 除了机制外，目前北美用户无法进行质押。为了应对USA的审查
+- `1595016713539567616` | 2022-11-22 19:29:53 GMT+8 | reply | https://x.com/thankUcrypto/status/1595016713539567616 | @Super4DeFi 不一定是🏳️投降，他合约仓位估计赚够了都。。随时还了都是赚。
+- `1594920898645331969` | 2022-11-22 13:09:09 GMT+8 | reply | https://x.com/thankUcrypto/status/1594920898645331969 | @terryharmonic 非常明显，我是其他人
+- `1594571019473149952` | 2022-11-21 13:58:51 GMT+8 | reply | https://x.com/thankUcrypto/status/1594571019473149952 | @NoodleofBinance 11号的消息，14号提案。是狗链
+- `1594569735630647299` | 2022-11-21 13:53:45 GMT+8 | reply | https://x.com/thankUcrypto/status/1594569735630647299 | @NoodleofBinance ？
+- `1594531824512139266` | 2022-11-21 11:23:06 GMT+8 | reply | https://x.com/thankUcrypto/status/1594531824512139266 | @liangxied 不是。。你等几年有机植物肉不是随便吃，口感和真肉差不多还健康
+- `1593261348875423744` | 2022-11-17 23:14:41 GMT+8 | reply | https://x.com/thankUcrypto/status/1593261348875423744 | @taibailin 猛的，我关注了
+- `1591996355056381953` | 2022-11-14 11:28:03 GMT+8 | quote | https://x.com/thankUcrypto/status/1591996355056381953 | 毛的被对敲，会选AXS对敲？明显做市商暴力拉盘吸引流动性后跑路 https://t.co/wpIkpqj7nh
+- `1591994908680019970` | 2022-11-14 11:22:18 GMT+8 | reply | https://x.com/thankUcrypto/status/1591994908680019970 | @liangxied 凉兮，你前女友跟你那么久，还陪酒养家。。不复合没事，不至于挂她出来让她成笑话吧。她比你前面那些好100倍了，何至于挖苦她呢，对你自己没好处，只会让人觉得你是忘恩负义者。
+- `1591311646131384321` | 2022-11-12 14:07:16 GMT+8 | reply | https://x.com/thankUcrypto/status/1591311646131384321 | @maid_crypto 背锅侠都找好了哈哈
+- `1591307608794992640` | 2022-11-12 13:51:13 GMT+8 | reply | https://x.com/thankUcrypto/status/1591307608794992640 | @maid_crypto 还有至少3笔，账户里还有1600万美金link
+- `1590166748942446593` | 2022-11-09 10:17:51 GMT+8 | reply | https://x.com/thankUcrypto/status/1590166748942446593 | @maid_crypto 昂波里窝波！ https://t.co/sMjod6PXfY
+- `1589528081370578947` | 2022-11-07 16:00:01 GMT+8 | reply | https://x.com/thankUcrypto/status/1589528081370578947 | @wufantouzi K线信心价，跌破后不只是散户，机构都对sbf没信心了。
+- `1588552831392677888` | 2022-11-04 23:24:43 GMT+8 | reply | https://x.com/thankUcrypto/status/1588552831392677888 | @maid_crypto 路透社黑闻不多，主要是主流媒体是否会去转发这个文章。 假的也影响行情。参考辣条沃尔玛事件
+- `1588550371244666881` | 2022-11-04 23:14:57 GMT+8 | reply | https://x.com/thankUcrypto/status/1588550371244666881 | @maid_crypto @binance 卧槽
+- `1588550354530373632` | 2022-11-04 23:14:53 GMT+8 | reply | https://x.com/thankUcrypto/status/1588550354530373632 | @maid_crypto @binance Wicao
+- `1587317350562353152` | 2022-11-01 13:35:21 GMT+8 | reply | https://x.com/thankUcrypto/status/1587317350562353152 | @wdctlllltcdw 没错，推特加支付的形态就是微信。微信也是大陆唯一在非支付领域打残支付宝的产品。可以说从社交产品切入支付赛道已经有成功案例。
+- `1587290875989671936` | 2022-11-01 11:50:09 GMT+8 | reply | https://x.com/thankUcrypto/status/1587290875989671936 | @0xSidaaa 拿散户的钱拉盘，赢了和散户91分账。
+- `1587275813182795778` | 2022-11-01 10:50:18 GMT+8 | reply | https://x.com/thankUcrypto/status/1587275813182795778 | @liyachao1218 @phyrexni 鲍威尔和拜登都不是一个党派的，政治压力是啥。。
+- `1586613398464532480` | 2022-10-30 14:58:06 GMT+8 | reply | https://x.com/thankUcrypto/status/1586613398464532480 | @OuyangZhuaibai 居然只卖了2成！
+- `1586597892424232962` | 2022-10-30 13:56:29 GMT+8 | reply | https://x.com/thankUcrypto/status/1586597892424232962 | @liangxied 声明一下我可不是你朋友。是你朋友抄了我想法罢了 https://t.co/JxjEV1xcos
+- `1585829717759836162` | 2022-10-28 11:04:02 GMT+8 | reply | https://x.com/thankUcrypto/status/1585829717759836162 | @liangxied 增发U至少链上还能看到，无论是不是拿真钱增发的，体验金这东西那就可真的是CEX自己才知道了，盘口上突然多了1个亿合约挂单你以为机构进场了，结果是体验金。那这波反弹行情是不是也是体验金推动的呢？
+- `1585829463379410949` | 2022-10-28 11:03:02 GMT+8 | reply | https://x.com/thankUcrypto/status/1585829463379410949 | 增发U至少链上还能看到，无论是不是拿真钱增发的，体验金这东西那就可真的是CEX自己才知道了，盘口上突然多了1个亿合约挂单你以为机构进场了，结果是体验金。那这波反弹行情是不是也是体验金推动的呢？
+- `1585829240892575745` | 2022-10-28 11:02:08 GMT+8 | reply | https://x.com/thankUcrypto/status/1585829240892575745 | 试问在证券市场，能允许虚空买盘/卖盘出现吗？今天发15万U的体验金，明天发150个BTC体验体验？ 后天再来1.5亿体验金挂一挂虚空托单，让大家都以为机构进场了？ 如果凉兮拿着15万U冲到深流动性差的山寨去，直接可以拉10%，对手盘是输给真实市场还是输给了虚拟数据呢？
+- `1585829210341269504` | 2022-10-28 11:02:01 GMT+8 | original | https://x.com/thankUcrypto/status/1585829210341269504 | 凉兮体验金这个事可以浅谈一下， 币不安的宣发部门把“体验金”居然能堂而皇之说出口，尤其是赠送大额体验金。 真实的交易市场下，平台发个体验金是没有成本的，du场赚的du场花，赌场只是吃不到体验金使用者的手续费。但是这带来的是大户的不信任，交易所平空给市场增加了15万U的流动性，无中生有。
+- `1585828395828379648` | 2022-10-28 10:58:47 GMT+8 | reply | https://x.com/thankUcrypto/status/1585828395828379648 | @liangxied https://t.co/7qeIpkvzTN
+- `1584869324832923648` | 2022-10-25 19:27:47 GMT+8 | reply | https://x.com/thankUcrypto/status/1584869324832923648 | @815267abc @liangxied 你到底在说啥。。你是不是回复错了。 我评论的是拿孙的钱还是自己去赚流量钱。 你这怎么我说张三你还能回个马嘴。
+- `1584860053181706240` | 2022-10-25 18:50:56 GMT+8 | reply | https://x.com/thankUcrypto/status/1584860053181706240 | @815267abc @liangxied 啊？ 做tk也能促进币圈发展啊，现在区别点是让大老板掏钱梭哈，还是让粉丝买单。你意思他原则是只打土豪，不割韭菜呗。
+- `1584743680857866242` | 2022-10-25 11:08:31 GMT+8 | reply | https://x.com/thankUcrypto/status/1584743680857866242 | @liangxied 虽然但是造句 虽然孙哥可以给你无限子弹，但是你自己tiktok做做短视频开开直播，赚的不比这要多么。。随便来几个老铁打赏一下一晚上也5万刀了，你这流量还需要别人提供啥子弹，真没玩儿明白吗。。
+- `1584500913145724928` | 2022-10-24 19:03:50 GMT+8 | reply | https://x.com/thankUcrypto/status/1584500913145724928 | @XiejiayinHuobi1 @liangxiyingying @justinsuntron 网页能不能看，
+- `1583074306556194816` | 2022-10-20 20:35:01 GMT+8 | reply | https://x.com/thankUcrypto/status/1583074306556194816 | @Hydway 老干爹败者组了，rng出局了。少一轮西恩多塔内战局，好事 https://t.co/gS5AVfMcT8
+- `1583065081494982656` | 2022-10-20 19:58:22 GMT+8 | reply | https://x.com/thankUcrypto/status/1583065081494982656 | @xuchonglang2022 这可能还会引起nft借贷应用的关联效应。。
+- `1582980312992055299` | 2022-10-20 14:21:31 GMT+8 | reply | https://x.com/thankUcrypto/status/1582980312992055299 | @Bitfatty 判定，截图为针😃
+- `1581616867797438464` | 2022-10-16 20:03:40 GMT+8 | reply | https://x.com/thankUcrypto/status/1581616867797438464 | @meta_mate8 茅台暴跌，这次喝的是红酒🍷
+- `1581270151554469889` | 2022-10-15 21:05:57 GMT+8 | original | https://x.com/thankUcrypto/status/1581270151554469889 | @sikke98 哈哈，难道不是针对的第一条 实盘吗
+- `1581268950544830466` | 2022-10-15 21:01:11 GMT+8 | original | https://x.com/thankUcrypto/status/1581268950544830466 | @sikke98 还是茂茂最猛
+- `1580960245320253443` | 2022-10-15 00:34:29 GMT+8 | reply | https://x.com/thankUcrypto/status/1580960245320253443 | @Hydway 在下 “这是松鼠吗”“现在是几级”亡
+- `1580959854713110538` | 2022-10-15 00:32:56 GMT+8 | reply | https://x.com/thankUcrypto/status/1580959854713110538 | @Hydway 哈哈，dota2圈同音梗，没那么容易懂，很冷笑话
+- `1580958907425357834` | 2022-10-15 00:29:10 GMT+8 | reply | https://x.com/thankUcrypto/status/1580958907425357834 | @Hydway 耶稣都不行，就只有god行了呀，god同音梗。
+- `1580957430527053824` | 2022-10-15 00:23:18 GMT+8 | reply | https://x.com/thankUcrypto/status/1580957430527053824 | @Hydway 你居然是尬得！
+- `1580873031773102081` | 2022-10-14 18:47:56 GMT+8 | reply | https://x.com/thankUcrypto/status/1580873031773102081 | @TechFlowPost 我的微信群都被封了，看了一下群友最后的消息，俩人在讨论梯子哪个好用。 我的天，就这？
+- `1580475413817499648` | 2022-10-13 16:27:57 GMT+8 | quote | https://x.com/thankUcrypto/status/1580475413817499648 | 牛的 https://t.co/sw4t9hIiCA
+- `1580469188744728576` | 2022-10-13 16:03:12 GMT+8 | reply | https://x.com/thankUcrypto/status/1580469188744728576 | @0xctzctk @VFHlFOlG8oECSSv 本该如此哈哈
+- `1580443455137845248` | 2022-10-13 14:20:57 GMT+8 | original | https://x.com/thankUcrypto/status/1580443455137845248 | 这是今年4月至今CPI数据和BTC波动的关联性数据。 结论：数据在预期内或高于预期，日内均大概率走跌势（当然上下插针也是有的，最后还是跌的更多一些）。这次CPI数据如何，尽在今晚8点半，拭目以待。 https://t.co/hL431Gt70o
+- `1580077651078701061` | 2022-10-12 14:07:23 GMT+8 | reply | https://x.com/thankUcrypto/status/1580077651078701061 | @maid_crypto 等着韭菜接盘么。。他咋不买100万个了😃
+- `1580029265575235587` | 2022-10-12 10:55:07 GMT+8 | reply | https://x.com/thankUcrypto/status/1580029265575235587 | @0xSidaaa 居然关键位置打码！！！AV都不敢这么打！！🥸
+- `1579790526752358400` | 2022-10-11 19:06:27 GMT+8 | reply | https://x.com/thankUcrypto/status/1579790526752358400 | @maid_crypto @SushiSwap @jaredgrey 你已经被我设置为特别关注 请一天至少推送10条有用的消息以取悦我这个粉丝谢谢😃
+- `1579763130712084482` | 2022-10-11 17:17:35 GMT+8 | reply | https://x.com/thankUcrypto/status/1579763130712084482 | @Rug500wu 看完了，阿姨其实就是广大韭菜
+- `1579513836851580931` | 2022-10-11 00:46:59 GMT+8 | reply | https://x.com/thankUcrypto/status/1579513836851580931 | @GongYouchai 10月15号解锁9000万u
+- `1579513726327484422` | 2022-10-11 00:46:32 GMT+8 | reply | https://x.com/thankUcrypto/status/1579513726327484422 | @GongYouchai 不是马上解锁了吗？几千万u呢
+- `1579358201145065472` | 2022-10-10 14:28:32 GMT+8 | reply | https://x.com/thankUcrypto/status/1579358201145065472 | @maid_crypto 没可能kucoin爆雷了，不愿透露姓名的网友说Kucoin账面上现金流近10E U，甚至还打算出千万营销费在世界杯前签约梅西；目前风波只是在做团队内部整合。 但是确实库铂的员工在各大职人平台宣泄暴力裁员情况，甚至涉及最新业务线KCC链。（熊市做个毛的新链，以太都没人玩儿还指望散户玩儿KCC？
+- `1579038335854444544` | 2022-10-09 17:17:31 GMT+8 | original | https://x.com/thankUcrypto/status/1579038335854444544 | @PentoDao 失业率低。。辩证思考是否也是人民不得不工作的一种体现？
+- `1578772651165683713` | 2022-10-08 23:41:46 GMT+8 | reply | https://x.com/thankUcrypto/status/1578772651165683713 | @meta_mate8 因为微博的国人币圈流量可以容纳万千神佛，粉丝想留就留，想断就断，不差一把香火。 推上的流量有限，散户不多，香火传承就要重视，就得打起来强。
+- `1578291850166775808` | 2022-10-07 15:51:14 GMT+8 | reply | https://x.com/thankUcrypto/status/1578291850166775808 | @CryptosLaowai 不升级pos就没故事讲，没大资金买货看多，800的时候会继续跌，并且汇率不会反弹在这段时间一直弱于大饼。
+- `1577110731707023360` | 2022-10-04 09:37:54 GMT+8 | reply | https://x.com/thankUcrypto/status/1577110731707023360 | @CryptosLaowai 69000下来有个下降趋势线，已经测试多次，今日19700附近再次测试
+- `1577106640469340160` | 2022-10-04 09:21:38 GMT+8 | reply | https://x.com/thankUcrypto/status/1577106640469340160 | @terryharmonic 养成个习惯，先点赞再看
+- `1576547226150588417` | 2022-10-02 20:18:44 GMT+8 | original | https://x.com/thankUcrypto/status/1576547226150588417 | @sikke_eth 是的 https://t.co/GHggv2IQWi
+- `1576245561560162304` | 2022-10-02 00:20:01 GMT+8 | reply | https://x.com/thankUcrypto/status/1576245561560162304 | @jxjx_520 怎么感觉你有点儿抑郁了？
+- `1575981593822232576` | 2022-10-01 06:51:06 GMT+8 | reply | https://x.com/thankUcrypto/status/1575981593822232576 | @XustY09ABXFJuLD 答应我，赌不能停
+- `1575852001073672193` | 2022-09-30 22:16:09 GMT+8 | original | https://x.com/thankUcrypto/status/1575852001073672193 | 这也行的？消息日赌一下呗。 #BTC https://t.co/onGBG09eqy
+- `1575779518681268224` | 2022-09-30 17:28:08 GMT+8 | original | https://x.com/thankUcrypto/status/1575779518681268224 | ETHW持仓新高又新高，车很重；资金费也是正的。 庄家希望散户一起跟着再赚一次钱吗 https://t.co/LOIZ3cVYCe
+- `1575771027811901441` | 2022-09-30 16:54:24 GMT+8 | quote | https://x.com/thankUcrypto/status/1575771027811901441 | 这个数据还是挺准的，但是事件频率太低 https://t.co/zZ2X8x5eRS
+- `1575768701055299586` | 2022-09-30 16:45:09 GMT+8 | reply | https://x.com/thankUcrypto/status/1575768701055299586 | @CryptosLaowai 已梭哈空，亏了自认倒霉QAQ
+- `1575768253896351751` | 2022-09-30 16:43:22 GMT+8 | reply | https://x.com/thankUcrypto/status/1575768253896351751 | @Kbeast420 测试到这里，大饼都没给向上突破。DXY一旦反抽，大饼有望新低测试。
+- `1575465237502828545` | 2022-09-29 20:39:18 GMT+8 | quote | https://x.com/thankUcrypto/status/1575465237502828545 | 多空双吃了，运气真不错 https://t.co/SnT3MqFkz8 https://t.co/Nx0VmFp3YF
+- `1575448206204235776` | 2022-09-29 19:31:37 GMT+8 | original | https://x.com/thankUcrypto/status/1575448206204235776 | 多单溜溜球了，空单进场 https://t.co/EPMwIkkrGo
+- `1575445994237411328` | 2022-09-29 19:22:50 GMT+8 | original | https://x.com/thankUcrypto/status/1575445994237411328 | ETHW双顶概率比较大，13附近关键承压位，我空进去了，合约价13损。  意淫一下庄家思路。庄家收集筹码时间只有4天，第一波拉14 出货7成，此处应该也就3成货没出了。现在拉到13附近也是好位置，可以考虑跑路了，剩下一地鸡毛；  希望不要被打脸 #ETHW  #BTC #BitFrog https://t.co/eaE
+- `1575389648213319680` | 2022-09-29 15:38:56 GMT+8 | reply | https://x.com/thankUcrypto/status/1575389648213319680 | @williamlab @yishi_oh  脑洞一开，直接互联网思维。有了市占率再谈第二轮融资
+- `1575389384886493184` | 2022-09-29 15:37:53 GMT+8 | reply | https://x.com/thankUcrypto/status/1575389384886493184 | @williamlab 照这个思路，硬件钱包好像也不错，不收项目方钱，自己发币。硬件钱包给个挖矿流程挖着，圈一波大钱。还可以把硬件钱包的市场占有率抢了。
+- `1575345637561815040` | 2022-09-29 12:44:03 GMT+8 | reply | https://x.com/thankUcrypto/status/1575345637561815040 | @heyibinance 居然是同款 https://t.co/K4cxiQvRxG
+- `1575057219485200386` | 2022-09-28 17:37:58 GMT+8 | original | https://x.com/thankUcrypto/status/1575057219485200386 | 语言的艺术有多重要。 外汇会议对美元提了一嘴有所贬值，然后大幅证明其他货币贬值更快，以此证明人民币非常强势。 不去好好和世界通用货币做比较，避重就轻的做个总结。 坏事能说成好事，这就是语言艺术的魅力了。 问题来了，市场认为人民币强势吗？ https://t.co/HSrVAwr0ao
+- `1575050700240801793` | 2022-09-28 17:12:04 GMT+8 | reply | https://x.com/thankUcrypto/status/1575050700240801793 | @BitFrogOfficial 茂茂大魔王
+- `1574989884904775680` | 2022-09-28 13:10:25 GMT+8 | reply | https://x.com/thankUcrypto/status/1574989884904775680 | @yishi_oh @dragonflyvc @RibbitCapital @hiFramework @Sky9Capital @FoliusVentures @etherealvc @coinbase @santiagoroel @fishkiller 太强了！
+- `1574722947717046272` | 2022-09-27 19:29:42 GMT+8 | reply | https://x.com/thankUcrypto/status/1574722947717046272 | @yishi_oh 乔布斯听了直接📱砸到他脸上
+- `1573332535773659136` | 2022-09-23 23:24:42 GMT+8 | reply | https://x.com/thankUcrypto/status/1573332535773659136 | @tiabitcoin 比特币，因为散户最喜欢左侧抄底
+- `1570805595548307457` | 2022-09-17 00:03:32 GMT+8 | reply | https://x.com/thankUcrypto/status/1570805595548307457 | @rayston92 项目方应该会先安排同类竞品的小额变量，比如目标是要赞助F1车队，应该在次级联赛车队找个标的做一下数据统计。 毕竟流量画像近乎一致，无论年龄 性别 专看赛事与参与菠菜 都高度统一。然后以小推大。 再有钱应该也不会直接烧吧
+- `1546681372281958400` | 2022-07-12 10:22:29 GMT+8 | reply | https://x.com/thankUcrypto/status/1546681372281958400 | @JieData_Com 加油，你们会成长为币圈最好的广播推之一
+- `1546681265880895490` | 2022-07-12 10:22:04 GMT+8 | repost | https://x.com/thankUcrypto/status/1546681265880895490 | RT @JieData_Com: 伙伴们，JieData的官方任何账号未刷过一个粉丝，因此我们期望该推文点赞数到达300， 转推到60，到达后我们将公布实时链上情况，评论区说脏话的会被迅速拉黑哟。
+- `1544649941661782016` | 2022-07-06 19:50:18 GMT+8 | reply | https://x.com/thankUcrypto/status/1544649941661782016 | @terryharmonic 干爆他们，戳穿他们本来面目
+- `1543033454995968001` | 2022-07-02 08:46:58 GMT+8 | reply | https://x.com/thankUcrypto/status/1543033454995968001 | @Dahuzi74686011 诡秘之主
+- `1542357769386201088` | 2022-06-30 12:02:02 GMT+8 | reply | https://x.com/thankUcrypto/status/1542357769386201088 | @Hydway 全面抵制疫情之 《试探》
+- `1542356669035732995` | 2022-06-30 11:57:40 GMT+8 | reply | https://x.com/thankUcrypto/status/1542356669035732995 | @a123456top 啥？欢乐斗地主都不玩儿高手场了吗
+- `1542345909052157952` | 2022-06-30 11:14:54 GMT+8 | original | https://x.com/thankUcrypto/status/1542345909052157952 | @GanQiang5 也可能币本位多 eth持仓量在9点开始涨了几千个 https://t.co/X7PwVaTM1y
+- `1541301982895280128` | 2022-06-27 14:06:43 GMT+8 | reply | https://x.com/thankUcrypto/status/1541301982895280128 | @Bitcorn369 币安热钱包多了这么多饼？
+- `1540217405061746689` | 2022-06-24 14:16:59 GMT+8 | reply | https://x.com/thankUcrypto/status/1540217405061746689 | @0xSidaaa 好玩的事情要发生了 https://t.co/CJVWDkZIrn
+- `1540216282103959552` | 2022-06-24 14:12:32 GMT+8 | original | https://x.com/thankUcrypto/status/1540216282103959552 | btcdom 山寨沸了有一段时间了，现在回头看看btcdom的回踩趋势线行为。后面几天是真正的牛回刺破下穿趋势线；还是。。 #btc #matic #sand https://t.co/PYb9DuqLAs
+- `1539454655758946304` | 2022-06-22 11:46:06 GMT+8 | reply | https://x.com/thankUcrypto/status/1539454655758946304 | @terryharmonic 跌📉！
+- `1539043668014661636` | 2022-06-21 08:32:59 GMT+8 | reply | https://x.com/thankUcrypto/status/1539043668014661636 | @paxuexi get
+- `1539041518375141378` | 2022-06-21 08:24:26 GMT+8 | reply | https://x.com/thankUcrypto/status/1539041518375141378 | @paxuexi 有点头肩顶意思了
+- `1539041386963447809` | 2022-06-21 08:23:55 GMT+8 | reply | https://x.com/thankUcrypto/status/1539041386963447809 | @qinbafrank 哈哈，这倒是。段永平看到在线大暴涨，他自己还被套着
+- `1539040114076094464` | 2022-06-21 08:18:51 GMT+8 | reply | https://x.com/thankUcrypto/status/1539040114076094464 | @qinbafrank 哥，新东方在线确实涨了10x，hk1797。 新东方没有
+- `1538336046936563712` | 2022-06-19 09:41:09 GMT+8 | reply | https://x.com/thankUcrypto/status/1538336046936563712 | @terryharmonic 哪尼！
+- `1537722352414273537` | 2022-06-17 17:02:32 GMT+8 | reply | https://x.com/thankUcrypto/status/1537722352414273537 | @kw666_2006 @EthanInMelb @phyrexni 也就是主要是多头被迫平仓。期货去影响价格，向下插针概率高于向上涨？
+- `1537581166118653953` | 2022-06-17 07:41:31 GMT+8 | reply | https://x.com/thankUcrypto/status/1537581166118653953 | @ouji25643897 一模一样
+- `1537028038080180225` | 2022-06-15 19:03:35 GMT+8 | reply | https://x.com/thankUcrypto/status/1537028038080180225 | @Dahuzi74686011 没错，其实是好事情
+- `1536191220761829376` | 2022-06-13 11:38:22 GMT+8 | reply | https://x.com/thankUcrypto/status/1536191220761829376 | @laban_li 朋友，这个是ethlong吧，不是short
+- `1532706863430750209` | 2022-06-03 20:52:47 GMT+8 | reply | https://x.com/thankUcrypto/status/1532706863430750209 | @FFtB_26 可以
+- `1532259802407022592` | 2022-06-02 15:16:19 GMT+8 | reply | https://x.com/thankUcrypto/status/1532259802407022592 | @Keyshotvv 评论比点赞少系列，赶紧给你点个赞，你亏钱的时候太少了哈哈
+- `1532144932122529792` | 2022-06-02 07:39:52 GMT+8 | reply | https://x.com/thankUcrypto/status/1532144932122529792 | @VFHlFOlG8oECSSv 往下看完了，就是这里
+- `1531848931138600960` | 2022-06-01 12:03:40 GMT+8 | reply | https://x.com/thankUcrypto/status/1531848931138600960 | @VFHlFOlG8oECSSv 有没有一种可能，现在在这里 https://t.co/QBRVgui1cU
+- `1531214057327321088` | 2022-05-30 18:00:54 GMT+8 | reply | https://x.com/thankUcrypto/status/1531214057327321088 | @Longa1l @hedengftw 这里的31328说的是收盘价哈
+- `1531213949097480193` | 2022-05-30 18:00:28 GMT+8 | original | https://x.com/thankUcrypto/status/1531213949097480193 | @Longa1l @hedengftw 因为td9是下周出，也就是td8一般不会涨过四周的收盘价，也就是31328，现在向上空间没有多少了。当然，如果断9就是另一回事了。
+- `1530227540354248704` | 2022-05-28 00:40:50 GMT+8 | reply | https://x.com/thankUcrypto/status/1530227540354248704 | @phyrexni 币圈直接这么理解，美股是大饼 大饼是主流。当大饼真正反弹初期，主流是被吸血状态。
+- `1529894768712372224` | 2022-05-27 02:38:31 GMT+8 | reply | https://x.com/thankUcrypto/status/1529894768712372224 | @Keyshotvv 撞枪口上了
+- `1529894597953875970` | 2022-05-27 02:37:50 GMT+8 | reply | https://x.com/thankUcrypto/status/1529894597953875970 | @Keyshotvv 哈哈哈哈哈哈，
+- `1529801119253180417` | 2022-05-26 20:26:23 GMT+8 | original | https://x.com/thankUcrypto/status/1529801119253180417 | OKX合约榜第四了。。 https://t.co/oz2bH9Am0j
+- `1529799227521368064` | 2022-05-26 20:18:52 GMT+8 | reply | https://x.com/thankUcrypto/status/1529799227521368064 | @terryharmonic 概率比较小，不过确实在这个楔形下沿 https://t.co/4cv3lLIuNH
+- `1529668246063833088` | 2022-05-26 11:38:24 GMT+8 | reply | https://x.com/thankUcrypto/status/1529668246063833088 | @YourAirdropEth 多久快照
+- `1529115319658090496` | 2022-05-24 23:01:16 GMT+8 | reply | https://x.com/thankUcrypto/status/1529115319658090496 | @Keyshotvv 美股这么狠，大饼震幅都才2个点
+- `1529068820073066496` | 2022-05-24 19:56:30 GMT+8 | reply | https://x.com/thankUcrypto/status/1529068820073066496 | @bitfish 熊2
+- `1529041466013585408` | 2022-05-24 18:07:48 GMT+8 | reply | https://x.com/thankUcrypto/status/1529041466013585408 | @Jay_OKX @tradingview @Snapchat @gaborgurbacs 你好，提交了一个你们新的功能社区实盘的一个安全性bug，请查看私信
+- `1528850424895541249` | 2022-05-24 05:28:40 GMT+8 | reply | https://x.com/thankUcrypto/status/1528850424895541249 | @FFtB_26 居然醒这么早
+- `1527510571326640128` | 2022-05-20 12:44:34 GMT+8 | reply | https://x.com/thankUcrypto/status/1527510571326640128 | @Keyshotvv 有个趋势线阻力，以太也是同步的 https://t.co/91XlpqDpR8
+- `1526935924096966657` | 2022-05-18 22:41:08 GMT+8 | reply | https://x.com/thankUcrypto/status/1526935924096966657 | @Keyshotvv 跌破我都没等，直接空了 https://t.co/xusycjYxci
+- `1526934583551270912` | 2022-05-18 22:35:48 GMT+8 | reply | https://x.com/thankUcrypto/status/1526934583551270912 | @Keyshotvv 哈哈
+- `1526228869732134912` | 2022-05-16 23:51:33 GMT+8 | reply | https://x.com/thankUcrypto/status/1526228869732134912 | @Keyshotvv 梭了，亏不了2070损
+- `1526121877998997504` | 2022-05-16 16:46:24 GMT+8 | reply | https://x.com/thankUcrypto/status/1526121877998997504 | @phyrexni 也就是这个大多头的币迟早还回去
+- `1525156531527856131` | 2022-05-14 00:50:27 GMT+8 | reply | https://x.com/thankUcrypto/status/1525156531527856131 | @FFtB_26 确实确实，美股周一还要低开，大饼可能还要跌
+- `1525153665480175616` | 2022-05-14 00:39:04 GMT+8 | reply | https://x.com/thankUcrypto/status/1525153665480175616 | @likeke0305 @FFtB_26 真牛市周期，不会跟美股同步。真熊市周期也是先一步熊
+- `1525153043003473920` | 2022-05-14 00:36:36 GMT+8 | reply | https://x.com/thankUcrypto/status/1525153043003473920 | @FFtB_26 Ma30完美 https://t.co/3R81KN6acR
+- `1525152338192633856` | 2022-05-14 00:33:48 GMT+8 | reply | https://x.com/thankUcrypto/status/1525152338192633856 | @likeke0305 @FFtB_26 就1个小时，够不
+- `1525152280831574016` | 2022-05-14 00:33:34 GMT+8 | reply | https://x.com/thankUcrypto/status/1525152280831574016 | @likeke0305 @FFtB_26 现在呢？
+- `1525113873744863234` | 2022-05-13 22:00:57 GMT+8 | reply | https://x.com/thankUcrypto/status/1525113873744863234 | @FFtB_26 刚巧spx要摸4000了
+- `1525113718278762496` | 2022-05-13 22:00:20 GMT+8 | reply | https://x.com/thankUcrypto/status/1525113718278762496 | @FFtB_26 比特币在摸4小时ma30了，历史上大底第一次去摸都没一次性突破过
+- `1525101213917753345` | 2022-05-13 21:10:39 GMT+8 | reply | https://x.com/thankUcrypto/status/1525101213917753345 | @TingHu888 now
+- `1524952689162846208` | 2022-05-13 11:20:28 GMT+8 | reply | https://x.com/thankUcrypto/status/1524952689162846208 | @0xcryptowizard 也就是说，当区块停止的那一刻，就不会再有负螺旋发生，而应该是震荡，并且伴随着套利者的杠杆借空还币和做空资金退去，luna会在这个价格底部到上方某个价格震荡
+- `1524951151732330496` | 2022-05-13 11:14:21 GMT+8 | reply | https://x.com/thankUcrypto/status/1524951151732330496 | @bitfish 学到了，套利工具使用要趁早，链上的机会实在太多。真跑起套利赚的盆满钵满的不是那些后面入场的，而是链上长期套利的
+- `1522827704046817281` | 2022-05-07 14:36:32 GMT+8 | reply | https://x.com/thankUcrypto/status/1522827704046817281 | @FFtB_26 有道理，但是利弗莫尔当时的杠杆没凉子这么高。
+- `1522818438229422081` | 2022-05-07 13:59:42 GMT+8 | reply | https://x.com/thankUcrypto/status/1522818438229422081 | @FFtB_26 凉子都能和利弗莫尔比 https://t.co/fgAaWtt9AZ
+- `1522804179919458304` | 2022-05-07 13:03:03 GMT+8 | reply | https://x.com/thankUcrypto/status/1522804179919458304 | @Keyshotvv 空luna，没烦恼哦K大；刚跌破
+- `1522255798105038858` | 2022-05-06 00:43:59 GMT+8 | reply | https://x.com/thankUcrypto/status/1522255798105038858 | @0xCryptoChan 你说有没有一种可能，btc真的从大牛进大熊跌破2万8； U占率会长期保持高位？
+- `1519945957772726272` | 2022-04-29 15:45:30 GMT+8 | reply | https://x.com/thankUcrypto/status/1519945957772726272 | @jianshubiji 这么看的话，ape一个地的价值在2.2ETH左右；如果mint不完，考虑还有空投的土地；那破发确实还是大概率事件
+- `1517388490731753472` | 2022-04-22 14:23:02 GMT+8 | original | https://x.com/thankUcrypto/status/1517388490731753472 | I just joined the @communi3_io NFT Project, technology that helps create vibrant, engaged and collaborative communities in Web3.  Join us here: https://t.co/98H
+- `1517336173768679424` | 2022-04-22 10:55:09 GMT+8 | reply | https://x.com/thankUcrypto/status/1517336173768679424 | @NBAxNFT when revealed？4-22 xx xx xx？
+- `1515940872247918595` | 2022-04-18 14:30:43 GMT+8 | reply | https://x.com/thankUcrypto/status/1515940872247918595 | @CallmePope p皇，最近推特没咋更新呀，出去旅游了吗，好想你
+- `1504707192728920064` | 2022-03-18 14:32:05 GMT+8 | repost | https://x.com/thankUcrypto/status/1504707192728920064 | RT @Xia0Hul1: 鉴于很多人传这张图，说这个夹子上辈子拯救了地球。。。那么我来解释一下这个是怎么个回事儿。。。 https://t.co/XMauZBj6Wf
+- `1496836368374251520` | 2022-02-24 21:16:14 GMT+8 | reply | https://x.com/thankUcrypto/status/1496836368374251520 | @terryharmonic Tv花钱买排名，给你买曝光哈哈
+- `1496836301378646022` | 2022-02-24 21:15:58 GMT+8 | reply | https://x.com/thankUcrypto/status/1496836301378646022 | @terryharmonic 开心啊
+- `1495443774067322886` | 2022-02-21 01:02:34 GMT+8 | reply | https://x.com/thankUcrypto/status/1495443774067322886 | @phyrexni @TingHu888 @Martian_Han @YeYang55573689 @TutuCrypto 只能取消特别关注了，只关注推文 https://t.co/xPCaghFXDf
+- `1494701278072500225` | 2022-02-18 23:52:09 GMT+8 | original | https://x.com/thankUcrypto/status/1494701278072500225 | @LBW_55Kai 开哥这样吧，要么签名照 要么开哥的晚餐
+- `1493766550922272769` | 2022-02-16 09:57:53 GMT+8 | reply | https://x.com/thankUcrypto/status/1493766550922272769 | @tiabitcoin 提大早日康复
+- `1493507897044922369` | 2022-02-15 16:50:05 GMT+8 | reply | https://x.com/thankUcrypto/status/1493507897044922369 | @charles48011843 x2y2空投发完了吗？
+- `1493506393525338112` | 2022-02-15 16:44:06 GMT+8 | reply | https://x.com/thankUcrypto/status/1493506393525338112 | @jackywong1413 @Eric69556677 @the_x2y2 空投什么时候发呀
+- `1493087217740238848` | 2022-02-14 12:58:27 GMT+8 | reply | https://x.com/thankUcrypto/status/1493087217740238848 | @JieData_Com 钱包整理
+- `1493086737827909636` | 2022-02-14 12:56:33 GMT+8 | reply | https://x.com/thankUcrypto/status/1493086737827909636 | @FTX_Official Yep,me
+- `1491648256295591939` | 2022-02-10 13:40:32 GMT+8 | reply | https://x.com/thankUcrypto/status/1491648256295591939 | @terryharmonic 13号etc硬分叉了。这时候纯图形不太好做，主力的拉盘意图比较明显
+- `1488007010104664069` | 2022-01-31 12:31:31 GMT+8 | reply | https://x.com/thankUcrypto/status/1488007010104664069 | @HPzhangbin @terryharmonic 你也太机智了吧。。
+- `1487740822464380929` | 2022-01-30 18:53:47 GMT+8 | reply | https://x.com/thankUcrypto/status/1487740822464380929 | @phyrexni @Cheng75663835 好的，纯粹资金在流入来看，没在这时候大拉盘，那就是回踩或突破后进行意识统一，再使用。至少未来几周波动率会比这几周大
+- `1487735011688136704` | 2022-01-30 18:30:42 GMT+8 | reply | https://x.com/thankUcrypto/status/1487735011688136704 | @phyrexni @Cheng75663835 类似这种日线级别的大跌趋势，是否大概率会做一次深度回踩，将多数抄底盘洗掉再拉？日线macd的二次背离
+- `1485789971244281857` | 2022-01-25 09:41:48 GMT+8 | reply | https://x.com/thankUcrypto/status/1485789971244281857 | @CallmePope p皇终于！
+- `1485483312126644224` | 2022-01-24 13:23:15 GMT+8 | reply | https://x.com/thankUcrypto/status/1485483312126644224 | @Dahuzi74686011 踢的大饼
+- `1485428572651077632` | 2022-01-24 09:45:44 GMT+8 | reply | https://x.com/thankUcrypto/status/1485428572651077632 | @terryharmonic 来咯，美股开盘回光返照了一下，指数期货可能继续跳水
+- `1485296984718147585` | 2022-01-24 01:02:51 GMT+8 | reply | https://x.com/thankUcrypto/status/1485296984718147585 | @0xCryptoChan 时间维度有点儿短
+- `1485115474144681984` | 2022-01-23 13:01:35 GMT+8 | reply | https://x.com/thankUcrypto/status/1485115474144681984 | @terryharmonic 推特谣言，shib接入亚马逊，又是典型的狗庄自救行动
+- `1484362634388393992` | 2022-01-21 11:10:04 GMT+8 | reply | https://x.com/thankUcrypto/status/1484362634388393992 | @terryharmonic 链上数据 合约持仓量还很高，爆跌暴涨在路上
+- `1484361269461209090` | 2022-01-21 11:04:39 GMT+8 | reply | https://x.com/thankUcrypto/status/1484361269461209090 | @terryharmonic 哈哈，
+- `1482223111676194818` | 2022-01-15 13:28:22 GMT+8 | reply | https://x.com/thankUcrypto/status/1482223111676194818 | @terryharmonic https://t.co/AJQ1PUybOM
+- `1481850840730136576` | 2022-01-14 12:49:06 GMT+8 | reply | https://x.com/thankUcrypto/status/1481850840730136576 | @terryharmonic doge拉盘了 特斯拉支持🐶作为周边产品的支付通道
+- `1481686704519987201` | 2022-01-14 01:56:53 GMT+8 | reply | https://x.com/thankUcrypto/status/1481686704519987201 | @hellopandadao https://t.co/FJ2SN63w64
+- `1481214343567921155` | 2022-01-12 18:39:53 GMT+8 | reply | https://x.com/thankUcrypto/status/1481214343567921155 | @terryharmonic CVX在基本盘上不如直接屯CRV哦老铁
+- `1481153613212700674` | 2022-01-12 14:38:34 GMT+8 | reply | https://x.com/thankUcrypto/status/1481153613212700674 | @terryharmonic 昨天的doge刚好拉到日线最高点连接次高点的趋势线就掉头向下了。 https://t.co/4u1ws9qIOx
+- `1481153184865263619` | 2022-01-12 14:36:52 GMT+8 | reply | https://x.com/thankUcrypto/status/1481153184865263619 | @terryharmonic 那我就分享一下好运啦，10倍。 昨天在doge大趋势阻力空了 https://t.co/QOLYLcuRRy
+- `1480728542376001537` | 2022-01-11 10:29:29 GMT+8 | reply | https://x.com/thankUcrypto/status/1480728542376001537 | @Harvey1696 @XiCai1 @terryharmonic 底部开多，带好止损
+- `1480457595047804928` | 2022-01-10 16:32:50 GMT+8 | reply | https://x.com/thankUcrypto/status/1480457595047804928 | @terryharmonic 玩笑啦老铁
+- `1480456459314155520` | 2022-01-10 16:28:20 GMT+8 | reply | https://x.com/thankUcrypto/status/1480456459314155520 | @terryharmonic 你这么说，我只能寄出我3000个油管小号了
+- `1480040458609098752` | 2022-01-09 12:55:17 GMT+8 | reply | https://x.com/thankUcrypto/status/1480040458609098752 | @dotyyds1234 他成了憨巴，你成了龙王
+- `1479302100353884162` | 2022-01-07 12:01:19 GMT+8 | reply | https://x.com/thankUcrypto/status/1479302100353884162 | @dMU1lAhDA8k9KPJ @Keyshotvv 差不多到52000了，多头主动跑，看空形态出来了。
+- `1478699580569321475` | 2022-01-05 20:07:07 GMT+8 | reply | https://x.com/thankUcrypto/status/1478699580569321475 | @terryharmonic 老铁，给你个消息，这波icp是因为有个持币大户直接质押了当前流动数量的20%的icp去挖矿，锁仓条件是8年。
+- `1466347177182052361` | 2021-12-02 18:03:05 GMT+8 | original | https://x.com/thankUcrypto/status/1466347177182052361 | 随着12月到来，美国加息、中国清矿。可能12月份的波动率会很大。注意风险 #BTC  大饼走到这个位置，最好观察4小时中轨是否还能站回去。现在走的非常危险
+- `1466132287460757506` | 2021-12-02 03:49:11 GMT+8 | reply | https://x.com/thankUcrypto/status/1466132287460757506 | @arthur_dao_ 那个10以太进去，16.5以太跑的是微博茂茂大魔王，
+- `1465569871626866688` | 2021-11-30 14:34:21 GMT+8 | reply | https://x.com/thankUcrypto/status/1465569871626866688 | @jasonlee_nihil @JeffCCrypto 5年后见
+- `1465569707881222144` | 2021-11-30 14:33:41 GMT+8 | repost | https://x.com/thankUcrypto/status/1465569707881222144 | RT @jasonlee_nihil: 和知名元宇宙社交创业者@JeffCCrypto 打了个赌，如果5年后的今天全球VR日活用户数不足1亿人，他就给我转100个btc。已拍视频存证，为了让更多人见证这一历史瞬间，我决定如果我赌赢了，就拿出5个btc平分给所有转发+评论了此条推…
+- `1465048423569055745` | 2021-11-29 04:02:18 GMT+8 | reply | https://x.com/thankUcrypto/status/1465048423569055745 | @tiabitcoin 均价53600，还可以
+- `1464977997279084551` | 2021-11-28 23:22:27 GMT+8 | original | https://x.com/thankUcrypto/status/1464977997279084551 | (People,people) (0,♾️) #people https://t.co/8CX51qCWET
+- `1461278450145054726` | 2021-11-18 18:21:46 GMT+8 | original | https://x.com/thankUcrypto/status/1461278450145054726 | 孙哥的赛马dis完全成了互喷社群，这样的氛围感让我不知如何下手。#nft #trx https://t.co/Paiom8rQy2
+- `1461266981982670848` | 2021-11-18 17:36:12 GMT+8 | repost | https://x.com/thankUcrypto/status/1461266981982670848 | RT @SolChicksNFT: ‼️SOLCHICKS IDO PUSHED BACK‼️  Due to high demand, our IDO has been moved to the 26TH OF NOVEMBER  RECAP 🐣5000+ SolChicks…
+- `1457967644225642504` | 2021-11-09 15:05:48 GMT+8 | reply | https://x.com/thankUcrypto/status/1457967644225642504 | @Bitcoin_Mei 二池，去挖大概率亏
+- `706039520471322624` | 2016-03-05 16:51:53 GMT+8 | original | https://x.com/thankUcrypto/status/706039520471322624 | zz https://t.co/mGJs4gaapS

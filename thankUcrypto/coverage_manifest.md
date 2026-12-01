@@ -1,20 +1,22 @@
-# @thankUcrypto coverage — day3 reserve close
+# @thankUcrypto coverage — day4 reserve close
 
-Written 2026-11-26T09:39:36.364018+08:00 (Asia/Shanghai). **Explicitly partial.** 7,851 unique posts. Profile lookup lifetime count 8,097 is not a missing-count proof. Profile not refreshed on day3.
+Written 2026-12-01T22:02:05.549418+08:00 (Asia/Shanghai). **Explicitly partial.** 8,061 unique posts. Profile lookup lifetime count 8,097 is not a missing-count proof. Profile not refreshed on day3 or day4.
 
-Stored span: 2022-12-30 17:55:07 GMT+8 → 2026-11-24 23:33:48 GMT+8.
+Stored span: 2016-03-05 16:51:53 GMT+8 → 2026-11-26 07:34:19 GMT+8.
 
-Types: {'original': 3327, 'reply': 3732, 'quote': 730, 'repost': 62}.
+Types: {'original': 3356, 'reply': 3903, 'quote': 736, 'repost': 66}.
 
 ## UTC year indexes
 
 | UTC year | Captured posts | Archive |
 |---|---:|---|
-| 2022 | 2 | [full text](archives/2022.md) |
+| 2016 | 1 | [full text](archives/2016.md) |
+| 2021 | 9 | [full text](archives/2021.md) |
+| 2022 | 171 | [full text](archives/2022.md) |
 | 2023 | 584 | [full text](archives/2023.md) |
 | 2024 | 877 | [full text](archives/2024.md) |
 | 2025 | 4779 | [full text](archives/2025.md) |
-| 2026 | 1609 | [full text](archives/2026.md) |
+| 2026 | 1640 | [full text](archives/2026.md) |
 
 ## Exact open / blocked / deferred / stalled windows
 
@@ -22,14 +24,12 @@ Types: {'original': 3327, 'reply': 3732, 'quote': 730, 'repost': 62}.
 |---|---|---|---|---|
 | timeline-recent | open | `None` | `None` | `7140dibdnow9c7btwp0gm9i8sjoq8m9keuzhjjx1ftyr8` |
 
-Calendar windows with no job yet: 79 (see JSON).
-
 ## Notes
 
-- Explicitly partial. Day3 collection stopped at the true 75-read daily reserve (usable 0). Not window exhaustion.
-- Profile lookup lifetime counts are not missing-count proofs. Profiles were not refreshed on day3.
-- Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day3 packaging.
-- All 2023 monthly jobs remain exhausted. The timeline-recent cursor stays deferred. 79 calendar windows still have no job.
+- Explicitly partial. Day4 collection stopped at the true 75-read daily reserve (usable 0) on 2026-11-27 10:51:24 GMT+8. Not window exhaustion.
+- Profile lookup lifetime counts are not missing-count proofs. Profiles were not refreshed on day3 or day4.
+- Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day4 packaging. Day-3 findings in analysis.md are retained; day-4 addenda cover only newly collected material.
+- thankUcrypto has 0 remaining unattempted calendar windows. Walked 2016-03 through 2022-11 (and already-exhausted 2018-12, 2022-12, 2016-12, 2016-11) are closed. Do not invent 2016-02, 2016-01, 2015 months, or 2019-01. The timeline-recent cursor stays deferred. Incremental day4-inc-2026-11-25T0035to2359 was exhausted (+31 posts).
 
-Machine-readable companion: `coverage_manifest.json`. Remaining-job authority: `../logs/remaining_jobs_day3.json`.
+Machine-readable companion: `coverage_manifest.json`. Remaining-job authority: `../logs/remaining_jobs_day4.json`.
 

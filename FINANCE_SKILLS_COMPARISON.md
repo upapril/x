@@ -71,3 +71,8 @@ Use the two sources as a **journal and a checklist**, not as signals.
 - Skills were not re-read from GitHub on day3; wording and repo stats are inherited from the 24 Nov 2026 review plus the day3 X corpus.
 - No install, no execution, no runtime verification, no fork, and no vendored copy of finance-skills into this tree.
 - No profitability, ranking, or “works in live trading” claim is supported by either source as reviewed here.
+
+
+## Day-4 addendum (27 Nov 2026, Asia/Shanghai)
+
+Vendor/finance-skills documents were **not executed or installed** on day4, same boundary as day3. This note is not a run log. The stored corpus is now **69,766** unique posts. The SEPA “never average down” versus “越跌越买/越跌越补” contrast in the captured posts is unchanged. No fabricated backtests or invented risk percents were added.

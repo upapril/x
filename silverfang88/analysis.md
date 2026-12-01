@@ -40,3 +40,12 @@ The earlier day1 narrative is a **historical snapshot** in `../logs/historical_n
 ## Coverage
 
 UTC year counts now: 2021=137, 2022=1,914, 2023=3,057, 2024=5,475, 2025=6,045, 2026=3,220. Previously open 2024 and 2025 monthly jobs walked on day3, including 2025-04, are exhausted as listed in `../logs/remaining_jobs_day3.json`. Stalled 2023-09 and 2026-07 parents are never to be reused; completed child windows must not be rewalked. Do not open the blocked pending 2026-11 window. Incremental 2026-11-25T00:35:00Z–2026-11-25T23:59:00Z is unstarted for all handles. **No complete-history claim.**
+
+
+## Day-4 addendum (27 Nov 2026, Asia/Shanghai)
+
+Day4 added **9** posts, all from the 2026-11-25 incremental window (`day4-inc-2026-11-25T0035to2359`, now exhausted). The 19,848 day3 posts and prior findings are unchanged.
+
+On 25 Nov 2026 he wrote that secondary-market prices had already “定价了价格崩盘,” and that “目前抄底就是搏杀了 主升浪都不在了.” That is **explicit dated commentary**, not a new standing rule, and it does not erase the earlier “越跌越买” slogan documented in the day3 analysis. Later the same day he sketched a hypothetical AI-bubble unwind “又回到2022年的冬天” and called a “底部平台” useful only if it holds. These remain author statements from one session, not a verified system or a backtest.
+
+The SEPA “never average down” versus “越跌越买” conflict recorded on day3 is unchanged by this increment (no new “越跌越买” wording in the nine posts).

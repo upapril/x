@@ -1,0 +1,105 @@
+{
+  "title": "DAY4 RESERVE CHECKPOINT — true 75-read reserve stop",
+  "written_at_shanghai": "2026-11-27 10:53:06 GMT+8",
+  "written_at_shanghai_label": "2026-11-27 10:53 Asia/Shanghai (CST, UTC+8)",
+  "stop_reason": "true_75_read_reserve_reached",
+  "explicitly_partial": true,
+  "do_not_collect_until_reset": true,
+  "daily_reset_shanghai": "2026-11-28 08:00:00 Asia/Shanghai",
+  "daily_reset_utc": "2026-11-28T00:00:00.000Z",
+  "authoritative_last_collection_footer": "X reads left for this user: 28 of 30 this minute (resets at 2026-11-27T02:52:00.000Z), 75 of 1000 today (resets at 2026-11-28T00:00:00.000Z).",
+  "footer_captured_at_shanghai": "2026-11-27 10:51:24 GMT+8",
+  "daily_remaining": 75,
+  "reserve": 75,
+  "usable_to_reserve": 0,
+  "unique_total": 69766,
+  "unique_posts": {
+    "silverfang88": 19857,
+    "iiiinvest": 4853,
+    "alexandr_wang": 3751,
+    "taresky": 33244,
+    "thankUcrypto": 8061
+  },
+  "new_since_day3": 16060,
+  "new_since_day3_by_handle": {
+    "silverfang88": 9,
+    "iiiinvest": 3,
+    "alexandr_wang": 126,
+    "taresky": 15712,
+    "thankUcrypto": 210
+  },
+  "collection_calls_this_day4_chunk": 923,
+  "calls_this_pass": 3664,
+  "base_calls_before_data_chunk": 2741,
+  "day3_packaged_total": 53706,
+  "no_pending_ingest": true,
+  "remaining_manifest": "logs/remaining_jobs_day4.json",
+  "authority": "remaining_jobs_day4.json + expand_jobs.json + live_budget.json",
+  "do_not_treat_as_live": [
+    "logs/remaining_jobs_day3.json",
+    "logs/DAY3_RESERVE_CHECKPOINT.json",
+    "logs/remaining_jobs_day2.json",
+    "logs/DAY2_FINAL_REMAINING_JOBS.json",
+    "logs/DAY4_CONTEXT_CHECKPOINT.json"
+  ],
+  "all_jobs_status_counts": {
+    "exhausted": 572,
+    "pagination_stalled": 3,
+    "pending": 1,
+    "not_proven_exhausted": 1,
+    "open": 3
+  },
+  "open_dated_cursors": 1,
+  "deferred_timeline_cursors": 2,
+  "actionable_pending": 0,
+  "blocked_sf_2026_11": 1,
+  "no_job_windows": 4,
+  "excluded_precreation_wang": 17,
+  "follow_after_reset": {
+    "handle": "taresky",
+    "label": "2012-06",
+    "query": "from:taresky",
+    "start_time": "2012-06-01T00:00:00Z",
+    "end_time": "2012-07-01T00:00:00Z",
+    "next_token": "1jzu9lk96gu5npvzzanm3xv7nxvpxvpqi095bckztcvx",
+    "do_not_reuse_last_input_token": "1jzu9lk96gu5npvzzao158uyzgd8qu0oxkp1ukpijtdp",
+    "pages_fetched": 12,
+    "posts_added": 299,
+    "oldest_in_last_span": "2012-06-15T10:02:41.000Z",
+    "newest_in_last_span": "2012-06-17T10:11:57.000Z",
+    "note": "25-result mid-month page is not terminal. Follow after reset only."
+  },
+  "deferred_timeline_recent": [
+    {
+      "handle": "taresky",
+      "label": "timeline-recent",
+      "next_token": "7140dibdnow9c7btwp0gm9gqgrurrob7n4a5eytlynzg0"
+    },
+    {
+      "handle": "thankUcrypto",
+      "label": "timeline-recent",
+      "next_token": "7140dibdnow9c7btwp0gm9i8sjoq8m9keuzhjjx1ftyr8"
+    }
+  ],
+  "blocked_pending": [
+    {
+      "handle": "silverfang88",
+      "label": "2026-11",
+      "start_time": "2026-11-01T00:00:00Z",
+      "end_time": "2026-11-25T00:00:00Z"
+    }
+  ],
+  "packaging_status": "complete",
+  "no_day4_package_yet": false,
+  "prior_zips_not_modified": true,
+  "no_routine_recreated": true,
+  "no_pr_opened": true,
+  "next_action": "RESERVE STOP. Do not collect more until after 2026-11-28 08:00 Asia/Shanghai reset. This turn will validate ID/attribution and day-1/2/3 ID retention, update analyses for newly collected material only, and package a NEW day-4 zip without modifying prior zips. Parent will handle the quota-reset routine and any new PR. After reset, resume DATA ONLY from the open taresky 2012-06 token (follow next_token exactly; do not reuse last_input_token; do not treat a short page with a next_token as terminal).",
+  "packaged_at_shanghai": "2026-12-01 22:02:23 GMT+8",
+  "day4_package": {
+    "full_zip": "/workspace/x-research-day4-final.zip",
+    "parts_pattern": "/workspace/x-research-day4-final-partNN.zip",
+    "artifacts": "/workspace/x-research-day4-final.artifacts.json",
+    "note": "ZIP sizes, part paths, and SHA256 are in the artifacts JSON; this field records planned paths only so the job manifest can be frozen into the package."
+  }
+}

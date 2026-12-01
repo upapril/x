@@ -1,27 +1,27 @@
 {
-  "written_at_shanghai": "2026-11-26 09:31:16 GMT+8",
-  "written_at_utc": "2026-11-26T01:31:16.205392+00:00",
-  "pass": "data-collection-day3-2026-11-26",
+  "written_at_shanghai": "2026-11-27 10:51:24 GMT+8",
+  "written_at_utc": "2026-11-27T02:51:24.135369+00:00",
+  "pass": "data-collection-day4-2026-11-27",
   "stop_reason": "in_progress",
-  "authoritative_footer": "X reads left for this user: 29 of 30 this minute (resets at 2026-11-26T01:32:00.000Z), 75 of 1000 today (resets at 2026-11-27T00:00:00.000Z).",
+  "authoritative_footer": "X reads left for this user: 28 of 30 this minute (resets at 2026-11-27T02:52:00.000Z), 75 of 1000 today (resets at 2026-11-28T00:00:00.000Z).",
   "daily_remaining": 75,
-  "daily_reset_utc": "2026-11-27T00:00:00.000Z",
-  "daily_reset_shanghai": "2026-11-27 08:00:00 GMT+8",
+  "daily_reset_utc": "2026-11-28T00:00:00.000Z",
+  "daily_reset_shanghai": "2026-11-28 08:00:00 GMT+8",
   "reserve": 75,
   "usable": 0,
   "budget_malfunction": false,
-  "expand_jobs_calls_this_pass": 2741,
-  "calls_this_chunk": 925,
+  "expand_jobs_calls_this_pass": 3664,
+  "calls_this_chunk": 923,
   "unique_posts": {
-    "silverfang88": 19848,
-    "iiiinvest": 4850,
-    "alexandr_wang": 3625,
-    "taresky": 17532,
-    "thankUcrypto": 7851
+    "silverfang88": 19857,
+    "iiiinvest": 4853,
+    "alexandr_wang": 3751,
+    "taresky": 33244,
+    "thankUcrypto": 8061
   },
-  "unique_total": 53706,
-  "packaged_in_latest_zip": 34913,
-  "added_on_disk_vs_latest_zip": 18793,
+  "unique_total": 69766,
+  "packaged_in_latest_zip": 53706,
+  "added_on_disk_vs_latest_zip": 16060,
   "do_not_reuse_stalled_tokens": [
     {
       "handle": "silverfang88",
@@ -46,16 +46,6 @@
   ],
   "next_high_value_open": [
     {
-      "handle": "alexandr_wang",
-      "label": "2026-09",
-      "next_token": "b26v89c19zqg8o3juezidpc17rh8q611r4x6m7qlzhd31",
-      "start_time": "2026-09-01T00:00:00Z",
-      "end_time": "2026-10-01T00:00:00Z",
-      "query": "from:alexandr_wang",
-      "pages": 23,
-      "added": 536
-    },
-    {
       "handle": "taresky",
       "label": "timeline-recent",
       "next_token": "7140dibdnow9c7btwp0gm9gqgrurrob7n4a5eytlynzg0",
@@ -74,6 +64,16 @@
       "query": "from:thankUcrypto",
       "pages": 1,
       "added": 24
+    },
+    {
+      "handle": "taresky",
+      "label": "2012-06",
+      "next_token": "1jzu9lk96gu5npvzzanm3xv7nxvpxvpqi095bckztcvx",
+      "start_time": "2012-06-01T00:00:00Z",
+      "end_time": "2012-07-01T00:00:00Z",
+      "query": "from:taresky",
+      "pages": 12,
+      "added": 299
     }
   ],
   "open_jobs": [
@@ -115,18 +115,6 @@
     },
     {
       "handle": "alexandr_wang",
-      "label": "2026-09",
-      "query": "from:alexandr_wang",
-      "start_time": "2026-09-01T00:00:00Z",
-      "end_time": "2026-10-01T00:00:00Z",
-      "status": "open",
-      "pages_fetched": 23,
-      "posts_added": 536,
-      "next_token": "b26v89c19zqg8o3juezidpc17rh8q611r4x6m7qlzhd31",
-      "last_input_token": "b26v89c19zqg8o3juezidpd7zsybuy5s4cwl4zperdy7x"
-    },
-    {
-      "handle": "alexandr_wang",
       "label": "2012-2014",
       "query": "from:alexandr_wang",
       "start_time": "2012-06-23T00:00:00Z",
@@ -160,6 +148,18 @@
       "posts_added": 24,
       "next_token": "7140dibdnow9c7btwp0gm9i8sjoq8m9keuzhjjx1ftyr8",
       "last_input_token": null
+    },
+    {
+      "handle": "taresky",
+      "label": "2012-06",
+      "query": "from:taresky",
+      "start_time": "2012-06-01T00:00:00Z",
+      "end_time": "2012-07-01T00:00:00Z",
+      "status": "open",
+      "pages_fetched": 12,
+      "posts_added": 299,
+      "next_token": "1jzu9lk96gu5npvzzanm3xv7nxvpxvpqi095bckztcvx",
+      "last_input_token": "1jzu9lk96gu5npvzzao158uyzgd8qu0oxkp1ukpijtdp"
     }
   ],
   "pending_by_handle": {
@@ -173,7 +173,7 @@
   },
   "notes": [
     "Do not open silverfang88 pending 2026-11 (overlaps exhausted 2026-11-01to08 and 2026-11-08to25).",
-    "Never reuse stalled parent tokens or reopen exhausted child windows. Read current expand_jobs.json and remaining_jobs_day2.json for exact status.",
+    "Never reuse stalled parent tokens or reopen exhausted child windows. Read current expand_jobs.json and remaining_jobs_day3.json for exact status. Do not treat remaining_jobs_day2.json as live.",
     "Data-collection only; no analysis/archive rebuild, no new zip, no Meta refetch, no GitHub writes.",
     "latest.zip left immutable. SHA256 1ab3fc4aaee8667c42d833543a85f86f54ff9dabe165f6305d56769aed4d8e58"
   ]

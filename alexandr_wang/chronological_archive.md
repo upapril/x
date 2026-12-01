@@ -1,6 +1,6 @@
 # @alexandr_wang chronological index
 
-3625 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+3751 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
 - `2124719968499777546` | 2026-11-23 12:21:30 GMT+8 | quote | https://x.com/alexandr_wang/status/2124719968499777546 | To be clear, much of what I said has been said by the leaders of other labs. What I *am* saying is this path is not inevitable.  I am saying leaders and leaders
 - `2124645273075122347` | 2026-11-23 07:24:41 GMT+8 | reply | https://x.com/alexandr_wang/status/2124645273075122347 | @RuxandraTeslo thank you rux! you have been one of the bright lights illuminating what we all should have known all along
@@ -1009,6 +1009,132 @@
 - `2097410373221773355` | 2026-09-09 03:42:55 GMT+8 | original | https://x.com/alexandr_wang/status/2097410373221773355 | 1/ we partnered with @stripe to add convenient payments to Muse with Stripe Link. Muse can make purchases for you; and it asks for your approval before spending
 - `2097409907595362642` | 2026-09-09 03:41:04 GMT+8 | quote | https://x.com/alexandr_wang/status/2097409907595362642 | muse will help you shop, even on marketplace! https://t.co/SwTAl7yZRB
 - `2097409822689988664` | 2026-09-09 03:40:44 GMT+8 | quote | https://x.com/alexandr_wang/status/2097409822689988664 | muse will save you money! https://t.co/7376jFDTgq
+- `2097409536944750993` | 2026-09-09 03:39:36 GMT+8 | quote | https://x.com/alexandr_wang/status/2097409536944750993 | we agree—this is a very magical product. we hope you all like it! https://t.co/Wr2bq3p6Xe
+- `2097408703716803052` | 2026-09-09 03:36:17 GMT+8 | reply | https://x.com/alexandr_wang/status/2097408703716803052 | @suchenzang we are offering bug bounties of up to $300k if you manage to exploit Muse. bug bounty program is here https://t.co/BjO6soun3n and more details about
+- `2097408117529297019` | 2026-09-09 03:33:57 GMT+8 | repost | https://x.com/alexandr_wang/status/2097408117529297019 | RT @beffjezos: Got to try this product early, it's very solid and quite feature-rich.  As model intelligence is no longer the bottleneck fo…
+- `2097405975242354835` | 2026-09-09 03:25:27 GMT+8 | reply | https://x.com/alexandr_wang/status/2097405975242354835 | @lahfir we have good internet
+- `2097405158703649059` | 2026-09-09 03:22:12 GMT+8 | reply | https://x.com/alexandr_wang/status/2097405158703649059 | 2/ we also have a public bug bounty program. If you can find a security hole or impactful prompt injection in Muse, and disclose it responsibly, you can get up 
+- `2097405157319541135` | 2026-09-09 03:22:12 GMT+8 | original | https://x.com/alexandr_wang/status/2097405157319541135 | 1/ i’m really impressed by the careful work we did to make Muse secure. you can read our technical post here: https://t.co/aKxcJYbfcH. https://t.co/ZBAoHoocsT
+- `2097402350738850162` | 2026-09-09 03:11:02 GMT+8 | reply | https://x.com/alexandr_wang/status/2097402350738850162 | 4/ we are starting by rolling out to the US today, where you can download it from the app store or access on https://t.co/n7swQh9v6C. more countries coming soon
+- `2097402348134158847` | 2026-09-09 03:11:02 GMT+8 | reply | https://x.com/alexandr_wang/status/2097402348134158847 | 3/ it also asks before doing any sensitive actions like sending an email or spending money. you decide what it can touch and can see everything it’s done. you c
+- `2097402345936314855` | 2026-09-09 03:11:01 GMT+8 | reply | https://x.com/alexandr_wang/status/2097402345936314855 | 2/ a big focus for us here was making sure it was safe to give Muse access to your inbox, calendar, and finances. each Muse runs in its own secure VM, an isolat
+- `2097402344061510004` | 2026-09-09 03:11:01 GMT+8 | original | https://x.com/alexandr_wang/status/2097402344061510004 | 1/ today we're rolling out Muse, our new personal ai assistant. Muse is always-on, wicked fast, can use a browser, connect to your apps, and is designed to be s
+- `2097381064247488594` | 2026-09-09 01:46:27 GMT+8 | reply | https://x.com/alexandr_wang/status/2097381064247488594 | @noctus91 we’re hard at working building great models!
+- `2097380969976402219` | 2026-09-09 01:46:05 GMT+8 | reply | https://x.com/alexandr_wang/status/2097380969976402219 | @BhagyaMudgal Please give us any feedback!
+- `2097371359408246991` | 2026-09-09 01:07:54 GMT+8 | quote | https://x.com/alexandr_wang/status/2097371359408246991 | muse spark 1.3 is seeing lots of adoption on opencode! https://t.co/RP4arihkCP
+- `2097134884104044585` | 2026-09-08 09:28:13 GMT+8 | quote | https://x.com/alexandr_wang/status/2097134884104044585 | 🏎️💨 https://t.co/gWo00WFSlF
+- `2097119754612060299` | 2026-09-08 08:28:06 GMT+8 | quote | https://x.com/alexandr_wang/status/2097119754612060299 | woah pretty cool 3d driving game https://t.co/bzwtclQ7Ac
+- `2097119541038039395` | 2026-09-08 08:27:15 GMT+8 | reply | https://x.com/alexandr_wang/status/2097119541038039395 | @SemiAnalysis_ this is a silly argument. GPT-5.6 Sol was 88.8% on TerminalBench 2.1 and 37.3% on TerminalBench 4.0. That doesn't make it a more benchmaxxed mode
+- `2097086163496603981` | 2026-09-08 06:14:38 GMT+8 | reply | https://x.com/alexandr_wang/status/2097086163496603981 | @oliverbytes working on it! 🛠️
+- `2097038824920789134` | 2026-09-08 03:06:31 GMT+8 | quote | https://x.com/alexandr_wang/status/2097038824920789134 | try this puppy out! https://t.co/7gDV8Psrc4
+- `2097006649651441754` | 2026-09-08 00:58:40 GMT+8 | reply | https://x.com/alexandr_wang/status/2097006649651441754 | @dhh you should try out max reasoning effort! it’s a lot better :)
+- `2096962999005364629` | 2026-09-07 22:05:13 GMT+8 | repost | https://x.com/alexandr_wang/status/2096962999005364629 | RT @harjtaggar: I think this will turn out to be an extremely presicient call by the end of the year
+- `2096962071439294556` | 2026-09-07 22:01:32 GMT+8 | quote | https://x.com/alexandr_wang/status/2096962071439294556 | cool use of muse code https://t.co/ilXgI6Y41N
+- `2096868121428816168` | 2026-09-07 15:48:12 GMT+8 | quote | https://x.com/alexandr_wang/status/2096868121428816168 | interesting eval https://t.co/2H802TzUI3
+- `2096684384401445063` | 2026-09-07 03:38:06 GMT+8 | quote | https://x.com/alexandr_wang/status/2096684384401445063 | nice comparison of muse spark 1.3 max and gpt-6 astra https://t.co/AyC99H6agD
+- `2096684178448560467` | 2026-09-07 03:37:17 GMT+8 | quote | https://x.com/alexandr_wang/status/2096684178448560467 | Muse Spark 1.3 Max by Vals AI, competitive with Claude Fable 5 and GPT-5.6 Sol while 4-8x cheaper https://t.co/hPEk5hKv0R
+- `2096614454322778157` | 2026-09-06 23:00:13 GMT+8 | quote | https://x.com/alexandr_wang/status/2096614454322778157 | give muse spark 1.3 max a shot! https://t.co/22gCGIENUM
+- `2096613844567416983` | 2026-09-06 22:57:48 GMT+8 | repost | https://x.com/alexandr_wang/status/2096613844567416983 | RT @Answeror: muse code tips #1: ephemeral worktrees  muse -w creates an isolated worktree under .muse/worktrees/ auto-removed when safe, r…
+- `2096252196178571597` | 2026-09-05 23:00:44 GMT+8 | reply | https://x.com/alexandr_wang/status/2096252196178571597 | @davis7 Try out muse spark 1.3 max before you cast your judgments!
+- `2096251528764076116` | 2026-09-05 22:58:05 GMT+8 | quote | https://x.com/alexandr_wang/status/2096251528764076116 | Give it a go! https://t.co/BiyZViqHIc
+- `2096029969738821922` | 2026-09-05 08:17:41 GMT+8 | reply | https://x.com/alexandr_wang/status/2096029969738821922 | @pigeon__s you should try muse spark 1.3 max! vibes are pretty good
+- `2096029466191708383` | 2026-09-05 08:15:41 GMT+8 | repost | https://x.com/alexandr_wang/status/2096029466191708383 | RT @honglin_c: I’ve had a lot of fun exploring Muse Spark 1.3 max!  Muse Spark 1.3 also brings exciting progress in visual coding, where ad…
+- `2096015031515373939` | 2026-09-05 07:18:20 GMT+8 | quote | https://x.com/alexandr_wang/status/2096015031515373939 | updated artificial analysis index—muse spark 1.3 max still performs quite well!  the efficient frontier is all Muse, Claude, and GPT https://t.co/gkkYBoMowD
+- `2095994576649826678` | 2026-09-05 05:57:03 GMT+8 | reply | https://x.com/alexandr_wang/status/2095994576649826678 | @ItsCuthulhu make sure to try 1.3 max reasoning! It’s now out and a big step up
+- `2095990819589341354` | 2026-09-05 05:42:07 GMT+8 | reply | https://x.com/alexandr_wang/status/2095990819589341354 | @kipperrii yes, and we have already been working hard on alignment with our stronger models.  but happy to hear any suggestions and in general I think this is a
+- `2095968016886546922` | 2026-09-05 04:11:31 GMT+8 | quote | https://x.com/alexandr_wang/status/2095968016886546922 | try out max! https://t.co/DBOIM9VHtj
+- `2095945144055058812` | 2026-09-05 02:40:37 GMT+8 | repost | https://x.com/alexandr_wang/status/2095945144055058812 | RT @Maxwell_Nye: Max is always best
+- `2095943261630378484` | 2026-09-05 02:33:08 GMT+8 | reply | https://x.com/alexandr_wang/status/2095943261630378484 | @SimonasLTU1 try on max now!
+- `2095941936922435596` | 2026-09-05 02:27:53 GMT+8 | reply | https://x.com/alexandr_wang/status/2095941936922435596 | 4/ or try it out directly in muse code. copy paste this into your terminal:  curl -fsSL https://t.co/TFXsXfJKW8 | bash
+- `2095941013609320904` | 2026-09-05 02:24:13 GMT+8 | quote | https://x.com/alexandr_wang/status/2095941013609320904 | keep the beats going https://t.co/oqE7mtEmB2
+- `2095940860777230607` | 2026-09-05 02:23:36 GMT+8 | quote | https://x.com/alexandr_wang/status/2095940860777230607 | @changis_k @AIatMeta @ArtificialAnlys max is out now! https://t.co/CWHwb6KLVN
+- `2095940488083980545` | 2026-09-05 02:22:07 GMT+8 | quote | https://x.com/alexandr_wang/status/2095940488083980545 | @MrAhmadAwais max now!  https://t.co/CWHwb6KLVN
+- `2095940450083606954` | 2026-09-05 02:21:58 GMT+8 | quote | https://x.com/alexandr_wang/status/2095940450083606954 | @Watoryuk1 yeah dude  https://t.co/CWHwb6KLVN
+- `2095939969806430515` | 2026-09-05 02:20:04 GMT+8 | reply | https://x.com/alexandr_wang/status/2095939969806430515 | @SimonasLTU1 try it on max reasoning! you should get even better results
+- `2095939452002836524` | 2026-09-05 02:18:00 GMT+8 | reply | https://x.com/alexandr_wang/status/2095939452002836524 | 3/ to try it, simply use muse spark 1.3 and set reasoning level to max :)
+- `2095938991765979337` | 2026-09-05 02:16:10 GMT+8 | reply | https://x.com/alexandr_wang/status/2095938991765979337 | 2/ as a reminder, we are launching this after completing our safety testing.  excited for you all to try it! https://t.co/jsFNaqWBIL
+- `2095938990197329935` | 2026-09-05 02:16:10 GMT+8 | original | https://x.com/alexandr_wang/status/2095938990197329935 | 1/ we just publicly released Muse Spark 1.3 max!  we see significantly stronger coding and agentic performance on muse spark 1.3 max, so would strongly recommen
+- `2095720113123274999` | 2026-09-04 11:46:26 GMT+8 | quote | https://x.com/alexandr_wang/status/2095720113123274999 | pretty cool motorbike! https://t.co/KUPANEDGn9
+- `2095713478749409301` | 2026-09-04 11:20:04 GMT+8 | quote | https://x.com/alexandr_wang/status/2095713478749409301 | woah this is pretty cool https://t.co/Brb6Ea4ERi
+- `2095713324155732140` | 2026-09-04 11:19:27 GMT+8 | quote | https://x.com/alexandr_wang/status/2095713324155732140 | make your own counterstrike for $1.75 https://t.co/OlQTtaD4d2
+- `2095594855716307349` | 2026-09-04 03:28:42 GMT+8 | quote | https://x.com/alexandr_wang/status/2095594855716307349 | A M E R I C A 🇺🇸🦅 https://t.co/42H8sXaMiS
+- `2095573214768590939` | 2026-09-04 02:02:42 GMT+8 | quote | https://x.com/alexandr_wang/status/2095573214768590939 | this is a good graph https://t.co/Yp5iw1g45o
+- `2095513587578253693` | 2026-09-03 22:05:46 GMT+8 | quote | https://x.com/alexandr_wang/status/2095513587578253693 | it’s like the little prince! https://t.co/hF7Rv5U8gb
+- `2095513234241716380` | 2026-09-03 22:04:22 GMT+8 | quote | https://x.com/alexandr_wang/status/2095513234241716380 | hey compute daddy good call here @dylan522p https://t.co/EzKB1F7Svg
+- `2095512800470966374` | 2026-09-03 22:02:39 GMT+8 | quote | https://x.com/alexandr_wang/status/2095512800470966374 | try out muse spark 1.3 in muse code! https://t.co/TR8H5DGtm9
+- `2095512024482811972` | 2026-09-03 21:59:34 GMT+8 | quote | https://x.com/alexandr_wang/status/2095512024482811972 | long live muse https://t.co/29wM7pHSIB
+- `2095511610400125260` | 2026-09-03 21:57:55 GMT+8 | original | https://x.com/alexandr_wang/status/2095511610400125260 | @1kartikkabadi1 glad you like it!
+- `2095511561767194884` | 2026-09-03 21:57:43 GMT+8 | original | https://x.com/alexandr_wang/status/2095511561767194884 | @elshayib glad you like it!
+- `2095388793151074625` | 2026-09-03 13:49:53 GMT+8 | quote | https://x.com/alexandr_wang/status/2095388793151074625 | this is pretty cool https://t.co/NWHWAMfOym
+- `2095329812923797581` | 2026-09-03 09:55:31 GMT+8 | quote | https://x.com/alexandr_wang/status/2095329812923797581 | pretty good here https://t.co/cO2zXWK12D
+- `2095329345745367393` | 2026-09-03 09:53:40 GMT+8 | quote | https://x.com/alexandr_wang/status/2095329345745367393 | so peaceful https://t.co/0hhnAfVio9
+- `2095328820958208265` | 2026-09-03 09:51:34 GMT+8 | quote | https://x.com/alexandr_wang/status/2095328820958208265 | very cool example! https://t.co/AseHxx7YmD
+- `2095328732097687919` | 2026-09-03 09:51:13 GMT+8 | reply | https://x.com/alexandr_wang/status/2095328732097687919 | @anonid3430 ayyyyy
+- `2095328657241956576` | 2026-09-03 09:50:55 GMT+8 | quote | https://x.com/alexandr_wang/status/2095328657241956576 | for a single dime look at what muse spark can give you https://t.co/c4ilLbCpFr
+- `2095328505206870417` | 2026-09-03 09:50:19 GMT+8 | quote | https://x.com/alexandr_wang/status/2095328505206870417 | this dude knows what’s up https://t.co/hWtosQ6V5q
+- `2095328236796527005` | 2026-09-03 09:49:15 GMT+8 | reply | https://x.com/alexandr_wang/status/2095328236796527005 | @thdxr they missed you too
+- `2095326343433277853` | 2026-09-03 09:41:44 GMT+8 | quote | https://x.com/alexandr_wang/status/2095326343433277853 | hide yo subs https://t.co/sfI2p4lP9j
+- `2095319356108640452` | 2026-09-03 09:13:58 GMT+8 | reply | https://x.com/alexandr_wang/status/2095319356108640452 | @StockMarketNerd yeah dude that’s us
+- `2095318449602138577` | 2026-09-03 09:10:22 GMT+8 | quote | https://x.com/alexandr_wang/status/2095318449602138577 | muse spark 1.3 + muse code evals competitively with Claude code + opus 5 and Claude code + fable 5 https://t.co/rfYfjfQLJO
+- `2095318133036958045` | 2026-09-03 09:09:06 GMT+8 | quote | https://x.com/alexandr_wang/status/2095318133036958045 | woah this is quite cool https://t.co/ik3UlW4eIC
+- `2095318003432992988` | 2026-09-03 09:08:35 GMT+8 | quote | https://x.com/alexandr_wang/status/2095318003432992988 | take it for a whirl have some fun! https://t.co/H7onLSqSp8
+- `2095317811384217850` | 2026-09-03 09:07:50 GMT+8 | quote | https://x.com/alexandr_wang/status/2095317811384217850 | try out muse spark 1.3! https://t.co/6jwJyuGB3U
+- `2095317643582669194` | 2026-09-03 09:07:10 GMT+8 | quote | https://x.com/alexandr_wang/status/2095317643582669194 | check out muse spark 1.3! https://t.co/UWRXwOehEt
+- `2095317502540787876` | 2026-09-03 09:06:36 GMT+8 | quote | https://x.com/alexandr_wang/status/2095317502540787876 | try on vercel ai gateway! https://t.co/4zDA6KFeEG
+- `2095316589902266650` | 2026-09-03 09:02:58 GMT+8 | reply | https://x.com/alexandr_wang/status/2095316589902266650 | @thdxr and not even muse spark 1.3 yet!
+- `2095310635458609489` | 2026-09-03 08:39:19 GMT+8 | quote | https://x.com/alexandr_wang/status/2095310635458609489 | cool eval results! https://t.co/5IDdD6zWzA
+- `2095308526575100127` | 2026-09-03 08:30:56 GMT+8 | quote | https://x.com/alexandr_wang/status/2095308526575100127 | very cool! https://t.co/rXZltEk3BG
+- `2095299414235676948` | 2026-09-03 07:54:43 GMT+8 | quote | https://x.com/alexandr_wang/status/2095299414235676948 | this is a cool way to show progress https://t.co/cvrmdE7HPD
+- `2095295886142443584` | 2026-09-03 07:40:42 GMT+8 | reply | https://x.com/alexandr_wang/status/2095295886142443584 | @MaaSonder hey dude we're called meta actually
+- `2095274351595847998` | 2026-09-03 06:15:08 GMT+8 | reply | https://x.com/alexandr_wang/status/2095274351595847998 | @SupBagholder preach brother
+- `2095269953608032361` | 2026-09-03 05:57:39 GMT+8 | quote | https://x.com/alexandr_wang/status/2095269953608032361 | pretty good from muse spark 1.3 https://t.co/WeeL16x9u1
+- `2095269118387818839` | 2026-09-03 05:54:20 GMT+8 | reply | https://x.com/alexandr_wang/status/2095269118387818839 | @vishctx lot more where that came from!
+- `2095268735821255023` | 2026-09-03 05:52:49 GMT+8 | quote | https://x.com/alexandr_wang/status/2095268735821255023 | that's us dawg https://t.co/zsjUAmxlYG
+- `2095266550811152713` | 2026-09-03 05:44:08 GMT+8 | repost | https://x.com/alexandr_wang/status/2095266550811152713 | RT @youjiaxuan: Muse Spark 1.3 just shattered the Pareto frontier.  Same frontier intelligence as Claude Opus 5, for 125x less! $0.2 vs $25…
+- `2095266471933067380` | 2026-09-03 05:43:49 GMT+8 | repost | https://x.com/alexandr_wang/status/2095266471933067380 | RT @LuminaBench: 🚨 Meta just mogged Gemini 3.8 Flash a few hours after launch  Muse Spark 1.3 is already scoring 62 on Artificial Analysis…
+- `2095266112212754659` | 2026-09-03 05:42:23 GMT+8 | quote | https://x.com/alexandr_wang/status/2095266112212754659 | try muse spark 1.3 -- frontier performance at a fraction of the cost! https://t.co/7AAM9rtJLZ
+- `2095265308919607510` | 2026-09-03 05:39:12 GMT+8 | reply | https://x.com/alexandr_wang/status/2095265308919607510 | @SPAC89 expected the unexpected 🪄
+- `2095261578572743129` | 2026-09-03 05:24:23 GMT+8 | reply | https://x.com/alexandr_wang/status/2095261578572743129 | @shiri_shh yes
+- `2095259772543250699` | 2026-09-03 05:17:12 GMT+8 | reply | https://x.com/alexandr_wang/status/2095259772543250699 | @zephyr_z9 🫡
+- `2095259709603455435` | 2026-09-03 05:16:57 GMT+8 | original | https://x.com/alexandr_wang/status/2095259709603455435 | underrated result of muse spark 1.3  try it out with muse code:  curl -fsSL https://t.co/TFXsXfJKW8 | bash https://t.co/cSeL2gE4Nq
+- `2095257312051212521` | 2026-09-03 05:07:25 GMT+8 | reply | https://x.com/alexandr_wang/status/2095257312051212521 | @elshayib we’re heating up for sure
+- `2095256730968240588` | 2026-09-03 05:05:07 GMT+8 | reply | https://x.com/alexandr_wang/status/2095256730968240588 | @dedene 🏎️💨
+- `2095256126497681820` | 2026-09-03 05:02:43 GMT+8 | reply | https://x.com/alexandr_wang/status/2095256126497681820 | @MaxForAI not too late to take this one down
+- `2095255814584086574` | 2026-09-03 05:01:28 GMT+8 | reply | https://x.com/alexandr_wang/status/2095255814584086574 | @PavanBuilds like really good shit
+- `2095255644819575227` | 2026-09-03 05:00:48 GMT+8 | quote | https://x.com/alexandr_wang/status/2095255644819575227 | check our model out! https://t.co/0zyM2Yw63G
+- `2095255496462856589` | 2026-09-03 05:00:12 GMT+8 | reply | https://x.com/alexandr_wang/status/2095255496462856589 | @RihardJarc wait til you see what we have cooking!
+- `2095255396764283140` | 2026-09-03 04:59:49 GMT+8 | repost | https://x.com/alexandr_wang/status/2095255396764283140 | RT @Polymarket: JUST IN: Meta releases Muse Spark 1.3, its most powerful AI model yet, with Alexandr Wang claiming it is “better than” Open…
+- `2095255296809804070` | 2026-09-03 04:59:25 GMT+8 | quote | https://x.com/alexandr_wang/status/2095255296809804070 | you can try our model on opencode too! https://t.co/tM5GWav9wh
+- `2095255005729341745` | 2026-09-03 04:58:15 GMT+8 | reply | https://x.com/alexandr_wang/status/2095255005729341745 | @haider1 it's called locking in! 😎
+- `2095253704500982190` | 2026-09-03 04:53:05 GMT+8 | reply | https://x.com/alexandr_wang/status/2095253704500982190 | @ns123abc thank you for playing this round, gemini. we look forward to seeing you next time
+- `2095252118450155530` | 2026-09-03 04:46:47 GMT+8 | quote | https://x.com/alexandr_wang/status/2095252118450155530 | y'all are gonna love muse spark 1.3! https://t.co/V1LbkYI50L
+- `2095252002439835681` | 2026-09-03 04:46:19 GMT+8 | reply | https://x.com/alexandr_wang/status/2095252002439835681 | @ChrisGPT wait til you see what we have coming next!
+- `2095249812694438384` | 2026-09-03 04:37:37 GMT+8 | repost | https://x.com/alexandr_wang/status/2095249812694438384 | RT @ArtificialAnlys: Meta has released Muse Spark 1.3, their fourth Muse Spark model release in five months. Muse Spark 1.3 (max), which is…
+- `2095249704888197175` | 2026-09-03 04:37:12 GMT+8 | quote | https://x.com/alexandr_wang/status/2095249704888197175 | i really hate to say it, but…  gemini who? 🏎️💨 https://t.co/Umv4CVqgre
+- `2095249304290312499` | 2026-09-03 04:35:36 GMT+8 | reply | https://x.com/alexandr_wang/status/2095249304290312499 | @Da7_Tech then we’re talking about a complete game changer
+- `2095248934239445082` | 2026-09-03 04:34:08 GMT+8 | reply | https://x.com/alexandr_wang/status/2095248934239445082 | @zephyr_z9 better models coming!
+- `2095248817004458173` | 2026-09-03 04:33:40 GMT+8 | reply | https://x.com/alexandr_wang/status/2095248817004458173 | @synthwavedd we hope you like it!
+- `2095248586686812513` | 2026-09-03 04:32:45 GMT+8 | quote | https://x.com/alexandr_wang/status/2095248586686812513 | big improvements https://t.co/CnZFSsCIPJ
+- `2095248432852324530` | 2026-09-03 04:32:08 GMT+8 | reply | https://x.com/alexandr_wang/status/2095248432852324530 | @E1lioth hate to say it… they picked a bad day to launch :)
+- `2095248349100425654` | 2026-09-03 04:31:48 GMT+8 | reply | https://x.com/alexandr_wang/status/2095248349100425654 | @peteystruggles 🙃
+- `2095248120133439932` | 2026-09-03 04:30:54 GMT+8 | reply | https://x.com/alexandr_wang/status/2095248120133439932 | @milos_gis you can also try it out in opencode!
+- `2095248061677367544` | 2026-09-03 04:30:40 GMT+8 | reply | https://x.com/alexandr_wang/status/2095248061677367544 | @DeryaTR_ @metaai try out the model and let us know what you think!
+- `2095247968496689369` | 2026-09-03 04:30:18 GMT+8 | repost | https://x.com/alexandr_wang/status/2095247968496689369 | RT @DicksonWuML: honestly ngl meta might have cooked - cheaper than deepseek v4 flash  $0.1 input $0.002 cached $0.2 output  For non-sensit…
+- `2095247781451698199` | 2026-09-03 04:29:33 GMT+8 | reply | https://x.com/alexandr_wang/status/2095247781451698199 | @hadesdevs @finkd well try, I guess?
+- `2095247658223059339` | 2026-09-03 04:29:04 GMT+8 | repost | https://x.com/alexandr_wang/status/2095247658223059339 | RT @XiangningChen: Very excited to bring Muse Spark 1.3 to you! The whole team has been cooking to deliver major improvements in coding and…
+- `2095235917242130635` | 2026-09-03 03:42:24 GMT+8 | quote | https://x.com/alexandr_wang/status/2095235917242130635 | some early eval results from Stata benchmark :) https://t.co/OjXXUJJmnm
+- `2095233951556342138` | 2026-09-03 03:34:36 GMT+8 | quote | https://x.com/alexandr_wang/status/2095233951556342138 | check out our new muse spark 1.3 model! https://t.co/KMVE8W9jho
+- `2095232921129095558` | 2026-09-03 03:30:30 GMT+8 | reply | https://x.com/alexandr_wang/status/2095232921129095558 | 3/ available now in Meta Model API and Muse Code. we are cooking! bigger and more capable muse models are close behind 🍉, along with Muse Spark open weights rel
+- `2095232919229096121` | 2026-09-03 03:30:30 GMT+8 | reply | https://x.com/alexandr_wang/status/2095232919229096121 | 2/It's a step up on reasoning and coding. compared to Muse Spark 1.2, Muse Spark 1.3 wastes fewer turns, uses ~20% fewer tool calls, ~25% fewer tokens, and hold
+- `2095232916276260884` | 2026-09-03 03:30:29 GMT+8 | original | https://x.com/alexandr_wang/status/2095232916276260884 | 1/ today we’re releasing muse spark 1.3—available in muse code &amp; the meta model api.  this is our most capable model yet—frontier performance almost too che
+- `2095035086697857206` | 2026-09-02 14:24:23 GMT+8 | repost | https://x.com/alexandr_wang/status/2095035086697857206 | RT @spencerbarnett: Introducing Muse Voice Transcribe! 🗣️  This is our first real-time audio perception model from @AIatMeta. It's trained…
+- `2094896638016004572` | 2026-09-02 05:14:14 GMT+8 | repost | https://x.com/alexandr_wang/status/2094896638016004572 | RT @spencerbarnett: Muse Voice Transcribe is very very good. https://t.co/stDfNVSNtP
+- `2094869215669035274` | 2026-09-02 03:25:16 GMT+8 | quote | https://x.com/alexandr_wang/status/2094869215669035274 | try the model out! https://t.co/ToArrXO51D
+- `2094840652932730949` | 2026-09-02 01:31:46 GMT+8 | reply | https://x.com/alexandr_wang/status/2094840652932730949 | 4/ read more here → https://t.co/JHS8W4YXth
+- `2094840651540205886` | 2026-09-02 01:31:46 GMT+8 | reply | https://x.com/alexandr_wang/status/2094840651540205886 | 3/ already powering dictation in the meta desktop app and muse code. live now via meta model api https://t.co/MFosERCV0E https://t.co/UESTQhKJrH
+- `2094840649589940640` | 2026-09-02 01:31:45 GMT+8 | reply | https://x.com/alexandr_wang/status/2094840649589940640 | 2/ it’s accurate and quick - it uses adaptive delay to decide how much context it needs before transcribing each word. trained on 70+ languages (with 25 validat
+- `2094840647689851055` | 2026-09-02 01:31:45 GMT+8 | original | https://x.com/alexandr_wang/status/2094840647689851055 | 1/ today we're rolling out muse voice transcribe, our first real-time audio perception model - SOTA in streaming speech-to-text. also handles speaker diarizatio
+- `2094779210963558446` | 2026-09-01 21:27:37 GMT+8 | repost | https://x.com/alexandr_wang/status/2094779210963558446 | RT @claireszhou: Today, Muse Code is out of beta! Muse Code now has workflow, inter-session messaging, session rewind, and a developer prev…
 - `2094502561336414236` | 2026-09-01 03:08:19 GMT+8 | reply | https://x.com/alexandr_wang/status/2094502561336414236 | 4/ more in the blog: https://t.co/q0AVJJrkeH
 - `2094502560149483803` | 2026-09-01 03:08:18 GMT+8 | reply | https://x.com/alexandr_wang/status/2094502560149483803 | 3/ download muse code here https://t.co/zxiffJkAWh
 - `2094502558803062827` | 2026-09-01 03:08:18 GMT+8 | reply | https://x.com/alexandr_wang/status/2094502558803062827 | 2/ it's built for complex work: agents that share context across sessions, and workflows that split a task across multiple teams of subagents to deliver one res

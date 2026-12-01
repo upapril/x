@@ -1,0 +1,53 @@
+{
+  "collected_at_utc": "2026-11-27T02:46:56Z",
+  "collected_at_shanghai": "2026-11-27T10:46:56+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "/cursor/stores/user/grok-bot/agents/898997d6-7db9-4848-8f4f-e163f93ec083/assets/01M8DEBSCB00V7YP2RWVKYVX2N.txt",
+  "request": {
+    "query": "from:taresky",
+    "start_time": "2012-01-01T00:00:00Z",
+    "end_time": "2012-02-01T00:00:00Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": null,
+    "window_label": "2012-01"
+  },
+  "data": [
+    {
+      "author_id": "368245720",
+      "created_at": "2012-01-31T07:10:24.000Z",
+      "edit_history_tweet_ids": [
+        "164244118246137856"
+      ],
+      "id": "164244118246137856",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "test 补丁 http://t.co/kw35rGVJ",
+      "url": "https://x.com/taresky/status/164244118246137856"
+    }
+  ],
+  "includes": {
+    "users": [
+      {
+        "id": "368245720",
+        "name": "𝘁𝗮𝗿𝗲𝘀𝗸𝘆",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1218904499315564544/hdVJuLX-_normal.jpg",
+        "username": "taresky",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "164244118246137856",
+    "next_token": "1jzu9lk96gu5npvzef8kqshxuocum2j0phhls2ralrp9",
+    "oldest_id": "164244118246137856",
+    "result_count": 1
+  },
+  "errors": []
+}

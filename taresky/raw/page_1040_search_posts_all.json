@@ -1,0 +1,912 @@
+{
+  "collected_at_utc": "2026-11-27T00:55:34Z",
+  "collected_at_shanghai": "2026-11-27T08:55:34+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "/cursor/stores/user/grok-bot/agents/898997d6-7db9-4848-8f4f-e163f93ec083/assets/01M8D803EAK6SAN0EKYSVPMAX0.txt",
+  "request": {
+    "query": "from:taresky",
+    "start_time": "2020-10-01T00:00:00Z",
+    "end_time": "2020-11-01T00:00:00Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": "b26v89c19zqg8o3fos8tmg93qyphqwqtwes5xe9f9gpdp",
+    "window_label": "2020-10"
+  },
+  "data": [
+    {
+      "attachments": {
+        "media_keys": [
+          "3_1312978131687403521"
+        ],
+        "media_source_tweet_id": [
+          "1312978170203660288"
+        ]
+      },
+      "author_id": "368245720",
+      "conversation_id": "1312978389230186498",
+      "created_at": "2020-10-05T04:50:16.000Z",
+      "edit_history_tweet_ids": [
+        "1312978389230186498"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "147518762",
+            "start": 3,
+            "username": "geekdada"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "github.com/geekdada/yasd",
+            "end": 44,
+            "expanded_url": "https://github.com/geekdada/yasd",
+            "start": 21,
+            "url": "https://t.co/5iOrgyMZc4"
+          },
+          {
+            "display_url": "pic.x.com/KDkRDFAZ9w",
+            "end": 68,
+            "expanded_url": "https://x.com/geekdada/status/1312978170203660288/photo/1",
+            "media_key": "3_1312978131687403521",
+            "start": 45,
+            "url": "https://t.co/KDkRDFAZ9w"
+          }
+        ]
+      },
+      "id": "1312978389230186498",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 7
+      },
+      "referenced_tweets": [
+        {
+          "id": "1312978170203660288",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @geekdada: 开新坑了！\n\nhttps://t.co/5iOrgyMZc4 https://t.co/KDkRDFAZ9w",
+      "url": "https://x.com/taresky/status/1312978389230186498"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1312934307011284992",
+      "created_at": "2020-10-05T01:55:06.000Z",
+      "edit_history_tweet_ids": [
+        "1312934307011284992"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "",
+            "end": 80,
+            "expanded_url": "",
+            "start": 57,
+            "url": "https://t.co/ND78icduWE"
+          }
+        ]
+      },
+      "id": "1312934307011284992",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 0,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1312928948079058945",
+          "type": "quoted"
+        }
+      ],
+      "text": "CNY-USD很便捷，自己有美元银行账户，走银行转账走数字货币都可以。\n\nUSD-CNY 回来才是麻烦又有风险… https://t.co/ND78icduWE",
+      "url": "https://x.com/taresky/status/1312934307011284992"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1310402403468849152",
+      "created_at": "2020-10-03T16:00:24.000Z",
+      "edit_history_tweet_ids": [
+        "1312422256786587653"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "1013320460",
+            "start": 0,
+            "username": "ryanzhu000"
+          }
+        ]
+      },
+      "id": "1312422256786587653",
+      "in_reply_to_user_id": "1013320460",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1312302717373542401",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@ryanzhu000 不是，性能差距不来自CPU，来自产品本身",
+      "url": "https://x.com/taresky/status/1312422256786587653"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1311981019487039489",
+      "created_at": "2020-10-02T16:39:16.000Z",
+      "edit_history_tweet_ids": [
+        "1312069651010998272"
+      ],
+      "id": "1312069651010998272",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@EnCorePi 主流那几家中心化交易所都有，须谨慎",
+      "url": "https://x.com/taresky/status/1312069651010998272"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1311945698078720000",
+      "created_at": "2020-10-02T11:50:29.000Z",
+      "edit_history_tweet_ids": [
+        "1311996975353458688"
+      ],
+      "id": "1311996975353458688",
+      "in_reply_to_user_id": "969213712673382401",
+      "lang": "ja",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1311988598481117184",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@hcbjdjbdk 好",
+      "url": "https://x.com/taresky/status/1311996975353458688"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1311945698078720000",
+      "created_at": "2020-10-02T11:15:15.000Z",
+      "edit_history_tweet_ids": [
+        "1311988110637424643"
+      ],
+      "id": "1311988110637424643",
+      "in_reply_to_user_id": "969213712673382401",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1311987972217028612",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@hcbjdjbdk code01",
+      "url": "https://x.com/taresky/status/1311988110637424643"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_1311981015871614977"
+        ]
+      },
+      "author_id": "368245720",
+      "conversation_id": "1311981019487039489",
+      "created_at": "2020-10-02T10:47:05.000Z",
+      "edit_history_tweet_ids": [
+        "1311981019487039489"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/c9Li12CeV5",
+            "end": 47,
+            "expanded_url": "https://x.com/taresky/status/1311981019487039489/photo/1",
+            "media_key": "3_1311981015871614977",
+            "start": 24,
+            "url": "https://t.co/c9Li12CeV5"
+          }
+        ]
+      },
+      "id": "1311981019487039489",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 0,
+        "like_count": 5,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "text": "最近在数字货币试水，最正确的事情是：有做对冲… https://t.co/c9Li12CeV5",
+      "url": "https://x.com/taresky/status/1311981019487039489"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1311945698078720000",
+      "created_at": "2020-10-02T08:27:34.000Z",
+      "edit_history_tweet_ids": [
+        "1311945909945561088"
+      ],
+      "id": "1311945909945561088",
+      "in_reply_to_user_id": "368245720",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1311945698078720000",
+          "type": "replied_to"
+        }
+      ],
+      "text": "3600C22 的条子换上去也会降到 3200C22，还无法调节。不知道后续会不会有 BIOS 更新支持调参。",
+      "url": "https://x.com/taresky/status/1311945909945561088"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_1311945556227354624",
+          "3_1311945564792127489",
+          "3_1311945572945805312"
+        ]
+      },
+      "author_id": "368245720",
+      "conversation_id": "1311945698078720000",
+      "created_at": "2020-10-02T08:26:43.000Z",
+      "edit_history_tweet_ids": [
+        "1311945698078720000"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 23,
+            "start": 16,
+            "tag": "AMDYES"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/DtvaIujym7",
+            "end": 47,
+            "expanded_url": "https://x.com/taresky/status/1311945698078720000/photo/1",
+            "media_key": "3_1311945556227354624",
+            "start": 24,
+            "url": "https://t.co/DtvaIujym7"
+          },
+          {
+            "display_url": "pic.x.com/DtvaIujym7",
+            "end": 47,
+            "expanded_url": "https://x.com/taresky/status/1311945698078720000/photo/2",
+            "media_key": "3_1311945564792127489",
+            "start": 24,
+            "url": "https://t.co/DtvaIujym7"
+          },
+          {
+            "display_url": "pic.x.com/DtvaIujym7",
+            "end": 47,
+            "expanded_url": "https://x.com/taresky/status/1311945698078720000/photo/3",
+            "media_key": "3_1311945572945805312",
+            "start": 24,
+            "url": "https://t.co/DtvaIujym7"
+          }
+        ]
+      },
+      "id": "1311945698078720000",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 0,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "1.5KG的笔记本性能了解一下。#AMDYES https://t.co/DtvaIujym7",
+      "url": "https://x.com/taresky/status/1311945698078720000"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1311945272407146496",
+      "created_at": "2020-10-02T08:25:02.000Z",
+      "edit_history_tweet_ids": [
+        "1311945272407146496"
+      ],
+      "id": "1311945272407146496",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "试了一圈，Chrome 上使用阿里旺旺竟然是真的无解。",
+      "url": "https://x.com/taresky/status/1311945272407146496"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1311899204713766914",
+      "created_at": "2020-10-02T05:59:56.000Z",
+      "edit_history_tweet_ids": [
+        "1311908757278842880"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1464506823973773321",
+            "start": 0,
+            "username": "cantletyouknow"
+          }
+        ]
+      },
+      "id": "1311908757278842880",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "@cantletyouknow 在别的情况下用",
+      "url": "https://x.com/taresky/status/1311908757278842880"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1311899204713766914",
+      "created_at": "2020-10-02T05:21:58.000Z",
+      "edit_history_tweet_ids": [
+        "1311899204713766914"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "",
+            "end": 82,
+            "expanded_url": "",
+            "start": 59,
+            "url": "https://t.co/wFKRKvdr5t"
+          }
+        ]
+      },
+      "id": "1311899204713766914",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1311896212769914883",
+          "type": "quoted"
+        }
+      ],
+      "text": "观察距离，打灯后立刻加速变道。如果车或车况做不到，那就不变道。\n\n虽然“立刻”是不符交规，但我认为这样实际上最安全。 https://t.co/wFKRKvdr5t",
+      "url": "https://x.com/taresky/status/1311899204713766914"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1310402403468849152",
+      "created_at": "2020-10-01T12:14:00.000Z",
+      "edit_history_tweet_ids": [
+        "1311640505793474561"
+      ],
+      "id": "1311640505793474561",
+      "in_reply_to_user_id": "1004691770892906497",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1311639173795733504",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Elliot58616851 我自己买了 64G+1Tb 去替换，要是改款增加个满血 DP/HDMI/TypeC 更有吸引力。",
+      "url": "https://x.com/taresky/status/1311640505793474561"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1310402403468849152",
+      "created_at": "2020-10-01T12:08:30.000Z",
+      "edit_history_tweet_ids": [
+        "1311639123107614720"
+      ],
+      "id": "1311639123107614720",
+      "in_reply_to_user_id": "1004691770892906497",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1311639038269353987",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Elliot58616851 嗯，满足需求的也没其他，可以妥协",
+      "url": "https://x.com/taresky/status/1311639123107614720"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1311629320381558786",
+      "created_at": "2020-10-01T11:29:33.000Z",
+      "edit_history_tweet_ids": [
+        "1311629320381558786"
+      ],
+      "id": "1311629320381558786",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 0,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "用了 Figma 之后，迁移到 Windows 的动力倍增。#垃圾苹果#",
+      "url": "https://x.com/taresky/status/1311629320381558786"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1310402403468849152",
+      "created_at": "2020-10-01T11:28:03.000Z",
+      "edit_history_tweet_ids": [
+        "1311628944441892864"
+      ],
+      "id": "1311628944441892864",
+      "in_reply_to_user_id": "368245720",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 3,
+        "impression_count": 0,
+        "like_count": 7,
+        "quote_count": 1,
+        "reply_count": 5,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "1311628916428210176",
+          "type": "replied_to"
+        }
+      ],
+      "text": "结论：选了一圈，Code01 应该是当前性能党便携机最佳选择：4800H+可64G内存+大电池+轻+雾面屏。",
+      "url": "https://x.com/taresky/status/1311628944441892864"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_1311628904440819712"
+        ]
+      },
+      "author_id": "368245720",
+      "conversation_id": "1310402403468849152",
+      "created_at": "2020-10-01T11:27:57.000Z",
+      "edit_history_tweet_ids": [
+        "1311628916428210176"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/f1FDaC10kF",
+            "end": 188,
+            "expanded_url": "https://x.com/taresky/status/1311628916428210176/photo/1",
+            "media_key": "3_1311628904440819712",
+            "start": 165,
+            "url": "https://t.co/f1FDaC10kF"
+          }
+        ]
+      },
+      "id": "1311628916428210176",
+      "in_reply_to_user_id": "368245720",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 0,
+        "like_count": 6,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "1310402403468849152",
+          "type": "replied_to"
+        }
+      ],
+      "text": "今天同时买了 Thinkbook14 4800U 和 Code01 4800H，简单说下：\n\n1. T 外观、设计、接口、键盘占优，性能释放极弱鸡，只有9W。\n2. C 应该是性能释放最强的笔记本，很轻，外观廉价，我这台做工没有明显问题。\n3. 屏幕两款都是雾面，色准够用，均匀度都很差，15inch 比 14inch 大很多。 https://t.co/f1FDaC10kF",
+      "url": "https://x.com/taresky/status/1311628916428210176"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "attachments": {
+          "media_keys": [
+            "3_1312978131687403521"
+          ]
+        },
+        "author_id": "147518762",
+        "conversation_id": "1312978170203660288",
+        "created_at": "2020-10-05T04:49:24.000Z",
+        "edit_history_tweet_ids": [
+          "1312978170203660288"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "github.com/geekdada/yasd",
+              "end": 30,
+              "expanded_url": "https://github.com/geekdada/yasd",
+              "start": 7,
+              "url": "https://t.co/5iOrgyMZc4"
+            },
+            {
+              "display_url": "pic.x.com/KDkRDFAZ9w",
+              "end": 54,
+              "expanded_url": "https://x.com/geekdada/status/1312978170203660288/photo/1",
+              "media_key": "3_1312978131687403521",
+              "start": 31,
+              "url": "https://t.co/KDkRDFAZ9w"
+            }
+          ]
+        },
+        "id": "1312978170203660288",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 0,
+          "like_count": 79,
+          "quote_count": 3,
+          "reply_count": 2,
+          "retweet_count": 7
+        },
+        "text": "开新坑了！\n\nhttps://t.co/5iOrgyMZc4 https://t.co/KDkRDFAZ9w"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_1311945556227354624",
+            "3_1311945564792127489",
+            "3_1311945572945805312"
+          ]
+        },
+        "author_id": "368245720",
+        "conversation_id": "1311945698078720000",
+        "created_at": "2020-10-02T08:26:43.000Z",
+        "edit_history_tweet_ids": [
+          "1311945698078720000"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 23,
+              "start": 16,
+              "tag": "AMDYES"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/DtvaIujym7",
+              "end": 47,
+              "expanded_url": "https://x.com/taresky/status/1311945698078720000/photo/1",
+              "media_key": "3_1311945556227354624",
+              "start": 24,
+              "url": "https://t.co/DtvaIujym7"
+            },
+            {
+              "display_url": "pic.x.com/DtvaIujym7",
+              "end": 47,
+              "expanded_url": "https://x.com/taresky/status/1311945698078720000/photo/2",
+              "media_key": "3_1311945564792127489",
+              "start": 24,
+              "url": "https://t.co/DtvaIujym7"
+            },
+            {
+              "display_url": "pic.x.com/DtvaIujym7",
+              "end": 47,
+              "expanded_url": "https://x.com/taresky/status/1311945698078720000/photo/3",
+              "media_key": "3_1311945572945805312",
+              "start": 24,
+              "url": "https://t.co/DtvaIujym7"
+            }
+          ]
+        },
+        "id": "1311945698078720000",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 0,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "1.5KG的笔记本性能了解一下。#AMDYES https://t.co/DtvaIujym7"
+      },
+      {
+        "author_id": "1004691770892906497",
+        "conversation_id": "1310402403468849152",
+        "created_at": "2020-10-01T12:08:42.000Z",
+        "edit_history_tweet_ids": [
+          "1311639173795733504"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "1311639173795733504",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1311628944441892864",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 10月中旬会出32G+1t版本，不过没卵子用"
+      },
+      {
+        "author_id": "1004691770892906497",
+        "conversation_id": "1310402403468849152",
+        "created_at": "2020-10-01T12:08:10.000Z",
+        "edit_history_tweet_ids": [
+          "1311639038269353987"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "1311639038269353987",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1311628944441892864",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky hhh，我的首选也是code01，不过品控一般"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_1311628904440819712"
+          ]
+        },
+        "author_id": "368245720",
+        "conversation_id": "1310402403468849152",
+        "created_at": "2020-10-01T11:27:57.000Z",
+        "edit_history_tweet_ids": [
+          "1311628916428210176"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/f1FDaC10kF",
+              "end": 188,
+              "expanded_url": "https://x.com/taresky/status/1311628916428210176/photo/1",
+              "media_key": "3_1311628904440819712",
+              "start": 165,
+              "url": "https://t.co/f1FDaC10kF"
+            }
+          ]
+        },
+        "id": "1311628916428210176",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 0,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "1310402403468849152",
+            "type": "replied_to"
+          }
+        ],
+        "text": "今天同时买了 Thinkbook14 4800U 和 Code01 4800H，简单说下：\n\n1. T 外观、设计、接口、键盘占优，性能释放极弱鸡，只有9W。\n2. C 应该是性能释放最强的笔记本，很轻，外观廉价，我这台做工没有明显问题。\n3. 屏幕两款都是雾面，色准够用，均匀度都很差，15inch 比 14inch 大很多。 https://t.co/f1FDaC10kF"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "1310402403468849152",
+        "created_at": "2020-09-28T02:14:13.000Z",
+        "edit_history_tweet_ids": [
+          "1310402403468849152"
+        ],
+        "id": "1310402403468849152",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 0,
+          "like_count": 10,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 0
+        },
+        "text": "Windows 笔电求推荐：4800U/H 及以上；好的雾面屏幕；可以自己更换 32G*2 内存；不需显卡；尽量轻便。"
+      }
+    ],
+    "users": [
+      {
+        "id": "368245720",
+        "name": "𝘁𝗮𝗿𝗲𝘀𝗸𝘆",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1218904499315564544/hdVJuLX-_normal.jpg",
+        "username": "taresky",
+        "verified": false
+      },
+      {
+        "id": "969213712673382401",
+        "name": "2BFA3669",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1696019425013747713/6iM_9mZB_normal.jpg",
+        "username": "2BFA3669",
+        "verified": false
+      },
+      {
+        "id": "1004691770892906497",
+        "name": "Adam",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1078338918263619584/pQS7Eb8z_normal.jpg",
+        "username": "Adam58616851",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "1312978389230186498",
+    "next_token": "b26v89c19zqg8o3fos8ssfo9bskd8hknvghx3818w8a65",
+    "oldest_id": "1311628916428210176",
+    "result_count": 17
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [1013320460].",
+      "parameter": "in_reply_to_user_id",
+      "resource_id": "1013320460",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1013320460"
+    },
+    {
+      "detail": "Could not find tweet with referenced_tweets.id: [1312928948079058945].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1312928948079058945",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1312928948079058945"
+    },
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1312302717373542401].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1312302717373542401",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "1312302717373542401"
+    },
+    {
+      "detail": "Could not find tweet with referenced_tweets.id: [1311988598481117184].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1311988598481117184",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1311988598481117184"
+    },
+    {
+      "detail": "Could not find tweet with referenced_tweets.id: [1311987972217028612].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1311987972217028612",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1311987972217028612"
+    },
+    {
+      "detail": "Could not find tweet with referenced_tweets.id: [1311896212769914883].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1311896212769914883",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1311896212769914883"
+    }
+  ]
+}
