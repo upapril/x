@@ -1,7 +1,18 @@
 # @alexandr_wang chronological index
 
-3751 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+3762 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2128001284838220015` | 2026-12-02 13:40:17 GMT+8 | reply | https://x.com/alexandr_wang/status/2128001284838220015 | @BEBischof too late mfers
+- `2127966224776859969` | 2026-12-02 11:20:58 GMT+8 | repost | https://x.com/alexandr_wang/status/2127966224776859969 | RT @0xtigs: many such cases  ever wonder how ur canonical random YC data company with 0 expertise hits 100M ARR out of the gate with no pro…
+- `2127966215427809693` | 2026-12-02 11:20:56 GMT+8 | repost | https://x.com/alexandr_wang/status/2127966215427809693 | RT @deanwball: This is distillation with higher transaction costs. It seems clear to me that USG should look into it, particularly to the e…
+- `2127945894985417171` | 2026-12-02 10:00:11 GMT+8 | quote | https://x.com/alexandr_wang/status/2127945894985417171 | Pretty concerning… https://t.co/7XL8eeos67
+- `2127829582284026170` | 2026-12-02 02:18:00 GMT+8 | original | https://x.com/alexandr_wang/status/2127829582284026170 | 🚨 MUSE CHARM ALERT 🚨   starting today: order charm exclusively via muse https://t.co/aDg3fOhwpx
+- `2127801976742416575` | 2026-12-02 00:28:18 GMT+8 | repost | https://x.com/alexandr_wang/status/2127801976742416575 | RT @fdesouza: I'm thrilled to welcome Paul Vogel as @scale_AI's CFO. Paul helped build one of the greatest growth stories in tech. He was o…
+- `2127801696055398465` | 2026-12-02 00:27:11 GMT+8 | quote | https://x.com/alexandr_wang/status/2127801696055398465 | welcome Paul Vogel as CFO to @scale_AI!  scale mafia continues to grow :) https://t.co/27g8h80U8k
+- `2127801246656708997` | 2026-12-02 00:25:24 GMT+8 | repost | https://x.com/alexandr_wang/status/2127801246656708997 | RT @FirstSquawk: META-BACKED SCALE AI HIRES FORMER SPOTIFY CFO PAUL VOGEL - FORTUNE
+- `2127561134534533195` | 2026-12-01 08:31:17 GMT+8 | repost | https://x.com/alexandr_wang/status/2127561134534533195 | RT @fdesouza: How much do AI models help cyberattackers?  New @scale_AI research: we tested 6 AI models on the same 1,849 cyberattack promp…
+- `2127542045640384672` | 2026-12-01 07:15:26 GMT+8 | quote | https://x.com/alexandr_wang/status/2127542045640384672 | muse will fight for you! https://t.co/bzzlpgYugZ
+- `2127238162686833106` | 2026-11-30 11:07:54 GMT+8 | quote | https://x.com/alexandr_wang/status/2127238162686833106 | muse growth📈 https://t.co/Dwf2O8XcBg
 - `2124719968499777546` | 2026-11-23 12:21:30 GMT+8 | quote | https://x.com/alexandr_wang/status/2124719968499777546 | To be clear, much of what I said has been said by the leaders of other labs. What I *am* saying is this path is not inevitable.  I am saying leaders and leaders
 - `2124645273075122347` | 2026-11-23 07:24:41 GMT+8 | reply | https://x.com/alexandr_wang/status/2124645273075122347 | @RuxandraTeslo thank you rux! you have been one of the bright lights illuminating what we all should have known all along
 - `2124636606959345776` | 2026-11-23 06:50:15 GMT+8 | original | https://x.com/alexandr_wang/status/2124636606959345776 | https://t.co/KwJ13J6zsC

@@ -1,22 +1,23 @@
 {
   "handle": "silverfang88",
   "user_id": "1435990322702520320",
-  "packaged_at_shanghai": "2026-12-01T22:11:54.360795+08:00",
+  "packaged_at_shanghai": "2026-12-02T14:54:48.139270+08:00",
   "claim_all_tweets": false,
-  "unique_posts_stored": 19857,
+  "unique_posts_stored": 19893,
   "profile_post_count_at_first_lookup": 19982,
   "profile_not_refetched_day2": true,
   "profile_not_refetched_day3": true,
   "profile_not_refetched_day4": true,
   "profile_not_refetched_day5": true,
+  "profile_not_refetched_day6": true,
   "post_count_is_not_a_missing_count_proof": true,
   "span_utc": [
     "2021-09-13T06:35:07.000Z",
-    "2026-11-25T18:49:03.000Z"
+    "2026-12-02T02:26:05.000Z"
   ],
   "span_shanghai": [
     "2021-09-13 14:35:07 GMT+8",
-    "2026-11-26 02:49:03 GMT+8"
+    "2026-12-02 10:26:05 GMT+8"
   ],
   "years_utc": {
     "2021": 137,
@@ -24,12 +25,12 @@
     "2023": 3057,
     "2024": 5475,
     "2025": 6045,
-    "2026": 3229
+    "2026": 3265
   },
   "types": {
-    "quote": 1571,
-    "original": 8424,
-    "reply": 9005,
+    "original": 8450,
+    "reply": 9006,
+    "quote": 1580,
     "repost": 857
   },
   "earliest": {
@@ -38,12 +39,12 @@
     "created_at_shanghai": "2021-09-13 14:35:07 GMT+8"
   },
   "latest": {
-    "id": "2125663069963686187",
-    "created_at_utc": "2026-11-25T18:49:03.000Z",
-    "created_at_shanghai": "2026-11-26 02:49:03 GMT+8"
+    "id": "2127952412308808017",
+    "created_at_utc": "2026-12-02T02:26:05.000Z",
+    "created_at_shanghai": "2026-12-02 10:26:05 GMT+8"
   },
   "expand_job_status_counts": {
-    "exhausted": 66,
+    "exhausted": 67,
     "pagination_stalled": 2,
     "pending": 1
   },
@@ -60,16 +61,11 @@
       "pages_fetched": 3,
       "posts_returned": 32,
       "posts_added": 26,
+      "last_input_token": null,
       "last_span": [
         null,
         null
-      ],
-      "last_types": {
-        "original": 2,
-        "reply": 12,
-        "repost": 1,
-        "quote": 10
-      }
+      ]
     },
     {
       "handle": "silverfang88",
@@ -83,15 +79,11 @@
       "pages_fetched": 2,
       "posts_returned": 15,
       "posts_added": 0,
+      "last_input_token": null,
       "last_span": [
         null,
         null
-      ],
-      "last_types": {
-        "reply": 13,
-        "original": 1,
-        "quote": 1
-      }
+      ]
     },
     {
       "handle": "silverfang88",
@@ -105,14 +97,11 @@
       "pages_fetched": 2,
       "posts_returned": 4,
       "posts_added": 0,
+      "last_input_token": null,
       "last_span": [
         null,
         null
-      ],
-      "last_types": {
-        "original": 3,
-        "reply": 1
-      }
+      ]
     },
     {
       "handle": "silverfang88",
@@ -126,15 +115,11 @@
       "pages_fetched": 5,
       "posts_returned": 86,
       "posts_added": 62,
+      "last_input_token": null,
       "last_span": [
         null,
         null
-      ],
-      "last_types": {
-        "repost": 6,
-        "original": 4,
-        "reply": 14
-      }
+      ]
     },
     {
       "handle": "silverfang88",
@@ -148,15 +133,11 @@
       "pages_fetched": 6,
       "posts_returned": 110,
       "posts_added": 110,
+      "last_input_token": null,
       "last_span": [
         null,
         null
-      ],
-      "last_types": {
-        "original": 20,
-        "repost": 4,
-        "reply": 1
-      }
+      ]
     },
     {
       "handle": "silverfang88",
@@ -170,16 +151,11 @@
       "pages_fetched": 6,
       "posts_returned": 108,
       "posts_added": 108,
+      "last_input_token": null,
       "last_span": [
         null,
         null
-      ],
-      "last_types": {
-        "repost": 1,
-        "reply": 13,
-        "original": 9,
-        "quote": 2
-      }
+      ]
     },
     {
       "handle": "silverfang88",
@@ -193,15 +169,11 @@
       "pages_fetched": 7,
       "posts_returned": 126,
       "posts_added": 126,
+      "last_input_token": null,
       "last_span": [
         null,
         null
-      ],
-      "last_types": {
-        "reply": 19,
-        "original": 5,
-        "quote": 1
-      }
+      ]
     },
     {
       "handle": "silverfang88",
@@ -215,14 +187,6 @@
       "pages_fetched": 12,
       "posts_returned": 252,
       "posts_added": 252,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": {
-        "reply": 17,
-        "original": 8
-      },
       "last_input_token": "b26v89c19zqg8o3fpyqp1fnr1ly328ve1xwuodzhtlzel",
       "last_request": {
         "query": "from:silverfang88",
@@ -232,7 +196,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fpyqp1fnr1ly328ve1xwuodzhtlzel",
         "window_label": "2022-04"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "silverfang88",
@@ -246,16 +214,11 @@
       "pages_fetched": 7,
       "posts_returned": 138,
       "posts_added": 138,
+      "last_input_token": null,
       "last_span": [
         null,
         null
-      ],
-      "last_types": {
-        "reply": 15,
-        "original": 8,
-        "repost": 1,
-        "quote": 1
-      }
+      ]
     },
     {
       "handle": "silverfang88",
@@ -269,16 +232,11 @@
       "pages_fetched": 9,
       "posts_returned": 184,
       "posts_added": 184,
+      "last_input_token": null,
       "last_span": [
         null,
         null
-      ],
-      "last_types": {
-        "reply": 13,
-        "repost": 4,
-        "quote": 1,
-        "original": 6
-      }
+      ]
     },
     {
       "handle": "silverfang88",
@@ -292,14 +250,11 @@
       "pages_fetched": 10,
       "posts_returned": 203,
       "posts_added": 203,
+      "last_input_token": null,
       "last_span": [
         null,
         null
-      ],
-      "last_types": {
-        "original": 9,
-        "reply": 16
-      }
+      ]
     },
     {
       "handle": "silverfang88",
@@ -313,16 +268,11 @@
       "pages_fetched": 7,
       "posts_returned": 133,
       "posts_added": 133,
+      "last_input_token": null,
       "last_span": [
         null,
         null
-      ],
-      "last_types": {
-        "repost": 5,
-        "quote": 2,
-        "original": 10,
-        "reply": 8
-      }
+      ]
     },
     {
       "handle": "silverfang88",
@@ -336,16 +286,11 @@
       "pages_fetched": 5,
       "posts_returned": 76,
       "posts_added": 76,
+      "last_input_token": null,
       "last_span": [
         null,
         null
-      ],
-      "last_types": {
-        "original": 15,
-        "reply": 6,
-        "repost": 1,
-        "quote": 1
-      }
+      ]
     },
     {
       "handle": "silverfang88",
@@ -359,16 +304,11 @@
       "pages_fetched": 8,
       "posts_returned": 170,
       "posts_added": 170,
+      "last_input_token": null,
       "last_span": [
         null,
         null
-      ],
-      "last_types": {
-        "quote": 1,
-        "original": 16,
-        "reply": 5,
-        "repost": 3
-      }
+      ]
     },
     {
       "handle": "silverfang88",
@@ -382,16 +322,6 @@
       "pages_fetched": 12,
       "posts_returned": 261,
       "posts_added": 261,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": {
-        "original": 11,
-        "quote": 3,
-        "reply": 8,
-        "repost": 2
-      },
       "last_input_token": "b26v89c19zqg8o3fpzeme08bsz9aneqoi2r51qh9xfn25",
       "last_request": {
         "query": "from:silverfang88",
@@ -401,7 +331,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fpzeme08bsz9aneqoi2r51qh9xfn25",
         "window_label": "2022-11"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "silverfang88",
@@ -415,6 +349,7 @@
       "pages_fetched": 8,
       "posts_returned": 153,
       "posts_added": 128,
+      "last_input_token": null,
       "last_span": [
         null,
         null
@@ -432,6 +367,7 @@
       "pages_fetched": 8,
       "posts_returned": 153,
       "posts_added": 153,
+      "last_input_token": null,
       "last_span": [
         null,
         null
@@ -449,10 +385,6 @@
       "pages_fetched": 10,
       "posts_returned": 216,
       "posts_added": 216,
-      "last_span": [
-        null,
-        null
-      ],
       "last_input_token": "b26v89c19zqg8o3fqk6z4lsomfxmeu8m7ffw5tn7lp0u5",
       "last_request": {
         "query": "from:silverfang88",
@@ -462,7 +394,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fqk6z4lsomfxmeu8m7ffw5tn7lp0u5",
         "window_label": "2023-02"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "silverfang88",
@@ -476,10 +412,6 @@
       "pages_fetched": 15,
       "posts_returned": 330,
       "posts_added": 330,
-      "last_span": [
-        null,
-        null
-      ],
       "last_input_token": "b26v89c19zqg8o3fqk9ywhtvk31qkf2lewhlwecs0gvp9",
       "last_request": {
         "query": "from:silverfang88",
@@ -489,7 +421,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fqk9ywhtvk31qkf2lewhlwecs0gvp9",
         "window_label": "2023-03"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "silverfang88",
@@ -503,10 +439,6 @@
       "pages_fetched": 8,
       "posts_returned": 163,
       "posts_added": 163,
-      "last_span": [
-        null,
-        null
-      ],
       "last_input_token": "b26v89c19zqg8o3fqkcz3nqgnz5vimi8ft6s5tob6kj99",
       "last_request": {
         "query": "from:silverfang88",
@@ -516,7 +448,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fqkcz3nqgnz5vimi8ft6s5tob6kj99",
         "window_label": "2023-04"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "silverfang88",
@@ -530,10 +466,6 @@
       "pages_fetched": 9,
       "posts_returned": 188,
       "posts_added": 188,
-      "last_span": [
-        null,
-        null
-      ],
       "last_input_token": "b26v89c19zqg8o3fqkfzan8vmgostwyr60f3o3ti6aa9p",
       "last_request": {
         "query": "from:silverfang88",
@@ -543,7 +475,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fqkfzan8vmgostwyr60f3o3ti6aa9p",
         "window_label": "2023-05"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "silverfang88",
@@ -557,10 +493,6 @@
       "pages_fetched": 21,
       "posts_returned": 478,
       "posts_added": 478,
-      "last_span": [
-        null,
-        null
-      ],
       "last_input_token": "b26v89c19zqg8o3fqkizwfkvp0ubvvnoqyijhz1ud71bx",
       "last_request": {
         "query": "from:silverfang88",
@@ -570,7 +502,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fqkizwfkvp0ubvvnoqyijhz1ud71bx",
         "window_label": "2023-06"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "silverfang88",
@@ -584,10 +520,6 @@
       "pages_fetched": 13,
       "posts_returned": 298,
       "posts_added": 298,
-      "last_span": [
-        null,
-        null
-      ],
       "last_input_token": "b26v89c19zqg8o3fqkm03f16wxukbriapiwux602r216l",
       "last_request": {
         "query": "from:silverfang88",
@@ -597,7 +529,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fqkm03f16wxukbriapiwux602r216l",
         "window_label": "2023-07"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "silverfang88",
@@ -611,10 +547,6 @@
       "pages_fetched": 13,
       "posts_returned": 291,
       "posts_added": 291,
-      "last_span": [
-        null,
-        null
-      ],
       "last_input_token": "b26v89c19zqg8o3fqkp0akxs8e09lwgch3h5aebvuini5",
       "last_request": {
         "query": "from:silverfang88",
@@ -624,7 +556,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fqkp0akxs8e09lwgch3h5aebvuini5",
         "window_label": "2023-08"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "silverfang88",
@@ -638,11 +574,8 @@
       "pages_fetched": 6,
       "posts_returned": 150,
       "posts_added": 125,
-      "last_span": [
-        "2023-09-14T03:35:08.000Z",
-        "2023-09-15T05:50:57.000Z"
-      ],
       "last_input_token": "b26v89c19zqg8o3fr5beqknfiduf3z8svkzzdfjkf2ttp",
+      "stall_note": "Page returned identical next_token to input_token (b26v89c19zqg8o3fr5beqknfiduf3z8svkzzdfjkf2ttp) and a full duplicate page spanning 2023-09-14T03:35:08Z–2023-09-15T05:50:57Z. Token will not be reused. Remaining earlier coverage is window 2023-09-01to14.",
       "last_request": {
         "query": "from:silverfang88",
         "start_time": "2023-09-01T00:00:00Z",
@@ -652,7 +585,10 @@
         "input_token": "b26v89c19zqg8o3fr5beqknfiduf3z8svkzzdfjkf2ttp",
         "window_label": "2023-09"
       },
-      "stall_note": "Page returned identical next_token to input_token (b26v89c19zqg8o3fr5beqknfiduf3z8svkzzdfjkf2ttp) and a full duplicate page spanning 2023-09-14T03:35:08Z–2023-09-15T05:50:57Z. Token will not be reused. Remaining earlier coverage is window 2023-09-01to14."
+      "last_span": [
+        "2023-09-14T03:35:08.000Z",
+        "2023-09-15T05:50:57.000Z"
+      ]
     },
     {
       "handle": "silverfang88",
@@ -666,7 +602,6 @@
       "pages_fetched": 6,
       "posts_returned": 113,
       "posts_added": 113,
-      "note": "Subdivided from stalled 2023-09 pagination; end_time is the oldest timestamp on the stalled page.",
       "last_input_token": "b26v89c19zqg8o3fqks0hqud7qoplb38ratcn6rx0nptp",
       "last_request": {
         "query": "from:silverfang88",
@@ -694,10 +629,6 @@
       "pages_fetched": 18,
       "posts_returned": 406,
       "posts_added": 406,
-      "last_span": [
-        null,
-        null
-      ],
       "last_input_token": "b26v89c19zqg8o3fr5bh9mjxtlbtu1pr1fq25mfmgvr0d",
       "last_request": {
         "query": "from:silverfang88",
@@ -707,7 +638,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fr5bh9mjxtlbtu1pr1fq25mfmgvr0d",
         "window_label": "2023-10"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "silverfang88",
@@ -721,10 +656,6 @@
       "pages_fetched": 7,
       "posts_returned": 138,
       "posts_added": 138,
-      "last_span": [
-        null,
-        null
-      ],
       "last_input_token": "b26v89c19zqg8o3fr5ehgsgj519ukrnidqstvw6s8gnel",
       "last_request": {
         "query": "from:silverfang88",
@@ -734,7 +665,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fr5ehgsgj519ukrnidqstvw6s8gnel",
         "window_label": "2023-11"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "silverfang88",
@@ -1301,8 +1236,7 @@
       "last_span": [
         null,
         null
-      ],
-      "error": "JSONDecodeError: Unterminated string starting at: line 1 column 268 (char 267)"
+      ]
     },
     {
       "handle": "silverfang88",
@@ -1329,8 +1263,7 @@
       "last_span": [
         null,
         null
-      ],
-      "error": "JSONDecodeError: Unterminated string starting at: line 1 column 268 (char 267)"
+      ]
     },
     {
       "handle": "silverfang88",
@@ -1357,8 +1290,7 @@
       "last_span": [
         null,
         null
-      ],
-      "error": "JSONDecodeError: Unterminated string starting at: line 1 column 268 (char 267)"
+      ]
     },
     {
       "handle": "silverfang88",
@@ -1385,8 +1317,7 @@
       "last_span": [
         null,
         null
-      ],
-      "error": "JSONDecodeError: Unterminated string starting at: line 1 column 268 (char 267)"
+      ]
     },
     {
       "handle": "silverfang88",
@@ -1413,8 +1344,7 @@
       "last_span": [
         null,
         null
-      ],
-      "error": "JSONDecodeError: Unterminated string starting at: line 1 column 268 (char 267)"
+      ]
     },
     {
       "handle": "silverfang88",
@@ -1576,8 +1506,7 @@
       "last_span": [
         null,
         null
-      ],
-      "error": "JSONDecodeError: Unterminated string starting at: line 1 column 268 (char 267)"
+      ]
     },
     {
       "handle": "silverfang88",
@@ -1592,6 +1521,7 @@
       "posts_returned": 75,
       "posts_added": 50,
       "last_input_token": "b26v89c19zqg8o3juewg2tl5lpfe021lawn2fn8ar26pp",
+      "stall_note": "API returned the same next_token as the input_token and a duplicate page. Do not reuse this token. Subdivide the remaining earlier window instead.",
       "last_request": {
         "query": "from:silverfang88",
         "start_time": "2026-07-01T00:00:00Z",
@@ -1604,8 +1534,7 @@
       "last_span": [
         "2026-07-26T15:21:49.000Z",
         "2026-07-28T19:54:35.000Z"
-      ],
-      "stall_note": "API returned the same next_token as the input_token and a duplicate page. Do not reuse this token. Subdivide the remaining earlier window instead."
+      ]
     },
     {
       "handle": "silverfang88",
@@ -1659,8 +1588,7 @@
       "last_span": [
         null,
         null
-      ],
-      "error": "JSONDecodeError: Unterminated string starting at: line 1 column 268 (char 267)"
+      ]
     },
     {
       "handle": "silverfang88",
@@ -1700,7 +1628,8 @@
       "status": "pending",
       "pages_fetched": 0,
       "posts_returned": 0,
-      "posts_added": 0
+      "posts_added": 0,
+      "last_input_token": null
     },
     {
       "handle": "silverfang88",
@@ -1741,12 +1670,6 @@
       "pages_fetched": 8,
       "posts_returned": 125,
       "posts_added": 19,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
-      "note": "Split of pending 2026-11 to avoid overlap with exhausted/open 2026-11-01to08. Do not also open the full 2026-11 window.",
       "last_input_token": "b26v89c19zqg8o3juzlzcklssuo2zh01rkkxyiyybcha5",
       "last_request": {
         "query": "from:silverfang88",
@@ -1756,7 +1679,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3juzlzcklssuo2zh01rkkxyiyybcha5",
         "window_label": "2026-11-08to25"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "silverfang88",
@@ -1770,12 +1697,6 @@
       "pages_fetched": 9,
       "posts_returned": 183,
       "posts_added": 183,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
-      "note": "Subwindow after 2026-07 pagination_stalled. Do not reuse stalled token. end_time is oldest timestamp of the duplicate stalled page.",
       "last_input_token": "b26v89c19zqg8o3juetgq0ygya5p169l24fbt0oyix5dp",
       "last_request": {
         "query": "from:silverfang88",
@@ -1786,7 +1707,10 @@
         "input_token": "b26v89c19zqg8o3juetgq0ygya5p169l24fbt0oyix5dp",
         "window_label": "2026-07-01to26"
       },
-      "error": "JSONDecodeError: Unterminated string starting at: line 1 column 268 (char 267)"
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "silverfang88",
@@ -1800,7 +1724,6 @@
       "pages_fetched": 2,
       "posts_returned": 1,
       "posts_added": 1,
-      "note": "New day2 incremental window, does not reopen exhausted monthly parents; overlaps day1 capture tail for safe dedup.",
       "last_input_token": "b26v89c19zqg8o3juzoxfu6btkt93okhhjhibuvd0ag71",
       "last_request": {
         "query": "from:silverfang88",
@@ -1842,77 +1765,57 @@
         null,
         null
       ]
+    },
+    {
+      "handle": "silverfang88",
+      "user_id": "1435990322702520320",
+      "label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650",
+      "query": "from:silverfang88",
+      "start_time": "2026-11-25T23:59:00Z",
+      "end_time": "2026-12-02T06:50:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 3,
+      "posts_returned": 36,
+      "posts_added": 36,
+      "last_input_token": "b26v89c19zqg8o3juzoxg4ukfpan5fxxbysipk5ef4xh9",
+      "last_request": {
+        "query": "from:silverfang88",
+        "start_time": "2026-11-25T23:59:00Z",
+        "end_time": "2026-12-02T06:50:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juzoxg4ukfpan5fxxbysipk5ef4xh9",
+        "window_label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     }
   ],
   "open_or_blocked_windows": [
     {
       "handle": "silverfang88",
-      "user_id": "1435990322702520320",
       "label": "2026-11",
-      "query": "from:silverfang88",
       "start_time": "2026-11-01T00:00:00Z",
       "end_time": "2026-11-25T00:00:00Z",
-      "next_token": null,
       "status": "pending",
-      "pages_fetched": 0,
-      "posts_returned": 0,
-      "posts_added": 0
+      "note": "BLOCKED. Do not open. Overlaps exhausted 2026-11-01to08 and 2026-11-08to25."
     },
     {
       "handle": "silverfang88",
-      "user_id": "1435990322702520320",
       "label": "2023-09",
-      "query": "from:silverfang88",
-      "start_time": "2023-09-01T00:00:00Z",
-      "end_time": "2023-10-01T00:00:00Z",
-      "next_token": "b26v89c19zqg8o3fr5beqknfiduf3z8svkzzdfjkf2ttp",
       "status": "pagination_stalled",
-      "pages_fetched": 6,
-      "posts_returned": 150,
-      "posts_added": 125,
-      "last_span": [
-        "2023-09-14T03:35:08.000Z",
-        "2023-09-15T05:50:57.000Z"
-      ],
-      "last_input_token": "b26v89c19zqg8o3fr5beqknfiduf3z8svkzzdfjkf2ttp",
-      "last_request": {
-        "query": "from:silverfang88",
-        "start_time": "2023-09-01T00:00:00Z",
-        "end_time": "2023-10-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3fr5beqknfiduf3z8svkzzdfjkf2ttp",
-        "window_label": "2023-09"
-      },
-      "stall_note": "Page returned identical next_token to input_token (b26v89c19zqg8o3fr5beqknfiduf3z8svkzzdfjkf2ttp) and a full duplicate page spanning 2023-09-14T03:35:08Z–2023-09-15T05:50:57Z. Token will not be reused. Remaining earlier coverage is window 2023-09-01to14."
+      "next_token": "b26v89c19zqg8o3fr5beqknfiduf3z8svkzzdfjkf2ttp",
+      "note": "Never reuse. Child 2023-09-01to14 already exhausted."
     },
     {
       "handle": "silverfang88",
-      "user_id": "1435990322702520320",
       "label": "2026-07",
-      "query": "from:silverfang88",
-      "start_time": "2026-07-01T00:00:00Z",
-      "end_time": "2026-08-01T00:00:00Z",
-      "next_token": "b26v89c19zqg8o3juewg2tl5lpfe021lawn2fn8ar26pp",
       "status": "pagination_stalled",
-      "pages_fetched": 3,
-      "posts_returned": 75,
-      "posts_added": 50,
-      "last_input_token": "b26v89c19zqg8o3juewg2tl5lpfe021lawn2fn8ar26pp",
-      "last_request": {
-        "query": "from:silverfang88",
-        "start_time": "2026-07-01T00:00:00Z",
-        "end_time": "2026-08-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3juewg2tl5lpfe021lawn2fn8ar26pp",
-        "window_label": "2026-07"
-      },
-      "last_span": [
-        "2026-07-26T15:21:49.000Z",
-        "2026-07-28T19:54:35.000Z"
-      ],
-      "stall_note": "API returned the same next_token as the input_token and a duplicate page. Do not reuse this token. Subdivide the remaining earlier window instead."
+      "next_token": "b26v89c19zqg8o3juewg2tl5lpfe021lawn2fn8ar26pp",
+      "note": "Never reuse. Child 2026-07-01to26 already exhausted. Do not invent 2026-07-26to31 unless a hole is first proven from stored posts."
     }
   ],
   "pending_window_labels": [
@@ -1920,14 +1823,15 @@
   ],
   "calendar_windows_with_no_job_yet": [],
   "coverage_notes": [
-    "Explicitly partial. Day5 finished remaining actionable calendar windows on 2026-12-01 evening Asia/Shanghai (not a 75-read reserve stop; last footer daily 993 / usable 918).",
+    "Explicitly partial. Day6 finished the five-handle increment and the Wang 2012-2014 reopen on 2026-12-02 afternoon Asia/Shanghai (not a 75-read reserve stop; last footer daily 982 / usable 907).",
     "Profile lookup lifetime counts are not missing-count proofs. Profiles were not refreshed on day3 or day4.",
-    "Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day5 packaging. Day-3 and day-4 findings in analysis.md are retained; day-5 addenda cover only newly collected material.",
+    "Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day6 packaging. Day-3, day-4, and day-5 findings in analysis.md are retained; day-6 addenda cover only newly collected material.",
     "Never reuse stalled parents 2023-09 or 2026-07. Never open the blocked pending 2026-11 window. Incremental day4-inc-2026-11-25T0035to2359 was exhausted (+9 posts). Other previously walked monthly jobs remain exhausted."
   ],
-  "stopping_reason": "remaining_actionable_calendar_windows_finished",
-  "last_collection_footer": "X reads left for this user: 25 of 30 this minute (resets at 2026-12-01T14:10:00.000Z), 993 of 1000 today (resets at 2026-12-02T00:00:00.000Z).",
+  "stopping_reason": "day6_increment_and_wang_2012_2014_reopen_finished",
+  "last_collection_footer": "X reads left for this user: 29 of 30 this minute (resets at 2026-12-02T06:53:00.000Z), 982 of 1000 today (resets at 2026-12-03T00:00:00.000Z).",
   "day3_added_vs_day2": 6986,
   "day4_added_vs_day3": 9,
-  "day5_added_vs_day4": 0
+  "day5_added_vs_day4": 0,
+  "day6_added_vs_day5": 36
 }

@@ -10928,8 +10928,82 @@
       "type_counts": {},
       "errors_count": 0,
       "collected_at_utc": "2026-11-27T00:13:24Z"
+    },
+    {
+      "page": 287,
+      "file": "page_0287_search_posts_all.json",
+      "tool": "search_posts_all",
+      "result_count": 25,
+      "returned": 25,
+      "added": 25,
+      "duplicates_in_page": 0,
+      "newest_id": "2127935061916110897",
+      "oldest_id": "2127015316991692921",
+      "newest_created_at": "2026-12-02T01:17:08.000Z",
+      "oldest_created_at": "2026-11-29T12:22:24.000Z",
+      "next_token": "b26v89c19zqg8o3juzoya139ky2lby943tm5x0k87aet9",
+      "input_token": null,
+      "query": "from:iiiinvest",
+      "start_time": "2026-11-25T23:59:00Z",
+      "end_time": "2026-12-02T06:50:00Z",
+      "window_label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650",
+      "type_counts": {
+        "reply": 18,
+        "original": 4,
+        "quote": 3
+      },
+      "errors_count": 0,
+      "collected_at_utc": "2026-12-02T06:49:39Z"
+    },
+    {
+      "page": 288,
+      "file": "page_0288_search_posts_all.json",
+      "tool": "search_posts_all",
+      "result_count": 22,
+      "returned": 22,
+      "added": 22,
+      "duplicates_in_page": 0,
+      "newest_id": "2127009098193609024",
+      "oldest_id": "2125750431250890832",
+      "newest_created_at": "2026-11-29T11:57:41.000Z",
+      "oldest_created_at": "2026-11-26T00:36:12.000Z",
+      "next_token": "b26v89c19zqg8o3juzoxg4tnqaegbcz3teueygs7c1zel",
+      "input_token": "b26v89c19zqg8o3juzoya139ky2lby943tm5x0k87aet9",
+      "query": "from:iiiinvest",
+      "start_time": "2026-11-25T23:59:00Z",
+      "end_time": "2026-12-02T06:50:00Z",
+      "window_label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650",
+      "type_counts": {
+        "reply": 11,
+        "quote": 4,
+        "original": 7
+      },
+      "errors_count": 0,
+      "collected_at_utc": "2026-12-02T06:49:48Z"
+    },
+    {
+      "page": 289,
+      "file": "page_0289_search_posts_all.json",
+      "tool": "search_posts_all",
+      "result_count": 0,
+      "returned": 0,
+      "added": 0,
+      "duplicates_in_page": 0,
+      "newest_id": null,
+      "oldest_id": null,
+      "newest_created_at": null,
+      "oldest_created_at": null,
+      "next_token": null,
+      "input_token": "b26v89c19zqg8o3juzoxg4tnqaegbcz3teueygs7c1zel",
+      "query": "from:iiiinvest",
+      "start_time": "2026-11-25T23:59:00Z",
+      "end_time": "2026-12-02T06:50:00Z",
+      "window_label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650",
+      "type_counts": {},
+      "errors_count": 0,
+      "collected_at_utc": "2026-12-02T06:49:59Z"
     }
   ],
   "latest_next_token": null,
-  "updated_at_utc": "2026-11-27T00:13:24Z"
+  "updated_at_utc": "2026-12-02T06:49:59Z"
 }

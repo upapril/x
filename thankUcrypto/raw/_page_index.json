@@ -20496,8 +20496,195 @@
       "type_counts": {},
       "errors_count": 0,
       "collected_at_utc": "2026-11-27T02:09:58Z"
+    },
+    {
+      "page": 489,
+      "file": "page_0489_search_posts_all.json",
+      "tool": "search_posts_all",
+      "result_count": 25,
+      "returned": 25,
+      "added": 25,
+      "duplicates_in_page": 0,
+      "newest_id": "2127708131069235568",
+      "oldest_id": "2126995895766204417",
+      "newest_created_at": "2026-12-01T10:15:24.000Z",
+      "oldest_created_at": "2026-11-29T11:05:13.000Z",
+      "next_token": "b26v89c19zqg8o3juzoxveq9bbsk7gnhdakt0eip6qem5",
+      "input_token": null,
+      "query": "from:thankUcrypto",
+      "start_time": "2026-11-25T23:59:00Z",
+      "end_time": "2026-12-02T06:50:00Z",
+      "window_label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650",
+      "type_counts": {
+        "original": 10,
+        "reply": 12,
+        "quote": 3
+      },
+      "errors_count": 1,
+      "collected_at_utc": "2026-12-02T06:50:49Z",
+      "errors": [
+        {
+          "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2127332329081496013].",
+          "parameter": "referenced_tweets.id",
+          "resource_id": "2127332329081496013",
+          "resource_type": "tweet",
+          "section": "includes",
+          "title": "Authorization Error",
+          "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+          "value": "2127332329081496013"
+        }
+      ]
+    },
+    {
+      "page": 490,
+      "file": "page_0490_search_posts_all.json",
+      "tool": "search_posts_all",
+      "result_count": 25,
+      "returned": 25,
+      "added": 25,
+      "duplicates_in_page": 0,
+      "newest_id": "2126991427032998173",
+      "oldest_id": "2126620634902143469",
+      "newest_created_at": "2026-11-29T10:47:28.000Z",
+      "oldest_created_at": "2026-11-28T10:14:04.000Z",
+      "next_token": "b26v89c19zqg8o3juzoxv89z4qqprfkiiup0qcea6ea2l",
+      "input_token": "b26v89c19zqg8o3juzoxveq9bbsk7gnhdakt0eip6qem5",
+      "query": "from:thankUcrypto",
+      "start_time": "2026-11-25T23:59:00Z",
+      "end_time": "2026-12-02T06:50:00Z",
+      "window_label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650",
+      "type_counts": {
+        "reply": 20,
+        "original": 4,
+        "quote": 1
+      },
+      "errors_count": 0,
+      "collected_at_utc": "2026-12-02T06:50:59Z"
+    },
+    {
+      "page": 491,
+      "file": "page_0491_search_posts_all.json",
+      "tool": "search_posts_all",
+      "result_count": 25,
+      "returned": 25,
+      "added": 25,
+      "duplicates_in_page": 0,
+      "newest_id": "2126616090709278799",
+      "oldest_id": "2126560220868719051",
+      "newest_created_at": "2026-11-28T09:56:01.000Z",
+      "oldest_created_at": "2026-11-28T06:14:00.000Z",
+      "next_token": "b26v89c19zqg8o3juzoxv66g53fce8dsjm80pb5bjbf5p",
+      "input_token": "b26v89c19zqg8o3juzoxv89z4qqprfkiiup0qcea6ea2l",
+      "query": "from:thankUcrypto",
+      "start_time": "2026-11-25T23:59:00Z",
+      "end_time": "2026-12-02T06:50:00Z",
+      "window_label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650",
+      "type_counts": {
+        "reply": 11,
+        "original": 10,
+        "quote": 1,
+        "repost": 3
+      },
+      "errors_count": 0,
+      "collected_at_utc": "2026-12-02T06:51:10Z"
+    },
+    {
+      "page": 492,
+      "file": "page_0492_search_posts_all.json",
+      "tool": "search_posts_all",
+      "result_count": 25,
+      "returned": 25,
+      "added": 25,
+      "duplicates_in_page": 0,
+      "newest_id": "2126559858669555839",
+      "oldest_id": "2126016921330241957",
+      "newest_created_at": "2026-11-28T06:12:34.000Z",
+      "oldest_created_at": "2026-11-26T18:15:08.000Z",
+      "next_token": "b26v89c19zqg8o3juzoxuvhbpfz58716fdfahgkbic2nx",
+      "input_token": "b26v89c19zqg8o3juzoxv66g53fce8dsjm80pb5bjbf5p",
+      "query": "from:thankUcrypto",
+      "start_time": "2026-11-25T23:59:00Z",
+      "end_time": "2026-12-02T06:50:00Z",
+      "window_label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650",
+      "type_counts": {
+        "original": 9,
+        "reply": 14,
+        "quote": 2
+      },
+      "errors_count": 1,
+      "collected_at_utc": "2026-12-02T06:51:20Z",
+      "errors": [
+        {
+          "detail": "Could not find tweet with referenced_tweets.id: [2126326300466110517].",
+          "parameter": "referenced_tweets.id",
+          "resource_id": "2126326300466110517",
+          "resource_type": "tweet",
+          "title": "Not Found Error",
+          "type": "https://api.x.com/2/problems/resource-not-found",
+          "value": "2126326300466110517"
+        }
+      ]
+    },
+    {
+      "page": 493,
+      "file": "page_0493_search_posts_all.json",
+      "tool": "search_posts_all",
+      "result_count": 16,
+      "returned": 16,
+      "added": 16,
+      "duplicates_in_page": 0,
+      "newest_id": "2126012921235001677",
+      "oldest_id": "2125748957909545071",
+      "newest_created_at": "2026-11-26T17:59:14.000Z",
+      "oldest_created_at": "2026-11-26T00:30:20.000Z",
+      "next_token": "b26v89c19zqg8o3juzoxg4tda12q0i2u9za72bdypju65",
+      "input_token": "b26v89c19zqg8o3juzoxuvhbpfz58716fdfahgkbic2nx",
+      "query": "from:thankUcrypto",
+      "start_time": "2026-11-25T23:59:00Z",
+      "end_time": "2026-12-02T06:50:00Z",
+      "window_label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650",
+      "type_counts": {
+        "reply": 10,
+        "original": 6
+      },
+      "errors_count": 1,
+      "collected_at_utc": "2026-12-02T06:51:33Z",
+      "errors": [
+        {
+          "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2125749952160874824].",
+          "parameter": "referenced_tweets.id",
+          "resource_id": "2125749952160874824",
+          "resource_type": "tweet",
+          "section": "includes",
+          "title": "Authorization Error",
+          "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+          "value": "2125749952160874824"
+        }
+      ]
+    },
+    {
+      "page": 494,
+      "file": "page_0494_search_posts_all.json",
+      "tool": "search_posts_all",
+      "result_count": 0,
+      "returned": 0,
+      "added": 0,
+      "duplicates_in_page": 0,
+      "newest_id": null,
+      "oldest_id": null,
+      "newest_created_at": null,
+      "oldest_created_at": null,
+      "next_token": null,
+      "input_token": "b26v89c19zqg8o3juzoxg4tda12q0i2u9za72bdypju65",
+      "query": "from:thankUcrypto",
+      "start_time": "2026-11-25T23:59:00Z",
+      "end_time": "2026-12-02T06:50:00Z",
+      "window_label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650",
+      "type_counts": {},
+      "errors_count": 0,
+      "collected_at_utc": "2026-12-02T06:51:43Z"
     }
   ],
   "latest_next_token": null,
-  "updated_at_utc": "2026-11-27T02:09:58Z"
+  "updated_at_utc": "2026-12-02T06:51:43Z"
 }

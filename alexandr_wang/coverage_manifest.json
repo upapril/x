@@ -1,22 +1,23 @@
 {
   "handle": "alexandr_wang",
   "user_id": "615818451",
-  "packaged_at_shanghai": "2026-12-01T22:11:54.360795+08:00",
+  "packaged_at_shanghai": "2026-12-02T14:54:48.139270+08:00",
   "claim_all_tweets": false,
-  "unique_posts_stored": 3751,
+  "unique_posts_stored": 3762,
   "profile_post_count_at_first_lookup": 3762,
   "profile_not_refetched_day2": true,
   "profile_not_refetched_day3": true,
   "profile_not_refetched_day4": true,
   "profile_not_refetched_day5": true,
+  "profile_not_refetched_day6": true,
   "post_count_is_not_a_missing_count_proof": true,
   "span_utc": [
     "2012-06-23T02:48:05.000Z",
-    "2026-11-23T04:21:30.000Z"
+    "2026-12-02T05:40:17.000Z"
   ],
   "span_shanghai": [
     "2012-06-23 10:48:05 GMT+8",
-    "2026-11-23 12:21:30 GMT+8"
+    "2026-12-02 13:40:17 GMT+8"
   ],
   "years_utc": {
     "2012": 1,
@@ -31,13 +32,13 @@
     "2023": 352,
     "2024": 345,
     "2025": 152,
-    "2026": 1619
+    "2026": 1630
   },
   "types": {
-    "quote": 880,
-    "reply": 1315,
-    "original": 994,
-    "repost": 562
+    "reply": 1316,
+    "repost": 567,
+    "quote": 884,
+    "original": 995
   },
   "earliest": {
     "id": "216361960667754498",
@@ -45,13 +46,12 @@
     "created_at_shanghai": "2012-06-23 10:48:05 GMT+8"
   },
   "latest": {
-    "id": "2124719968499777546",
-    "created_at_utc": "2026-11-23T04:21:30.000Z",
-    "created_at_shanghai": "2026-11-23 12:21:30 GMT+8"
+    "id": "2128001284838220015",
+    "created_at_utc": "2026-12-02T05:40:17.000Z",
+    "created_at_shanghai": "2026-12-02 13:40:17 GMT+8"
   },
   "expand_job_status_counts": {
-    "exhausted": 145,
-    "not_proven_exhausted": 1
+    "exhausted": 147
   },
   "windows": [
     {
@@ -66,6 +66,7 @@
       "pages_fetched": 1,
       "posts_returned": 0,
       "posts_added": 0,
+      "last_input_token": null,
       "last_span": [
         null,
         null
@@ -3913,12 +3914,26 @@
       "start_time": "2012-06-23T00:00:00Z",
       "end_time": "2015-01-01T00:00:00Z",
       "next_token": null,
-      "status": "not_proven_exhausted",
-      "pages_fetched": 2,
-      "posts_returned": 1,
+      "status": "exhausted",
+      "pages_fetched": 4,
+      "posts_returned": 2,
       "posts_added": 1,
-      "note": "First pass: 1 post on 2012-06-23, next page result_count=0. Treated as exhausted for this query.",
-      "exhaustion_note": "Only one stored post in this window. A later empty page was treated as exhausted in the first pass, but the input pagination token for that empty page was not saved, so exhaustion is not provable. Do not treat as complete. Re-open from start_time if needed."
+      "last_input_token": "1jzu9lk96gu5npvzzaovghxu9ilsl0q9nm5w4syxkz25",
+      "exhaustion_note": "Only one stored post in this window. A later empty page was treated as exhausted in the first pass, but the input pagination token for that empty page was not saved, so exhaustion is not provable. Do not treat as complete. Re-open from start_time if needed.",
+      "day6_reopen_note": "Day-6 reopen from start_time 2012-06-23T00:00:00Z end_time 2015-01-01T00:00:00Z with NO pagination token (prior empty-page input token was never saved). Historical first-pass pages_fetched/posts_added left in place and will increment.",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2012-06-23T00:00:00Z",
+        "end_time": "2015-01-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npvzzaovghxu9ilsl0q9nm5w4syxkz25",
+        "window_label": "2012-2014"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "alexandr_wang",
@@ -3932,7 +3947,6 @@
       "pages_fetched": 1,
       "posts_returned": 0,
       "posts_added": 0,
-      "note": "New day2 incremental window, does not reopen exhausted monthly parents; overlaps day1 capture tail for safe dedup.",
       "last_input_token": null,
       "last_request": {
         "query": "from:alexandr_wang",
@@ -3974,36 +3988,48 @@
         null,
         null
       ]
-    }
-  ],
-  "open_or_blocked_windows": [
+    },
     {
       "handle": "alexandr_wang",
       "user_id": "615818451",
-      "label": "2012-2014",
+      "label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650",
       "query": "from:alexandr_wang",
-      "start_time": "2012-06-23T00:00:00Z",
-      "end_time": "2015-01-01T00:00:00Z",
+      "start_time": "2026-11-25T23:59:00Z",
+      "end_time": "2026-12-02T06:50:00Z",
       "next_token": null,
-      "status": "not_proven_exhausted",
+      "status": "exhausted",
       "pages_fetched": 2,
-      "posts_returned": 1,
-      "posts_added": 1,
-      "note": "First pass: 1 post on 2012-06-23, next page result_count=0. Treated as exhausted for this query.",
-      "exhaustion_note": "Only one stored post in this window. A later empty page was treated as exhausted in the first pass, but the input pagination token for that empty page was not saved, so exhaustion is not provable. Do not treat as complete. Re-open from start_time if needed."
+      "posts_returned": 11,
+      "posts_added": 11,
+      "last_input_token": "b26v89c19zqg8o3juzoya5dbl06sikol9kk6fhtjo18jh",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2026-11-25T23:59:00Z",
+        "end_time": "2026-12-02T06:50:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juzoya5dbl06sikol9kk6fhtjo18jh",
+        "window_label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     }
   ],
+  "open_or_blocked_windows": [],
   "pending_window_labels": [],
   "calendar_windows_with_no_job_yet": [],
   "coverage_notes": [
-    "Explicitly partial. Day5 finished remaining actionable calendar windows on 2026-12-01 evening Asia/Shanghai (not a 75-read reserve stop; last footer daily 993 / usable 918).",
+    "Explicitly partial. Day6 finished the five-handle increment and the Wang 2012-2014 reopen on 2026-12-02 afternoon Asia/Shanghai (not a 75-read reserve stop; last footer daily 982 / usable 907).",
     "Profile lookup lifetime counts are not missing-count proofs. Profiles were not refreshed on day3 or day4.",
-    "Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day5 packaging. Day-3 and day-4 findings in analysis.md are retained; day-5 addenda cover only newly collected material.",
+    "Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day6 packaging. Day-3, day-4, and day-5 findings in analysis.md are retained; day-6 addenda cover only newly collected material.",
     "2026-09 was exhausted on day4 (p30 +662, of which 126 were new). Incremental day4-inc-2026-11-25T0035to2359 was exhausted with 0 new Wang posts. 2012-2014 remains not_proven_exhausted. 17 pre-creation placeholders are excluded, not missing posts. No Meta or Scale leadership page was fetched on day4."
   ],
-  "stopping_reason": "remaining_actionable_calendar_windows_finished",
-  "last_collection_footer": "X reads left for this user: 25 of 30 this minute (resets at 2026-12-01T14:10:00.000Z), 993 of 1000 today (resets at 2026-12-02T00:00:00.000Z).",
+  "stopping_reason": "day6_increment_and_wang_2012_2014_reopen_finished",
+  "last_collection_footer": "X reads left for this user: 29 of 30 this minute (resets at 2026-12-02T06:53:00.000Z), 982 of 1000 today (resets at 2026-12-03T00:00:00.000Z).",
   "day3_added_vs_day2": 1704,
   "day4_added_vs_day3": 126,
-  "day5_added_vs_day4": 0
+  "day5_added_vs_day4": 0,
+  "day6_added_vs_day5": 11
 }

@@ -1,22 +1,23 @@
 {
   "handle": "thankUcrypto",
   "user_id": "705564530936418304",
-  "packaged_at_shanghai": "2026-12-01T22:11:54.360795+08:00",
+  "packaged_at_shanghai": "2026-12-02T14:54:48.139270+08:00",
   "claim_all_tweets": false,
-  "unique_posts_stored": 8061,
+  "unique_posts_stored": 8177,
   "profile_post_count_at_first_lookup": 8097,
   "profile_not_refetched_day2": true,
   "profile_not_refetched_day3": true,
   "profile_not_refetched_day4": true,
   "profile_not_refetched_day5": true,
+  "profile_not_refetched_day6": true,
   "post_count_is_not_a_missing_count_proof": true,
   "span_utc": [
     "2016-03-05T08:51:53.000Z",
-    "2026-11-25T23:34:19.000Z"
+    "2026-12-01T10:15:24.000Z"
   ],
   "span_shanghai": [
     "2016-03-05 16:51:53 GMT+8",
-    "2026-11-26 07:34:19 GMT+8"
+    "2026-12-01 18:15:24 GMT+8"
   ],
   "years_utc": {
     "2016": 1,
@@ -25,13 +26,13 @@
     "2023": 584,
     "2024": 877,
     "2025": 4779,
-    "2026": 1640
+    "2026": 1756
   },
   "types": {
-    "original": 3356,
-    "reply": 3903,
-    "quote": 736,
-    "repost": 66
+    "original": 3395,
+    "reply": 3970,
+    "quote": 743,
+    "repost": 69
   },
   "earliest": {
     "id": "706039520471322624",
@@ -39,12 +40,12 @@
     "created_at_shanghai": "2016-03-05 16:51:53 GMT+8"
   },
   "latest": {
-    "id": "2125734858022658524",
-    "created_at_utc": "2026-11-25T23:34:19.000Z",
-    "created_at_shanghai": "2026-11-26 07:34:19 GMT+8"
+    "id": "2127708131069235568",
+    "created_at_utc": "2026-12-01T10:15:24.000Z",
+    "created_at_shanghai": "2026-12-01 18:15:24 GMT+8"
   },
   "expand_job_status_counts": {
-    "exhausted": 131,
+    "exhausted": 132,
     "open": 1
   },
   "windows": [
@@ -60,11 +61,11 @@
       "pages_fetched": 1,
       "posts_returned": 1,
       "posts_added": 1,
+      "last_input_token": null,
       "last_span": [
         "2026-08-24T06:45:32.000Z",
         "2026-08-24T06:45:32.000Z"
-      ],
-      "last_types": null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -78,14 +79,6 @@
       "pages_fetched": 1,
       "posts_returned": 24,
       "posts_added": 24,
-      "last_span": [
-        "2026-11-21T04:01:58.000Z",
-        "2026-11-24T11:05:18.000Z"
-      ],
-      "last_types": {
-        "original": 19,
-        "reply": 5
-      },
       "last_input_token": null,
       "last_request": {
         "query": null,
@@ -95,7 +88,11 @@
         "max_results": 25,
         "input_token": null,
         "window_label": "timeline-recent"
-      }
+      },
+      "last_span": [
+        "2026-11-21T04:01:58.000Z",
+        "2026-11-24T11:05:18.000Z"
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -109,14 +106,6 @@
       "pages_fetched": 12,
       "posts_returned": 246,
       "posts_added": 222,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": {
-        "original": 20,
-        "reply": 5
-      },
       "last_input_token": "b26v89c19zqg8o3juzly3efb1fxmphlunujb1579qzp8d",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -126,7 +115,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3juzly3efb1fxmphlunujb1579qzp8d",
         "window_label": "2026-11"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -140,15 +133,6 @@
       "pages_fetched": 6,
       "posts_returned": 101,
       "posts_added": 101,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": {
-        "reply": 11,
-        "original": 12,
-        "quote": 2
-      },
       "last_input_token": "b26v89c19zqg8o3juzixw8gbj47uh1li858r8j6wx15kt",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -158,7 +142,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3juzixw8gbj47uh1li858r8j6wx15kt",
         "window_label": "2026-10"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -172,15 +160,6 @@
       "pages_fetched": 4,
       "posts_returned": 71,
       "posts_added": 71,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": {
-        "reply": 5,
-        "original": 15,
-        "quote": 5
-      },
       "last_input_token": "b26v89c19zqg8o3jueqgj1ir3md9kz4fkuz5quwe83rzx",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -190,7 +169,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3jueqgj1ir3md9kz4fkuz5quwe83rzx",
         "window_label": "2026-06"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -204,16 +187,6 @@
       "pages_fetched": 7,
       "posts_returned": 136,
       "posts_added": 136,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": {
-        "original": 11,
-        "reply": 10,
-        "quote": 3,
-        "repost": 1
-      },
       "last_input_token": "b26v89c19zqg8o3fscn6moy303uuslb5e4nvoswqy30xp",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -223,7 +196,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fscn6moy303uuslb5e4nvoswqy30xp",
         "window_label": "2025-12"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -237,15 +214,6 @@
       "pages_fetched": 20,
       "posts_returned": 458,
       "posts_added": 458,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": {
-        "reply": 14,
-        "original": 9,
-        "quote": 2
-      },
       "last_input_token": "b26v89c19zqg8o3fsc29hcgmbjwp2wa3cjttu4d43qlq5",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -255,7 +223,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fsc29hcgmbjwp2wa3cjttu4d43qlq5",
         "window_label": "2025-06"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -269,15 +241,6 @@
       "pages_fetched": 12,
       "posts_returned": 263,
       "posts_added": 263,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": {
-        "quote": 2,
-        "reply": 17,
-        "original": 6
-      },
       "last_input_token": "b26v89c19zqg8o3frr3s4stg0d5hz2afl1fgjchl1e3y5",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -287,7 +250,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3frr3s4stg0d5hz2afl1fgjchl1e3y5",
         "window_label": "2024-12"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -301,15 +268,6 @@
       "pages_fetched": 3,
       "posts_returned": 44,
       "posts_added": 44,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": {
-        "reply": 10,
-        "original": 8,
-        "quote": 7
-      },
       "last_input_token": "b26v89c19zqg8o3fr5kd860jf3phnip2kc42q1gpbfhbx",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -319,7 +277,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fr5kd860jf3phnip2kc42q1gpbfhbx",
         "window_label": "2023-12"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -333,13 +295,6 @@
       "pages_fetched": 2,
       "posts_returned": 2,
       "posts_added": 2,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": {
-        "reply": 2
-      },
       "last_input_token": "b26v89c19zqg8o3fqk12y2l83isxjg0sb9ofufluiyjjx",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -349,7 +304,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fqk12y2l83isxjg0sb9ofufluiyjjx",
         "window_label": "2022-12"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -363,11 +322,6 @@
       "pages_fetched": 1,
       "posts_returned": 0,
       "posts_added": 0,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": {},
       "last_input_token": null,
       "last_request": {
         "query": "from:thankUcrypto",
@@ -377,7 +331,11 @@
         "max_results": 25,
         "input_token": null,
         "window_label": "2018-12"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -391,11 +349,6 @@
       "pages_fetched": 8,
       "posts_returned": 163,
       "posts_added": 163,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3juezh4ctr77kjol47dm8fri2j69chp",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -405,7 +358,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3juezh4ctr77kjol47dm8fri2j69chp",
         "window_label": "2026-09"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -419,11 +376,6 @@
       "pages_fetched": 9,
       "posts_returned": 196,
       "posts_added": 195,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3juewgx6wkawnrjkkas0o3mcif7v0ql",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -433,7 +385,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3juewgx6wkawnrjkkas0o3mcif7v0ql",
         "window_label": "2026-08"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -447,11 +403,6 @@
       "pages_fetched": 6,
       "posts_returned": 123,
       "posts_added": 123,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3juetgq3373m488mperq44x91qwh0n1",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -461,7 +412,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3juetgq3373m488mperq44x91qwh0n1",
         "window_label": "2026-07"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -475,11 +430,6 @@
       "pages_fetched": 8,
       "posts_returned": 156,
       "posts_added": 156,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3juengbtg8ind0ixqkhcj8cu1vd9b3x",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -489,7 +439,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3juengbtg8ind0ixqkhcj8cu1vd9b3x",
         "window_label": "2026-05"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -503,11 +457,6 @@
       "pages_fetched": 10,
       "posts_returned": 212,
       "posts_added": 212,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3juehkkm8ly0k5p2fjwjjtm4vhh3r7h",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -517,7 +466,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3juehkkm8ly0k5p2fjwjjtm4vhh3r7h",
         "window_label": "2026-04"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -531,11 +484,6 @@
       "pages_fetched": 7,
       "posts_returned": 141,
       "posts_added": 141,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3jueejyrrw0p3qmbnl7h21fnhtqycu5",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -545,7 +493,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3jueejyrrw0p3qmbnl7h21fnhtqycu5",
         "window_label": "2026-03"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -559,11 +511,6 @@
       "pages_fetched": 7,
       "posts_returned": 138,
       "posts_added": 138,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3juebk6vqe4j9jm6l9mmcvb2pmb1l6l",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -573,7 +520,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3juebk6vqe4j9jm6l9mmcvb2pmb1l6l",
         "window_label": "2026-02"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -587,11 +538,6 @@
       "pages_fetched": 4,
       "posts_returned": 60,
       "posts_added": 60,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3jue8jzlkxyqa4cd5yur5isyarw0wot",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -601,7 +547,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3jue8jzlkxyqa4cd5yur5isyarw0wot",
         "window_label": "2026-01"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -615,11 +565,6 @@
       "pages_fetched": 10,
       "posts_returned": 204,
       "posts_added": 204,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3frr6sc2yl346v314b5v8c9ier5u1rx",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -629,7 +574,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3frr6sc2yl346v314b5v8c9ier5u1rx",
         "window_label": "2025-01"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -643,11 +592,6 @@
       "pages_fetched": 19,
       "posts_returned": 426,
       "posts_added": 426,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3frr9sj8xkjxxp75tk3nfepzngjyum5",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -657,7 +601,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3frr9sj8xkjxxp75tk3nfepzngjyum5",
         "window_label": "2025-02"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -671,11 +619,6 @@
       "pages_fetched": 43,
       "posts_returned": 1043,
       "posts_added": 1043,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3frrcsb4x9vm80le6r4k4qkpa5a86t9",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -685,7 +628,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3frrcsb4x9vm80le6r4k4qkpa5a86t9",
         "window_label": "2025-03"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -699,11 +646,6 @@
       "pages_fetched": 32,
       "posts_returned": 772,
       "posts_added": 772,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3fsbw9396c6xbjp6hdi0u11gfas5zel",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -713,7 +655,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fsbw9396c6xbjp6hdi0u11gfas5zel",
         "window_label": "2025-04"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -727,11 +673,6 @@
       "pages_fetched": 29,
       "posts_returned": 696,
       "posts_added": 696,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3fsbz9a6k0u0tqrsbo7f5ceiypi4l19",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -741,7 +682,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fsbz9a6k0u0tqrsbo7f5ceiypi4l19",
         "window_label": "2025-05"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -755,11 +700,6 @@
       "pages_fetched": 6,
       "posts_returned": 109,
       "posts_added": 109,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3fsc85ncgxlhnkt6mqdodmw5i3psc59",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -769,7 +709,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fsc85ncgxlhnkt6mqdodmw5i3psc59",
         "window_label": "2025-07"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -783,11 +727,6 @@
       "pages_fetched": 7,
       "posts_returned": 135,
       "posts_added": 135,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3fscb5ug7wnf1jvy9o5ruzk58wji9h9",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -797,7 +736,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fscb5ug7wnf1jvy9o5ruzk58wji9h9",
         "window_label": "2025-08"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -811,11 +754,6 @@
       "pages_fetched": 3,
       "posts_returned": 39,
       "posts_added": 39,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3fsce6gvyotcflo0poozgxvcr9j8519",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -825,7 +763,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fsce6gvyotcflo0poozgxvcr9j8519",
         "window_label": "2025-09"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -839,11 +781,6 @@
       "pages_fetched": 19,
       "posts_returned": 428,
       "posts_added": 428,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3fsch690j31pisjo8501icaycsm8ozh",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -853,7 +790,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fsch690j31pisjo8501icaycsm8ozh",
         "window_label": "2025-10"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -867,11 +808,6 @@
       "pages_fetched": 15,
       "posts_returned": 333,
       "posts_added": 333,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3fsck6friamg98pd7pbf1jsw4dtpu9p",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -881,7 +817,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fsck6friamg98pd7pbf1jsw4dtpu9p",
         "window_label": "2025-11"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -895,11 +835,6 @@
       "pages_fetched": 4,
       "posts_returned": 73,
       "posts_added": 73,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3fr5neosrjzkfwjqr2jgkgit179qc1p",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -909,7 +844,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fr5neosrjzkfwjqr2jgkgit179qc1p",
         "window_label": "2024-01"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -923,11 +862,6 @@
       "pages_fetched": 2,
       "posts_returned": 18,
       "posts_added": 18,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3fr5qdmhvimj2xiqql1dnz1sf26h56l",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -937,7 +871,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fr5qdmhvimj2xiqql1dnz1sf26h56l",
         "window_label": "2024-02"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -951,11 +889,6 @@
       "pages_fetched": 3,
       "posts_returned": 40,
       "posts_added": 40,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3fr5te8cbn51fgopdy7q1e87qwiguil",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -965,7 +898,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fr5te8cbn51fgopdy7q1e87qwiguil",
         "window_label": "2024-03"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -979,11 +916,6 @@
       "pages_fetched": 7,
       "posts_returned": 135,
       "posts_added": 135,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3fr5we0epthk2qiz2ghn2iswhgpe9od",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -993,7 +925,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fr5we0epthk2qiz2ghn2iswhgpe9od",
         "window_label": "2024-04"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -1007,11 +943,6 @@
       "pages_fetched": 2,
       "posts_returned": 14,
       "posts_added": 14,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3fr5ze7knb7scfurb1lifwcdmls7rzx",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -1021,7 +952,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fr5ze7knb7scfurb1lifwcdmls7rzx",
         "window_label": "2024-05"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -1035,11 +970,6 @@
       "pages_fetched": 2,
       "posts_returned": 24,
       "posts_added": 24,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3fr62etnmmxyzw30rmo8d2zovbq88sd",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -1049,7 +979,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fr62etnmmxyzw30rmo8d2zovbq88sd",
         "window_label": "2024-06"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -1063,11 +997,6 @@
       "pages_fetched": 12,
       "posts_returned": 275,
       "posts_added": 275,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3frqlw0kn79mqfo5rqw7n0laqrd0v3x",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -1077,7 +1006,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3frqlw0kn79mqfo5rqw7n0laqrd0v3x",
         "window_label": "2024-07"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -1091,11 +1024,6 @@
       "pages_fetched": 1,
       "posts_returned": 0,
       "posts_added": 0,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": null,
       "last_request": {
         "query": "from:thankUcrypto",
@@ -1105,7 +1033,11 @@
         "max_results": 25,
         "input_token": null,
         "window_label": "2024-08"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -1119,11 +1051,6 @@
       "pages_fetched": 2,
       "posts_returned": 3,
       "posts_added": 3,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3frqurk4xjaou3y0du0ogxnjc0wnaf1",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -1133,7 +1060,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3frqurk4xjaou3y0du0ogxnjc0wnaf1",
         "window_label": "2024-09"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -1147,11 +1078,6 @@
       "pages_fetched": 2,
       "posts_returned": 1,
       "posts_added": 1,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3frqxup5mbcuof70jgv6ndgdmu5jz3x",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -1161,7 +1087,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3frqxup5mbcuof70jgv6ndgdmu5jz3x",
         "window_label": "2024-10"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -1175,11 +1105,6 @@
       "pages_fetched": 3,
       "posts_returned": 31,
       "posts_added": 31,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3frr0ry405p51ae5jz2e9vq3n8ztbb1",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -1189,7 +1114,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3frr0ry405p51ae5jz2e9vq3n8ztbb1",
         "window_label": "2024-11"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -1203,11 +1132,6 @@
       "pages_fetched": 1,
       "posts_returned": 0,
       "posts_added": 0,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": null,
       "last_request": {
         "query": "from:thankUcrypto",
@@ -1217,7 +1141,11 @@
         "max_results": 25,
         "input_token": null,
         "window_label": "2023-01"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -1231,11 +1159,6 @@
       "pages_fetched": 2,
       "posts_returned": 14,
       "posts_added": 14,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3fqk717yw3ulsha7bcnq5mxfu40qph9",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -1245,7 +1168,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fqk717yw3ulsha7bcnq5mxfu40qph9",
         "window_label": "2023-02"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -1259,11 +1186,6 @@
       "pages_fetched": 2,
       "posts_returned": 18,
       "posts_added": 18,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3fqk9ywhtkn48c87yybl7a51zt3fwjh",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -1273,7 +1195,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fqk9ywhtkn48c87yybl7a51zt3fwjh",
         "window_label": "2023-03"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -1287,11 +1213,6 @@
       "pages_fetched": 3,
       "posts_returned": 9,
       "posts_added": 9,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3fqkczir7zlse2zx6sy1b5y1iy0z69p",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -1301,7 +1222,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fqkczir7zlse2zx6sy1b5y1iy0z69p",
         "window_label": "2023-04"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -1315,11 +1240,6 @@
       "pages_fetched": 2,
       "posts_returned": 20,
       "posts_added": 20,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3fqkg1e8weoprsgnrhmlrk8a1usnlod",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -1329,7 +1249,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fqkg1e8weoprsgnrhmlrk8a1usnlod",
         "window_label": "2023-05"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -1343,11 +1267,6 @@
       "pages_fetched": 2,
       "posts_returned": 7,
       "posts_added": 7,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3fqkizwfkkkhk07co8jjliur1087ibh",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -1357,7 +1276,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fqkizwfkkkhk07co8jjliur1087ibh",
         "window_label": "2023-06"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -1371,11 +1294,6 @@
       "pages_fetched": 2,
       "posts_returned": 6,
       "posts_added": 6,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3fqkm03txz1arcnzbgsdulsj5ywfse5",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -1385,7 +1303,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fqkm03txz1arcnzbgsdulsj5ywfse5",
         "window_label": "2023-07"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -1399,11 +1321,6 @@
       "pages_fetched": 8,
       "posts_returned": 163,
       "posts_added": 163,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3fqkp0arecwtkisfbsysgfx45s5xh19",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -1413,7 +1330,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fqkp0arecwtkisfbsysgfx45s5xh19",
         "window_label": "2023-08"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -1427,11 +1348,6 @@
       "pages_fetched": 8,
       "posts_returned": 167,
       "posts_added": 167,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3fqks0hqu2pwe3qztrdukqy5lgowqd9",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -1441,7 +1357,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fqks0hqu2pwe3qztrdukqy5lgowqd9",
         "window_label": "2023-09"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -1455,11 +1375,6 @@
       "pages_fetched": 5,
       "posts_returned": 95,
       "posts_added": 95,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3fr5bh9kgppfp5i2xvdrev0lbywk60t",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -1469,7 +1384,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fr5bh9kgppfp5i2xvdrev0lbywk60t",
         "window_label": "2023-10"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -1483,11 +1402,6 @@
       "pages_fetched": 3,
       "posts_returned": 41,
       "posts_added": 41,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
       "last_input_token": "b26v89c19zqg8o3fr5ehgsfbw9w2ab3ynd8i8qc7ld1fh",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -1497,7 +1411,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fr5ehgsfbw9w2ab3ynd8i8qc7ld1fh",
         "window_label": "2023-11"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -1511,7 +1429,6 @@
       "pages_fetched": 2,
       "posts_returned": 2,
       "posts_added": 2,
-      "note": "New day2 incremental window, does not reopen exhausted monthly parents; overlaps day1 capture tail for safe dedup.",
       "last_input_token": "b26v89c19zqg8o3juzoxfu5fqxohl8oua509mtkrgwsjh",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -1701,10 +1618,6 @@
       "pages_fetched": 2,
       "posts_returned": 20,
       "posts_added": 20,
-      "last_span": [
-        null,
-        null
-      ],
       "last_input_token": "b26v89c19zqg8o3fpyzkzx14v5ticw13syfjbw5czecfx",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -1714,7 +1627,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fpyzkzx14v5ticw13syfjbw5czecfx",
         "window_label": "2022-06"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -1728,10 +1645,6 @@
       "pages_fetched": 3,
       "posts_returned": 31,
       "posts_added": 31,
-      "last_span": [
-        null,
-        null
-      ],
       "last_input_token": "b26v89c19zqg8o3fpywlmttthvazezxrkmrp41278zkot",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -1741,7 +1654,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fpywlmttthvazezxrkmrp41278zkot",
         "window_label": "2022-05"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -1755,10 +1672,6 @@
       "pages_fetched": 2,
       "posts_returned": 4,
       "posts_added": 4,
-      "last_span": [
-        null,
-        null
-      ],
       "last_input_token": "b26v89c19zqg8o3fpytn4tj884x48f2dszzxw0en1s1od",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -1768,7 +1681,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fpytn4tj884x48f2dszzxw0en1s1od",
         "window_label": "2022-04"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -1782,10 +1699,6 @@
       "pages_fetched": 2,
       "posts_returned": 1,
       "posts_added": 1,
-      "last_span": [
-        null,
-        null
-      ],
       "last_input_token": "b26v89c19zqg8o3fpyqmxnlg32j4th18qwddeadrx6sn1",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -1795,7 +1708,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fpyqmxnlg32j4th18qwddeadrx6sn1",
         "window_label": "2022-03"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -1809,10 +1726,6 @@
       "pages_fetched": 2,
       "posts_returned": 10,
       "posts_added": 10,
-      "last_span": [
-        null,
-        null
-      ],
       "last_input_token": "b26v89c19zqg8o3fpe75bcgn61ya5p3ce97tfi39389dp",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -1822,7 +1735,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fpe75bcgn61ya5p3ce97tfi39389dp",
         "window_label": "2022-02"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -1836,10 +1753,6 @@
       "pages_fetched": 2,
       "posts_returned": 22,
       "posts_added": 22,
-      "last_span": [
-        null,
-        null
-      ],
       "last_input_token": "b26v89c19zqg8o3fpe18pnpcgof3nvgfif4k2whetnse5",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -1849,7 +1762,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fpe18pnpcgof3nvgfif4k2whetnse5",
         "window_label": "2022-01"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -1863,10 +1780,6 @@
       "pages_fetched": 2,
       "posts_returned": 2,
       "posts_added": 2,
-      "last_span": [
-        null,
-        null
-      ],
       "last_input_token": "b26v89c19zqg8o3fpdy835qtshj9ninhna3aholfm21dp",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -1876,7 +1789,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fpdy835qtshj9ninhna3aholfm21dp",
         "window_label": "2021-12"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -1890,10 +1807,6 @@
       "pages_fetched": 2,
       "posts_returned": 7,
       "posts_added": 7,
-      "last_span": [
-        null,
-        null
-      ],
       "last_input_token": "b26v89c19zqg8o3fpdv8qweaevh4in1cr96prrif2kb5p",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -1903,7 +1816,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fpdv8qweaevh4in1cr96prrif2kb5p",
         "window_label": "2021-11"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -3429,11 +3346,6 @@
       "pages_fetched": 1,
       "posts_returned": 0,
       "posts_added": 0,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": {},
       "last_input_token": null,
       "last_request": {
         "query": "from:thankUcrypto",
@@ -3443,7 +3355,11 @@
         "max_results": 25,
         "input_token": null,
         "window_label": "2016-12"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -3457,11 +3373,6 @@
       "pages_fetched": 1,
       "posts_returned": 0,
       "posts_added": 0,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": {},
       "last_input_token": null,
       "last_request": {
         "query": "from:thankUcrypto",
@@ -3471,7 +3382,11 @@
         "max_results": 25,
         "input_token": null,
         "window_label": "2016-11"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -3485,11 +3400,6 @@
       "pages_fetched": 1,
       "posts_returned": 0,
       "posts_added": 0,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": {},
       "last_input_token": null,
       "last_request": {
         "query": "from:thankUcrypto",
@@ -3499,7 +3409,11 @@
         "max_results": 25,
         "input_token": null,
         "window_label": "2016-10"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -3513,11 +3427,6 @@
       "pages_fetched": 1,
       "posts_returned": 0,
       "posts_added": 0,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": {},
       "last_input_token": null,
       "last_request": {
         "query": "from:thankUcrypto",
@@ -3527,7 +3436,11 @@
         "max_results": 25,
         "input_token": null,
         "window_label": "2016-09"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -3541,11 +3454,6 @@
       "pages_fetched": 1,
       "posts_returned": 0,
       "posts_added": 0,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": {},
       "last_input_token": null,
       "last_request": {
         "query": "from:thankUcrypto",
@@ -3555,7 +3463,11 @@
         "max_results": 25,
         "input_token": null,
         "window_label": "2016-08"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -3569,11 +3481,6 @@
       "pages_fetched": 1,
       "posts_returned": 0,
       "posts_added": 0,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": {},
       "last_input_token": null,
       "last_request": {
         "query": "from:thankUcrypto",
@@ -3583,7 +3490,11 @@
         "max_results": 25,
         "input_token": null,
         "window_label": "2016-07"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -3597,11 +3508,6 @@
       "pages_fetched": 1,
       "posts_returned": 0,
       "posts_added": 0,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": {},
       "last_input_token": null,
       "last_request": {
         "query": "from:thankUcrypto",
@@ -3611,7 +3517,11 @@
         "max_results": 25,
         "input_token": null,
         "window_label": "2016-06"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -3625,11 +3535,6 @@
       "pages_fetched": 1,
       "posts_returned": 0,
       "posts_added": 0,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": {},
       "last_input_token": null,
       "last_request": {
         "query": "from:thankUcrypto",
@@ -3639,7 +3544,11 @@
         "max_results": 25,
         "input_token": null,
         "window_label": "2016-05"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -3653,11 +3562,6 @@
       "pages_fetched": 1,
       "posts_returned": 0,
       "posts_added": 0,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": {},
       "last_input_token": null,
       "last_request": {
         "query": "from:thankUcrypto",
@@ -3667,7 +3571,11 @@
         "max_results": 25,
         "input_token": null,
         "window_label": "2016-04"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "thankUcrypto",
@@ -3681,11 +3589,6 @@
       "pages_fetched": 2,
       "posts_returned": 1,
       "posts_added": 1,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": {},
       "last_input_token": "1jzu9lk96gu5npw2xnoqckr5f2ydcsadbcr7h0noo1vh",
       "last_request": {
         "query": "from:thankUcrypto",
@@ -3695,53 +3598,60 @@
         "max_results": 25,
         "input_token": "1jzu9lk96gu5npw2xnoqckr5f2ydcsadbcr7h0noo1vh",
         "window_label": "2016-03"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "thankUcrypto",
+      "user_id": "705564530936418304",
+      "label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650",
+      "query": "from:thankUcrypto",
+      "start_time": "2026-11-25T23:59:00Z",
+      "end_time": "2026-12-02T06:50:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 6,
+      "posts_returned": 116,
+      "posts_added": 116,
+      "last_input_token": "b26v89c19zqg8o3juzoxg4tda12q0i2u9za72bdypju65",
+      "last_request": {
+        "query": "from:thankUcrypto",
+        "start_time": "2026-11-25T23:59:00Z",
+        "end_time": "2026-12-02T06:50:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juzoxg4tda12q0i2u9za72bdypju65",
+        "window_label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     }
   ],
   "open_or_blocked_windows": [
     {
       "handle": "thankUcrypto",
-      "user_id": "705564530936418304",
       "label": "timeline-recent",
-      "query": "from:thankUcrypto",
-      "start_time": null,
-      "end_time": null,
       "next_token": "7140dibdnow9c7btwp0gm9i8sjoq8m9keuzhjjx1ftyr8",
-      "status": "open",
-      "pages_fetched": 1,
-      "posts_returned": 24,
-      "posts_added": 24,
-      "last_span": [
-        "2026-11-21T04:01:58.000Z",
-        "2026-11-24T11:05:18.000Z"
-      ],
-      "last_types": {
-        "original": 19,
-        "reply": 5
-      },
-      "last_input_token": null,
-      "last_request": {
-        "query": null,
-        "start_time": null,
-        "end_time": null,
-        "sort_order": null,
-        "max_results": 25,
-        "input_token": null,
-        "window_label": "timeline-recent"
-      }
+      "note": "Defer. Overlaps already-finished months. Not walked on day6."
     }
   ],
   "pending_window_labels": [],
   "calendar_windows_with_no_job_yet": [],
   "coverage_notes": [
-    "Explicitly partial. Day5 finished remaining actionable calendar windows on 2026-12-01 evening Asia/Shanghai (not a 75-read reserve stop; last footer daily 993 / usable 918).",
+    "Explicitly partial. Day6 finished the five-handle increment and the Wang 2012-2014 reopen on 2026-12-02 afternoon Asia/Shanghai (not a 75-read reserve stop; last footer daily 982 / usable 907).",
     "Profile lookup lifetime counts are not missing-count proofs. Profiles were not refreshed on day3 or day4.",
-    "Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day5 packaging. Day-3 and day-4 findings in analysis.md are retained; day-5 addenda cover only newly collected material.",
+    "Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day6 packaging. Day-3, day-4, and day-5 findings in analysis.md are retained; day-6 addenda cover only newly collected material.",
     "thankUcrypto has 0 remaining unattempted calendar windows. Walked 2016-03 through 2022-11 (and already-exhausted 2018-12, 2022-12, 2016-12, 2016-11) are closed. Do not invent 2016-02, 2016-01, 2015 months, or 2019-01. The timeline-recent cursor stays deferred. Incremental day4-inc-2026-11-25T0035to2359 was exhausted (+31 posts)."
   ],
-  "stopping_reason": "remaining_actionable_calendar_windows_finished",
-  "last_collection_footer": "X reads left for this user: 25 of 30 this minute (resets at 2026-12-01T14:10:00.000Z), 993 of 1000 today (resets at 2026-12-02T00:00:00.000Z).",
+  "stopping_reason": "day6_increment_and_wang_2012_2014_reopen_finished",
+  "last_collection_footer": "X reads left for this user: 29 of 30 this minute (resets at 2026-12-02T06:53:00.000Z), 982 of 1000 today (resets at 2026-12-03T00:00:00.000Z).",
   "day3_added_vs_day2": 984,
   "day4_added_vs_day3": 210,
-  "day5_added_vs_day4": 0
+  "day5_added_vs_day4": 0,
+  "day6_added_vs_day5": 116
 }

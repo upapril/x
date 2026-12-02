@@ -1,34 +1,35 @@
 {
   "handle": "iiiinvest",
   "user_id": "1589763597705437184",
-  "packaged_at_shanghai": "2026-12-01T22:11:54.360795+08:00",
+  "packaged_at_shanghai": "2026-12-02T14:54:48.139270+08:00",
   "claim_all_tweets": false,
-  "unique_posts_stored": 4853,
+  "unique_posts_stored": 4900,
   "profile_post_count_at_first_lookup": 4858,
   "profile_not_refetched_day2": true,
   "profile_not_refetched_day3": true,
   "profile_not_refetched_day4": true,
   "profile_not_refetched_day5": true,
+  "profile_not_refetched_day6": true,
   "post_count_is_not_a_missing_count_proof": true,
   "span_utc": [
     "2022-11-22T08:48:28.000Z",
-    "2026-11-25T04:27:05.000Z"
+    "2026-12-02T01:17:08.000Z"
   ],
   "span_shanghai": [
     "2022-11-22 16:48:28 GMT+8",
-    "2026-11-25 12:27:05 GMT+8"
+    "2026-12-02 09:17:08 GMT+8"
   ],
   "years_utc": {
     "2022": 408,
     "2023": 37,
     "2024": 21,
     "2025": 207,
-    "2026": 4180
+    "2026": 4227
   },
   "types": {
-    "original": 1626,
-    "quote": 654,
-    "reply": 2529,
+    "reply": 2558,
+    "original": 1637,
+    "quote": 661,
     "repost": 44
   },
   "earliest": {
@@ -37,12 +38,12 @@
     "created_at_shanghai": "2022-11-22 16:48:28 GMT+8"
   },
   "latest": {
-    "id": "2125446148202893365",
-    "created_at_utc": "2026-11-25T04:27:05.000Z",
-    "created_at_shanghai": "2026-11-25 12:27:05 GMT+8"
+    "id": "2127935061916110897",
+    "created_at_utc": "2026-12-02T01:17:08.000Z",
+    "created_at_shanghai": "2026-12-02 09:17:08 GMT+8"
   },
   "expand_job_status_counts": {
-    "exhausted": 51,
+    "exhausted": 52,
     "pagination_stalled": 1
   },
   "windows": [
@@ -58,10 +59,6 @@
       "pages_fetched": 16,
       "posts_returned": 366,
       "posts_added": 353,
-      "last_span": [
-        null,
-        null
-      ],
       "last_input_token": "b26v89c19zqg8o3fpzhkws7rf5qufmxqcj2ez7iyybgcd",
       "last_request": {
         "query": "from:iiiinvest",
@@ -71,7 +68,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3fpzhkws7rf5qufmxqcj2ez7iyybgcd",
         "window_label": "2022-11"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "iiiinvest",
@@ -1274,6 +1275,7 @@
       "posts_returned": 100,
       "posts_added": 75,
       "last_input_token": "b26v89c19zqg8o3juezgoudctnrq3quemi6wf56f1d5dp",
+      "stall_note": "API returned the same next_token as the input_token and a duplicate page. Do not reuse this token. Subdivide the remaining earlier window instead.",
       "last_request": {
         "query": "from:iiiinvest",
         "start_time": "2026-08-01T00:00:00Z",
@@ -1286,8 +1288,7 @@
       "last_span": [
         "2026-08-27T16:04:47.000Z",
         "2026-08-28T14:41:31.000Z"
-      ],
-      "stall_note": "API returned the same next_token as the input_token and a duplicate page. Do not reuse this token. Subdivide the remaining earlier window instead."
+      ]
     },
     {
       "handle": "iiiinvest",
@@ -1382,12 +1383,6 @@
       "pages_fetched": 26,
       "posts_returned": 611,
       "posts_added": 611,
-      "last_span": [
-        null,
-        null
-      ],
-      "last_types": null,
-      "note": "Subwindow after 2026-08 pagination_stalled. Do not reuse stalled token. end_time is oldest timestamp of the duplicate stalled page.",
       "last_input_token": "b26v89c19zqg8o3juewgx4sfox1dam5rded2k2a0dci9p",
       "last_request": {
         "query": "from:iiiinvest",
@@ -1397,7 +1392,11 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3juewgx4sfox1dam5rded2k2a0dci9p",
         "window_label": "2026-08-01to27"
-      }
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "iiiinvest",
@@ -1411,7 +1410,6 @@
       "pages_fetched": 1,
       "posts_returned": 0,
       "posts_added": 0,
-      "note": "New day2 incremental window, does not reopen exhausted monthly parents; overlaps day1 capture tail for safe dedup.",
       "last_input_token": null,
       "last_request": {
         "query": "from:iiiinvest",
@@ -1453,49 +1451,63 @@
         null,
         null
       ]
+    },
+    {
+      "handle": "iiiinvest",
+      "user_id": "1589763597705437184",
+      "label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650",
+      "query": "from:iiiinvest",
+      "start_time": "2026-11-25T23:59:00Z",
+      "end_time": "2026-12-02T06:50:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 3,
+      "posts_returned": 47,
+      "posts_added": 47,
+      "last_input_token": "b26v89c19zqg8o3juzoxg4tnqaegbcz3teueygs7c1zel",
+      "last_request": {
+        "query": "from:iiiinvest",
+        "start_time": "2026-11-25T23:59:00Z",
+        "end_time": "2026-12-02T06:50:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juzoxg4tnqaegbcz3teueygs7c1zel",
+        "window_label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     }
   ],
   "open_or_blocked_windows": [
     {
       "handle": "iiiinvest",
-      "user_id": "1589763597705437184",
       "label": "2026-08",
-      "query": "from:iiiinvest",
-      "start_time": "2026-08-01T00:00:00Z",
-      "end_time": "2026-09-01T00:00:00Z",
-      "next_token": "b26v89c19zqg8o3juezgoudctnrq3quemi6wf56f1d5dp",
       "status": "pagination_stalled",
-      "pages_fetched": 4,
-      "posts_returned": 100,
-      "posts_added": 75,
-      "last_input_token": "b26v89c19zqg8o3juezgoudctnrq3quemi6wf56f1d5dp",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2026-08-01T00:00:00Z",
-        "end_time": "2026-09-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3juezgoudctnrq3quemi6wf56f1d5dp",
-        "window_label": "2026-08"
-      },
-      "last_span": [
-        "2026-08-27T16:04:47.000Z",
-        "2026-08-28T14:41:31.000Z"
-      ],
-      "stall_note": "API returned the same next_token as the input_token and a duplicate page. Do not reuse this token. Subdivide the remaining earlier window instead."
+      "next_token": "b26v89c19zqg8o3juezgoudctnrq3quemi6wf56f1d5dp",
+      "note": "Never reuse. Child 2026-08-01to27 already exhausted."
+    },
+    {
+      "handle": "iiiinvest",
+      "label": "2026-08",
+      "status": "pagination_stalled",
+      "next_token": "b26v89c19zqg8o3juezgp0sqjwdnag097te7ltdd0hzlp",
+      "note": "Never reuse. Child 2026-08-01to27 already exhausted."
     }
   ],
   "pending_window_labels": [],
   "calendar_windows_with_no_job_yet": [],
   "coverage_notes": [
-    "Explicitly partial. Day5 finished remaining actionable calendar windows on 2026-12-01 evening Asia/Shanghai (not a 75-read reserve stop; last footer daily 993 / usable 918).",
+    "Explicitly partial. Day6 finished the five-handle increment and the Wang 2012-2014 reopen on 2026-12-02 afternoon Asia/Shanghai (not a 75-read reserve stop; last footer daily 982 / usable 907).",
     "Profile lookup lifetime counts are not missing-count proofs. Profiles were not refreshed on day3 or day4.",
-    "Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day5 packaging. Day-3 and day-4 findings in analysis.md are retained; day-5 addenda cover only newly collected material.",
+    "Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day6 packaging. Day-3, day-4, and day-5 findings in analysis.md are retained; day-6 addenda cover only newly collected material.",
     "Never reuse stalled 2026-08 parent tokens. Incremental day4-inc-2026-11-25T0035to2359 was exhausted (+3 posts). Previously walked monthly jobs remain exhausted."
   ],
-  "stopping_reason": "remaining_actionable_calendar_windows_finished",
-  "last_collection_footer": "X reads left for this user: 25 of 30 this minute (resets at 2026-12-01T14:10:00.000Z), 993 of 1000 today (resets at 2026-12-02T00:00:00.000Z).",
+  "stopping_reason": "day6_increment_and_wang_2012_2014_reopen_finished",
+  "last_collection_footer": "X reads left for this user: 29 of 30 this minute (resets at 2026-12-02T06:53:00.000Z), 982 of 1000 today (resets at 2026-12-03T00:00:00.000Z).",
   "day3_added_vs_day2": 138,
   "day4_added_vs_day3": 3,
-  "day5_added_vs_day4": 0
+  "day5_added_vs_day4": 0,
+  "day6_added_vs_day5": 47
 }

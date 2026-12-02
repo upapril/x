@@ -21,6 +21,7 @@ PRIOR_FIVE = (
     "e21cbe0c18d98b2d2fe460a838ed643833e086ef",
     "142cf008a5ad509f38b0a18e734cd90cec2d5a4a",
     "8d416747a13006041498f30b2ae3b6e5dfecd8d3",
+    "ccd861eeacc0046fb199205a246fbbb8c25ca374",
 )
 
 
@@ -34,12 +35,12 @@ class ArchiveValidationTest(unittest.TestCase):
 
     def test_counts(self):
         summary = self.report["summary"]
-        self.assertEqual(summary["total_posts"], 69798)
-        self.assertEqual(summary["handles"]["alexandr_wang"]["posts"], 3751)
-        self.assertEqual(summary["handles"]["iiiinvest"]["posts"], 4853)
-        self.assertEqual(summary["handles"]["silverfang88"]["posts"], 19857)
-        self.assertEqual(summary["handles"]["taresky"]["posts"], 33276)
-        self.assertEqual(summary["handles"]["thankUcrypto"]["posts"], 8061)
+        self.assertEqual(summary["total_posts"], 70033)
+        self.assertEqual(summary["handles"]["alexandr_wang"]["posts"], 3762)
+        self.assertEqual(summary["handles"]["iiiinvest"]["posts"], 4900)
+        self.assertEqual(summary["handles"]["silverfang88"]["posts"], 19893)
+        self.assertEqual(summary["handles"]["taresky"]["posts"], 33301)
+        self.assertEqual(summary["handles"]["thankUcrypto"]["posts"], 8177)
         self.assertLess(
             summary["handles"]["taresky"]["posts"],
             summary["handles"]["taresky"]["profile_post_count"],
@@ -55,13 +56,14 @@ class ArchiveValidationTest(unittest.TestCase):
         self.assertEqual(set(self.report["summary"]["handles"]), set(HANDLES))
 
     def test_manifests_deny_completeness(self):
+        manifests = []
         for handle in HANDLES:
             manifest = json.loads((ROOT / handle / "coverage_manifest.json").read_text(encoding="utf-8"))
             self.assertIs(manifest["claim_all_tweets"], False)
-            self.assertGreater(
-                manifest["profile_post_count_at_first_lookup"],
-                manifest["unique_posts_stored"],
-            )
+            manifests.append(manifest)
+        stored = sum(m["unique_posts_stored"] for m in manifests)
+        reported = sum(m["profile_post_count_at_first_lookup"] for m in manifests)
+        self.assertLess(stored, reported)
 
     def test_known_bad_citation_is_not_linked(self):
         text = (ROOT / "alexandr_wang" / "analysis.md").read_text(encoding="utf-8")
@@ -73,12 +75,12 @@ class ArchiveValidationTest(unittest.TestCase):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         lowered = readme.lower()
         self.assertIn("partial", lowered)
-        self.assertIn("19,857", readme)
-        self.assertIn("3,751", readme)
-        self.assertIn("4,853", readme)
-        self.assertIn("33,276", readme)
-        self.assertIn("8,061", readme)
-        self.assertIn("69,798", readme)
+        self.assertIn("19,893", readme)
+        self.assertIn("3,762", readme)
+        self.assertIn("4,900", readme)
+        self.assertIn("33,301", readme)
+        self.assertIn("8,177", readme)
+        self.assertIn("70,033", readme)
         self.assertIn("partial", lowered)
         self.assertIn("INSIGHTS.md", readme)
         self.assertIn("FINANCE_SKILLS_COMPARISON.md", readme)

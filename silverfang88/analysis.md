@@ -49,3 +49,9 @@ Day4 added **9** posts, all from the 2026-11-25 incremental window (`day4-inc-20
 On 25 Nov 2026 he wrote that secondary-market prices had already “定价了价格崩盘,” and that “目前抄底就是搏杀了 主升浪都不在了.” That is **explicit dated commentary**, not a new standing rule, and it does not erase the earlier “越跌越买” slogan documented in the day3 analysis. Later the same day he sketched a hypothetical AI-bubble unwind “又回到2022年的冬天” and called a “底部平台” useful only if it holds. These remain author statements from one session, not a verified system or a backtest.
 
 The SEPA “never average down” versus “越跌越买” conflict recorded on day3 is unchanged by this increment (no new “越跌越买” wording in the nine posts).
+
+## Day-6 addendum (2 Dec 2026, Asia/Shanghai)
+
+Day6 added **36** posts, all from the exhausted increment `day6-inc-2026-11-25T2359-to-2026-12-02T0650` (2026-11-26T03:06:57Z–2026-12-02T02:26:05Z; 26 original, 9 quote, 1 reply). The 19,857 day5 posts and prior findings are unchanged. UTC 2026 year count is now 3,265.
+
+The new material includes a travel-culture essay, comments on Buffett’s death and planned donations, and dated pre-market notes such as “开始走逼空剧本了,” “之前仓位都打满了 也都套了,” and “这波赚了我就撤杠杆了.” Those are **explicit dated commentary**, not a new standing rule, sizing method, or backtest. No risk percents are invented here. The earlier “越跌越买” slogan documented on day3 is not restated or retracted in this increment. The stalled 2023-09 and 2026-07 parents were not reused; the pending 2026-11 window was not opened.

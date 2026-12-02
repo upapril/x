@@ -51,3 +51,9 @@ UTC year counts: 2022=408, 2023=37, 2024=21, 2025=207, 2026=4,177. 2026 July/Sep
 Day4 added **3** posts, all from the exhausted 2026-11-25 incremental window. The 4,850 day3 posts and the documented “越跌越买 / 越跌越补” language stay in force; none of the three new posts restates or retracts that slogan.
 
 The new posts describe a 25 Nov 2026 semiconductor selloff (SOXL “从盘前42跌到30”) and a self-reported earlier short: he says he started shorting SOXL around 150 in early October and “最后一天受不了损在了几乎这轮下跌的起点.” That is **self-reported P&L, not a verified edge**, and it is not a new averaging rule. Keep the day3 contrast with SEPA’s “never average down” explicit; do not declare a winner.
+
+## Day-6 addendum (2 Dec 2026, Asia/Shanghai)
+
+Day6 added **47** posts, all from the exhausted increment `day6-inc-2026-11-25T2359-to-2026-12-02T0650` (2026-11-26T00:36:12Z–2026-12-02T01:17:08Z; 29 reply, 11 original, 7 quote). The 4,853 day5 posts and the documented “越跌越买 / 越跌越补” language stay in force; none of the new posts restates or retracts that slogan. UTC 2026 year count is now 4,227.
+
+New originals include a 2 Dec 2026 note on Buffett’s death and “借价值投资之名的掮客,” and a 1 Dec 2026 tape comment “空头不停，上涨不止…这时候最忌乱动.” Those are dated market comments, not a revised averaging doctrine and not a backtest. Keep the day3 contrast with SEPA’s “never average down” explicit; do not declare a winner. Self-reported P&L is not a verified edge. The stalled 2026-08 parents were not reused.

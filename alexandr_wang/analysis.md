@@ -51,3 +51,11 @@ Day4 added **126** posts, all from 2026-09-01 to 2026-09-08. The 2026-09 monthly
 The new month-opening slice is still operator/product speech: a “muse voice transcribe” real-time audio model “already powering dictation in the meta desktop app,” and later a Muse security / bug-bounty thread (“up to $300,000”). **@alexandr_wang remains an operator, not a presumed trader.** These posts do not authorize a trading book.
 
 No Meta page, Scale page, Reuters article, or profile was fetched or re-fetched on day4. The [public_sources_wang.md](../public_sources_wang.md) notes and the day3 packaging-note versus leadership-page HTML discrepancy are **not merged** and are not refreshed here. 2012–2014 remains not_proven_exhausted; 17 pre-creation placeholders stay excluded, not missing posts.
+
+## Day-6 addendum (2 Dec 2026, Asia/Shanghai)
+
+Day6 added **11** posts, all from the exhausted increment `day6-inc-2026-11-25T2359-to-2026-12-02T0650` (2026-11-30T03:07:54Z–2026-12-02T05:40:17Z; 5 repost, 4 quote, 1 original, 1 reply). The 3,751 day5 posts are retained. UTC 2026 year count is now 1,630.
+
+The new posts are operator/product and industry commentary (a Muse Charm order note; a Scale AI CFO welcome repost; short replies and quotes). **@alexandr_wang remains an operator, not a presumed trader**, and is not placed in the trader comparison. No new trading rules, risk percents, or backtests are invented from this increment.
+
+The previously unproven 2012-2014 window (`start_time` 2012-06-23T00:00:00Z, `end_time` 2015-01-01T00:00:00Z) was reopened with **no pagination token**. The first page returned the already-stored 2012-06-23T02:48:05Z post (dedup added=0) and next_token `1jzu9lk96gu5npvzzaovghxu9ilsl0q9nm5w4syxkz25` (unusual `1jzu9lk...` prefix, followed exactly). The follow-up page was a true terminal (`result_count` 0, no next_token). The window is now exhausted; 0 new unique posts were added from the reopen. The 17 pre-creation placeholders stay excluded, not missing posts. The 2012 year count remains 1.

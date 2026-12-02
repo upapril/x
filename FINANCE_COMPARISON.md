@@ -67,3 +67,7 @@ No day-4 post changes the documented conflict between SEPA’s “never average 
 ## Day-5 addendum (1 Dec 2026, Asia/Shanghai)
 
 No day-5 post changes the documented conflict between SEPA’s “never average down” iron rule and @iiiinvest’s “越跌越买/越跌越补.” Keep both wordings explicit. The only new material is 32 mid-June 2012 @taresky posts about access tools, devices, and daily commentary; none is a trading rule, a sizing method, a backtest, or a risk percent. @alexandr_wang is still not placed in the trader comparison. Self-reported P&L remains unverified. No risk percents are invented here.
+
+## Day-6 addendum (2 Dec 2026, Asia/Shanghai)
+
+No day-6 post changes the documented conflict between SEPA’s “never average down” iron rule and @iiiinvest’s “越跌越买/越跌越补.” Keep both wordings explicit. @iiiinvest’s new “空头不停，上涨不止…最忌乱动” and @silverfang88’s “仓位都打满了 也都套了 / 这波赚了我就撤杠杆了” are dated commentary, not revised doctrines and not backtests. @thankUcrypto’s increment includes self-described trade outcomes and level estimates; **self-reported P&L is not a verified edge**. No risk percents are invented here. @alexandr_wang is still not placed in the trader comparison. The 2012-2014 reopen added no new unique posts and does not change that reading.

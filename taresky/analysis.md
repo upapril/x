@@ -56,3 +56,9 @@ This is a **coverage change**, not a newly discovered trading system. A keyword 
 Day5 finished the still-open **2012-06** window (p15 +331 total; **+32** new posts in this pass, spanning 2012-06-08T00:18:21Z–2012-06-15T02:42:17Z UTC) after following a required 24-result p13 and a required 8-result p14 whose oldest was already 2012-06-08T00:18:21Z, then an empty terminal. The four remaining unattempted calendar windows **2011-12 through 2011-09** were then registered and each exhausted on a 0-result first page with no next_token. The earliest stored @taresky post is still 2012-01-31; those 2011 months returned no retrievable posts.
 
 This slice is personal and tech/culture commentary (VPN/Twitter access, jailbreak vs piracy, phones, food, exams, iOS tweaks, RSS). It does **not** add a trading rule, a sizing method, a backtest, or a risk percent. Day-3 qualifications and the day-4 coverage note about little averaging/risk language in the newly collected 2012–2022 slice are unchanged.
+
+## Day-6 addendum (2 Dec 2026, Asia/Shanghai)
+
+Day6 added **25** posts, all from the exhausted increment `day6-inc-2026-11-25T2359-to-2026-12-02T0650` (2026-11-26T01:20:07Z–2026-12-01T10:54:44Z; 15 reply, 7 quote, 3 original). The 33,276 day5 posts and day-3/4/5 findings are unchanged. UTC 2026 year count is now 3,147.
+
+The increment is mostly short replies and quotes: a jab at “投资网红” and “仅退款,” a note that “各渠道的 usdc redeem 免费额度都在收紧,” and routine conversation. None of this is a new trading rule, sizing method, backtest, or risk percent. The deferred timeline-recent cursor `7140dibdnow9c7btwp0gm9gqgrurrob7n4a5eytlynzg0` was not walked.

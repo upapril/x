@@ -1,7 +1,32 @@
 # @taresky chronological index
 
-33276 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+33301 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2127718030847402298` | 2026-12-01 18:54:44 GMT+8 | quote | https://x.com/taresky/status/2127718030847402298 | 想到很多投资网红，韭菜付钱的时候留好凭证，以后有机会仅退款。 https://t.co/xsRVW0Vko3
+- `2127367002784494060` | 2026-11-30 19:39:52 GMT+8 | reply | https://x.com/taresky/status/2127367002784494060 | @Limichange2 @wwwgoubuli 厘米铲哥
+- `2127221927853047981` | 2026-11-30 10:03:24 GMT+8 | original | https://x.com/taresky/status/2127221927853047981 | #Crypto   那就好好地告个别吧。 https://t.co/FkRJnD1Qc7
+- `2126912530656461275` | 2026-11-29 13:33:58 GMT+8 | reply | https://x.com/taresky/status/2126912530656461275 | @cr0ath 我觉得父母的原因确实是最大的
+- `2126479635106165211` | 2026-11-28 08:53:47 GMT+8 | reply | https://x.com/taresky/status/2126479635106165211 | @wu48636254 你怎么还关注这种死妈项目...
+- `2126475003445256395` | 2026-11-28 08:35:23 GMT+8 | quote | https://x.com/taresky/status/2126475003445256395 | 24 年包车专车一天大概是 800，现在估计 400-500 也能谈下来。 https://t.co/K0TN7caYnN
+- `2126361086131892334` | 2026-11-28 01:02:43 GMT+8 | reply | https://x.com/taresky/status/2126361086131892334 | @chenmo @OKxiaohai 各渠道的 usdc redeem 免费额度都在收紧。
+- `2126186083146993750` | 2026-11-27 13:27:19 GMT+8 | reply | https://x.com/taresky/status/2126186083146993750 | @cr0ath 买啊！
+- `2126175755398996424` | 2026-11-27 12:46:17 GMT+8 | reply | https://x.com/taresky/status/2126175755398996424 | @ADA13191 他们的稳定币本币叫 USDe，你看看其他市场或平台价格。
+- `2126122530822066472` | 2026-11-27 09:14:47 GMT+8 | reply | https://x.com/taresky/status/2126122530822066472 | @dbarobin 牛逼
+- `2126115016957129040` | 2026-11-27 08:44:56 GMT+8 | original | https://x.com/taresky/status/2126115016957129040 | 满打满算，我的世界里只有一件在意的事，一件重要的事，和一个重要的人。  然而这三者，我都无法左右，无可奈何。
+- `2126000187768438949` | 2026-11-27 01:08:38 GMT+8 | reply | https://x.com/taresky/status/2126000187768438949 | @0xBqing 才六万吗……
+- `2125988140381020208` | 2026-11-27 00:20:46 GMT+8 | quote | https://x.com/taresky/status/2125988140381020208 | #数码  一个月过去了。  依然，三星 zfold8 远远好于 iPhone Duo。 https://t.co/eyfox5MtGq
+- `2125987625446342875` | 2026-11-27 00:18:43 GMT+8 | quote | https://x.com/taresky/status/2125987625446342875 | 价格挺便宜，就续 2 年，收工。 https://t.co/x61eBFNa8t https://t.co/m1NdCwdLNU
+- `2125986256446505009` | 2026-11-27 00:13:17 GMT+8 | reply | https://x.com/taresky/status/2125986256446505009 | @missuo @EthenaPay 买啥了
+- `2125948893632573645` | 2026-11-26 21:44:49 GMT+8 | reply | https://x.com/taresky/status/2125948893632573645 | @w3bD4nny 走按钮联系客服了
+- `2125919780372873623` | 2026-11-26 19:49:07 GMT+8 | reply | https://x.com/taresky/status/2125919780372873623 | @mattecho233 自己想办法呗。
+- `2125906218606817425` | 2026-11-26 18:55:14 GMT+8 | quote | https://x.com/taresky/status/2125906218606817425 | 哭了，想上班了 https://t.co/7uFO75IPtr
+- `2125902524825911487` | 2026-11-26 18:40:33 GMT+8 | reply | https://x.com/taresky/status/2125902524825911487 | @chipsguyDev 准备转 iCloud 了。
+- `2125902444819615985` | 2026-11-26 18:40:14 GMT+8 | reply | https://x.com/taresky/status/2125902444819615985 | @chipsguyDev tv 很好，你没明白。
+- `2125902061787402479` | 2026-11-26 18:38:43 GMT+8 | reply | https://x.com/taresky/status/2125902061787402479 | @SisyphusCola 不知道哎，没写没说
+- `2125901699885961670` | 2026-11-26 18:37:17 GMT+8 | reply | https://x.com/taresky/status/2125901699885961670 | 🔗 Ethena Pay https://t.co/Oo7dOtCxDz  🔗 TradingView https://t.co/C4YJWl5fJO
+- `2125901617027518973` | 2026-11-26 18:36:57 GMT+8 | quote | https://x.com/taresky/status/2125901617027518973 | #黑五  Ethena Pay 黑五活动返现 50%（最大 200 返 100） 的活动时间是今晚 12 点（北京时间 27 号 0 点）。  能开卡的新用户，建议先注册，等 0 点就付。活动写的总预算有限，按入账时间排序（商户确认时间非刷卡时间），能早刷就早刷。  我准备第一时间续 TradingView Premi
+- `2125854366578135454` | 2026-11-26 15:29:12 GMT+8 | original | https://x.com/taresky/status/2125854366578135454 | #AI   延迟刷到了 T3 Code 瓜，所有参与的人，你们都好闲啊。
+- `2125761486111007179` | 2026-11-26 09:20:07 GMT+8 | quote | https://x.com/taresky/status/2125761486111007179 | 现在咋办... https://t.co/IbTXNGSCu1
 - `2125385930412576946` | 2026-11-25 08:27:48 GMT+8 | repost | https://x.com/taresky/status/2125385930412576946 | RT @taresky: #Crypto  交易必备工具。  我用它来做各种价格监控，不管是脱锚套利，还是风控提醒。TradingView 在没有代码能力的情况下是最优解。  每年一次的最低价，唯一适合购买的时间点😭  🛒 https://t.co/xQJiGfCP1E
 - `2125265006828863991` | 2026-11-25 00:27:17 GMT+8 | reply | https://x.com/taresky/status/2125265006828863991 | @yourQuantGuy 听起来真魔幻啊
 - `2125155090130731098` | 2026-11-24 17:10:31 GMT+8 | reply | https://x.com/taresky/status/2125155090130731098 | @Siddd49 符合地区的就邮件申诉。

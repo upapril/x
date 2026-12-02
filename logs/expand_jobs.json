@@ -2,7 +2,7 @@
   "started_at_utc": "2026-11-24T11:15:10Z",
   "strategy": "Fresh monthly search_posts_all windows, paginate each until no next_token. Dedup into existing JSONL. Do not modify firstpass.zip. Leave ~75 daily-read reserve.",
   "max_results": 25,
-  "calls_this_pass": 3671,
+  "calls_this_pass": 3689,
   "jobs": [
     {
       "handle": "silverfang88",
@@ -6841,12 +6841,33 @@
       "start_time": "2012-06-23T00:00:00Z",
       "end_time": "2015-01-01T00:00:00Z",
       "next_token": null,
-      "status": "not_proven_exhausted",
-      "pages_fetched": 2,
-      "posts_returned": 1,
+      "status": "exhausted",
+      "pages_fetched": 4,
+      "posts_returned": 2,
       "posts_added": 1,
       "note": "First pass: 1 post on 2012-06-23, next page result_count=0. Treated as exhausted for this query.",
-      "exhaustion_note": "Only one stored post in this window. A later empty page was treated as exhausted in the first pass, but the input pagination token for that empty page was not saved, so exhaustion is not provable. Do not treat as complete. Re-open from start_time if needed."
+      "exhaustion_note": "Only one stored post in this window. A later empty page was treated as exhausted in the first pass, but the input pagination token for that empty page was not saved, so exhaustion is not provable. Do not treat as complete. Re-open from start_time if needed.",
+      "day6_reopen_note": "Day-6 reopen from start_time 2012-06-23T00:00:00Z end_time 2015-01-01T00:00:00Z with NO pagination token (prior empty-page input token was never saved). Historical first-pass pages_fetched/posts_added left in place and will increment.",
+      "day6_reopen_baseline": {
+        "pages_fetched": 2,
+        "posts_returned": 1,
+        "posts_added": 1,
+        "status_before": "not_proven_exhausted"
+      },
+      "last_input_token": "1jzu9lk96gu5npvzzaovghxu9ilsl0q9nm5w4syxkz25",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2012-06-23T00:00:00Z",
+        "end_time": "2015-01-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npvzzaovghxu9ilsl0q9nm5w4syxkz25",
+        "window_label": "2012-2014"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "silverfang88",
@@ -15864,6 +15885,146 @@
         "max_results": 25,
         "input_token": null,
         "window_label": "2011-09"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "silverfang88",
+      "user_id": "1435990322702520320",
+      "label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650",
+      "query": "from:silverfang88",
+      "start_time": "2026-11-25T23:59:00Z",
+      "end_time": "2026-12-02T06:50:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 3,
+      "posts_returned": 36,
+      "posts_added": 36,
+      "last_input_token": "b26v89c19zqg8o3juzoxg4ukfpan5fxxbysipk5ef4xh9",
+      "note": "Day-6 increment; 1-second inclusive overlap with exhausted day4-inc ending 2026-11-25T23:59:00Z; dedup drops repeats. Do not reopen prior increment through 2026-11-25T00:35:00Z or day4-inc-2026-11-25T0035to2359.",
+      "last_request": {
+        "query": "from:silverfang88",
+        "start_time": "2026-11-25T23:59:00Z",
+        "end_time": "2026-12-02T06:50:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juzoxg4ukfpan5fxxbysipk5ef4xh9",
+        "window_label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "iiiinvest",
+      "user_id": "1589763597705437184",
+      "label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650",
+      "query": "from:iiiinvest",
+      "start_time": "2026-11-25T23:59:00Z",
+      "end_time": "2026-12-02T06:50:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 3,
+      "posts_returned": 47,
+      "posts_added": 47,
+      "last_input_token": "b26v89c19zqg8o3juzoxg4tnqaegbcz3teueygs7c1zel",
+      "note": "Day-6 increment; 1-second inclusive overlap with exhausted day4-inc ending 2026-11-25T23:59:00Z; dedup drops repeats. Do not reopen prior increment through 2026-11-25T00:35:00Z or day4-inc-2026-11-25T0035to2359.",
+      "last_request": {
+        "query": "from:iiiinvest",
+        "start_time": "2026-11-25T23:59:00Z",
+        "end_time": "2026-12-02T06:50:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juzoxg4tnqaegbcz3teueygs7c1zel",
+        "window_label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "alexandr_wang",
+      "user_id": "615818451",
+      "label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650",
+      "query": "from:alexandr_wang",
+      "start_time": "2026-11-25T23:59:00Z",
+      "end_time": "2026-12-02T06:50:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 11,
+      "posts_added": 11,
+      "last_input_token": "b26v89c19zqg8o3juzoya5dbl06sikol9kk6fhtjo18jh",
+      "note": "Day-6 increment; 1-second inclusive overlap with exhausted day4-inc ending 2026-11-25T23:59:00Z; dedup drops repeats. Do not reopen prior increment through 2026-11-25T00:35:00Z or day4-inc-2026-11-25T0035to2359.",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2026-11-25T23:59:00Z",
+        "end_time": "2026-12-02T06:50:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juzoya5dbl06sikol9kk6fhtjo18jh",
+        "window_label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650",
+      "query": "from:taresky",
+      "start_time": "2026-11-25T23:59:00Z",
+      "end_time": "2026-12-02T06:50:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 25,
+      "posts_added": 25,
+      "last_input_token": "b26v89c19zqg8o3juzoxg4tyk8eidhy1qmqf5ov9d0ha5",
+      "note": "Day-6 increment; 1-second inclusive overlap with exhausted day4-inc ending 2026-11-25T23:59:00Z; dedup drops repeats. Do not reopen prior increment through 2026-11-25T00:35:00Z or day4-inc-2026-11-25T0035to2359.",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2026-11-25T23:59:00Z",
+        "end_time": "2026-12-02T06:50:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juzoxg4tyk8eidhy1qmqf5ov9d0ha5",
+        "window_label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "thankUcrypto",
+      "user_id": "705564530936418304",
+      "label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650",
+      "query": "from:thankUcrypto",
+      "start_time": "2026-11-25T23:59:00Z",
+      "end_time": "2026-12-02T06:50:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 6,
+      "posts_returned": 116,
+      "posts_added": 116,
+      "last_input_token": "b26v89c19zqg8o3juzoxg4tda12q0i2u9za72bdypju65",
+      "note": "Day-6 increment; 1-second inclusive overlap with exhausted day4-inc ending 2026-11-25T23:59:00Z; dedup drops repeats. Do not reopen prior increment through 2026-11-25T00:35:00Z or day4-inc-2026-11-25T0035to2359.",
+      "last_request": {
+        "query": "from:thankUcrypto",
+        "start_time": "2026-11-25T23:59:00Z",
+        "end_time": "2026-12-02T06:50:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juzoxg4tda12q0i2u9za72bdypju65",
+        "window_label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650"
       },
       "last_span": [
         null,
