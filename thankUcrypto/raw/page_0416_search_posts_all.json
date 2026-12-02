@@ -1,0 +1,108 @@
+{
+  "collected_at_utc": "2026-11-27T00:33:02Z",
+  "collected_at_shanghai": "2026-11-27T08:33:02+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "/cursor/stores/user/grok-bot/agents/898997d6-7db9-4848-8f4f-e163f93ec083/assets/01M8D6PHTNJK6XESQ4A42T9YGA.txt",
+  "request": {
+    "query": "from:thankUcrypto",
+    "start_time": "2021-12-01T00:00:00Z",
+    "end_time": "2022-01-01T00:00:00Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": null,
+    "window_label": "2021-12"
+  },
+  "data": [
+    {
+      "author_id": "705564530936418304",
+      "conversation_id": "1466347177182052361",
+      "created_at": "2021-12-02T10:03:05.000Z",
+      "edit_history_tweet_ids": [
+        "1466347177182052361"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 41,
+            "start": 37,
+            "tag": "BTC"
+          }
+        ]
+      },
+      "id": "1466347177182052361",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "随着12月到来，美国加息、中国清矿。可能12月份的波动率会很大。注意风险 #BTC\n\n大饼走到这个位置，最好观察4小时中轨是否还能站回去。现在走的非常危险",
+      "url": "https://x.com/thankUcrypto/status/1466347177182052361"
+    },
+    {
+      "author_id": "705564530936418304",
+      "conversation_id": "1466015361015312388",
+      "created_at": "2021-12-01T19:49:11.000Z",
+      "edit_history_tweet_ids": [
+        "1466132287460757506"
+      ],
+      "id": "1466132287460757506",
+      "in_reply_to_user_id": "705877083839401988",
+      "lang": "ja",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1466015361015312388",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@arthur_dao_ 那个10以太进去，16.5以太跑的是微博茂茂大魔王，",
+      "url": "https://x.com/thankUcrypto/status/1466132287460757506"
+    }
+  ],
+  "includes": {
+    "users": [
+      {
+        "id": "705564530936418304",
+        "name": "allincrypto 熬鹰资本 🇨🇳",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1653241236827033600/2sCvAcOH_normal.jpg",
+        "username": "thankUcrypto",
+        "verified": false
+      },
+      {
+        "id": "705877083839401988",
+        "name": "0xarthur",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097349076199325696/Esm6P_Zv_normal.jpg",
+        "username": "0xarthursnow",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "1466347177182052361",
+    "next_token": "b26v89c19zqg8o3fpdy835qtshj9ninhna3aholfm21dp",
+    "oldest_id": "1466132287460757506",
+    "result_count": 2
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with referenced_tweets.id: [1466015361015312388].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1466015361015312388",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1466015361015312388"
+    }
+  ]
+}

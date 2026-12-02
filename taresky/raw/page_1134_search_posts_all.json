@@ -1,0 +1,710 @@
+{
+  "collected_at_utc": "2026-11-27T01:11:13Z",
+  "collected_at_shanghai": "2026-11-27T09:11:13+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "/cursor/stores/user/grok-bot/agents/898997d6-7db9-4848-8f4f-e163f93ec083/assets/01M8D8WKEKW64GAP8A520EYRW7.txt",
+  "request": {
+    "query": "from:taresky",
+    "start_time": "2019-09-01T00:00:00Z",
+    "end_time": "2019-10-01T00:00:00Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": "b26v89c19zqg8o3fnm601nqmndmm9j50klo275fwfbce5",
+    "window_label": "2019-09"
+  },
+  "data": [
+    {
+      "author_id": "368245720",
+      "created_at": "2019-09-19T14:09:38.000Z",
+      "edit_history_tweet_ids": [
+        "1174686992837357570"
+      ],
+      "id": "1174686992837357570",
+      "in_reply_to_user_id": "368245720",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 1,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1173528062689890304",
+          "type": "quoted"
+        },
+        {
+          "id": "1173528062689890304",
+          "type": "replied_to"
+        }
+      ],
+      "text": "拼多多首发降500/700/900，赞 https://t.co/yrGnT4fKch",
+      "url": "https://x.com/taresky/status/1174686992837357570"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2019-09-19T05:16:34.000Z",
+      "edit_history_tweet_ids": [
+        "1174552843509854210"
+      ],
+      "id": "1174552843509854210",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "@sjtuwalker 本来钻石和无限的权益都有",
+      "url": "https://x.com/taresky/status/1174552843509854210"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2019-09-19T04:19:54.000Z",
+      "edit_history_tweet_ids": [
+        "1174538581353779201"
+      ],
+      "id": "1174538581353779201",
+      "in_reply_to_user_id": "89125864",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1174538482187816960",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@perryyeh 是啊",
+      "url": "https://x.com/taresky/status/1174538581353779201"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2019-09-19T03:59:14.000Z",
+      "edit_history_tweet_ids": [
+        "1174533381607976960"
+      ],
+      "id": "1174533381607976960",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "@Somkanel 我已经卸载了",
+      "url": "https://x.com/taresky/status/1174533381607976960"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2019-09-19T03:28:28.000Z",
+      "edit_history_tweet_ids": [
+        "1174525639061209093"
+      ],
+      "id": "1174525639061209093",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 10,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "text": "广发水钻的协助就医服务，简直太屌了。一直挂不上号的医生，他们有自己渠道帮你挂，实在挂不上就派个助理早上6点去给你排队加号，然后快到你就诊了电话通知你过来，陪你看病/取药。\n\n我想挂明天的号（网上下个月的都满了），现在机构已经叫了闪送来取身份证了。",
+      "url": "https://x.com/taresky/status/1174525639061209093"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2019-09-18T09:23:11.000Z",
+      "edit_history_tweet_ids": [
+        "1174252519595397120"
+      ],
+      "id": "1174252519595397120",
+      "in_reply_to_user_id": "717303429568172033",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1174248413766008833",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@TooooooBug @sofish 我的做法是自己先闷头捋所有的功能优先级，流程，实现方式，先出个初版。肯定会有现有环境无法实现的地方，再参考竞品的解决方案。不过我们（金融行业）往往都是难为无米之炊，只能砍需求砍功能，最后做出来又大量同质化。",
+      "url": "https://x.com/taresky/status/1174252519595397120"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2019-09-18T06:51:42.000Z",
+      "edit_history_tweet_ids": [
+        "1174214398023540736"
+      ],
+      "id": "1174214398023540736",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1173898967970541568",
+          "type": "quoted"
+        }
+      ],
+      "text": "我也觉得北京口音难听…喜欢湖南和西安口音。 https://t.co/DAi9QKziUn",
+      "url": "https://x.com/taresky/status/1174214398023540736"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2019-09-18T06:47:50.000Z",
+      "edit_history_tweet_ids": [
+        "1174213423300829193"
+      ],
+      "id": "1174213423300829193",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "请问00:40 开始的音乐叫什么？音乐风格应该是 post-rock\n\n https://t.co/B6PTdHmvuK 来自 @YouTube",
+      "url": "https://x.com/taresky/status/1174213423300829193"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2019-09-18T06:34:16.000Z",
+      "edit_history_tweet_ids": [
+        "1174210006780174336"
+      ],
+      "id": "1174210006780174336",
+      "in_reply_to_user_id": "89125864",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1174206475708899328",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@perryyeh 我没买到…",
+      "url": "https://x.com/taresky/status/1174210006780174336"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2019-09-18T05:45:22.000Z",
+      "edit_history_tweet_ids": [
+        "1174197703842160642"
+      ],
+      "id": "1174197703842160642",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "爱否个垃圾，预售9月15号发货的充电头，现在还没发。",
+      "url": "https://x.com/taresky/status/1174197703842160642"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2019-09-18T03:28:04.000Z",
+      "edit_history_tweet_ids": [
+        "1174163150435807233"
+      ],
+      "id": "1174163150435807233",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "看到工信部截图，iPhone 11 Pro 也是 4Gb，这次应该是实锤了。",
+      "url": "https://x.com/taresky/status/1174163150435807233"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2019-09-17T23:43:03.000Z",
+      "edit_history_tweet_ids": [
+        "1174106520713170944"
+      ],
+      "id": "1174106520713170944",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@xihaha233 可能会… 我刚买了A7M3，只是屏幕和相机更好对我没有吸引力",
+      "url": "https://x.com/taresky/status/1174106520713170944"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2019-09-17T14:05:56.000Z",
+      "edit_history_tweet_ids": [
+        "1173961286838702080"
+      ],
+      "id": "1173961286838702080",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@jkgtw 只是可惜不用 2.4G 😂",
+      "url": "https://x.com/taresky/status/1173961286838702080"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2019-09-17T13:50:55.000Z",
+      "edit_history_tweet_ids": [
+        "1173957508475445248"
+      ],
+      "id": "1173957508475445248",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1173945866219995138",
+          "type": "quoted"
+        }
+      ],
+      "text": "订了台。不过对蓝牙还是不抱希望。 https://t.co/fLSJJen9UV",
+      "url": "https://x.com/taresky/status/1173957508475445248"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2019-09-16T12:18:42.000Z",
+      "edit_history_tweet_ids": [
+        "1173571912003289094"
+      ],
+      "id": "1173571912003289094",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@whe1998 为什么呢？",
+      "url": "https://x.com/taresky/status/1173571912003289094"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2019-09-16T11:57:17.000Z",
+      "edit_history_tweet_ids": [
+        "1173566521177604096"
+      ],
+      "id": "1173566521177604096",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@whe1998 我的应该不会，所有变量都不同。",
+      "url": "https://x.com/taresky/status/1173566521177604096"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2019-09-16T10:27:23.000Z",
+      "edit_history_tweet_ids": [
+        "1173543897508696069"
+      ],
+      "id": "1173543897508696069",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "@nasaboy56 账号，姓名，电话，地址全不同，能砍单？",
+      "url": "https://x.com/taresky/status/1173543897508696069"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2019-09-16T09:24:27.000Z",
+      "edit_history_tweet_ids": [
+        "1173528062689890304"
+      ],
+      "id": "1173528062689890304",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 4,
+        "quote_count": 1,
+        "reply_count": 3,
+        "retweet_count": 0
+      },
+      "text": "13号当天忘了抢首发，刚在拼多多下了两单，据说20号有破发惊喜价，差价不明，差额可退。\n\n从运营角度，如果我是拼多多运营，这次首发补贴会给大一点，甚至是双十一前最高的补贴。\n\n反正拼多多不给我惊喜，我就给他惊喜，全部拒收。",
+      "url": "https://x.com/taresky/status/1173528062689890304"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2019-09-16T09:06:43.000Z",
+      "edit_history_tweet_ids": [
+        "1173523596620156928"
+      ],
+      "id": "1173523596620156928",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "@_tutong_ 不是，坐特斯拉和我自己的 inspire 并不晕",
+      "url": "https://x.com/taresky/status/1173523596620156928"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2019-09-16T08:38:15.000Z",
+      "edit_history_tweet_ids": [
+        "1173516433445179393"
+      ],
+      "id": "1173516433445179393",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "text": "坐了一回广汽传祺电动车，真难受，加速就要晕车。",
+      "url": "https://x.com/taresky/status/1173516433445179393"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2019-09-16T05:32:30.000Z",
+      "edit_history_tweet_ids": [
+        "1173469688036151296"
+      ],
+      "id": "1173469688036151296",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@huxim 行吧…",
+      "url": "https://x.com/taresky/status/1173469688036151296"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2019-09-16T05:01:11.000Z",
+      "edit_history_tweet_ids": [
+        "1173461806259396608"
+      ],
+      "id": "1173461806259396608",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "@huxim 不够。不拍视频不装游戏不下电影，64也快满了，照片基本过几天就被自动清理缓存。",
+      "url": "https://x.com/taresky/status/1173461806259396608"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2019-09-15T23:11:45.000Z",
+      "edit_history_tweet_ids": [
+        "1173373870029492227"
+      ],
+      "id": "1173373870029492227",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@niuzaihenxian 我说的应该就是这款",
+      "url": "https://x.com/taresky/status/1173373870029492227"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2019-09-15T17:17:10.000Z",
+      "edit_history_tweet_ids": [
+        "1173284635293278208"
+      ],
+      "id": "1173284635293278208",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "@momocj 在我发觉自己胖了之前，从来也没有这样的欲望。认可自己胖了之后，他却偶尔出现，会在一瞬间巨想吃垃圾食品。\n\n不过我可以做到五秒钟内决定吃不吃，吃是毫无负罪感的吃（约5%），不吃是被自己的理性或者明天中午吃大餐的补偿机制快速说服（95%）。",
+      "url": "https://x.com/taresky/status/1173284635293278208"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2019-09-15T17:08:20.000Z",
+      "edit_history_tweet_ids": [
+        "1173282412442243072"
+      ],
+      "id": "1173282412442243072",
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 0,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "1173261011530289153",
+          "type": "quoted"
+        }
+      ],
+      "text": "同款在用，松下那款容易藏污，这个便携差一点但是好打理。 https://t.co/uOa6lf2155",
+      "url": "https://x.com/taresky/status/1173282412442243072"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "author_id": "368245720",
+        "created_at": "2019-09-16T09:24:27.000Z",
+        "edit_history_tweet_ids": [
+          "1173528062689890304"
+        ],
+        "id": "1173528062689890304",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 4,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "text": "13号当天忘了抢首发，刚在拼多多下了两单，据说20号有破发惊喜价，差价不明，差额可退。\n\n从运营角度，如果我是拼多多运营，这次首发补贴会给大一点，甚至是双十一前最高的补贴。\n\n反正拼多多不给我惊喜，我就给他惊喜，全部拒收。"
+      },
+      {
+        "author_id": "89125864",
+        "created_at": "2019-09-19T04:19:30.000Z",
+        "edit_history_tweet_ids": [
+          "1174538482187816960"
+        ],
+        "id": "1174538482187816960",
+        "in_reply_to_user_id": "368245720",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1174525639061209093",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 不要钱的？"
+      },
+      {
+        "author_id": "717303429568172033",
+        "created_at": "2019-09-18T09:06:52.000Z",
+        "edit_history_tweet_ids": [
+          "1174248413766008833"
+        ],
+        "id": "1174248413766008833",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "text": "@sofish 其实我自从业以来一直在思考，动手前先参考竞品是正确的吗？是否应该先埋头做出来，有系统的想法后，再去看看竞品，对比优劣。"
+      },
+      {
+        "author_id": "17185799",
+        "created_at": "2019-09-17T09:58:18.000Z",
+        "edit_history_tweet_ids": [
+          "1173898967970541568"
+        ],
+        "id": "1173898967970541568",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 37,
+          "quote_count": 13,
+          "reply_count": 18,
+          "retweet_count": 13
+        },
+        "text": "没有地域歧视的意思，但是京腔真的太……难听了……\n\n我个人的一个感受是，北京人里不清楚「自己的口音不是普通话」这个事实的人的比例，明显比其它北方方言使用者群体要高很多。例如我认识的大部分东北人主观上都会尽量避免在普通话交流时掺入东北口音，我认识的大部分北京人似乎从来不在意这一点。"
+      },
+      {
+        "author_id": "89125864",
+        "created_at": "2019-09-18T06:20:14.000Z",
+        "edit_history_tweet_ids": [
+          "1174206475708899328"
+        ],
+        "id": "1174206475708899328",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "text": "palm这手机真迷你\n\n安卓8.1 😁 https://t.co/qZA0IInSAO"
+      },
+      {
+        "author_id": "792526",
+        "created_at": "2019-09-17T13:04:40.000Z",
+        "edit_history_tweet_ids": [
+          "1173945866219995138"
+        ],
+        "id": "1173945866219995138",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 5,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "#Keychron K4 鍵盤剛剛開始眾籌了，有需要的趕快去訂～ 😘 https://t.co/mXIdzmoR43"
+      },
+      {
+        "author_id": "86696715",
+        "created_at": "2019-09-15T15:43:17.000Z",
+        "edit_history_tweet_ids": [
+          "1173261011530289153"
+        ],
+        "id": "1173261011530289153",
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 0,
+          "like_count": 13,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "text": "便携式冲牙器(又叫水牙线)实在是太好用了，后知后觉，相见恨晚。\n(非广告)纯个人安利小米这款：https://t.co/WuNNH4yrNx"
+      }
+    ],
+    "users": [
+      {
+        "id": "368245720",
+        "name": "𝘁𝗮𝗿𝗲𝘀𝗸𝘆",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1218904499315564544/hdVJuLX-_normal.jpg",
+        "username": "taresky",
+        "verified": false
+      },
+      {
+        "id": "89125864",
+        "name": "叶子",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1761754549440909312/-Lj6hv-J_normal.jpg",
+        "username": "perryyeh",
+        "verified": false
+      },
+      {
+        "id": "717303429568172033",
+        "name": "toobug",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2044970165675474944/3Il4Rx_S_normal.jpg",
+        "username": "_toobug",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "1174686992837357570",
+    "next_token": "b26v89c19zqg8o3fnm5zm9lrvw99kned47k5049dynrlp",
+    "oldest_id": "1173282412442243072",
+    "result_count": 25
+  },
+  "errors": [
+    {
+      "detail": "The 'in_reply_to_user_id' field could not be fully resolved for this request and may be missing or incomplete on returned tweets. Retrying the request may resolve the data.",
+      "field": "in_reply_to_user_id",
+      "resource_type": "tweet",
+      "section": "data",
+      "title": "Field Hydration Error",
+      "type": "https://api.x.com/2/problems/field-hydration-failure"
+    },
+    {
+      "detail": "The 'referenced_tweets' field could not be fully resolved for this request and may be missing or incomplete on returned tweets. Retrying the request may resolve the data.",
+      "field": "referenced_tweets",
+      "resource_type": "tweet",
+      "section": "data",
+      "title": "Field Hydration Error",
+      "type": "https://api.x.com/2/problems/field-hydration-failure"
+    },
+    {
+      "detail": "The 'in_reply_to_user_id' field could not be fully resolved for this request and may be missing or incomplete on returned tweets. Retrying the request may resolve the data.",
+      "field": "in_reply_to_user_id",
+      "resource_type": "tweet",
+      "section": "data",
+      "title": "Field Hydration Error",
+      "type": "https://api.x.com/2/problems/field-hydration-failure"
+    },
+    {
+      "detail": "The 'referenced_tweets' field could not be fully resolved for this request and may be missing or incomplete on returned tweets. Retrying the request may resolve the data.",
+      "field": "referenced_tweets",
+      "resource_type": "tweet",
+      "section": "data",
+      "title": "Field Hydration Error",
+      "type": "https://api.x.com/2/problems/field-hydration-failure"
+    }
+  ]
+}

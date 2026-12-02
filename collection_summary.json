@@ -1,21 +1,37 @@
 {
-  "packaged_at_shanghai": "2026-11-25T09:42:30.677345+08:00",
-  "pass": "day2-final-five-handles",
+  "packaged_at_shanghai": "2026-12-02T14:54:48.139270+08:00",
+  "pass": "day6-final-five-handles",
   "claim_complete_retrieval": false,
-  "unique_total": 34913,
-  "added_day2": 19543,
-  "day2_calls_ingested": 924,
-  "last_collection_footer": "X reads left for this user: 22 of 30 this minute (resets at 2026-11-25T01:37:00.000Z), 75 of 1000 today (resets at 2026-11-26T00:00:00.000Z).",
-  "daily_remaining": 75,
+  "unique_total": 70033,
+  "added_day3": 18793,
+  "added_day4": 16060,
+  "added_day5": 32,
+  "added_day6": 235,
+  "added_since_day1": 54663,
+  "day3_calls_ingested": 925,
+  "day4_calls_ingested": 923,
+  "day5_calls_ingested": 7,
+  "day6_calls_ingested": 18,
+  "day5_unique_total": 69798,
+  "day4_unique_total": 69766,
+  "day2_unique_total": 34913,
+  "day1_unique_total": 15370,
+  "last_collection_footer": "X reads left for this user: 29 of 30 this minute (resets at 2026-12-02T06:53:00.000Z), 982 of 1000 today (resets at 2026-12-03T00:00:00.000Z).",
+  "daily_remaining": 982,
   "reserve": 75,
-  "stopping_reason": "Real live75-read reserve reached; explicitly partial, not all windows exhausted. No pending ingest.",
-  "daily_reset_shanghai": "2026-11-26 08:00 Asia/Shanghai",
-  "remaining_jobs": "logs/DAY2_FINAL_REMAINING_JOBS.json",
+  "usable_to_reserve": 907,
+  "stopping_reason": "Day-6 increment and Wang 2012-2014 reopen finished on 2026-12-02 afternoon Asia/Shanghai; not a 75-read reserve stop. Last footer daily 982 / usable 907. Explicitly partial: deferred timeline-recent, blocked SF 2026-11, and stalled parents remain. Wang 2012-2014 is now exhausted.",
+  "daily_reset_shanghai": "2026-12-03 08:00 Asia/Shanghai",
+  "remaining_jobs": "logs/remaining_jobs_day6.json",
+  "day6_footer": "X reads left for this user: 29 of 30 this minute (resets at 2026-12-02T06:53:00.000Z), 982 of 1000 today (resets at 2026-12-03T00:00:00.000Z).",
+  "day5_footer": "X reads left for this user: 25 of 30 this minute (resets at 2026-12-01T14:10:00.000Z), 993 of 1000 today (resets at 2026-12-02T00:00:00.000Z).",
+  "day4_footer": "X reads left for this user: 28 of 30 this minute (resets at 2026-11-27T02:52:00.000Z), 75 of 1000 today (resets at 2026-11-28T00:00:00.000Z).",
+  "day3_footer": "X reads left for this user: 29 of 30 this minute (resets at 2026-11-26T01:32:00.000Z), 75 of 1000 today (resets at 2026-11-27T00:00:00.000Z).",
+  "day2_footer": "X reads left for this user: 22 of 30 this minute (resets at 2026-11-25T01:37:00.000Z), 75 of 1000 today (resets at 2026-11-26T00:00:00.000Z).",
   "day1_footer": "X reads left for this user: 23 of 30 this minute (resets at 2026-11-24T12:33:00.000Z), 61 of 1000 today (resets at 2026-11-25T00:00:00.000Z).",
   "accounts": {
     "alexandr_wang": {
-      "user_id": "615818451",
-      "unique_posts_stored": 1921,
+      "unique_posts": 3762,
       "years_utc": {
         "2012": 1,
         "2015": 51,
@@ -27,144 +43,498 @@
         "2021": 164,
         "2022": 288,
         "2023": 352,
-        "2024": 50,
-        "2025": 75,
-        "2026": 161
+        "2024": 345,
+        "2025": 152,
+        "2026": 1630
       },
       "types": {
-        "original": 734,
-        "repost": 300,
-        "reply": 651,
-        "quote": 236
+        "reply": 1316,
+        "repost": 567,
+        "quote": 884,
+        "original": 995
       },
       "span_shanghai": [
         "2012-06-23 10:48:05 GMT+8",
-        "2026-11-23 12:21:30 GMT+8"
+        "2026-12-02 13:40:17 GMT+8"
       ],
-      "expand_job_status_counts": {
-        "exhausted": 109,
-        "pending": 35,
-        "not_proven_exhausted": 1
-      },
       "profile_post_count_at_first_lookup": 3762
     },
     "iiiinvest": {
-      "user_id": "1589763597705437184",
-      "unique_posts_stored": 4712,
+      "unique_posts": 4900,
       "years_utc": {
         "2022": 408,
         "2023": 37,
         "2024": 21,
-        "2025": 69,
-        "2026": 4177
+        "2025": 207,
+        "2026": 4227
       },
       "types": {
-        "original": 1547,
-        "reply": 2488,
-        "repost": 42,
-        "quote": 635
+        "reply": 2558,
+        "original": 1637,
+        "quote": 661,
+        "repost": 44
       },
       "span_shanghai": [
         "2022-11-22 16:48:28 GMT+8",
-        "2026-11-24 17:50:06 GMT+8"
+        "2026-12-02 09:17:08 GMT+8"
       ],
-      "expand_job_status_counts": {
-        "exhausted": 36,
-        "pending": 14,
-        "pagination_stalled": 1
-      },
       "profile_post_count_at_first_lookup": 4858
     },
     "silverfang88": {
-      "user_id": "1435990322702520320",
-      "unique_posts_stored": 12862,
+      "unique_posts": 19893,
       "years_utc": {
         "2021": 137,
         "2022": 1914,
         "2023": 3057,
-        "2024": 3837,
-        "2025": 2494,
-        "2026": 1423
+        "2024": 5475,
+        "2025": 6045,
+        "2026": 3265
       },
       "types": {
-        "repost": 745,
-        "reply": 5334,
-        "quote": 1127,
-        "original": 5656
+        "original": 8450,
+        "reply": 9006,
+        "quote": 1580,
+        "repost": 857
       },
       "span_shanghai": [
         "2021-09-13 14:35:07 GMT+8",
-        "2026-11-25 00:13:43 GMT+8"
+        "2026-12-02 10:26:05 GMT+8"
       ],
-      "expand_job_status_counts": {
-        "exhausted": 48,
-        "pagination_stalled": 2,
-        "open": 5,
-        "pending": 13
-      },
       "profile_post_count_at_first_lookup": 19982
     },
     "taresky": {
-      "user_id": "368245720",
-      "unique_posts_stored": 8551,
+      "unique_posts": 33301,
       "years_utc": {
-        "2016": 67,
-        "2021": 94,
-        "2022": 170,
-        "2023": 1,
-        "2024": 1303,
+        "2012": 570,
+        "2013": 310,
+        "2014": 1074,
+        "2015": 957,
+        "2016": 1413,
+        "2017": 1805,
+        "2018": 1146,
+        "2019": 1823,
+        "2020": 2010,
+        "2021": 1688,
+        "2022": 3279,
+        "2023": 5117,
+        "2024": 5168,
         "2025": 3794,
-        "2026": 3122
+        "2026": 3147
       },
       "types": {
-        "reply": 5665,
-        "original": 1924,
-        "quote": 842,
-        "repost": 120
+        "quote": 2781,
+        "reply": 18154,
+        "original": 11434,
+        "repost": 932
       },
       "span_shanghai": [
-        "2016-12-01 18:37:37 GMT+8",
-        "2026-11-25 08:27:48 GMT+8"
+        "2012-01-31 15:10:24 GMT+8",
+        "2026-12-01 18:54:44 GMT+8"
       ],
-      "expand_job_status_counts": {
-        "exhausted": 29,
-        "open": 4,
-        "pending": 19
-      },
       "profile_post_count_at_first_lookup": 34003
     },
     "thankUcrypto": {
-      "user_id": "705564530936418304",
-      "unique_posts_stored": 6867,
+      "unique_posts": 8177,
       "years_utc": {
-        "2022": 2,
-        "2023": 44,
-        "2024": 701,
-        "2025": 4511,
-        "2026": 1609
+        "2016": 1,
+        "2021": 9,
+        "2022": 171,
+        "2023": 584,
+        "2024": 877,
+        "2025": 4779,
+        "2026": 1756
       },
       "types": {
-        "reply": 3152,
-        "quote": 625,
-        "original": 3044,
-        "repost": 46
+        "original": 3395,
+        "reply": 3970,
+        "quote": 743,
+        "repost": 69
       },
       "span_shanghai": [
-        "2022-12-30 17:55:07 GMT+8",
-        "2026-11-24 23:33:48 GMT+8"
+        "2016-03-05 16:51:53 GMT+8",
+        "2026-12-01 18:15:24 GMT+8"
       ],
-      "expand_job_status_counts": {
-        "exhausted": 35,
-        "open": 4,
-        "pending": 13
-      },
       "profile_post_count_at_first_lookup": 8097
     }
   },
   "types": {
-    "original": 12905,
-    "repost": 1253,
-    "reply": 17290,
-    "quote": 3465
+    "reply": 35004,
+    "repost": 2469,
+    "quote": 6649,
+    "original": 25911
+  },
+  "open_work_after_reset": {
+    "open_dated": [],
+    "deferred_timeline_recent": [
+      {
+        "handle": "taresky",
+        "label": "timeline-recent",
+        "next_token": "7140dibdnow9c7btwp0gm9gqgrurrob7n4a5eytlynzg0",
+        "note": "Defer. Overlaps already-finished months. Not walked on day6."
+      },
+      {
+        "handle": "thankUcrypto",
+        "label": "timeline-recent",
+        "next_token": "7140dibdnow9c7btwp0gm9i8sjoq8m9keuzhjjx1ftyr8",
+        "note": "Defer. Overlaps already-finished months. Not walked on day6."
+      }
+    ],
+    "unstarted_incremental": [
+      {
+        "handle": "alexandr_wang",
+        "user_id": "615818451",
+        "label": "2012-2014",
+        "query": "from:alexandr_wang",
+        "start_time": "2012-06-23T00:00:00Z",
+        "end_time": "2015-01-01T00:00:00Z",
+        "next_token": null,
+        "status": "exhausted",
+        "pages_fetched": 4,
+        "posts_returned": 2,
+        "posts_added": 1,
+        "last_input_token": "1jzu9lk96gu5npvzzaovghxu9ilsl0q9nm5w4syxkz25",
+        "exhaustion_note": "Only one stored post in this window. A later empty page was treated as exhausted in the first pass, but the input pagination token for that empty page was not saved, so exhaustion is not provable. Do not treat as complete. Re-open from start_time if needed.",
+        "day6_reopen_note": "Day-6 reopen from start_time 2012-06-23T00:00:00Z end_time 2015-01-01T00:00:00Z with NO pagination token (prior empty-page input token was never saved). Historical first-pass pages_fetched/posts_added left in place and will increment.",
+        "last_request": {
+          "query": "from:alexandr_wang",
+          "start_time": "2012-06-23T00:00:00Z",
+          "end_time": "2015-01-01T00:00:00Z",
+          "sort_order": "recency",
+          "max_results": 25,
+          "input_token": "1jzu9lk96gu5npvzzaovghxu9ilsl0q9nm5w4syxkz25",
+          "window_label": "2012-2014"
+        },
+        "last_span": [
+          null,
+          null
+        ]
+      },
+      {
+        "handle": "silverfang88",
+        "user_id": "1435990322702520320",
+        "label": "day4-inc-2026-11-25T0035to2359",
+        "query": "from:silverfang88",
+        "start_time": "2026-11-25T00:35:00Z",
+        "end_time": "2026-11-25T23:59:00Z",
+        "next_token": null,
+        "status": "exhausted",
+        "pages_fetched": 2,
+        "posts_returned": 9,
+        "posts_added": 9,
+        "last_input_token": "b26v89c19zqg8o3juzoxfyfhmfi38ia87zfn8ow2x79ml",
+        "last_request": {
+          "query": "from:silverfang88",
+          "start_time": "2026-11-25T00:35:00Z",
+          "end_time": "2026-11-25T23:59:00Z",
+          "sort_order": "recency",
+          "max_results": 25,
+          "input_token": "b26v89c19zqg8o3juzoxfyfhmfi38ia87zfn8ow2x79ml",
+          "window_label": "day4-inc-2026-11-25T0035to2359"
+        },
+        "last_span": [
+          null,
+          null
+        ]
+      },
+      {
+        "handle": "iiiinvest",
+        "user_id": "1589763597705437184",
+        "label": "day4-inc-2026-11-25T0035to2359",
+        "query": "from:iiiinvest",
+        "start_time": "2026-11-25T00:35:00Z",
+        "end_time": "2026-11-25T23:59:00Z",
+        "next_token": null,
+        "status": "exhausted",
+        "pages_fetched": 2,
+        "posts_returned": 3,
+        "posts_added": 3,
+        "last_input_token": "b26v89c19zqg8o3juzoxfwbnud8na9xj1cji4btck8z25",
+        "last_request": {
+          "query": "from:iiiinvest",
+          "start_time": "2026-11-25T00:35:00Z",
+          "end_time": "2026-11-25T23:59:00Z",
+          "sort_order": "recency",
+          "max_results": 25,
+          "input_token": "b26v89c19zqg8o3juzoxfwbnud8na9xj1cji4btck8z25",
+          "window_label": "day4-inc-2026-11-25T0035to2359"
+        },
+        "last_span": [
+          null,
+          null
+        ]
+      },
+      {
+        "handle": "alexandr_wang",
+        "user_id": "615818451",
+        "label": "day4-inc-2026-11-25T0035to2359",
+        "query": "from:alexandr_wang",
+        "start_time": "2026-11-25T00:35:00Z",
+        "end_time": "2026-11-25T23:59:00Z",
+        "next_token": null,
+        "status": "exhausted",
+        "pages_fetched": 1,
+        "posts_returned": 0,
+        "posts_added": 0,
+        "last_input_token": null,
+        "last_request": {
+          "query": "from:alexandr_wang",
+          "start_time": "2026-11-25T00:35:00Z",
+          "end_time": "2026-11-25T23:59:00Z",
+          "sort_order": "recency",
+          "max_results": 25,
+          "input_token": null,
+          "window_label": "day4-inc-2026-11-25T0035to2359"
+        },
+        "last_span": [
+          null,
+          null
+        ]
+      },
+      {
+        "handle": "taresky",
+        "user_id": "368245720",
+        "label": "day4-inc-2026-11-25T0035to2359",
+        "query": "from:taresky",
+        "start_time": "2026-11-25T00:35:00Z",
+        "end_time": "2026-11-25T23:59:00Z",
+        "next_token": null,
+        "status": "exhausted",
+        "pages_fetched": 1,
+        "posts_returned": 0,
+        "posts_added": 0,
+        "last_input_token": null,
+        "last_request": {
+          "query": "from:taresky",
+          "start_time": "2026-11-25T00:35:00Z",
+          "end_time": "2026-11-25T23:59:00Z",
+          "sort_order": "recency",
+          "max_results": 25,
+          "input_token": null,
+          "window_label": "day4-inc-2026-11-25T0035to2359"
+        },
+        "last_span": [
+          null,
+          null
+        ]
+      },
+      {
+        "handle": "thankUcrypto",
+        "user_id": "705564530936418304",
+        "label": "day4-inc-2026-11-25T0035to2359",
+        "query": "from:thankUcrypto",
+        "start_time": "2026-11-25T00:35:00Z",
+        "end_time": "2026-11-25T23:59:00Z",
+        "next_token": null,
+        "status": "exhausted",
+        "pages_fetched": 3,
+        "posts_returned": 31,
+        "posts_added": 31,
+        "last_input_token": "b26v89c19zqg8o3juzoxfyew34fttw98duf7ngalsyfst",
+        "last_request": {
+          "query": "from:thankUcrypto",
+          "start_time": "2026-11-25T00:35:00Z",
+          "end_time": "2026-11-25T23:59:00Z",
+          "sort_order": "recency",
+          "max_results": 25,
+          "input_token": "b26v89c19zqg8o3juzoxfyew34fttw98duf7ngalsyfst",
+          "window_label": "day4-inc-2026-11-25T0035to2359"
+        },
+        "last_span": [
+          null,
+          null
+        ]
+      },
+      {
+        "handle": "silverfang88",
+        "user_id": "1435990322702520320",
+        "label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650",
+        "query": "from:silverfang88",
+        "start_time": "2026-11-25T23:59:00Z",
+        "end_time": "2026-12-02T06:50:00Z",
+        "next_token": null,
+        "status": "exhausted",
+        "pages_fetched": 3,
+        "posts_returned": 36,
+        "posts_added": 36,
+        "last_input_token": "b26v89c19zqg8o3juzoxg4ukfpan5fxxbysipk5ef4xh9",
+        "last_request": {
+          "query": "from:silverfang88",
+          "start_time": "2026-11-25T23:59:00Z",
+          "end_time": "2026-12-02T06:50:00Z",
+          "sort_order": "recency",
+          "max_results": 25,
+          "input_token": "b26v89c19zqg8o3juzoxg4ukfpan5fxxbysipk5ef4xh9",
+          "window_label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650"
+        },
+        "last_span": [
+          null,
+          null
+        ]
+      },
+      {
+        "handle": "iiiinvest",
+        "user_id": "1589763597705437184",
+        "label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650",
+        "query": "from:iiiinvest",
+        "start_time": "2026-11-25T23:59:00Z",
+        "end_time": "2026-12-02T06:50:00Z",
+        "next_token": null,
+        "status": "exhausted",
+        "pages_fetched": 3,
+        "posts_returned": 47,
+        "posts_added": 47,
+        "last_input_token": "b26v89c19zqg8o3juzoxg4tnqaegbcz3teueygs7c1zel",
+        "last_request": {
+          "query": "from:iiiinvest",
+          "start_time": "2026-11-25T23:59:00Z",
+          "end_time": "2026-12-02T06:50:00Z",
+          "sort_order": "recency",
+          "max_results": 25,
+          "input_token": "b26v89c19zqg8o3juzoxg4tnqaegbcz3teueygs7c1zel",
+          "window_label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650"
+        },
+        "last_span": [
+          null,
+          null
+        ]
+      },
+      {
+        "handle": "alexandr_wang",
+        "user_id": "615818451",
+        "label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650",
+        "query": "from:alexandr_wang",
+        "start_time": "2026-11-25T23:59:00Z",
+        "end_time": "2026-12-02T06:50:00Z",
+        "next_token": null,
+        "status": "exhausted",
+        "pages_fetched": 2,
+        "posts_returned": 11,
+        "posts_added": 11,
+        "last_input_token": "b26v89c19zqg8o3juzoya5dbl06sikol9kk6fhtjo18jh",
+        "last_request": {
+          "query": "from:alexandr_wang",
+          "start_time": "2026-11-25T23:59:00Z",
+          "end_time": "2026-12-02T06:50:00Z",
+          "sort_order": "recency",
+          "max_results": 25,
+          "input_token": "b26v89c19zqg8o3juzoya5dbl06sikol9kk6fhtjo18jh",
+          "window_label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650"
+        },
+        "last_span": [
+          null,
+          null
+        ]
+      },
+      {
+        "handle": "taresky",
+        "user_id": "368245720",
+        "label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650",
+        "query": "from:taresky",
+        "start_time": "2026-11-25T23:59:00Z",
+        "end_time": "2026-12-02T06:50:00Z",
+        "next_token": null,
+        "status": "exhausted",
+        "pages_fetched": 2,
+        "posts_returned": 25,
+        "posts_added": 25,
+        "last_input_token": "b26v89c19zqg8o3juzoxg4tyk8eidhy1qmqf5ov9d0ha5",
+        "last_request": {
+          "query": "from:taresky",
+          "start_time": "2026-11-25T23:59:00Z",
+          "end_time": "2026-12-02T06:50:00Z",
+          "sort_order": "recency",
+          "max_results": 25,
+          "input_token": "b26v89c19zqg8o3juzoxg4tyk8eidhy1qmqf5ov9d0ha5",
+          "window_label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650"
+        },
+        "last_span": [
+          null,
+          null
+        ]
+      },
+      {
+        "handle": "thankUcrypto",
+        "user_id": "705564530936418304",
+        "label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650",
+        "query": "from:thankUcrypto",
+        "start_time": "2026-11-25T23:59:00Z",
+        "end_time": "2026-12-02T06:50:00Z",
+        "next_token": null,
+        "status": "exhausted",
+        "pages_fetched": 6,
+        "posts_returned": 116,
+        "posts_added": 116,
+        "last_input_token": "b26v89c19zqg8o3juzoxg4tda12q0i2u9za72bdypju65",
+        "last_request": {
+          "query": "from:thankUcrypto",
+          "start_time": "2026-11-25T23:59:00Z",
+          "end_time": "2026-12-02T06:50:00Z",
+          "sort_order": "recency",
+          "max_results": 25,
+          "input_token": "b26v89c19zqg8o3juzoxg4tda12q0i2u9za72bdypju65",
+          "window_label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650"
+        },
+        "last_span": [
+          null,
+          null
+        ]
+      }
+    ],
+    "blocked": [
+      {
+        "handle": "silverfang88",
+        "user_id": "1435990322702520320",
+        "label": "2026-11",
+        "query": "from:silverfang88",
+        "start_time": "2026-11-01T00:00:00Z",
+        "end_time": "2026-11-25T00:00:00Z",
+        "next_token": null,
+        "status": "pending",
+        "pages_fetched": 0,
+        "posts_returned": 0,
+        "posts_added": 0
+      }
+    ],
+    "stalled_or_unproven": [
+      {
+        "handle": "silverfang88",
+        "label": "2023-09",
+        "status": "pagination_stalled",
+        "next_token": "b26v89c19zqg8o3fr5beqknfiduf3z8svkzzdfjkf2ttp",
+        "note": "Never reuse. Child 2023-09-01to14 already exhausted."
+      },
+      {
+        "handle": "silverfang88",
+        "label": "2026-07",
+        "status": "pagination_stalled",
+        "next_token": "b26v89c19zqg8o3juewg2tl5lpfe021lawn2fn8ar26pp",
+        "note": "Never reuse. Child 2026-07-01to26 already exhausted. Do not invent 2026-07-26to31 unless a hole is first proven from stored posts."
+      },
+      {
+        "handle": "iiiinvest",
+        "label": "2026-08",
+        "status": "pagination_stalled",
+        "next_token": "b26v89c19zqg8o3juezgoudctnrq3quemi6wf56f1d5dp",
+        "note": "Never reuse. Child 2026-08-01to27 already exhausted."
+      },
+      {
+        "handle": "iiiinvest",
+        "label": "2026-08",
+        "status": "pagination_stalled",
+        "next_token": "b26v89c19zqg8o3juezgp0sqjwdnag097te7ltdd0hzlp",
+        "note": "Never reuse. Child 2026-08-01to27 already exhausted."
+      }
+    ],
+    "job_counts": {
+      "open_dated": 0,
+      "deferred_timeline_recent": 2,
+      "actionable_pending": 0,
+      "blocked_sf_2026_11": 1,
+      "exhausted": 583,
+      "pagination_stalled": 3,
+      "not_proven_exhausted": 0,
+      "no_job_calendar_windows": 0,
+      "excluded_precreation_wang_placeholders": 17
+    }
   }
 }

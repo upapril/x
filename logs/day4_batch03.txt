@@ -1,0 +1,22 @@
+tar 2022-11           24312 ['"result_count":25'] nxt=True BAD=False
+tar 2022-10           26852 ['"result_count":25'] nxt=True BAD=False
+tar 2022-09           25560 ['"result_count":25'] nxt=True BAD=False
+tar 2022-08           28486 ['"result_count":25'] nxt=True BAD=False
+tar 2022-07           22303 ['"result_count":25'] nxt=True BAD=False
+LAST_FOOTER X reads left for this user: 20 of 30 this minute (resets at 2026-11-27T00:17:00.000Z), 949 of 1000 today (resets at 2026-11-28T00:00:00.000Z).
+2022-11: added= 25 ret= 25 total=18055 2022-11-13T16:28:21.000Z->2022-11-17T11:04:42.000Z end=False pages=5
+2022-10: added= 25 ret= 25 total=18080 2022-10-18T16:15:02.000Z->2022-10-21T02:12:35.000Z end=False pages=5
+2022-09: added= 25 ret= 25 total=18105 2022-09-15T17:37:34.000Z->2022-09-17T05:57:37.000Z end=False pages=5
+2022-08: added= 25 ret= 25 total=18130 2022-08-22T14:13:51.000Z->2022-08-23T16:39:30.000Z end=False pages=5
+2022-07: added= 25 ret= 25 total=18155 2022-07-20T17:30:37.000Z->2022-07-22T05:25:00.000Z end=False pages=5
+open ['timeline-recent(p1,+25)', '2022-11(p5,+124)', '2022-10(p5,+124)', '2022-09(p5,+125)', '2022-08(p5,+125)', '2022-07(p5,+125)']
+exhausted ['pinned(p1,+1)', '2026-11(p7,+98)', '2026-10(p23,+502)', '2026-06(p26,+600)', '2025-12(p10,+216)', '2025-06(p13,+289)', '2024-12(p19,+428)', '2022-12(p8,+170)', '2021-01(p5,+94)', '2016-12(p4,+67)', '2026-09(p11,+231)', '2026-08(p16,+365)', '2026-07(p14,+325)', '2026-05(p12,+262)', '2026-04(p7,+128)', '2026-03(p12,+261)', '2026-02(p8,+163)', '2026-01(p8,+160)', '2025-01(p15,+339)', '2025-02(p14,+316)', '2025-03(p18,+422)', '2025-04(p13,+286)', '2025-05(p15,+331)', '2025-07(p16,+351)', '2025-08(p19,+441)', '2025-09(p11,+248)', '2025-10(p14,+299)', '2025-11(p12,+256)', '2024-01(p17,+388)', '2024-02(p17,+382)', '2024-03(p23,+538)', '2024-04(p20,+461)', '2024-05(p15,+346)', '2024-06(p15,+342)', '2024-07(p18,+420)', '2024-08(p18,+418)', '2024-09(p22,+507)', '2024-10(p23,+538)', '2024-11(p17,+400)', '2023-01(p15,+344)', '2023-02(p15,+333)', '2023-03(p13,+284)', '2023-04(p10,+201)', '2023-05(p17,+376)', '2023-06(p18,+410)', '2023-07(p23,+537)', '2023-08(p31,+742)', '2023-09(p33,+796)', '2023-10(p23,+540)', '2023-11(p24,+553)', 'day2-new-2026-11-24T12to25T0035(p2,+2)', 'day4-inc-2026-11-25T0035to2359(p1,+0)']
+calls_this_pass 2792 last_total 18155
+
+UNIQUES {'silverfang88': 19857, 'iiiinvest': 4853, 'alexandr_wang': 3751, 'taresky': 18155, 'thankUcrypto': 7963} sum 54579
+DAILY 949 USABLE 874
+STALL pagination_stalled silverfang88 2023-09 b26v89c19zqg8o3fr5beqknfiduf3z8svkzzdfjkf2ttp
+STALL pagination_stalled silverfang88 2026-07 b26v89c19zqg8o3juewg2tl5lpfe021lawn2fn8ar26pp
+STALL pagination_stalled iiiinvest 2026-08 b26v89c19zqg8o3juezgoudctnrq3quemi6wf56f1d5dp
+STALL not_proven_exhausted alexandr_wang 2012-2014 None
+checkpointed calls_this_pass 2792 chunk 51 daily 949 usable 874

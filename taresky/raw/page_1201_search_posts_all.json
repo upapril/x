@@ -1,0 +1,1183 @@
+{
+  "collected_at_utc": "2026-11-27T01:25:12Z",
+  "collected_at_shanghai": "2026-11-27T09:25:12+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "/cursor/stores/user/grok-bot/agents/898997d6-7db9-4848-8f4f-e163f93ec083/assets/01M8D9P2R2TDEJXS7ZRZQVR9RM.txt",
+  "request": {
+    "query": "from:taresky",
+    "start_time": "2018-10-01T00:00:00Z",
+    "end_time": "2018-11-01T00:00:00Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": "b26v89c19zqg8o3fn0pn01lud9ipeo22qhngsz6rtq2kd",
+    "window_label": "2018-10"
+  },
+  "data": [
+    {
+      "author_id": "368245720",
+      "conversation_id": "1056090571817705472",
+      "created_at": "2018-10-27T08:09:21.000Z",
+      "edit_history_tweet_ids": [
+        "1056095493007253510"
+      ],
+      "id": "1056095493007253510",
+      "in_reply_to_user_id": "584079263",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1056094803031547904",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@p0we7 很简单，docker 里下载。Openwrt 和 DSM 都直接硬件，不玩 ESXi 了。",
+      "url": "https://x.com/taresky/status/1056095493007253510"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1056090571817705472",
+      "created_at": "2018-10-27T08:02:34.000Z",
+      "edit_history_tweet_ids": [
+        "1056093784189034497"
+      ],
+      "id": "1056093784189034497",
+      "in_reply_to_user_id": "584079263",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1056092206644129792",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@p0we7 黑群。唯一看到是 DHCP 的 DNS，设备自己可以修改来拒绝，其他好像没用出分别。",
+      "url": "https://x.com/taresky/status/1056093784189034497"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1054576869767442434",
+      "created_at": "2018-10-27T07:55:11.000Z",
+      "edit_history_tweet_ids": [
+        "1056091928431812608"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/taresky/status…",
+            "end": 35,
+            "expanded_url": "https://twitter.com/taresky/status/1054576869767442434",
+            "start": 12,
+            "url": "https://t.co/UsV6bvNpRJ"
+          }
+        ]
+      },
+      "id": "1056091928431812608",
+      "in_reply_to_user_id": "368245720",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1054576869767442434",
+          "type": "quoted"
+        },
+        {
+          "id": "1054576869767442434",
+          "type": "replied_to"
+        }
+      ],
+      "text": "换成了 Pi-hole https://t.co/UsV6bvNpRJ",
+      "url": "https://x.com/taresky/status/1056091928431812608"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1056090571817705472",
+      "created_at": "2018-10-27T07:49:48.000Z",
+      "edit_history_tweet_ids": [
+        "1056090571817705472"
+      ],
+      "id": "1056090571817705472",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "请教一下各位，1. 在 WAN 口修改 DNS 和 2.在 LAN 口修改 DHCP 的 DNS 和 3.在 LAN 直接设置 DNS，有什么区别？",
+      "url": "https://x.com/taresky/status/1056090571817705472"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1056012848202047488",
+      "created_at": "2018-10-27T04:55:53.000Z",
+      "edit_history_tweet_ids": [
+        "1056046804163158016"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 8,
+            "id": "1228143953674788865",
+            "start": 0,
+            "username": "daniums"
+          },
+          {
+            "end": 15,
+            "id": "792526",
+            "start": 9,
+            "username": "jkgtw"
+          }
+        ]
+      },
+      "id": "1056046804163158016",
+      "lang": "ja",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@daniums @jkgtw 我绑的 Visa Gift Card",
+      "url": "https://x.com/taresky/status/1056046804163158016"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1056012848202047488",
+      "created_at": "2018-10-27T03:18:45.000Z",
+      "edit_history_tweet_ids": [
+        "1056022361009340417"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 6,
+            "id": "792526",
+            "start": 0,
+            "username": "jkgtw"
+          }
+        ]
+      },
+      "id": "1056022361009340417",
+      "in_reply_to_user_id": "792526",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1056012848202047488",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@jkgtw 放心，这次之后就不会了。我大概五六年前遇到过，美区客服解决过一次后，不论怎么换IP消费，改信用卡都再没封锁过。",
+      "url": "https://x.com/taresky/status/1056022361009340417"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1055480045836226560",
+      "created_at": "2018-10-26T17:40:15.000Z",
+      "edit_history_tweet_ids": [
+        "1055876778848280576"
+      ],
+      "id": "1055876778848280576",
+      "in_reply_to_user_id": "584079263",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1055871631304777728",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@p0we7 啊是，山业",
+      "url": "https://x.com/taresky/status/1055876778848280576"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1055712282427027456",
+      "created_at": "2018-10-26T06:46:36.000Z",
+      "edit_history_tweet_ids": [
+        "1055712282427027456"
+      ],
+      "id": "1055712282427027456",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 2
+      },
+      "text": "发现身边很多人就是完全不会花钱，涉及到钱做的决策都很差。比如为了省一店钱，买了差劲很多的东西。又比如在新品发售前夕，忍了一年终于忍不住，原价去买了即将过时的产品。\n\n我知道这可能是误解……\n\n他们全方位的决策能力都很差，我只发现了关于花钱的地方。",
+      "url": "https://x.com/taresky/status/1055712282427027456"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1055480045836226560",
+      "created_at": "2018-10-25T15:23:47.000Z",
+      "edit_history_tweet_ids": [
+        "1055480045836226560"
+      ],
+      "id": "1055480045836226560",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "给 XM3 搭配了一个山立的单向收音麦克风，打游戏是没啥问题了。",
+      "url": "https://x.com/taresky/status/1055480045836226560"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1055021512313442306",
+      "created_at": "2018-10-25T09:44:23.000Z",
+      "edit_history_tweet_ids": [
+        "1055394634195644416"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "d.pr/BQ02xo",
+            "end": 42,
+            "expanded_url": "https://d.pr/BQ02xo",
+            "start": 19,
+            "url": "https://t.co/7XqtcwOm9f"
+          },
+          {
+            "display_url": "x.com/taresky/status…",
+            "end": 66,
+            "expanded_url": "https://twitter.com/taresky/status/1055021512313442306",
+            "start": 43,
+            "url": "https://t.co/xHKBaPYuyw"
+          }
+        ]
+      },
+      "id": "1055394634195644416",
+      "in_reply_to_user_id": "368245720",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1055021512313442306",
+          "type": "quoted"
+        },
+        {
+          "id": "1055021512313442306",
+          "type": "replied_to"
+        }
+      ],
+      "text": "已知：XM3 不支持 aptX LL。https://t.co/7XqtcwOm9f https://t.co/xHKBaPYuyw",
+      "url": "https://x.com/taresky/status/1055394634195644416"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1055359754078310401",
+      "created_at": "2018-10-25T07:28:49.000Z",
+      "edit_history_tweet_ids": [
+        "1055360517663903744"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 6,
+            "id": "53921636",
+            "start": 0,
+            "username": "xream"
+          }
+        ]
+      },
+      "id": "1055360517663903744",
+      "in_reply_to_user_id": "53921636",
+      "lang": "ja",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1055359754078310401",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@xream 哈哈哈 今天多少？",
+      "url": "https://x.com/taresky/status/1055360517663903744"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1055021512313442306",
+      "created_at": "2018-10-24T09:01:44.000Z",
+      "edit_history_tweet_ids": [
+        "1055021512313442306"
+      ],
+      "id": "1055021512313442306",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 3,
+        "quote_count": 1,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "1000XM3 舒适度改进真的很大，顶部还是略有点压，左右已经可以媲美 QC35 了。值得买。",
+      "url": "https://x.com/taresky/status/1055021512313442306"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1054988899972464641",
+      "created_at": "2018-10-24T08:59:54.000Z",
+      "edit_history_tweet_ids": [
+        "1055021051782918144"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "2910214196",
+            "start": 0,
+            "username": "nasaboy56"
+          }
+        ]
+      },
+      "id": "1055021051782918144",
+      "in_reply_to_user_id": "2910214196",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1054989815756849152",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@nasaboy56 是啊，作妖的我就投诉了",
+      "url": "https://x.com/taresky/status/1055021051782918144"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1054988899972464641",
+      "created_at": "2018-10-24T06:52:09.000Z",
+      "edit_history_tweet_ids": [
+        "1054988899972464641"
+      ],
+      "id": "1054988899972464641",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "一般带狗坐车，司机如果不愿意我都是主动取消的。\n前几天碰到个戏精，拒载之后一个劲给我发消息，“你在哪？不是说早就到了吗？”，马上反应过来这是想伪造聊天记录啊。\n立马追上去录像+投诉一波，今天收到反馈扣分+限流。滴滴现在严打清量的时期，这司机基本是劝退了。",
+      "url": "https://x.com/taresky/status/1054988899972464641"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1054967589615648770",
+      "created_at": "2018-10-24T05:27:28.000Z",
+      "edit_history_tweet_ids": [
+        "1054967589615648770"
+      ],
+      "id": "1054967589615648770",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "Sony 1000XM3 期货等不住了，下单了闪送1小时后就到。",
+      "url": "https://x.com/taresky/status/1054967589615648770"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1054576869767442434",
+      "created_at": "2018-10-23T08:21:30.000Z",
+      "edit_history_tweet_ids": [
+        "1054649001125892097"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 6,
+            "id": "58818371",
+            "start": 0,
+            "username": "huxim"
+          },
+          {
+            "end": 19,
+            "id": "950344895398424576",
+            "start": 7,
+            "username": "kkamingchan"
+          }
+        ]
+      },
+      "id": "1054649001125892097",
+      "in_reply_to_user_id": "58818371",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1054648751661314048",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@huxim @kkamingchan 啊我知道了，只是 DNS over TLS 不行。",
+      "url": "https://x.com/taresky/status/1054649001125892097"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1054576869767442434",
+      "created_at": "2018-10-23T08:19:18.000Z",
+      "edit_history_tweet_ids": [
+        "1054648446026571777"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 6,
+            "id": "58818371",
+            "start": 0,
+            "username": "huxim"
+          },
+          {
+            "end": 19,
+            "id": "950344895398424576",
+            "start": 7,
+            "username": "kkamingchan"
+          }
+        ]
+      },
+      "id": "1054648446026571777",
+      "in_reply_to_user_id": "58818371",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1054644430492168193",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@huxim @kkamingchan 我改 119.29.29.29, 223.5.5.5 好像都不生效，该改成啥？",
+      "url": "https://x.com/taresky/status/1054648446026571777"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1054576869767442434",
+      "created_at": "2018-10-23T07:53:05.000Z",
+      "edit_history_tweet_ids": [
+        "1054641849879552000"
+      ],
+      "id": "1054641849879552000",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@unable_view DNS 问题？我试着改国内的，好像不能生效。",
+      "url": "https://x.com/taresky/status/1054641849879552000"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1054576869767442434",
+      "created_at": "2018-10-23T04:01:28.000Z",
+      "edit_history_tweet_ids": [
+        "1054583560785485825"
+      ],
+      "id": "1054583560785485825",
+      "in_reply_to_user_id": "1044987528317730827",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1054580536742760449",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@imading000 dns 服务",
+      "url": "https://x.com/taresky/status/1054583560785485825"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1054576869767442434",
+      "created_at": "2018-10-23T03:34:53.000Z",
+      "edit_history_tweet_ids": [
+        "1054576869767442434"
+      ],
+      "id": "1054576869767442434",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 1,
+        "reply_count": 3,
+        "retweet_count": 0
+      },
+      "text": "在 DSM Docker 里面安装了一个 Adguard Home，看看效果如何。",
+      "url": "https://x.com/taresky/status/1054576869767442434"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1054568182453694464",
+      "created_at": "2018-10-23T03:00:22.000Z",
+      "edit_history_tweet_ids": [
+        "1054568182453694464"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "",
+            "end": 27,
+            "expanded_url": "",
+            "start": 4,
+            "url": "https://t.co/12J7izc52V"
+          }
+        ]
+      },
+      "id": "1054568182453694464",
+      "lang": "ja",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1054191973660155911",
+          "type": "quoted"
+        }
+      ],
+      "text": "好用！ https://t.co/12J7izc52V",
+      "url": "https://x.com/taresky/status/1054568182453694464"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1054544064987582465",
+      "created_at": "2018-10-23T02:36:54.000Z",
+      "edit_history_tweet_ids": [
+        "1054562277272113152"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1865251810317058048",
+            "start": 0,
+            "username": "zifeixianyu"
+          }
+        ]
+      },
+      "id": "1054562277272113152",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@zifeixianyu 哈哈，我也差不多吧。有个经常需要重新登录的问题，不知道技术上能不能解决了。",
+      "url": "https://x.com/taresky/status/1054562277272113152"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_1054543894258413568"
+        ]
+      },
+      "author_id": "368245720",
+      "conversation_id": "1054544064987582465",
+      "created_at": "2018-10-23T01:24:32.000Z",
+      "edit_history_tweet_ids": [
+        "1054544064987582465"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/K5VRdGqIDb",
+            "end": 50,
+            "expanded_url": "https://x.com/taresky/status/1054544064987582465/photo/1",
+            "media_key": "3_1054543894258413568",
+            "start": 27,
+            "url": "https://t.co/K5VRdGqIDb"
+          }
+        ]
+      },
+      "id": "1054544064987582465",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 2,
+        "quote_count": 1,
+        "reply_count": 3,
+        "retweet_count": 2
+      },
+      "text": "自从装了京价保这个插件，信用卡经常收到一些零钱退款。 https://t.co/K5VRdGqIDb",
+      "url": "https://x.com/taresky/status/1054544064987582465"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1053938678194532352",
+      "created_at": "2018-10-21T09:18:56.000Z",
+      "edit_history_tweet_ids": [
+        "1053938678194532352"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 59,
+            "id": "10228272",
+            "start": 51,
+            "username": "YouTube"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "youtu.be/pIX8MvSaUg8",
+            "end": 47,
+            "expanded_url": "https://youtu.be/pIX8MvSaUg8",
+            "start": 24,
+            "url": "https://t.co/hHfZe1Ay7E"
+          }
+        ]
+      },
+      "id": "1053938678194532352",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "text": "【Huan】電腦組裝的負面教材，讓我們來看看吧 https://t.co/hHfZe1Ay7E 来自 @YouTube\n\n看到最后才知道，负面教材来自 the verge，他们整个部门都没有一个人组装过电脑吗…",
+      "url": "https://x.com/taresky/status/1053938678194532352"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_1053932424768348160"
+        ]
+      },
+      "author_id": "368245720",
+      "conversation_id": "1053932436805967876",
+      "created_at": "2018-10-21T08:54:08.000Z",
+      "edit_history_tweet_ids": [
+        "1053932436805967876"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/gETMA0MDsC",
+            "end": 59,
+            "expanded_url": "https://x.com/taresky/status/1053932436805967876/photo/1",
+            "media_key": "3_1053932424768348160",
+            "start": 36,
+            "url": "https://t.co/gETMA0MDsC"
+          }
+        ]
+      },
+      "id": "1053932436805967876",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "R6 打了近 100 个小时了，感觉已经入门，应该考虑打下排位赛受虐。 https://t.co/gETMA0MDsC",
+      "url": "https://x.com/taresky/status/1053932436805967876"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "author_id": "584079263",
+        "conversation_id": "1056090571817705472",
+        "created_at": "2018-10-27T08:06:36.000Z",
+        "edit_history_tweet_ids": [
+          "1056094803031547904"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "1056094803031547904",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1056093784189034497",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 你搞 Pi-Hole 估计比较复杂 我也没弄过。\n我现在是直接把自己用的设备网关，手动设置到装了 Surge 的 macOS 上面\n然后 DNS 就都走 Surge 出去了。\n\n话说黑裙你是虚拟机黑裙还是直接硬件的？ \n我之前用 ESXi 用 RDM 把硬件挂上去之后 DSM 里面提示硬盘有问题。\n实际上在 LEDE 上面访问是正常的"
+      },
+      {
+        "author_id": "584079263",
+        "conversation_id": "1056090571817705472",
+        "created_at": "2018-10-27T07:56:17.000Z",
+        "edit_history_tweet_ids": [
+          "1056092206644129792"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "1056092206644129792",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1056090571817705472",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 在LAN设置DNS 是给路由器自己用的？\n在 DHCP 设置的 DNS 如果是路由器的 IP 就走 WAN 的 DNS 否则就走设置的 DNS ？"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "1054576869767442434",
+        "created_at": "2018-10-23T03:34:53.000Z",
+        "edit_history_tweet_ids": [
+          "1054576869767442434"
+        ],
+        "id": "1054576869767442434",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "text": "在 DSM Docker 里面安装了一个 Adguard Home，看看效果如何。"
+      },
+      {
+        "author_id": "792526",
+        "conversation_id": "1056012848202047488",
+        "created_at": "2018-10-27T02:40:57.000Z",
+        "edit_history_tweet_ids": [
+          "1056012848202047488"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 5,
+              "start": 0,
+              "tag": "Blog"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "jkg.tw/?p=1531",
+              "end": 88,
+              "expanded_url": "https://www.jkg.tw/?p=1531",
+              "start": 65,
+              "status": 200,
+              "unwound_url": "https://www.jkg.tw/?p=1531",
+              "url": "https://t.co/pR2IXGyqAL"
+            }
+          ]
+        },
+        "id": "1056012848202047488",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 0,
+          "like_count": 12,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 5
+        },
+        "text": "#Blog 「Your Apple ID has been disabled」美區 Apple ID 帳號被停用以及申訴辦法 @ https://t.co/pR2IXGyqAL"
+      },
+      {
+        "author_id": "584079263",
+        "conversation_id": "1055480045836226560",
+        "created_at": "2018-10-26T17:19:48.000Z",
+        "edit_history_tweet_ids": [
+          "1055871631304777728"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "1055871631304777728",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1055480045836226560",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 应该打错了？好像没有这个牌子"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "1055021512313442306",
+        "created_at": "2018-10-24T09:01:44.000Z",
+        "edit_history_tweet_ids": [
+          "1055021512313442306"
+        ],
+        "id": "1055021512313442306",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 3,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "1000XM3 舒适度改进真的很大，顶部还是略有点压，左右已经可以媲美 QC35 了。值得买。"
+      },
+      {
+        "author_id": "2910214196",
+        "conversation_id": "1054988899972464641",
+        "created_at": "2018-10-24T06:55:47.000Z",
+        "edit_history_tweet_ids": [
+          "1054989815756849152"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "1054989815756849152",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "@taresky 我也是提前电话问他愿不愿意，不愿意就取消了，打的了几次里面就一个不愿意，其他都能接受。"
+      },
+      {
+        "author_id": "1044987528317730827",
+        "conversation_id": "1054576869767442434",
+        "created_at": "2018-10-23T03:49:27.000Z",
+        "edit_history_tweet_ids": [
+          "1054580536742760449"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "1054580536742760449",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "@taresky 过滤广告的吗？那是不是要开全局代理有DSM通道？"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_1054191963228930048"
+          ]
+        },
+        "author_id": "792526",
+        "conversation_id": "1054191973660155911",
+        "created_at": "2018-10-22T02:05:27.000Z",
+        "edit_history_tweet_ids": [
+          "1054191973660155911"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 12,
+              "start": 0,
+              "tag": "AdGuardHome"
+            },
+            {
+              "end": 104,
+              "start": 92,
+              "tag": "AdGuardHome"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/XRatUKEsDH",
+              "end": 153,
+              "expanded_url": "https://x.com/jkgtw/status/1054191973660155911/photo/1",
+              "media_key": "3_1054191963228930048",
+              "start": 130,
+              "url": "https://t.co/XRatUKEsDH"
+            }
+          ]
+        },
+        "id": "1054191973660155911",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 0,
+          "like_count": 8,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 2
+        },
+        "text": "#AdGuardHome 安裝超簡單沒難度，內置幾個廣告阻擋清單也很全，還能吃 AdBlock 常見的廣告列表，另外 AdGuard 目前對外提供的公開 DNS Server 就是跟 #AdGuardHome 同樣軟體，所以他們這套軟體也經得起大流量的考驗～ https://t.co/XRatUKEsDH"
+      }
+    ],
+    "users": [
+      {
+        "id": "368245720",
+        "name": "𝘁𝗮𝗿𝗲𝘀𝗸𝘆",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1218904499315564544/hdVJuLX-_normal.jpg",
+        "username": "taresky",
+        "verified": false
+      },
+      {
+        "id": "584079263",
+        "name": "Peter",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/547758920748371970/ziwQmzBz_normal.jpeg",
+        "username": "Kxsg79bEYFP4",
+        "verified": false
+      },
+      {
+        "id": "792526",
+        "name": "Stephen  @jkgtw@mastodon.social",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1265114810317848578/S1I_MXsE_normal.jpg",
+        "username": "jkgtw",
+        "verified": false
+      },
+      {
+        "id": "53921636",
+        "name": "小一",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/777191738536374273/g3TcTzYi_normal.jpg",
+        "username": "xream",
+        "verified": false
+      },
+      {
+        "id": "2910214196",
+        "name": "nasaboy",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972884825821650944/1fq4IKRC_normal.jpg",
+        "username": "nasaboy56",
+        "verified": false
+      },
+      {
+        "id": "1044987528317730827",
+        "name": "puoguo",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1447969079600422914/eppTPbxf_normal.jpg",
+        "username": "puoguo",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "1056095493007253510",
+    "next_token": "b26v89c19zqg8o3fn0plr3wr2xzjeeviom1bz4smzk5tp",
+    "oldest_id": "1053932436805967876",
+    "result_count": 25
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [58818371].",
+      "parameter": "in_reply_to_user_id",
+      "resource_id": "58818371",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "58818371"
+    },
+    {
+      "detail": "User has been suspended: [58818371].",
+      "parameter": "in_reply_to_user_id",
+      "resource_id": "58818371",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "58818371"
+    },
+    {
+      "detail": "Could not find tweet with referenced_tweets.id: [1055359754078310401].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1055359754078310401",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1055359754078310401"
+    },
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1054648751661314048].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1054648751661314048",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "1054648751661314048"
+    },
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1054644430492168193].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1054644430492168193",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "1054644430492168193"
+    }
+  ]
+}

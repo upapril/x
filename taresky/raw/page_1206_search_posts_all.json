@@ -1,0 +1,1317 @@
+{
+  "collected_at_utc": "2026-11-27T01:25:39Z",
+  "collected_at_shanghai": "2026-11-27T09:25:39+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "/cursor/stores/user/grok-bot/agents/898997d6-7db9-4848-8f4f-e163f93ec083/assets/01M8D9Q0JXZYHBXPWKYF9HRS0B.txt",
+  "request": {
+    "query": "from:taresky",
+    "start_time": "2018-08-01T00:00:00Z",
+    "end_time": "2018-09-01T00:00:00Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": "b26v89c19zqg8o3fn0jls43ow4d2zxb0yeevir5iid1tp",
+    "window_label": "2018-08"
+  },
+  "data": [
+    {
+      "author_id": "368245720",
+      "conversation_id": "1032760346073686016",
+      "created_at": "2018-08-23T22:43:48.000Z",
+      "edit_history_tweet_ids": [
+        "1032760346073686016"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 21,
+            "start": 17,
+            "tag": "iOS"
+          },
+          {
+            "end": 60,
+            "start": 45,
+            "tag": "iOS12DevBeta10"
+          }
+        ],
+        "mentions": [
+          {
+            "end": 15,
+            "id": "592822293",
+            "start": 3,
+            "username": "iOSReleases"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "ipsw.me//otas/12.0",
+            "end": 118,
+            "expanded_url": "https://ipsw.me//otas/12.0",
+            "start": 95,
+            "url": "https://t.co/9hiCShL8Dy"
+          }
+        ]
+      },
+      "id": "1032760346073686016",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 12
+      },
+      "referenced_tweets": [
+        {
+          "id": "1032721189851029504",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @iOSReleases: #iOS 12.0 (16A5364a) [Beta: #iOS12DevBeta10] has been released for 43 devices https://t.co/9hiCShL8Dy",
+      "url": "https://x.com/taresky/status/1032760346073686016"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1032534242830376960",
+      "created_at": "2018-08-23T10:01:39.000Z",
+      "edit_history_tweet_ids": [
+        "1032568543814897664"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "133731293",
+            "start": 0,
+            "username": "humiaozuzu"
+          }
+        ]
+      },
+      "id": "1032568543814897664",
+      "in_reply_to_user_id": "133731293",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1032559344099848192",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@humiaozuzu @postern_overwal 不好横行对比啊，我周围非互联网行业，但努力/聪明程度接近的人薪资也很高。",
+      "url": "https://x.com/taresky/status/1032568543814897664"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1032560386774454272",
+      "created_at": "2018-08-23T09:29:14.000Z",
+      "edit_history_tweet_ids": [
+        "1032560386774454272"
+      ],
+      "id": "1032560386774454272",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 1,
+        "reply_count": 4,
+        "retweet_count": 0
+      },
+      "text": "卧槽，了解到一个叫“USB芯片宏”的吃鸡外挂，功能上怎么看都是智商税（纯虚拟鼠标无法达到介绍里的功能）。但卖家不需软件的说法让我产生了极大好奇，买来看看什么原理再退。",
+      "url": "https://x.com/taresky/status/1032560386774454272"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1032489301861314561",
+      "created_at": "2018-08-23T05:38:22.000Z",
+      "edit_history_tweet_ids": [
+        "1032502285891338241"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 7,
+            "id": "1322076391",
+            "start": 0,
+            "username": "Tanrky"
+          }
+        ]
+      },
+      "id": "1032502285891338241",
+      "in_reply_to_user_id": "1322076391",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1032495172083314689",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Tanrky 上海是 1000/100，另外 500/50 的几乎不要钱（月租30套餐送的）。",
+      "url": "https://x.com/taresky/status/1032502285891338241"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_1032489294219304960"
+        ]
+      },
+      "author_id": "368245720",
+      "conversation_id": "1032489301861314561",
+      "created_at": "2018-08-23T04:46:46.000Z",
+      "edit_history_tweet_ids": [
+        "1032489301861314561"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/xYG1XHpszQ",
+            "end": 35,
+            "expanded_url": "https://x.com/taresky/status/1032489301861314561/photo/1",
+            "media_key": "3_1032489294219304960",
+            "start": 12,
+            "url": "https://t.co/xYG1XHpszQ"
+          }
+        ]
+      },
+      "id": "1032489301861314561",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "上行这才提速，舒坦了。 https://t.co/xYG1XHpszQ",
+      "url": "https://x.com/taresky/status/1032489301861314561"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1031755267216564224",
+      "created_at": "2018-08-21T04:15:28.000Z",
+      "edit_history_tweet_ids": [
+        "1031756648761647104"
+      ],
+      "id": "1031756648761647104",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@CIPAUL2 是啊，还可以跑 docker。",
+      "url": "https://x.com/taresky/status/1031756648761647104"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1031088942098001920",
+      "created_at": "2018-08-19T18:12:48.000Z",
+      "edit_history_tweet_ids": [
+        "1031242591726067712"
+      ],
+      "id": "1031242591726067712",
+      "in_reply_to_user_id": "283078144",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1031184292334845952",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Real_YooT 有点牵强啊…",
+      "url": "https://x.com/taresky/status/1031242591726067712"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1031108859476078592",
+      "created_at": "2018-08-19T09:24:09.000Z",
+      "edit_history_tweet_ids": [
+        "1031109552496726016"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "817386500",
+            "start": 0,
+            "username": "iSunnyyoung"
+          }
+        ]
+      },
+      "id": "1031109552496726016",
+      "in_reply_to_user_id": "817386500",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1031108859476078592",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@iSunnyyoung 哈哈哈，ros 我配置好基本功能后就再没动过。",
+      "url": "https://x.com/taresky/status/1031109552496726016"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1031088942098001920",
+      "created_at": "2018-08-19T08:15:42.000Z",
+      "edit_history_tweet_ids": [
+        "1031092329174593537"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "2910214196",
+            "start": 0,
+            "username": "nasaboy56"
+          }
+        ]
+      },
+      "id": "1031092329174593537",
+      "in_reply_to_user_id": "2910214196",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1031091105285070848",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@nasaboy56 link 金今天看变成白金了。",
+      "url": "https://x.com/taresky/status/1031092329174593537"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1031088942098001920",
+      "created_at": "2018-08-19T08:02:15.000Z",
+      "edit_history_tweet_ids": [
+        "1031088942098001920"
+      ],
+      "id": "1031088942098001920",
+      "lang": "ja",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "text": "what？万豪白金放水了？",
+      "url": "https://x.com/taresky/status/1031088942098001920"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1031039085765218304",
+      "created_at": "2018-08-19T04:46:59.000Z",
+      "edit_history_tweet_ids": [
+        "1031039803603660801"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "14261763",
+            "start": 0,
+            "username": "tonyq0802"
+          }
+        ]
+      },
+      "id": "1031039803603660801",
+      "in_reply_to_user_id": "14261763",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1031039085765218304",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@tonyq0802 还是小，我是 2.2x1，舒坦啊。",
+      "url": "https://x.com/taresky/status/1031039803603660801"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1030264182023671810",
+      "created_at": "2018-08-17T01:29:31.000Z",
+      "edit_history_tweet_ids": [
+        "1030265333980876800"
+      ],
+      "id": "1030265333980876800",
+      "in_reply_to_user_id": "2382933186",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1030264182023671810",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@miluoZ Surge for Mac 呗，一开机就检测到了。",
+      "url": "https://x.com/taresky/status/1030265333980876800"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1030075295968063494",
+      "created_at": "2018-08-16T13:24:59.000Z",
+      "edit_history_tweet_ids": [
+        "1030082996706074624"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 8,
+            "id": "23386642",
+            "start": 0,
+            "username": "scomper"
+          }
+        ]
+      },
+      "id": "1030082996706074624",
+      "in_reply_to_user_id": "23386642",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1030075295968063494",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@scomper 我去，才知道有这个功能了…… 最后一个需求补齐。",
+      "url": "https://x.com/taresky/status/1030082996706074624"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1030069683276242945",
+      "created_at": "2018-08-16T12:32:04.000Z",
+      "edit_history_tweet_ids": [
+        "1030069683276242945"
+      ],
+      "id": "1030069683276242945",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "养了狗才知道空气净化器真的有用！",
+      "url": "https://x.com/taresky/status/1030069683276242945"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1028834348856823808",
+      "created_at": "2018-08-13T03:40:53.000Z",
+      "edit_history_tweet_ids": [
+        "1028848841385103360"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "89125864",
+            "start": 0,
+            "username": "perryyeh"
+          }
+        ]
+      },
+      "id": "1028848841385103360",
+      "in_reply_to_user_id": "89125864",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1028848683792576512",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@perryyeh 哈哈哈哈哈，我至今在现实里不敢说自己是果粉…",
+      "url": "https://x.com/taresky/status/1028848841385103360"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1028843198855049217",
+      "created_at": "2018-08-13T03:36:21.000Z",
+      "edit_history_tweet_ids": [
+        "1028847702191177728"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "333160596",
+            "start": 0,
+            "username": "qitalaiX"
+          }
+        ]
+      },
+      "id": "1028847702191177728",
+      "in_reply_to_user_id": "333160596",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1028847213441638400",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@qitalaiX 承认错误就是这么的难。",
+      "url": "https://x.com/taresky/status/1028847702191177728"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1028843198855049217",
+      "created_at": "2018-08-13T03:18:28.000Z",
+      "edit_history_tweet_ids": [
+        "1028843198855049217"
+      ],
+      "id": "1028843198855049217",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 4,
+        "quote_count": 1,
+        "reply_count": 4,
+        "retweet_count": 0
+      },
+      "text": "李大锤逻辑是：\n\n1.我说错了，你不可以指出，如果指出了我可以骂你，你不可以骂我。\n2.我骂了你之后，你找找帮手就是欺负我。\n3.你已经找了帮手了，之前所有事情都不重要了，你欺负我这件事是唯一的事实。 ​\n\n这人傻逼。",
+      "url": "https://x.com/taresky/status/1028843198855049217"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1028834348856823808",
+      "created_at": "2018-08-13T02:43:18.000Z",
+      "edit_history_tweet_ids": [
+        "1028834348856823808"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "v2ex.com/t/478435",
+            "end": 93,
+            "expanded_url": "https://www.v2ex.com/t/478435",
+            "start": 70,
+            "url": "https://t.co/rXmggKz3sv"
+          }
+        ]
+      },
+      "id": "1028834348856823808",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "text": "在所有魅族粉转黑的人里面，我可能属于比较早的，是从魅族 M3-M8 粉转黑。\n\n大嘴是一个撒谎成性的人，我不认为这样的人能做出任何好的产品。https://t.co/rXmggKz3sv",
+      "url": "https://x.com/taresky/status/1028834348856823808"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1027478128531099648",
+      "created_at": "2018-08-09T09:04:21.000Z",
+      "edit_history_tweet_ids": [
+        "1027480692358144000"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "432432704",
+            "start": 0,
+            "username": "lobbk1209"
+          }
+        ]
+      },
+      "id": "1027480692358144000",
+      "in_reply_to_user_id": "432432704",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1027478128531099648",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@lobbk1209 不是错觉",
+      "url": "https://x.com/taresky/status/1027480692358144000"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1027436899521126400",
+      "created_at": "2018-08-09T06:26:19.000Z",
+      "edit_history_tweet_ids": [
+        "1027440921015504896"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "959982583",
+            "start": 0,
+            "username": "moonagic"
+          }
+        ]
+      },
+      "id": "1027440921015504896",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@moonagic 增金活动结束之后才考虑使用，不然太亏了。",
+      "url": "https://x.com/taresky/status/1027440921015504896"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1022086258204368896",
+      "created_at": "2018-08-09T03:43:33.000Z",
+      "edit_history_tweet_ids": [
+        "1027399962009645057"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "14261763",
+            "start": 0,
+            "username": "tonyq0802"
+          }
+        ]
+      },
+      "id": "1027399962009645057",
+      "in_reply_to_user_id": "14261763",
+      "lang": "ja",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1027399450627457024",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@tonyq0802 酷啊",
+      "url": "https://x.com/taresky/status/1027399962009645057"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1027100678714404864",
+      "created_at": "2018-08-08T08:45:46.000Z",
+      "edit_history_tweet_ids": [
+        "1027113629731119104"
+      ],
+      "id": "1027113629731119104",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@CIPAUL2 这么说也对",
+      "url": "https://x.com/taresky/status/1027113629731119104"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1027100678714404864",
+      "created_at": "2018-08-08T08:11:27.000Z",
+      "edit_history_tweet_ids": [
+        "1027104993357193216"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 6,
+            "id": "54083844",
+            "start": 0,
+            "username": "G_Z_Y"
+          }
+        ]
+      },
+      "id": "1027104993357193216",
+      "in_reply_to_user_id": "54083844",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1027101518845992960",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@G_Z_Y 非单身的话，还会有一些“让自己看起来靠谱”的压力。例如：每年都要有加薪… 加给别人看。",
+      "url": "https://x.com/taresky/status/1027104993357193216"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1027100678714404864",
+      "created_at": "2018-08-08T07:54:19.000Z",
+      "edit_history_tweet_ids": [
+        "1027100678714404864"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/G_Z_Y/status/1…",
+            "end": 117,
+            "expanded_url": "https://twitter.com/G_Z_Y/status/1027094031723986944",
+            "start": 94,
+            "url": "https://t.co/eTTKFryNAB"
+          }
+        ]
+      },
+      "id": "1027100678714404864",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 0,
+        "like_count": 6,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 2
+      },
+      "referenced_tweets": [
+        {
+          "id": "1027094031723986944",
+          "type": "quoted"
+        }
+      ],
+      "text": "还是那个老问题“我这一辈子到底要做什么”。\n始终觉得这个问题太难，而且很可能一生都没有答案。目前（这四年来）的做法是尽量去做一些不会错的事情。但明显前进的速度比已经找到答案的同龄人更慢。 https://t.co/eTTKFryNAB",
+      "url": "https://x.com/taresky/status/1027100678714404864"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1026419430601838592",
+      "created_at": "2018-08-06T10:47:16.000Z",
+      "edit_history_tweet_ids": [
+        "1026419430601838592"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/buctliyi/statu…",
+            "end": 53,
+            "expanded_url": "https://x.com/buctliyi/status/1026416553858748417",
+            "start": 30,
+            "url": "https://t.co/C36pI1CIqn"
+          }
+        ]
+      },
+      "id": "1026419430601838592",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 4,
+        "retweet_count": 0
+      },
+      "text": "个人不喜欢这家，但对企业用户来说确实是省心又省钱的方案了。 https://t.co/C36pI1CIqn",
+      "url": "https://x.com/taresky/status/1026419430601838592"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "author_id": "592822293",
+        "conversation_id": "1032721189851029504",
+        "created_at": "2018-08-23T20:08:13.000Z",
+        "edit_history_tweet_ids": [
+          "1032721189851029504"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 4,
+              "start": 0,
+              "tag": "iOS"
+            },
+            {
+              "end": 43,
+              "start": 28,
+              "tag": "iOS12DevBeta10"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "ipsw.me//otas/12.0",
+              "end": 101,
+              "expanded_url": "https://ipsw.me//otas/12.0",
+              "start": 78,
+              "url": "https://t.co/9hiCShL8Dy"
+            }
+          ]
+        },
+        "id": "1032721189851029504",
+        "lang": "en",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 41,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 12
+        },
+        "text": "#iOS 12.0 (16A5364a) [Beta: #iOS12DevBeta10] has been released for 43 devices https://t.co/9hiCShL8Dy"
+      },
+      {
+        "author_id": "1322076391",
+        "conversation_id": "1032489301861314561",
+        "created_at": "2018-08-23T05:10:06.000Z",
+        "edit_history_tweet_ids": [
+          "1032495172083314689"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "1032495172083314689",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "@taresky 深圳这边最大上行 50 下行 500"
+      },
+      {
+        "author_id": "283078144",
+        "conversation_id": "1031088942098001920",
+        "created_at": "2018-08-19T14:21:08.000Z",
+        "edit_history_tweet_ids": [
+          "1031184292334845952"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "1031184292334845952",
+        "in_reply_to_user_id": "368245720",
+        "lang": "en",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1031088942098001920",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 原因找到了： Marriott Rewards and Ritz-Carlton Rewards Gold will translate into Platinum Elite—this will be the main elite status to aim for—whilst Platinum will become Platinum Premier Elite."
+      },
+      {
+        "author_id": "817386500",
+        "conversation_id": "1031108859476078592",
+        "created_at": "2018-08-19T09:21:23.000Z",
+        "edit_history_tweet_ids": [
+          "1031108859476078592"
+        ],
+        "id": "1031108859476078592",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "LEDE 再见，Router OS 走起。"
+      },
+      {
+        "author_id": "2910214196",
+        "conversation_id": "1031088942098001920",
+        "created_at": "2018-08-19T08:10:50.000Z",
+        "edit_history_tweet_ids": [
+          "1031091105285070848"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "1031091105285070848",
+        "lang": "ja",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "@taresky 怎么放的？"
+      },
+      {
+        "author_id": "2382933186",
+        "conversation_id": "1030264182023671810",
+        "created_at": "2018-08-17T01:24:57.000Z",
+        "edit_history_tweet_ids": [
+          "1030264182023671810"
+        ],
+        "id": "1030264182023671810",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "text": "pixel 2 在沦陷区到底如何升级啊？转圈转了一天了，我想吃派啊！"
+      },
+      {
+        "author_id": "23386642",
+        "conversation_id": "1030075295968063494",
+        "created_at": "2018-08-16T12:54:23.000Z",
+        "edit_history_tweet_ids": [
+          "1030075295968063494"
+        ],
+        "id": "1030075295968063494",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 0,
+          "like_count": 22,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 9
+        },
+        "text": "Surge 群组设置为 Auto = fallback 的方式能避免频繁的服务器切换导致的 Twitter 误判，供参考！"
+      },
+      {
+        "author_id": "89125864",
+        "conversation_id": "1028834348856823808",
+        "created_at": "2018-08-13T03:40:15.000Z",
+        "edit_history_tweet_ids": [
+          "1028848683792576512"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "1028848683792576512",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1028834348856823808",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 感觉‘粉’ 这个字，快要变贬义了。\n\n风险太高..."
+      },
+      {
+        "author_id": "333160596",
+        "conversation_id": "1028843198855049217",
+        "created_at": "2018-08-13T03:34:25.000Z",
+        "edit_history_tweet_ids": [
+          "1028847213441638400"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "weibo.com/ttarticle/p/sh…",
+              "end": 40,
+              "expanded_url": "https://weibo.com/ttarticle/p/show?id=2309404031165651656098",
+              "start": 17,
+              "url": "https://t.co/mW3Nv36Flt"
+            }
+          ]
+        },
+        "id": "1028847213441638400",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "@taresky 附带贴一个来源：https://t.co/mW3Nv36Flt"
+      },
+      {
+        "author_id": "432432704",
+        "conversation_id": "1027478128531099648",
+        "created_at": "2018-08-09T08:54:10.000Z",
+        "edit_history_tweet_ids": [
+          "1027478128531099648"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 48,
+              "start": 38,
+              "tag": "木耳的感觉不一定对"
+            }
+          ]
+        },
+        "id": "1027478128531099648",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "把HomePod放到卧室，和音箱距离更短，房间更小，感觉声音听起来更好了。 #木耳的感觉不一定对"
+      },
+      {
+        "author_id": "54083844",
+        "conversation_id": "1027100678714404864",
+        "created_at": "2018-08-08T07:57:39.000Z",
+        "edit_history_tweet_ids": [
+          "1027101518845992960"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "1027101518845992960",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "@taresky 是很难的，我现在的做法是大胆去尝试，有时候不考虑后果地去试，当然，这样做的前提是没有太多来自家庭的压力（物质上或者关系上的）。"
+      },
+      {
+        "author_id": "54083844",
+        "conversation_id": "1027094031723986944",
+        "created_at": "2018-08-08T07:27:54.000Z",
+        "edit_history_tweet_ids": [
+          "1027094031723986944"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/MrGuo/status/1…",
+              "end": 69,
+              "expanded_url": "https://twitter.com/MrGuo/status/1027087299736100865",
+              "start": 46,
+              "url": "https://t.co/8bTwi6835G"
+            }
+          ]
+        },
+        "id": "1027094031723986944",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1027087299736100865",
+            "type": "quoted"
+          }
+        ],
+        "text": "可能那个坎你没过去，很多人过不去就会陷入低谷期，所以25～29岁也被称为人生四分之一危机。 https://t.co/8bTwi6835G"
+      }
+    ],
+    "users": [
+      {
+        "id": "368245720",
+        "name": "𝘁𝗮𝗿𝗲𝘀𝗸𝘆",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1218904499315564544/hdVJuLX-_normal.jpg",
+        "username": "taresky",
+        "verified": false
+      },
+      {
+        "id": "1322076391",
+        "name": "木",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1064705433267392513/vcDI4IKI_normal.jpg",
+        "username": "Tanrky",
+        "verified": false
+      },
+      {
+        "id": "283078144",
+        "name": "CAT · AI & Crypto",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1771779723271794688/7Xcv12oL_normal.jpg",
+        "username": "CryptoCATrency",
+        "verified": false
+      },
+      {
+        "id": "817386500",
+        "name": "Sunny Young",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1053349222878048257/86-QwUd-_normal.jpg",
+        "username": "isunnyyoung",
+        "verified": false
+      },
+      {
+        "id": "2910214196",
+        "name": "nasaboy",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972884825821650944/1fq4IKRC_normal.jpg",
+        "username": "nasaboy56",
+        "verified": false
+      },
+      {
+        "id": "14261763",
+        "name": "拖泥",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1122144763547922432/nYiEk5Y-_normal.png",
+        "username": "tonyq0802",
+        "verified": false
+      },
+      {
+        "id": "2382933186",
+        "name": "林登万米罗",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1873405090738081792/Igp84Qpd_normal.jpg",
+        "username": "_paleFire_",
+        "verified": false
+      },
+      {
+        "id": "23386642",
+        "name": "Cheng",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1416350994070261760/gbn2T9Nk_normal.jpg",
+        "username": "scomper",
+        "verified": false
+      },
+      {
+        "id": "89125864",
+        "name": "叶子",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1761754549440909312/-Lj6hv-J_normal.jpg",
+        "username": "perryyeh",
+        "verified": false
+      },
+      {
+        "id": "333160596",
+        "name": "🍩",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1475335048266014723/dCpXdlc-_normal.jpg",
+        "username": "qitalaiX",
+        "verified": false
+      },
+      {
+        "id": "432432704",
+        "name": "LyTensis",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/636335796488962048/XHzbAMuh_normal.jpg",
+        "username": "lobbk1209",
+        "verified": false
+      },
+      {
+        "id": "54083844",
+        "name": "Shawn_0",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2048297928461262850/LCIdIHc6_normal.jpg",
+        "username": "G_Z_Y",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "1032760346073686016",
+    "next_token": "b26v89c19zqg8o3fn0gnolyrmkacd265gsv9qrtp2bqm5",
+    "oldest_id": "1026419430601838592",
+    "result_count": 25
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [133731293].",
+      "parameter": "in_reply_to_user_id",
+      "resource_id": "133731293",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "133731293"
+    },
+    {
+      "detail": "Could not find tweet with referenced_tweets.id: [1032559344099848192].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1032559344099848192",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1032559344099848192"
+    },
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1031039085765218304].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1031039085765218304",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "1031039085765218304"
+    },
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1027399450627457024].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1027399450627457024",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "1027399450627457024"
+    }
+  ]
+}

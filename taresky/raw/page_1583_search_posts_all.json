@@ -1,0 +1,131 @@
+{
+  "collected_at_utc": "2026-11-27T02:46:50Z",
+  "collected_at_shanghai": "2026-11-27T10:46:50+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "/cursor/stores/user/grok-bot/agents/898997d6-7db9-4848-8f4f-e163f93ec083/assets/01M8DEBPFNM2VTES39PMTVJ584.txt",
+  "request": {
+    "query": "from:taresky",
+    "start_time": "2012-12-01T00:00:00Z",
+    "end_time": "2013-01-01T00:00:00Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": "1jzu9lk96gu5npvzzsn3zw53hl4mz7it7lmlekwmwi2l",
+    "window_label": "2012-12"
+  },
+  "data": [
+    {
+      "author_id": "368245720",
+      "conversation_id": "275872782699618304",
+      "created_at": "2012-12-04T08:02:51.000Z",
+      "edit_history_tweet_ids": [
+        "275872782699618304"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 8,
+            "id": "14697308",
+            "start": 0,
+            "username": "cosbeta"
+          }
+        ]
+      },
+      "id": "275872782699618304",
+      "lang": "ja",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@cosbeta 同苦逼，多等了一天。",
+      "url": "https://x.com/taresky/status/275872782699618304"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "275844156109254656",
+      "created_at": "2012-12-04T06:09:06.000Z",
+      "edit_history_tweet_ids": [
+        "275844156109254656"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 24,
+            "id": "14697308",
+            "start": 16,
+            "username": "cosbeta"
+          },
+          {
+            "end": 34,
+            "id": "368245720",
+            "start": 26,
+            "username": "taresky"
+          }
+        ]
+      },
+      "id": "275844156109254656",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "了解了！再说一句，太爽了。RT @cosbeta: @taresky 这个价格不建议均摊，一旦你均摊出去，你的朋友也均摊了，会导致你的账户不正常",
+      "url": "https://x.com/taresky/status/275844156109254656"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "275843029858938880",
+      "created_at": "2012-12-04T06:04:37.000Z",
+      "edit_history_tweet_ids": [
+        "275843029858938880"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 8,
+            "id": "14697308",
+            "start": 0,
+            "username": "cosbeta"
+          }
+        ]
+      },
+      "id": "275843029858938880",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "@cosbeta 东哥的apn好方便，异常方便。。。另外规则请问是3台设备用就行吧？准备和同学均摊。",
+      "url": "https://x.com/taresky/status/275843029858938880"
+    }
+  ],
+  "includes": {
+    "users": [
+      {
+        "id": "368245720",
+        "name": "𝘁𝗮𝗿𝗲𝘀𝗸𝘆",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1218904499315564544/hdVJuLX-_normal.jpg",
+        "username": "taresky",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "275872782699618304",
+    "next_token": "1jzu9lk96gu5npvzzsn3xq7jawaa2af5er0ttf8oktbx",
+    "oldest_id": "275843029858938880",
+    "result_count": 3
+  },
+  "errors": []
+}

@@ -1,0 +1,139 @@
+{
+  "title": "DAY4 CONTEXT CHECKPOINT — not a 75-read reserve stop, not packaging, not window exhaustion",
+  "written_at_shanghai": "2026-11-27 10:48:22 GMT+8",
+  "written_at_shanghai_label": "2026-11-27 10:48 Asia/Shanghai (CST, UTC+8)",
+  "supersedes": "prior 2026-11-27 10:41, 10:34, 10:31, 10:26, 10:20, 10:15, 10:11, 10:06, 10:02, 09:58, 09:55, 09:50, 09:46, 09:42, 09:38, 09:35, 09:31, 09:28, 09:23, 09:18, 09:14, 09:08, 09:03, 08:54, 08:48, 08:42, 08:33/08:34, 08:29, 08:24, and 08:18 Asia/Shanghai context checkpoints",
+  "stop_reason": "context_checkpoint_not_budget_stop",
+  "do_not_package": true,
+  "do_not_open_pr": true,
+  "do_not_message_user": true,
+  "authoritative_last_collection_footer": "X reads left for this user: 27 of 30 this minute (resets at 2026-11-27T02:48:00.000Z), 81 of 1000 today (resets at 2026-11-28T00:00:00.000Z).",
+  "footer_captured_at_shanghai": "2026-11-27 10:47:23 GMT+8",
+  "daily_remaining": 81,
+  "reserve": 75,
+  "usable_to_reserve": 6,
+  "daily_reset_shanghai": "2026-11-28 08:00:00 Asia/Shanghai",
+  "unique_total": 69616,
+  "unique_posts": {
+    "silverfang88": 19857,
+    "iiiinvest": 4853,
+    "alexandr_wang": 3751,
+    "taresky": 33094,
+    "thankUcrypto": 8061
+  },
+  "new_since_day3": 15910,
+  "new_since_day3_by_handle": {
+    "silverfang88": 9,
+    "iiiinvest": 3,
+    "alexandr_wang": 126,
+    "taresky": 15562,
+    "thankUcrypto": 210
+  },
+  "new_since_prior_context_checkpoint": 474,
+  "collection_calls_this_day4_chunk": 917,
+  "calls_this_pass": 3658,
+  "base_calls_before_data_chunk": 2741,
+  "next_collection_log": "logs/day4_batch10.txt (continue)",
+  "live_files": [
+    "logs/remaining_jobs_day4.json",
+    "logs/DAY4_CONTEXT_CHECKPOINT.json",
+    "logs/expand_jobs.json",
+    "logs/live_budget.json"
+  ],
+  "do_not_treat_as_live": [
+    "logs/remaining_jobs_day3.json",
+    "logs/DAY3_RESERVE_CHECKPOINT.json",
+    "logs/remaining_jobs_day2.json",
+    "logs/DAY2_FINAL_REMAINING_JOBS.json"
+  ],
+  "follow_next_exactly": [
+    {
+      "handle": "taresky",
+      "label": "2012-06",
+      "query": "from:taresky",
+      "start_time": "2012-06-01T00:00:00Z",
+      "end_time": "2012-07-01T00:00:00Z",
+      "next_token": "1jzu9lk96gu5npvzzaogh9a4fnd3k92vyjyc9psd36gt",
+      "do_not_reuse_last_input_token": "1jzu9lk96gu5npvzzaoghb2qh3dqilt6yilupd4vtlz1",
+      "pages_fetched": 6,
+      "posts_added": 149,
+      "oldest_in_last_span": "2012-06-21T02:36:27.000Z",
+      "newest_in_last_span": "2012-06-21T06:11:55.000Z",
+      "note": "Follow next_token exactly; do not restart the month; do not reuse last_input_token. Short pages with a next_token are not terminal. Unusual 1jzu9lk96gu5npvzzaog... / 1jzu9lk96gu5npvz... prefixes must still be followed exactly. This 25-result mid-month page is not terminal. June 2012 is extremely dense (25 posts in ~3.5 hours on Jun 21); expect more pages from mid-June back to Jun 1. Usable was 6 at this checkpoint; recompute from the next live footer and stop if a live footer shows 75 or fewer daily reads remaining."
+    }
+  ],
+  "already_registered_pending_not_started": [],
+  "deferred_timeline_recent": [
+    {
+      "handle": "taresky",
+      "label": "timeline-recent",
+      "next_token": "7140dibdnow9c7btwp0gm9gqgrurrob7n4a5eytlynzg0",
+      "status": "open",
+      "note": "Defer. Do not walk this cursor in the current collection order."
+    },
+    {
+      "handle": "thankUcrypto",
+      "label": "timeline-recent",
+      "next_token": "7140dibdnow9c7btwp0gm9i8sjoq8m9keuzhjjx1ftyr8",
+      "status": "open",
+      "note": "Defer. Do not walk this cursor in the current collection order."
+    }
+  ],
+  "blocked_pending": [
+    {
+      "handle": "silverfang88",
+      "label": "2026-11",
+      "start_time": "2026-11-01T00:00:00Z",
+      "end_time": "2026-11-25T00:00:00Z",
+      "status": "pending",
+      "note": "NEVER open this pending window."
+    }
+  ],
+  "never_reuse_stalled_or_unproven": [
+    {
+      "handle": "silverfang88",
+      "label": "2023-09",
+      "token": "b26v89c19zqg8o3fr5beqknfiduf3z8svkzzdfjkf2ttp",
+      "note": "pagination_stalled; earlier 2023-09-01to14 exhausted"
+    },
+    {
+      "handle": "silverfang88",
+      "label": "2026-07",
+      "token": "b26v89c19zqg8o3juewg2tl5lpfe021lawn2fn8ar26pp",
+      "note": "pagination_stalled; continue only via 2026-07-01to26 (exhausted). 2026-07-26to31 was not opened as its own subwindow."
+    },
+    {
+      "handle": "iiiinvest",
+      "label": "2026-08",
+      "token": "b26v89c19zqg8o3juezgoudctnrq3quemi6wf56f1d5dp",
+      "note": "pagination_stalled parent; continue only via open 2026-08-01to27"
+    },
+    {
+      "handle": "alexandr_wang",
+      "label": "2012-2014",
+      "token": null,
+      "note": "not_proven_exhausted; empty-page input token not saved"
+    },
+    {
+      "handle": "iiiinvest",
+      "label": "2026-08",
+      "token": "b26v89c19zqg8o3juezgp0sqjwdnag097te7ltdd0hzlp",
+      "note": "earlier stalled token on parent 2026-08; do not reuse"
+    }
+  ],
+  "calendar_windows_with_no_job_yet_counts": {
+    "silverfang88": 0,
+    "iiiinvest": 0,
+    "alexandr_wang": 0,
+    "taresky": 4,
+    "thankUcrypto": 0
+  },
+  "next_no_job_months_after_open_cursors": "After 2012-06 exhausts, register and walk taresky 2011-12 backward through 2011-09 (4 months). Append pending jobs to expand_jobs.json before the first ingest; backup as logs/expand_jobs.json.bak_before_2011-12_batch. thankUcrypto has 0 remaining unattempted calendar windows; do not invent thankUcrypto 2016-02, 2016-01, or 2015 months.",
+  "notes": [
+    "CONTEXT CHECKPOINT ONLY. Not a 75-read reserve stop, not packaging, not window exhaustion. Unique 69,616; day-4 chunk 917; daily 81 / usable 6. Collection is close to the reserve but has not hit it yet. Stop only when a live footer shows 75 or fewer daily reads remaining, or remaining windows are actually finished.",
+    "This resume exhausted taresky 2013-02 and 2013-01, registered and walked taresky 2012-12 through 2012-01 except the still-open 2012-06 mid-month cursor, and left exact state for that window.",
+    "Follow the single open cursor in the follow_next_exactly list. After it exhausts, register 2011-12 backward for taresky.",
+    "Unusual prefixes 1jzu9lk96gu5npvzzaog... and 1jzu9lk96gu5npvz... are valid and must be followed exactly.",
+    "Do not package a day-4 zip yet. Do not modify prior zips including day3-final. Do not open or merge PRs. Do not write to the repo. Do not message the user. Do not execute or install vendor/finance-skills."
+  ]
+}

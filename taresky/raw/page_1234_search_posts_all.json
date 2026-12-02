@@ -1,0 +1,583 @@
+{
+  "collected_at_utc": "2026-11-27T01:30:14Z",
+  "collected_at_shanghai": "2026-11-27T09:30:14+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "/cursor/stores/user/grok-bot/agents/898997d6-7db9-4848-8f4f-e163f93ec083/assets/01M8D9ZC6TKR1FNFV0EWRA2198.txt",
+  "request": {
+    "query": "from:taresky",
+    "start_time": "2018-06-01T00:00:00Z",
+    "end_time": "2018-07-01T00:00:00Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": "b26v89c19zqg8o3fn0amvlnjs926xohsze1o6ovgl6r25",
+    "window_label": "2018-06"
+  },
+  "data": [
+    {
+      "author_id": "368245720",
+      "created_at": "2018-06-05T06:31:42.000Z",
+      "edit_history_tweet_ids": [
+        "1003887066302709760"
+      ],
+      "id": "1003887066302709760",
+      "in_reply_to_user_id": "342453146",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1003886302335397888",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@ericecchou 我之前是发送了 Mac 上一些文件给开发者，他处理完又发还给我，替换再重新同步，特麻烦。",
+      "url": "https://x.com/taresky/status/1003887066302709760"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2018-06-05T06:29:53.000Z",
+      "edit_history_tweet_ids": [
+        "1003886608477663232"
+      ],
+      "id": "1003886608477663232",
+      "in_reply_to_user_id": "342453146",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1003886302335397888",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@ericecchou 可以联系客服通过一些复杂的办法恢复到 MoneyWiz2 的账号数据。 我总觉得这个常见的坑开发者本身应该是想到的 = -",
+      "url": "https://x.com/taresky/status/1003886608477663232"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2018-06-05T06:27:22.000Z",
+      "edit_history_tweet_ids": [
+        "1003885974483394560"
+      ],
+      "id": "1003885974483394560",
+      "in_reply_to_user_id": "342453146",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1003885150936023040",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@ericecchou 原来 Setapp 上的 Moneywiz 订阅只是 Mac 版本，不是跟着账号走的吗？\n\n当年从 MoneyWiz 1 到 2 就踩过这个坑了哈哈。",
+      "url": "https://x.com/taresky/status/1003885974483394560"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2018-06-05T04:23:34.000Z",
+      "edit_history_tweet_ids": [
+        "1003854820405440512"
+      ],
+      "id": "1003854820405440512",
+      "in_reply_to_user_id": "221454586",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1003853925869481984",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Jonquegoo 不是这样的，你进入很多 App 时音频会暂停，但控制中心也是正常显示暂停原播放内容。\n我几乎就是这个情况，区别是我没有打开任何 App。",
+      "url": "https://x.com/taresky/status/1003854820405440512"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2018-06-05T04:18:14.000Z",
+      "edit_history_tweet_ids": [
+        "1003853479889199104"
+      ],
+      "id": "1003853479889199104",
+      "in_reply_to_user_id": "221454586",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1003852974395756545",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Jonquegoo 没有异常，所以很奇怪，应该有相关日志可以查。",
+      "url": "https://x.com/taresky/status/1003853479889199104"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2018-06-05T04:15:30.000Z",
+      "edit_history_tweet_ids": [
+        "1003852791930998784"
+      ],
+      "id": "1003852791930998784",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "1003851315968028672",
+          "type": "quoted"
+        }
+      ],
+      "text": "同样，近两年都极少收到垃圾消息推送。 https://t.co/fplRMPhQCS",
+      "url": "https://x.com/taresky/status/1003852791930998784"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2018-06-05T04:01:29.000Z",
+      "edit_history_tweet_ids": [
+        "1003849262629711872"
+      ],
+      "id": "1003849262629711872",
+      "in_reply_to_user_id": "221454586",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1003849048070053889",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Jonquegoo 像是是某个流氓 app 在后台播放一瞬间音频……",
+      "url": "https://x.com/taresky/status/1003849262629711872"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2018-06-05T03:51:17.000Z",
+      "edit_history_tweet_ids": [
+        "1003846696067985408"
+      ],
+      "id": "1003846696067985408",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "text": "最近播放中的音频总被莫名其妙暂停，请问有什么办法查出是哪个 app 的问题吗？（iOS）",
+      "url": "https://x.com/taresky/status/1003846696067985408"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2018-06-04T20:33:17.000Z",
+      "edit_history_tweet_ids": [
+        "1003736469490397184"
+      ],
+      "id": "1003736469490397184",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 10
+      },
+      "referenced_tweets": [
+        {
+          "id": "1003733863816818688",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @SurgeDebugger: Surge is confirmed working on iOS 12 beta, perfectly.",
+      "url": "https://x.com/taresky/status/1003736469490397184"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2018-06-04T03:28:45.000Z",
+      "edit_history_tweet_ids": [
+        "1003478638006710272"
+      ],
+      "id": "1003478638006710272",
+      "in_reply_to_user_id": "89125864",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1003470184391163904",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@perryyeh 我这最好的线路流量贵，肆意跑的话每个月得上千了，大流量分去便宜线路。",
+      "url": "https://x.com/taresky/status/1003478638006710272"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2018-06-04T02:36:32.000Z",
+      "edit_history_tweet_ids": [
+        "1003465495998107649"
+      ],
+      "id": "1003465495998107649",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "Surge 规则涉及太多个人隐私和用法，以及一些来自其他人的智慧，于是不会分享。\n\n这东西是你用得到多少就用多少，不要给自己强加需求。",
+      "url": "https://x.com/taresky/status/1003465495998107649"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2018-06-04T02:32:59.000Z",
+      "edit_history_tweet_ids": [
+        "1003464603672588288"
+      ],
+      "id": "1003464603672588288",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 0
+      },
+      "text": "DOMAIN-KEYWORD,googleapis,cProxy（便宜的线路）,force-remote-dns\nDOMAIN-KEYWORD,google,Proxy（好的线路）,force-remote-dns\n\n最近 googleapis 跑了我 10G 以上的流量了，应该是 Safari 在静默更新什么。",
+      "url": "https://x.com/taresky/status/1003464603672588288"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2018-06-03T02:45:32.000Z",
+      "edit_history_tweet_ids": [
+        "1003105374537256960"
+      ],
+      "id": "1003105374537256960",
+      "in_reply_to_user_id": "22107872",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1002915123634188293",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@goldengrape @quericy 注册后，发来的账号密码并不能用 = -",
+      "url": "https://x.com/taresky/status/1003105374537256960"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2018-06-01T06:45:02.000Z",
+      "edit_history_tweet_ids": [
+        "1002440871197863936"
+      ],
+      "id": "1002440871197863936",
+      "in_reply_to_user_id": "1547859192",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1002440214546034688",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@serfusE_ 疯了吧…",
+      "url": "https://x.com/taresky/status/1002440871197863936"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2018-06-01T02:55:12.000Z",
+      "edit_history_tweet_ids": [
+        "1002383028960706561"
+      ],
+      "id": "1002383028960706561",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 4
+      },
+      "referenced_tweets": [
+        {
+          "id": "1002236439864590336",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @amphineko: https://t.co/iCifyJShTq",
+      "url": "https://x.com/taresky/status/1002383028960706561"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "author_id": "715701961912225794",
+        "created_at": "2018-06-05T04:09:39.000Z",
+        "edit_history_tweet_ids": [
+          "1003851315968028672"
+        ],
+        "id": "1003851315968028672",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "text": "刚好昨天我把几乎所有 IM 的通知关闭了（其它类型的 app 更是从来不开）。所以 iOS 12 的通知分组功能和我无关。"
+      },
+      {
+        "author_id": "3760440505",
+        "created_at": "2018-06-04T20:22:56.000Z",
+        "edit_history_tweet_ids": [
+          "1003733863816818688"
+        ],
+        "id": "1003733863816818688",
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 0,
+          "like_count": 48,
+          "quote_count": 1,
+          "reply_count": 23,
+          "retweet_count": 10
+        },
+        "text": "Surge is confirmed working on iOS 12 beta, perfectly."
+      },
+      {
+        "author_id": "89125864",
+        "created_at": "2018-06-04T02:55:10.000Z",
+        "edit_history_tweet_ids": [
+          "1003470184391163904"
+        ],
+        "id": "1003470184391163904",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "@taresky 我没拆线路，弄了4个线路自动跑，哪个快走哪个。\n\n规则貌似800条..."
+      },
+      {
+        "author_id": "22107872",
+        "created_at": "2018-06-02T14:09:33.000Z",
+        "edit_history_tweet_ids": [
+          "1002915123634188293"
+        ],
+        "id": "1002915123634188293",
+        "public_metrics": {
+          "bookmark_count": 35,
+          "impression_count": 0,
+          "like_count": 348,
+          "quote_count": 9,
+          "reply_count": 8,
+          "retweet_count": 102
+        },
+        "text": "如果需要某个疾病的知识，（诊断明确以后）并且有一定的生物医学基础，可以去https://t.co/VEXIJ2z3Pr, 注册一个免费30天的账户，手机版，打印你需要的疾病资料。（android可存为PDF）如果有不理解的可以参考默沙东家庭诊疗手册。\n\n#任何研究都是从读/写综述开始的"
+      },
+      {
+        "author_id": "1547859192",
+        "created_at": "2018-06-01T06:42:26.000Z",
+        "edit_history_tweet_ids": [
+          "1002440214546034688"
+        ],
+        "id": "1002440214546034688",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "text": "强推不易 https://t.co/K0U30lxoMG"
+      },
+      {
+        "author_id": "1186580364",
+        "created_at": "2018-05-31T17:12:42.000Z",
+        "edit_history_tweet_ids": [
+          "1002236439864590336"
+        ],
+        "id": "1002236439864590336",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "text": "https://t.co/iCifyJShTq"
+      }
+    ],
+    "users": [
+      {
+        "id": "368245720",
+        "name": "𝘁𝗮𝗿𝗲𝘀𝗸𝘆",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1218904499315564544/hdVJuLX-_normal.jpg",
+        "username": "taresky",
+        "verified": false
+      },
+      {
+        "id": "342453146",
+        "name": "周良 Len",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1625414216218980358/crCtJl1S_normal.jpg",
+        "username": "zhouliangLen",
+        "verified": false
+      },
+      {
+        "id": "221454586",
+        "name": "Jonque",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/887694401106878465/U5JMtezk_normal.jpg",
+        "username": "Jonquegoo",
+        "verified": false
+      },
+      {
+        "id": "89125864",
+        "name": "叶子",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1761754549440909312/-Lj6hv-J_normal.jpg",
+        "username": "perryyeh",
+        "verified": false
+      },
+      {
+        "id": "22107872",
+        "name": "goldengrape",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1348266678430302210/dKh2ImrQ_normal.jpg",
+        "username": "goldengrape",
+        "verified": false
+      },
+      {
+        "id": "1547859192",
+        "name": "Kan",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123764206977912832/G5J-z4tx_normal.jpg",
+        "username": "kan_lac",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "1003887066302709760",
+    "next_token": "b26v89c19zqg8o3fn0amg5dyyfp1k5zz2gfuk0ugj76nx",
+    "oldest_id": "1002383028960706561",
+    "result_count": 15
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with referenced_tweets.id: [1003886302335397888].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1003886302335397888",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1003886302335397888"
+    },
+    {
+      "detail": "Could not find tweet with referenced_tweets.id: [1003886302335397888].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1003886302335397888",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1003886302335397888"
+    },
+    {
+      "detail": "Could not find tweet with referenced_tweets.id: [1003885150936023040].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1003885150936023040",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1003885150936023040"
+    },
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1003853925869481984].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1003853925869481984",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "1003853925869481984"
+    },
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1003852974395756545].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1003852974395756545",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "1003852974395756545"
+    },
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1003849048070053889].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1003849048070053889",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "1003849048070053889"
+    }
+  ]
+}

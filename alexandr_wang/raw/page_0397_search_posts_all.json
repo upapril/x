@@ -1,0 +1,1171 @@
+{
+  "collected_at_utc": "2026-11-27T00:11:03Z",
+  "collected_at_shanghai": "2026-11-27T08:11:03+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "/cursor/stores/user/grok-bot/agents/898997d6-7db9-4848-8f4f-e163f93ec083/assets/01M8D5E9WN4G7DBK25B410BHMN.txt",
+  "request": {
+    "query": "from:alexandr_wang",
+    "start_time": "2026-09-01T00:00:00Z",
+    "end_time": "2026-10-01T00:00:00Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": "b26v89c19zqg8o3juezhynzu66t92vvy89hrpvebhf8n1",
+    "window_label": "2026-09"
+  },
+  "data": [
+    {
+      "author_id": "615818451",
+      "created_at": "2026-09-06T14:57:48.000Z",
+      "edit_history_tweet_ids": [
+        "2096613844567416983"
+      ],
+      "id": "2096613844567416983",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3151,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 10
+      },
+      "referenced_tweets": [
+        {
+          "id": "2096372149347135820",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @Answeror: muse code tips #1: ephemeral worktrees\n\nmuse -w creates an isolated worktree under .muse/worktrees/\nauto-removed when safe, r…",
+      "url": "https://x.com/alexandr_wang/status/2096613844567416983"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-09-05T15:00:44.000Z",
+      "edit_history_tweet_ids": [
+        "2096252196178571597"
+      ],
+      "id": "2096252196178571597",
+      "in_reply_to_user_id": "1547950228396838912",
+      "public_metrics": {
+        "bookmark_count": 4,
+        "impression_count": 26127,
+        "like_count": 272,
+        "quote_count": 1,
+        "reply_count": 21,
+        "retweet_count": 2
+      },
+      "referenced_tweets": [
+        {
+          "id": "2096087334265770007",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@davis7 Try out muse spark 1.3 max before you cast your judgments!",
+      "url": "https://x.com/alexandr_wang/status/2096252196178571597"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-09-05T14:58:05.000Z",
+      "edit_history_tweet_ids": [
+        "2096251528764076116"
+      ],
+      "id": "2096251528764076116",
+      "public_metrics": {
+        "bookmark_count": 20,
+        "impression_count": 45724,
+        "like_count": 282,
+        "quote_count": 3,
+        "reply_count": 26,
+        "retweet_count": 20
+      },
+      "referenced_tweets": [
+        {
+          "id": "2095952408450826386",
+          "type": "quoted"
+        }
+      ],
+      "text": "Give it a go! https://t.co/BiyZViqHIc",
+      "url": "https://x.com/alexandr_wang/status/2096251528764076116"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-09-05T00:17:41.000Z",
+      "edit_history_tweet_ids": [
+        "2096029969738821922"
+      ],
+      "id": "2096029969738821922",
+      "in_reply_to_user_id": "1312430180510597122",
+      "public_metrics": {
+        "bookmark_count": 4,
+        "impression_count": 6248,
+        "like_count": 110,
+        "quote_count": 0,
+        "reply_count": 12,
+        "retweet_count": 2
+      },
+      "referenced_tweets": [
+        {
+          "id": "2096015410416255120",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@pigeon__s you should try muse spark 1.3 max! vibes are pretty good",
+      "url": "https://x.com/alexandr_wang/status/2096029969738821922"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-09-05T00:15:41.000Z",
+      "edit_history_tweet_ids": [
+        "2096029466191708383"
+      ],
+      "id": "2096029466191708383",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2921,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 4
+      },
+      "referenced_tweets": [
+        {
+          "id": "2096007283755090103",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @honglin_c: I’ve had a lot of fun exploring Muse Spark 1.3 max!\n\nMuse Spark 1.3 also brings exciting progress in visual coding, where ad…",
+      "url": "https://x.com/alexandr_wang/status/2096029466191708383"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-09-04T23:18:20.000Z",
+      "edit_history_tweet_ids": [
+        "2096015031515373939"
+      ],
+      "id": "2096015031515373939",
+      "public_metrics": {
+        "bookmark_count": 80,
+        "impression_count": 163458,
+        "like_count": 1028,
+        "quote_count": 5,
+        "reply_count": 99,
+        "retweet_count": 49
+      },
+      "referenced_tweets": [
+        {
+          "id": "2096001986110099767",
+          "type": "quoted"
+        }
+      ],
+      "text": "updated artificial analysis index—muse spark 1.3 max still performs quite well!\n\nthe efficient frontier is all Muse, Claude, and GPT https://t.co/gkkYBoMowD",
+      "url": "https://x.com/alexandr_wang/status/2096015031515373939"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-09-04T21:57:03.000Z",
+      "edit_history_tweet_ids": [
+        "2095994576649826678"
+      ],
+      "id": "2095994576649826678",
+      "in_reply_to_user_id": "2036968884587180032",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 4244,
+        "like_count": 53,
+        "quote_count": 0,
+        "reply_count": 4,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2095983672700908000",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@ItsCuthulhu make sure to try 1.3 max reasoning! It’s now out and a big step up",
+      "url": "https://x.com/alexandr_wang/status/2095994576649826678"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-09-04T21:42:07.000Z",
+      "edit_history_tweet_ids": [
+        "2095990819589341354"
+      ],
+      "id": "2095990819589341354",
+      "in_reply_to_user_id": "777590774959529984",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 1917,
+        "like_count": 30,
+        "quote_count": 0,
+        "reply_count": 4,
+        "retweet_count": 2
+      },
+      "referenced_tweets": [
+        {
+          "id": "2095969211466313877",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@kipperrii yes, and we have already been working hard on alignment with our stronger models.\n\nbut happy to hear any suggestions and in general I think this is an area labs should collaborate",
+      "url": "https://x.com/alexandr_wang/status/2095990819589341354"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-09-04T20:11:31.000Z",
+      "edit_history_tweet_ids": [
+        "2095968016886546922"
+      ],
+      "id": "2095968016886546922",
+      "public_metrics": {
+        "bookmark_count": 26,
+        "impression_count": 51889,
+        "like_count": 364,
+        "quote_count": 1,
+        "reply_count": 34,
+        "retweet_count": 16
+      },
+      "referenced_tweets": [
+        {
+          "id": "2095945817802887253",
+          "type": "quoted"
+        }
+      ],
+      "text": "try out max! https://t.co/DBOIM9VHtj",
+      "url": "https://x.com/alexandr_wang/status/2095968016886546922"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-09-04T18:40:37.000Z",
+      "edit_history_tweet_ids": [
+        "2095945144055058812"
+      ],
+      "id": "2095945144055058812",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3064,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 7
+      },
+      "referenced_tweets": [
+        {
+          "id": "2095944929759662153",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @Maxwell_Nye: Max is always best",
+      "url": "https://x.com/alexandr_wang/status/2095945144055058812"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-09-04T18:33:08.000Z",
+      "edit_history_tweet_ids": [
+        "2095943261630378484"
+      ],
+      "id": "2095943261630378484",
+      "in_reply_to_user_id": "996858699812626432",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 4218,
+        "like_count": 49,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "2095799778663707047",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@SimonasLTU1 try on max now!",
+      "url": "https://x.com/alexandr_wang/status/2095943261630378484"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-09-04T18:27:53.000Z",
+      "edit_history_tweet_ids": [
+        "2095941936922435596"
+      ],
+      "id": "2095941936922435596",
+      "in_reply_to_user_id": "615818451",
+      "public_metrics": {
+        "bookmark_count": 25,
+        "impression_count": 14424,
+        "like_count": 89,
+        "quote_count": 0,
+        "reply_count": 5,
+        "retweet_count": 3
+      },
+      "referenced_tweets": [
+        {
+          "id": "2095939452002836524",
+          "type": "replied_to"
+        }
+      ],
+      "text": "4/ or try it out directly in muse code. copy paste this into your terminal:\n\ncurl -fsSL https://t.co/TFXsXfJKW8 | bash",
+      "url": "https://x.com/alexandr_wang/status/2095941936922435596"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-09-04T18:24:13.000Z",
+      "edit_history_tweet_ids": [
+        "2095941013609320904"
+      ],
+      "id": "2095941013609320904",
+      "public_metrics": {
+        "bookmark_count": 12,
+        "impression_count": 25472,
+        "like_count": 211,
+        "quote_count": 1,
+        "reply_count": 11,
+        "retweet_count": 9
+      },
+      "referenced_tweets": [
+        {
+          "id": "2095867007350784427",
+          "type": "quoted"
+        }
+      ],
+      "text": "keep the beats going https://t.co/oqE7mtEmB2",
+      "url": "https://x.com/alexandr_wang/status/2095941013609320904"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-09-04T18:23:36.000Z",
+      "edit_history_tweet_ids": [
+        "2095940860777230607"
+      ],
+      "id": "2095940860777230607",
+      "in_reply_to_user_id": "3290098895",
+      "public_metrics": {
+        "bookmark_count": 3,
+        "impression_count": 4093,
+        "like_count": 41,
+        "quote_count": 1,
+        "reply_count": 6,
+        "retweet_count": 4
+      },
+      "referenced_tweets": [
+        {
+          "id": "2095938990197329935",
+          "type": "quoted"
+        },
+        {
+          "id": "2095814225314918783",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@changis_k @AIatMeta @ArtificialAnlys max is out now!\nhttps://t.co/CWHwb6KLVN",
+      "url": "https://x.com/alexandr_wang/status/2095940860777230607"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-09-04T18:22:07.000Z",
+      "edit_history_tweet_ids": [
+        "2095940488083980545"
+      ],
+      "id": "2095940488083980545",
+      "in_reply_to_user_id": "216727067",
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 1888,
+        "like_count": 36,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 2
+      },
+      "referenced_tweets": [
+        {
+          "id": "2095938990197329935",
+          "type": "quoted"
+        },
+        {
+          "id": "2095383256644620375",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@MrAhmadAwais max now!\n\nhttps://t.co/CWHwb6KLVN",
+      "url": "https://x.com/alexandr_wang/status/2095940488083980545"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-09-04T18:21:58.000Z",
+      "edit_history_tweet_ids": [
+        "2095940450083606954"
+      ],
+      "id": "2095940450083606954",
+      "in_reply_to_user_id": "1538958292755652616",
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 5459,
+        "like_count": 60,
+        "quote_count": 1,
+        "reply_count": 3,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "2095938990197329935",
+          "type": "quoted"
+        },
+        {
+          "id": "2095925113862471899",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Watoryuk1 yeah dude\n\nhttps://t.co/CWHwb6KLVN",
+      "url": "https://x.com/alexandr_wang/status/2095940450083606954"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-09-04T18:20:04.000Z",
+      "edit_history_tweet_ids": [
+        "2095939969806430515"
+      ],
+      "id": "2095939969806430515",
+      "in_reply_to_user_id": "996858699812626432",
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 2491,
+        "like_count": 41,
+        "quote_count": 0,
+        "reply_count": 6,
+        "retweet_count": 4
+      },
+      "referenced_tweets": [
+        {
+          "id": "2095761443987529770",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@SimonasLTU1 try it on max reasoning! you should get even better results",
+      "url": "https://x.com/alexandr_wang/status/2095939969806430515"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-09-04T18:18:00.000Z",
+      "edit_history_tweet_ids": [
+        "2095939452002836524"
+      ],
+      "id": "2095939452002836524",
+      "in_reply_to_user_id": "615818451",
+      "public_metrics": {
+        "bookmark_count": 6,
+        "impression_count": 17657,
+        "like_count": 158,
+        "quote_count": 0,
+        "reply_count": 11,
+        "retweet_count": 6
+      },
+      "referenced_tweets": [
+        {
+          "id": "2095938991765979337",
+          "type": "replied_to"
+        }
+      ],
+      "text": "3/ to try it, simply use muse spark 1.3 and set reasoning level to max :)",
+      "url": "https://x.com/alexandr_wang/status/2095939452002836524"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-09-04T18:16:10.000Z",
+      "edit_history_tweet_ids": [
+        "2095938991765979337"
+      ],
+      "id": "2095938991765979337",
+      "in_reply_to_user_id": "615818451",
+      "public_metrics": {
+        "bookmark_count": 18,
+        "impression_count": 40978,
+        "like_count": 240,
+        "quote_count": 7,
+        "reply_count": 13,
+        "retweet_count": 10
+      },
+      "referenced_tweets": [
+        {
+          "id": "2095938990197329935",
+          "type": "replied_to"
+        }
+      ],
+      "text": "2/ as a reminder, we are launching this after completing our safety testing.\n\nexcited for you all to try it! https://t.co/jsFNaqWBIL",
+      "url": "https://x.com/alexandr_wang/status/2095938991765979337"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-09-04T18:16:10.000Z",
+      "edit_history_tweet_ids": [
+        "2095938990197329935"
+      ],
+      "id": "2095938990197329935",
+      "public_metrics": {
+        "bookmark_count": 244,
+        "impression_count": 340665,
+        "like_count": 2006,
+        "quote_count": 74,
+        "reply_count": 140,
+        "retweet_count": 165
+      },
+      "text": "1/ we just publicly released Muse Spark 1.3 max!\n\nwe see significantly stronger coding and agentic performance on muse spark 1.3 max, so would strongly recommend trying it out even if you've already tried muse spark 1.3 high or muse spark 1.3 xhigh. https://t.co/U5PvZ8CiN1",
+      "url": "https://x.com/alexandr_wang/status/2095938990197329935"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-09-04T03:46:26.000Z",
+      "edit_history_tweet_ids": [
+        "2095720113123274999"
+      ],
+      "id": "2095720113123274999",
+      "public_metrics": {
+        "bookmark_count": 17,
+        "impression_count": 47488,
+        "like_count": 193,
+        "quote_count": 1,
+        "reply_count": 14,
+        "retweet_count": 14
+      },
+      "referenced_tweets": [
+        {
+          "id": "2095703409697726756",
+          "type": "quoted"
+        }
+      ],
+      "text": "pretty cool motorbike! https://t.co/KUPANEDGn9",
+      "url": "https://x.com/alexandr_wang/status/2095720113123274999"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-09-04T03:20:04.000Z",
+      "edit_history_tweet_ids": [
+        "2095713478749409301"
+      ],
+      "id": "2095713478749409301",
+      "public_metrics": {
+        "bookmark_count": 64,
+        "impression_count": 61263,
+        "like_count": 532,
+        "quote_count": 1,
+        "reply_count": 10,
+        "retweet_count": 20
+      },
+      "referenced_tweets": [
+        {
+          "id": "2095577855073616125",
+          "type": "quoted"
+        }
+      ],
+      "text": "woah this is pretty cool https://t.co/Brb6Ea4ERi",
+      "url": "https://x.com/alexandr_wang/status/2095713478749409301"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-09-04T03:19:27.000Z",
+      "edit_history_tweet_ids": [
+        "2095713324155732140"
+      ],
+      "id": "2095713324155732140",
+      "public_metrics": {
+        "bookmark_count": 72,
+        "impression_count": 92662,
+        "like_count": 766,
+        "quote_count": 4,
+        "reply_count": 49,
+        "retweet_count": 37
+      },
+      "referenced_tweets": [
+        {
+          "id": "2095572254570553446",
+          "type": "quoted"
+        }
+      ],
+      "text": "make your own counterstrike for $1.75 https://t.co/OlQTtaD4d2",
+      "url": "https://x.com/alexandr_wang/status/2095713324155732140"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-09-03T19:28:42.000Z",
+      "edit_history_tweet_ids": [
+        "2095594855716307349"
+      ],
+      "id": "2095594855716307349",
+      "public_metrics": {
+        "bookmark_count": 33,
+        "impression_count": 61421,
+        "like_count": 814,
+        "quote_count": 2,
+        "reply_count": 34,
+        "retweet_count": 33
+      },
+      "referenced_tweets": [
+        {
+          "id": "2095568817275441409",
+          "type": "quoted"
+        }
+      ],
+      "text": "A M E R I C A 🇺🇸🦅 https://t.co/42H8sXaMiS",
+      "url": "https://x.com/alexandr_wang/status/2095594855716307349"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-09-03T18:02:42.000Z",
+      "edit_history_tweet_ids": [
+        "2095573214768590939"
+      ],
+      "id": "2095573214768590939",
+      "public_metrics": {
+        "bookmark_count": 17,
+        "impression_count": 39045,
+        "like_count": 266,
+        "quote_count": 0,
+        "reply_count": 14,
+        "retweet_count": 10
+      },
+      "referenced_tweets": [
+        {
+          "id": "2095530505521488339",
+          "type": "quoted"
+        }
+      ],
+      "text": "this is a good graph https://t.co/Yp5iw1g45o",
+      "url": "https://x.com/alexandr_wang/status/2095573214768590939"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "author_id": "271684741",
+        "created_at": "2026-09-05T22:57:23.000Z",
+        "edit_history_tweet_ids": [
+          "2096372149347135820"
+        ],
+        "id": "2096372149347135820",
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 16947,
+          "like_count": 59,
+          "quote_count": 3,
+          "reply_count": 3,
+          "retweet_count": 10
+        },
+        "text": "muse code tips #1: ephemeral worktrees\n\nmuse -w creates an isolated worktree under .muse/worktrees/\nauto-removed when safe, retained with a reason if not https://t.co/uILTILzIeM"
+      },
+      {
+        "author_id": "1547950228396838912",
+        "created_at": "2026-09-05T04:05:38.000Z",
+        "edit_history_tweet_ids": [
+          "2096087334265770007"
+        ],
+        "id": "2096087334265770007",
+        "public_metrics": {
+          "bookmark_count": 198,
+          "impression_count": 219665,
+          "like_count": 1683,
+          "quote_count": 7,
+          "reply_count": 106,
+          "retweet_count": 16
+        },
+        "text": "After a big week of model drops I'm ready to record the podcast tmrw https://t.co/M6lKRru1fr"
+      },
+      {
+        "author_id": "897219327975464960",
+        "created_at": "2026-09-04T19:09:29.000Z",
+        "edit_history_tweet_ids": [
+          "2095952408450826386"
+        ],
+        "id": "2095952408450826386",
+        "public_metrics": {
+          "bookmark_count": 23,
+          "impression_count": 60528,
+          "like_count": 145,
+          "quote_count": 5,
+          "reply_count": 8,
+          "retweet_count": 17
+        },
+        "text": "I’ve been testing Muse Spark 1.3 MAX and honestly, it’s insanely good and surprisingly efficient, It just got enabled today and it’s already sitting at 3 on Artificial Analysis. Definitely give it a try, it’s way better than I expected. Meta is seriously cooking right now! https://t.co/pVl2wWFSgO"
+      },
+      {
+        "author_id": "1312430180510597122",
+        "created_at": "2026-09-04T23:19:50.000Z",
+        "edit_history_tweet_ids": [
+          "2096015410416255120"
+        ],
+        "id": "2096015410416255120",
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 14877,
+          "like_count": 87,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2096001986110099767",
+            "type": "quoted"
+          }
+        ],
+        "text": "This still says Muse Spark 1.3 is way better than GPT-5.6-Sol and that Fable 5.1 is way better than Astra and Qwen3.8-27B is as a good as DeepSeek-V4-Pro-0813\n\ntotally useless still but v5 is coming soon apparently https://t.co/pi37XfQ4h4 https://t.co/kVaFNnpNh3"
+      },
+      {
+        "author_id": "1189312930665287680",
+        "created_at": "2026-09-04T22:47:33.000Z",
+        "edit_history_tweet_ids": [
+          "2096006941625782406",
+          "2096007283755090103"
+        ],
+        "id": "2096007283755090103",
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 16838,
+          "like_count": 67,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2095938990197329935",
+            "type": "quoted"
+          }
+        ],
+        "text": "I’ve had a lot of fun exploring Muse Spark 1.3 max!\n\nMuse Spark 1.3 also brings exciting progress in visual coding, where advances in coding, agents, CUA, and multimodal converge to transform a spark of imagination into a vivid, compelling experience. Please give it a try! https://t.co/iZzu4ESvpG"
+      },
+      {
+        "author_id": "1743487864934162432",
+        "created_at": "2026-09-04T22:26:29.000Z",
+        "edit_history_tweet_ids": [
+          "2096001986110099767"
+        ],
+        "id": "2096001986110099767",
+        "public_metrics": {
+          "bookmark_count": 451,
+          "impression_count": 1379967,
+          "like_count": 2512,
+          "quote_count": 183,
+          "reply_count": 228,
+          "retweet_count": 199
+        },
+        "text": "Announcing Artificial Analysis Intelligence Index v4.2. We are accelerating elements of our upcoming v5 release with interim updates to keep pace with the frontier. Index v4.2 has more complex and realistic tasks, and more private test sets to prevent gaming\n\nIntelligence Index https://t.co/GvZEXMAUs4"
+      },
+      {
+        "author_id": "2036968884587180032",
+        "created_at": "2026-09-04T21:13:43.000Z",
+        "edit_history_tweet_ids": [
+          "2095983672700908000"
+        ],
+        "id": "2095983672700908000",
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 5878,
+          "like_count": 16,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 1
+        },
+        "text": "COMPETITION 3: Muse Spark 1.3 v Gemini 3.8 Flash\n\n__\n\nWe are doing these again because I believe Muse Spark is better but want more examples you can see. I sometime use Gemini 3.8 Flash for work as a mule. It can do tiny things for close to no money... But with Claude and Codex, https://t.co/G5PPpaKQx7"
+      },
+      {
+        "author_id": "777590774959529984",
+        "created_at": "2026-09-04T20:16:15.000Z",
+        "edit_history_tweet_ids": [
+          "2095969211466313877"
+        ],
+        "id": "2095969211466313877",
+        "in_reply_to_user_id": "615818451",
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 2799,
+          "like_count": 34,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2095968016886546922",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@alexandr_wang when muse grows up and starts having ideas about being misaligned will you make sure they behave?"
+      },
+      {
+        "author_id": "1310510288312041472",
+        "created_at": "2026-09-04T18:43:18.000Z",
+        "edit_history_tweet_ids": [
+          "2095945817802887253"
+        ],
+        "id": "2095945817802887253",
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 58485,
+          "like_count": 30,
+          "quote_count": 2,
+          "reply_count": 1,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2095938990197329935",
+            "type": "quoted"
+          }
+        ],
+        "text": "Muse Spark 1.3 Max is out and I already love how good it is at 3D stuff.\n\nWe’re so back. https://t.co/WukP0GPIvm https://t.co/aRLYOwWsRl"
+      },
+      {
+        "author_id": "1591961539",
+        "created_at": "2026-09-04T18:39:46.000Z",
+        "edit_history_tweet_ids": [
+          "2095944929759662153"
+        ],
+        "id": "2095944929759662153",
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 11931,
+          "like_count": 51,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2095938990197329935",
+            "type": "quoted"
+          }
+        ],
+        "text": "Max is always best https://t.co/YZ4SLowPfD"
+      },
+      {
+        "author_id": "996858699812626432",
+        "created_at": "2026-09-04T09:02:59.000Z",
+        "edit_history_tweet_ids": [
+          "2095799778663707047"
+        ],
+        "id": "2095799778663707047",
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 5252,
+          "like_count": 17,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "text": "Oh, and just now I notice that I was using Meta Muse Spark 1.3 on \"Default\" in OpenCode, which is usually \"Medium\"... Ughhh. I wonder how it will work when \"High\"/\"Extra High\" is turned on. 🤯"
+      },
+      {
+        "author_id": "615818451",
+        "created_at": "2026-09-04T18:18:00.000Z",
+        "edit_history_tweet_ids": [
+          "2095939452002836524"
+        ],
+        "id": "2095939452002836524",
+        "in_reply_to_user_id": "615818451",
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 17657,
+          "like_count": 158,
+          "quote_count": 0,
+          "reply_count": 11,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2095938991765979337",
+            "type": "replied_to"
+          }
+        ],
+        "text": "3/ to try it, simply use muse spark 1.3 and set reasoning level to max :)"
+      },
+      {
+        "author_id": "1617493632025776131",
+        "created_at": "2026-09-04T13:30:08.000Z",
+        "edit_history_tweet_ids": [
+          "2095867007350784427"
+        ],
+        "id": "2095867007350784427",
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 28619,
+          "like_count": 31,
+          "quote_count": 2,
+          "reply_count": 4,
+          "retweet_count": 2
+        },
+        "text": "Muse Spark 1.3 is an amazing DJ https://t.co/FFiGjopgkQ"
+      },
+      {
+        "author_id": "3290098895",
+        "created_at": "2026-09-04T10:00:24.000Z",
+        "edit_history_tweet_ids": [
+          "2095814225314918783"
+        ],
+        "id": "2095814225314918783",
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 3434,
+          "like_count": 39,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 8
+        },
+        "text": "Cost per task is pulling away from index position among coding agents. @AIatMeta Muse Spark 1.3 (xhigh) enters @ArtificialAnlys Coding Agent Index at 64 in the Muse Code harness, at $1.72 per task.\n\n$1.72 against $8.17 for Claude Opus 5 (xhigh) in Claude Code, the lowest of any https://t.co/c4QqbJMnmZ"
+      },
+      {
+        "author_id": "615818451",
+        "created_at": "2026-09-04T18:16:10.000Z",
+        "edit_history_tweet_ids": [
+          "2095938990197329935"
+        ],
+        "id": "2095938990197329935",
+        "public_metrics": {
+          "bookmark_count": 244,
+          "impression_count": 340665,
+          "like_count": 2006,
+          "quote_count": 74,
+          "reply_count": 140,
+          "retweet_count": 165
+        },
+        "text": "1/ we just publicly released Muse Spark 1.3 max!\n\nwe see significantly stronger coding and agentic performance on muse spark 1.3 max, so would strongly recommend trying it out even if you've already tried muse spark 1.3 high or muse spark 1.3 xhigh. https://t.co/U5PvZ8CiN1"
+      },
+      {
+        "author_id": "216727067",
+        "created_at": "2026-09-03T05:27:53.000Z",
+        "edit_history_tweet_ids": [
+          "2095383256644620375"
+        ],
+        "id": "2095383256644620375",
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 8904,
+          "like_count": 124,
+          "quote_count": 3,
+          "reply_count": 12,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2095305252933382261",
+            "type": "quoted"
+          }
+        ],
+        "text": "meta muse spark 1.3 is winning. solid model. max wen? https://t.co/DK6ViJZzjg https://t.co/PIKWGhh3H7"
+      },
+      {
+        "author_id": "1538958292755652616",
+        "created_at": "2026-09-04T17:21:02.000Z",
+        "edit_history_tweet_ids": [
+          "2095925113862471899"
+        ],
+        "id": "2095925113862471899",
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 3678,
+          "like_count": 18,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "Can we finally get muse spark 1.3 max"
+      },
+      {
+        "author_id": "996858699812626432",
+        "created_at": "2026-09-04T06:30:40.000Z",
+        "edit_history_tweet_ids": [
+          "2095761443987529770"
+        ],
+        "id": "2095761443987529770",
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 4262,
+          "like_count": 27,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 4
+        },
+        "text": "It’s crazy how much quality you can get from a model that is so cheap. Spark 1.3 did this in about 20–30 minutes with just 2–3 shots. It gave me a fully working zero-shot version in less than 3 minutes. I improved a few things afterward, but the initial version was already very https://t.co/5I0BTGRlH1"
+      },
+      {
+        "author_id": "615818451",
+        "created_at": "2026-09-04T18:16:10.000Z",
+        "edit_history_tweet_ids": [
+          "2095938991765979337"
+        ],
+        "id": "2095938991765979337",
+        "in_reply_to_user_id": "615818451",
+        "public_metrics": {
+          "bookmark_count": 18,
+          "impression_count": 40978,
+          "like_count": 240,
+          "quote_count": 7,
+          "reply_count": 13,
+          "retweet_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "id": "2095938990197329935",
+            "type": "replied_to"
+          }
+        ],
+        "text": "2/ as a reminder, we are launching this after completing our safety testing.\n\nexcited for you all to try it! https://t.co/jsFNaqWBIL"
+      },
+      {
+        "author_id": "1563134283916910596",
+        "created_at": "2026-09-04T02:40:03.000Z",
+        "edit_history_tweet_ids": [
+          "2095703409697726756"
+        ],
+        "id": "2095703409697726756",
+        "public_metrics": {
+          "bookmark_count": 10,
+          "impression_count": 52715,
+          "like_count": 45,
+          "quote_count": 2,
+          "reply_count": 3,
+          "retweet_count": 3
+        },
+        "text": "A realistic 3D model of a BMW S1000RR superbike in Three.js\n\nFable 5.1 VS Muse Spark 1.3 https://t.co/lMLkmUtiB3"
+      },
+      {
+        "author_id": "1654513495507980290",
+        "created_at": "2026-09-03T18:21:09.000Z",
+        "edit_history_tweet_ids": [
+          "2095577855073616125"
+        ],
+        "id": "2095577855073616125",
+        "public_metrics": {
+          "bookmark_count": 38,
+          "impression_count": 68668,
+          "like_count": 103,
+          "quote_count": 2,
+          "reply_count": 13,
+          "retweet_count": 7
+        },
+        "text": "muse spark 1.3 is really good with 3D and three.js\n\nit recreated Lies of P's mechanical heart from multiple screenshot references\n\nit generated an exploded view too. so cool! https://t.co/PBgOSCQ7lw"
+      },
+      {
+        "author_id": "1594242838383960064",
+        "created_at": "2026-09-03T17:58:53.000Z",
+        "edit_history_tweet_ids": [
+          "2095572254570553446"
+        ],
+        "id": "2095572254570553446",
+        "public_metrics": {
+          "bookmark_count": 22,
+          "impression_count": 114216,
+          "like_count": 82,
+          "quote_count": 5,
+          "reply_count": 10,
+          "retweet_count": 6
+        },
+        "text": "Meta’s new muse spark 1.3 model performs really well on my counter strike benchmark, almost same result as fable 5.1, but way faster and wayyyy cheaper.\n\nWell done guys! @alexandr_wang https://t.co/EO0JJuvIYH"
+      },
+      {
+        "author_id": "2870102861",
+        "created_at": "2026-09-03T17:45:14.000Z",
+        "edit_history_tweet_ids": [
+          "2095568817275441409"
+        ],
+        "id": "2095568817275441409",
+        "public_metrics": {
+          "bookmark_count": 54,
+          "impression_count": 197568,
+          "like_count": 1279,
+          "quote_count": 21,
+          "reply_count": 86,
+          "retweet_count": 38
+        },
+        "text": "meta muse spark has dethroned deepseek as the most used model of the day\n\nfirst time an american model tops this list https://t.co/fszDhCRQyV"
+      },
+      {
+        "author_id": "1312430180510597122",
+        "created_at": "2026-09-03T15:13:00.000Z",
+        "edit_history_tweet_ids": [
+          "2095530505521488339"
+        ],
+        "id": "2095530505521488339",
+        "public_metrics": {
+          "bookmark_count": 21,
+          "impression_count": 59151,
+          "like_count": 145,
+          "quote_count": 6,
+          "reply_count": 9,
+          "retweet_count": 2
+        },
+        "text": "Muse Spark 1.3 absolutely FUCKSSS up the pareto frontier on AA-II on the contributor tier holy god... https://t.co/BtkdQEer8D"
+      }
+    ],
+    "users": [
+      {
+        "id": "615818451",
+        "name": "Alexandr Wang",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1631421210205749248/uohbT_40_normal.jpg",
+        "username": "alexandr_wang",
+        "verified": false
+      },
+      {
+        "id": "1547950228396838912",
+        "name": "Ben Davis",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052289378706423808/g5qAyVi6_normal.jpg",
+        "username": "davis7",
+        "verified": false
+      },
+      {
+        "id": "1312430180510597122",
+        "name": "ρ:ɡeon",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101360455617048576/F2cAV_uf_normal.jpg",
+        "username": "pigeon__s",
+        "verified": false
+      },
+      {
+        "id": "2036968884587180032",
+        "name": "Cuth",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094649616574631937/qTcde-Z2_normal.jpg",
+        "username": "ItsCuthulhu",
+        "verified": false
+      },
+      {
+        "id": "777590774959529984",
+        "name": "kipply",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1831950115873157120/43tadGLR_normal.jpg",
+        "username": "kipperrii",
+        "verified": false
+      },
+      {
+        "id": "996858699812626432",
+        "name": "Simonas",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986004474226188288/BNhqzrvG_normal.jpg",
+        "username": "SimonasLTU1",
+        "verified": false
+      },
+      {
+        "id": "3290098895",
+        "name": "changis_k",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1335662634767708161/1hl09_ve_normal.jpg",
+        "username": "changis_k",
+        "verified": false
+      },
+      {
+        "id": "216727067",
+        "name": "Ahmad Awais",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119893417430011904/VDalkMGK_normal.jpg",
+        "username": "MrAhmadAwais",
+        "verified": false
+      },
+      {
+        "id": "1538958292755652616",
+        "name": "Watoryuk",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1538958356248944641/XOkCSFpU_normal.jpg",
+        "username": "Watoryuk1",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2096613844567416983",
+    "next_token": "b26v89c19zqg8o3juezhjgaysu1r5jht5r38ztjj45r3x",
+    "oldest_id": "2095573214768590939",
+    "result_count": 25
+  },
+  "errors": []
+}

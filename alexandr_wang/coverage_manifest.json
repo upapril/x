@@ -1,19 +1,23 @@
 {
   "handle": "alexandr_wang",
   "user_id": "615818451",
-  "packaged_at_shanghai": "2026-11-25T09:42:30.677345+08:00",
+  "packaged_at_shanghai": "2026-12-02T14:54:48.139270+08:00",
   "claim_all_tweets": false,
-  "unique_posts_stored": 1921,
+  "unique_posts_stored": 3762,
   "profile_post_count_at_first_lookup": 3762,
   "profile_not_refetched_day2": true,
+  "profile_not_refetched_day3": true,
+  "profile_not_refetched_day4": true,
+  "profile_not_refetched_day5": true,
+  "profile_not_refetched_day6": true,
   "post_count_is_not_a_missing_count_proof": true,
   "span_utc": [
     "2012-06-23T02:48:05.000Z",
-    "2026-11-23T04:21:30.000Z"
+    "2026-12-02T05:40:17.000Z"
   ],
   "span_shanghai": [
     "2012-06-23 10:48:05 GMT+8",
-    "2026-11-23 12:21:30 GMT+8"
+    "2026-12-02 13:40:17 GMT+8"
   ],
   "years_utc": {
     "2012": 1,
@@ -26,28 +30,28 @@
     "2021": 164,
     "2022": 288,
     "2023": 352,
-    "2024": 50,
-    "2025": 75,
-    "2026": 161
+    "2024": 345,
+    "2025": 152,
+    "2026": 1630
   },
   "types": {
-    "original": 734,
-    "repost": 300,
-    "reply": 651,
-    "quote": 236
+    "reply": 1316,
+    "repost": 567,
+    "quote": 884,
+    "original": 995
   },
   "earliest": {
     "id": "216361960667754498",
-    "url": "https://x.com/alexandr_wang/status/216361960667754498"
+    "created_at_utc": "2012-06-23T02:48:05.000Z",
+    "created_at_shanghai": "2012-06-23 10:48:05 GMT+8"
   },
   "latest": {
-    "id": "2124719968499777546",
-    "url": "https://x.com/alexandr_wang/status/2124719968499777546"
+    "id": "2128001284838220015",
+    "created_at_utc": "2026-12-02T05:40:17.000Z",
+    "created_at_shanghai": "2026-12-02 13:40:17 GMT+8"
   },
   "expand_job_status_counts": {
-    "exhausted": 109,
-    "pending": 35,
-    "not_proven_exhausted": 1
+    "exhausted": 147
   },
   "windows": [
     {
@@ -62,6 +66,7 @@
       "pages_fetched": 1,
       "posts_returned": 0,
       "posts_added": 0,
+      "last_input_token": null,
       "last_span": [
         null,
         null
@@ -2964,10 +2969,24 @@
       "start_time": "2024-01-01T00:00:00Z",
       "end_time": "2024-02-01T00:00:00Z",
       "next_token": null,
-      "status": "pending",
-      "pages_fetched": 0,
-      "posts_returned": 0,
-      "posts_added": 0
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 14,
+      "posts_added": 14,
+      "last_input_token": "b26v89c19zqg8o3fr5ndfg7s8grrkag3cx3eray6mi3r1",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2024-01-01T00:00:00Z",
+        "end_time": "2024-02-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fr5ndfg7s8grrkag3cx3eray6mi3r1",
+        "window_label": "2024-01"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "alexandr_wang",
@@ -2977,10 +2996,24 @@
       "start_time": "2024-02-01T00:00:00Z",
       "end_time": "2024-03-01T00:00:00Z",
       "next_token": null,
-      "status": "pending",
-      "pages_fetched": 0,
-      "posts_returned": 0,
-      "posts_added": 0
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 15,
+      "posts_added": 15,
+      "last_input_token": "b26v89c19zqg8o3fr5qe1cu4vz03xfy8j7a2asy4sw6t9",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2024-02-01T00:00:00Z",
+        "end_time": "2024-03-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fr5qe1cu4vz03xfy8j7a2asy4sw6t9",
+        "window_label": "2024-02"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "alexandr_wang",
@@ -2990,10 +3023,24 @@
       "start_time": "2024-03-01T00:00:00Z",
       "end_time": "2024-04-01T00:00:00Z",
       "next_token": null,
-      "status": "pending",
-      "pages_fetched": 0,
-      "posts_returned": 0,
-      "posts_added": 0
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 11,
+      "posts_added": 11,
+      "last_input_token": "b26v89c19zqg8o3fr5tdtf8lutgyyfs0nohs2l8a4lu2l",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2024-03-01T00:00:00Z",
+        "end_time": "2024-04-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fr5tdtf8lutgyyfs0nohs2l8a4lu2l",
+        "window_label": "2024-03"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "alexandr_wang",
@@ -3003,10 +3050,24 @@
       "start_time": "2024-04-01T00:00:00Z",
       "end_time": "2024-05-01T00:00:00Z",
       "next_token": null,
-      "status": "pending",
-      "pages_fetched": 0,
-      "posts_returned": 0,
-      "posts_added": 0
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 7,
+      "posts_added": 7,
+      "last_input_token": "b26v89c19zqg8o3fr5wg46r8ex2fyayo2eukw74phdbwd",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2024-04-01T00:00:00Z",
+        "end_time": "2024-05-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fr5wg46r8ex2fyayo2eukw74phdbwd",
+        "window_label": "2024-04"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "alexandr_wang",
@@ -3016,10 +3077,24 @@
       "start_time": "2024-05-01T00:00:00Z",
       "end_time": "2024-06-01T00:00:00Z",
       "next_token": null,
-      "status": "pending",
-      "pages_fetched": 0,
-      "posts_returned": 0,
-      "posts_added": 0
+      "status": "exhausted",
+      "pages_fetched": 5,
+      "posts_returned": 88,
+      "posts_added": 88,
+      "last_input_token": "b26v89c19zqg8o3fr5ze7e8jeim0p16z6v8qqa00a66pp",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2024-05-01T00:00:00Z",
+        "end_time": "2024-06-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fr5ze7e8jeim0p16z6v8qqa00a66pp",
+        "window_label": "2024-05"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "alexandr_wang",
@@ -3029,10 +3104,24 @@
       "start_time": "2024-06-01T00:00:00Z",
       "end_time": "2024-07-01T00:00:00Z",
       "next_token": null,
-      "status": "pending",
-      "pages_fetched": 0,
-      "posts_returned": 0,
-      "posts_added": 0
+      "status": "exhausted",
+      "pages_fetched": 4,
+      "posts_returned": 54,
+      "posts_added": 29,
+      "last_input_token": "b26v89c19zqg8o3fr62fo58p51f259qkwb9jpa5ytbrst",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2024-06-01T00:00:00Z",
+        "end_time": "2024-07-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fr62fo58p51f259qkwb9jpa5ytbrst",
+        "window_label": "2024-06"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "alexandr_wang",
@@ -3042,10 +3131,24 @@
       "start_time": "2024-07-01T00:00:00Z",
       "end_time": "2024-08-01T00:00:00Z",
       "next_token": null,
-      "status": "pending",
-      "pages_fetched": 0,
-      "posts_returned": 0,
-      "posts_added": 0
+      "status": "exhausted",
+      "pages_fetched": 3,
+      "posts_returned": 47,
+      "posts_added": 47,
+      "last_input_token": "b26v89c19zqg8o3frqlv6fvahjn7u609kurnepfraburh",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2024-07-01T00:00:00Z",
+        "end_time": "2024-08-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3frqlv6fvahjn7u609kurnepfraburh",
+        "window_label": "2024-07"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "alexandr_wang",
@@ -3055,10 +3158,24 @@
       "start_time": "2024-08-01T00:00:00Z",
       "end_time": "2024-09-01T00:00:00Z",
       "next_token": null,
-      "status": "pending",
-      "pages_fetched": 0,
-      "posts_returned": 0,
-      "posts_added": 0
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 22,
+      "posts_added": 22,
+      "last_input_token": "b26v89c19zqg8o3frqovsacbaa88uthxqa731dbcimu0t",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2024-08-01T00:00:00Z",
+        "end_time": "2024-09-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3frqovsacbaa88uthxqa731dbcimu0t",
+        "window_label": "2024-08"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "alexandr_wang",
@@ -3068,10 +3185,24 @@
       "start_time": "2024-09-01T00:00:00Z",
       "end_time": "2024-10-01T00:00:00Z",
       "next_token": null,
-      "status": "pending",
-      "pages_fetched": 0,
-      "posts_returned": 0,
-      "posts_added": 0
+      "status": "exhausted",
+      "pages_fetched": 3,
+      "posts_returned": 42,
+      "posts_added": 42,
+      "last_input_token": "b26v89c19zqg8o3frqurz1zoc6bjxbsznvp8uakhwkb5p",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2024-09-01T00:00:00Z",
+        "end_time": "2024-10-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3frqurz1zoc6bjxbsznvp8uakhwkb5p",
+        "window_label": "2024-09"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "alexandr_wang",
@@ -3081,10 +3212,24 @@
       "start_time": "2024-10-01T00:00:00Z",
       "end_time": "2024-11-01T00:00:00Z",
       "next_token": null,
-      "status": "pending",
-      "pages_fetched": 0,
-      "posts_returned": 0,
-      "posts_added": 0
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 10,
+      "posts_added": 10,
+      "last_input_token": "b26v89c19zqg8o3frqxrr073gc5msqsixtnb1eta8yd19",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2024-10-01T00:00:00Z",
+        "end_time": "2024-11-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3frqxrr073gc5msqsixtnb1eta8yd19",
+        "window_label": "2024-10"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "alexandr_wang",
@@ -3094,10 +3239,24 @@
       "start_time": "2024-11-01T00:00:00Z",
       "end_time": "2024-12-01T00:00:00Z",
       "next_token": null,
-      "status": "pending",
-      "pages_fetched": 0,
-      "posts_returned": 0,
-      "posts_added": 0
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 13,
+      "posts_added": 10,
+      "last_input_token": "b26v89c19zqg8o3frr0rxxlzf7uygs1x74e6ee5i1v8u5",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2024-11-01T00:00:00Z",
+        "end_time": "2024-12-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3frr0rxxlzf7uygs1x74e6ee5i1v8u5",
+        "window_label": "2024-11"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "alexandr_wang",
@@ -3107,10 +3266,24 @@
       "start_time": "2024-12-01T00:00:00Z",
       "end_time": "2025-01-01T00:00:00Z",
       "next_token": null,
-      "status": "pending",
-      "pages_fetched": 0,
-      "posts_returned": 0,
-      "posts_added": 0
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 22,
+      "posts_added": 0,
+      "last_input_token": "b26v89c19zqg8o3frr3ttjiyh2q6q1zlb80z7sm4xq0sd",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2024-12-01T00:00:00Z",
+        "end_time": "2025-01-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3frr3ttjiyh2q6q1zlb80z7sm4xq0sd",
+        "window_label": "2024-12"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "alexandr_wang",
@@ -3120,10 +3293,24 @@
       "start_time": "2025-01-01T00:00:00Z",
       "end_time": "2025-02-01T00:00:00Z",
       "next_token": null,
-      "status": "pending",
-      "pages_fetched": 0,
-      "posts_returned": 0,
-      "posts_added": 0
+      "status": "exhausted",
+      "pages_fetched": 3,
+      "posts_returned": 35,
+      "posts_added": 35,
+      "last_input_token": "b26v89c19zqg8o3frr6tldej0o1m3dhfvh62kdl5mewsd",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2025-01-01T00:00:00Z",
+        "end_time": "2025-02-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3frr6tldej0o1m3dhfvh62kdl5mewsd",
+        "window_label": "2025-01"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "alexandr_wang",
@@ -3133,10 +3320,24 @@
       "start_time": "2025-02-01T00:00:00Z",
       "end_time": "2025-03-01T00:00:00Z",
       "next_token": null,
-      "status": "pending",
-      "pages_fetched": 0,
-      "posts_returned": 0,
-      "posts_added": 0
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 24,
+      "posts_added": 24,
+      "last_input_token": "b26v89c19zqg8o3frr9sj6sjtqutrua7m39ggjg9gx7ct",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2025-02-01T00:00:00Z",
+        "end_time": "2025-03-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3frr9sj6sjtqutrua7m39ggjg9gx7ct",
+        "window_label": "2025-02"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "alexandr_wang",
@@ -3146,10 +3347,24 @@
       "start_time": "2025-03-01T00:00:00Z",
       "end_time": "2025-04-01T00:00:00Z",
       "next_token": null,
-      "status": "pending",
-      "pages_fetched": 0,
-      "posts_returned": 0,
-      "posts_added": 0
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 15,
+      "posts_added": 15,
+      "last_input_token": "b26v89c19zqg8o3frrcsb4woaqtx9vytma0szkgafad8d",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2025-03-01T00:00:00Z",
+        "end_time": "2025-04-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3frrcsb4woaqtx9vytma0szkgafad8d",
+        "window_label": "2025-03"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "alexandr_wang",
@@ -3159,10 +3374,24 @@
       "start_time": "2025-04-01T00:00:00Z",
       "end_time": "2025-05-01T00:00:00Z",
       "next_token": null,
-      "status": "pending",
-      "pages_fetched": 0,
-      "posts_returned": 0,
-      "posts_added": 0
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 16,
+      "posts_added": 1,
+      "last_input_token": "b26v89c19zqg8o3fsbw9i8ben75s5sbeb52h4e7rr70xp",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2025-04-01T00:00:00Z",
+        "end_time": "2025-05-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fsbw9i8ben75s5sbeb52h4e7rr70xp",
+        "window_label": "2025-04"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "alexandr_wang",
@@ -3172,10 +3401,24 @@
       "start_time": "2025-05-01T00:00:00Z",
       "end_time": "2025-06-01T00:00:00Z",
       "next_token": null,
-      "status": "pending",
-      "pages_fetched": 0,
-      "posts_returned": 0,
-      "posts_added": 0
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 9,
+      "posts_added": 0,
+      "last_input_token": "b26v89c19zqg8o3fsbz9p5r6tahyxkc0lgw31icm6qttp",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2025-05-01T00:00:00Z",
+        "end_time": "2025-06-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fsbz9p5r6tahyxkc0lgw31icm6qttp",
+        "window_label": "2025-05"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "alexandr_wang",
@@ -3185,10 +3428,24 @@
       "start_time": "2025-06-01T00:00:00Z",
       "end_time": "2025-07-01T00:00:00Z",
       "next_token": null,
-      "status": "pending",
-      "pages_fetched": 0,
-      "posts_returned": 0,
-      "posts_added": 0
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 5,
+      "posts_added": 2,
+      "last_input_token": "b26v89c19zqg8o3fsc29hcfpyaf98u41s9gpve0b7r2il",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2025-06-01T00:00:00Z",
+        "end_time": "2025-07-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fsc29hcfpyaf98u41s9gpve0b7r2il",
+        "window_label": "2025-06"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "alexandr_wang",
@@ -3198,10 +3455,24 @@
       "start_time": "2025-07-01T00:00:00Z",
       "end_time": "2025-08-01T00:00:00Z",
       "next_token": null,
-      "status": "pending",
-      "pages_fetched": 0,
-      "posts_returned": 0,
-      "posts_added": 0
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 7,
+      "posts_added": 0,
+      "last_input_token": "b26v89c19zqg8o3fsc59oby4tqp5b6hqak9p3yazmksql",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2025-07-01T00:00:00Z",
+        "end_time": "2025-08-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fsc59oby4tqp5b6hqak9p3yazmksql",
+        "window_label": "2025-07"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "alexandr_wang",
@@ -3211,10 +3482,24 @@
       "start_time": "2025-08-01T00:00:00Z",
       "end_time": "2025-09-01T00:00:00Z",
       "next_token": null,
-      "status": "pending",
-      "pages_fetched": 0,
-      "posts_returned": 0,
-      "posts_added": 0
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 9,
+      "posts_added": 0,
+      "last_input_token": "b26v89c19zqg8o3fscb74e21h205k215or10fs4vzl6rh",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2025-08-01T00:00:00Z",
+        "end_time": "2025-09-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fscb74e21h205k215or10fs4vzl6rh",
+        "window_label": "2025-08"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "alexandr_wang",
@@ -3224,10 +3509,24 @@
       "start_time": "2025-09-01T00:00:00Z",
       "end_time": "2025-10-01T00:00:00Z",
       "next_token": null,
-      "status": "pending",
-      "pages_fetched": 0,
-      "posts_returned": 0,
-      "posts_added": 0
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 13,
+      "posts_added": 0,
+      "last_input_token": "b26v89c19zqg8o3fsce8kjsqrhq14th2575mxkbim4g3h",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2025-09-01T00:00:00Z",
+        "end_time": "2025-10-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fsce8kjsqrhq14th2575mxkbim4g3h",
+        "window_label": "2025-09"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "alexandr_wang",
@@ -3237,10 +3536,24 @@
       "start_time": "2025-10-01T00:00:00Z",
       "end_time": "2025-11-01T00:00:00Z",
       "next_token": null,
-      "status": "pending",
-      "pages_fetched": 0,
-      "posts_returned": 0,
-      "posts_added": 0
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 2,
+      "posts_added": 0,
+      "last_input_token": "b26v89c19zqg8o3fsch7i6pkxp6uwor9xcjntp5x0er25",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2025-10-01T00:00:00Z",
+        "end_time": "2025-11-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fsch7i6pkxp6uwor9xcjntp5x0er25",
+        "window_label": "2025-10"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "alexandr_wang",
@@ -3250,10 +3563,24 @@
       "start_time": "2025-11-01T00:00:00Z",
       "end_time": "2025-12-01T00:00:00Z",
       "next_token": null,
-      "status": "pending",
-      "pages_fetched": 0,
-      "posts_returned": 0,
-      "posts_added": 0
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 8,
+      "posts_added": 0,
+      "last_input_token": "b26v89c19zqg8o3fsck6ux3y06lzhh70sjg8yt5ycmx6l",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2025-11-01T00:00:00Z",
+        "end_time": "2025-12-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3fsck6ux3y06lzhh70sjg8yt5ycmx6l",
+        "window_label": "2025-11"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "alexandr_wang",
@@ -3263,10 +3590,24 @@
       "start_time": "2025-12-01T00:00:00Z",
       "end_time": "2026-01-01T00:00:00Z",
       "next_token": null,
-      "status": "pending",
-      "pages_fetched": 0,
-      "posts_returned": 0,
-      "posts_added": 0
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 9,
+      "posts_added": 0,
+      "last_input_token": "b26v89c19zqg8o3jue8hviuph394tz1xo64g99rp8jzb1",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2025-12-01T00:00:00Z",
+        "end_time": "2026-01-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3jue8hviuph394tz1xo64g99rp8jzb1",
+        "window_label": "2025-12"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "alexandr_wang",
@@ -3276,10 +3617,24 @@
       "start_time": "2026-01-01T00:00:00Z",
       "end_time": "2026-02-01T00:00:00Z",
       "next_token": null,
-      "status": "pending",
-      "pages_fetched": 0,
-      "posts_returned": 0,
-      "posts_added": 0
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 3,
+      "posts_added": 0,
+      "last_input_token": "b26v89c19zqg8o3jue8keiphj6dr290pgfjupv9yff059",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2026-01-01T00:00:00Z",
+        "end_time": "2026-02-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3jue8keiphj6dr290pgfjupv9yff059",
+        "window_label": "2026-01"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "alexandr_wang",
@@ -3289,10 +3644,24 @@
       "start_time": "2026-02-01T00:00:00Z",
       "end_time": "2026-03-01T00:00:00Z",
       "next_token": null,
-      "status": "pending",
-      "pages_fetched": 0,
-      "posts_returned": 0,
-      "posts_added": 0
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 4,
+      "posts_added": 0,
+      "last_input_token": "b26v89c19zqg8o3juebkli6e7frf1b6iyg80uefguszul",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2026-02-01T00:00:00Z",
+        "end_time": "2026-03-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juebkli6e7frf1b6iyg80uefguszul",
+        "window_label": "2026-02"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "alexandr_wang",
@@ -3302,10 +3671,24 @@
       "start_time": "2026-03-01T00:00:00Z",
       "end_time": "2026-04-01T00:00:00Z",
       "next_token": null,
-      "status": "pending",
-      "pages_fetched": 0,
-      "posts_returned": 0,
-      "posts_added": 0
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 4,
+      "posts_added": 0,
+      "last_input_token": "b26v89c19zqg8o3juehjb168dzcn44tahqukyimcatz0d",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2026-03-01T00:00:00Z",
+        "end_time": "2026-04-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juehjb168dzcn44tahqukyimcatz0d",
+        "window_label": "2026-03"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "alexandr_wang",
@@ -3315,10 +3698,24 @@
       "start_time": "2026-04-01T00:00:00Z",
       "end_time": "2026-05-01T00:00:00Z",
       "next_token": null,
-      "status": "pending",
-      "pages_fetched": 0,
-      "posts_returned": 0,
-      "posts_added": 0
+      "status": "exhausted",
+      "pages_fetched": 6,
+      "posts_returned": 119,
+      "posts_added": 111,
+      "last_input_token": "b26v89c19zqg8o3juekgzm614z20aqye51tr7txe371x9",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2026-04-01T00:00:00Z",
+        "end_time": "2026-05-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juekgzm614z20aqye51tr7txe371x9",
+        "window_label": "2026-04"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "alexandr_wang",
@@ -3328,10 +3725,24 @@
       "start_time": "2026-05-01T00:00:00Z",
       "end_time": "2026-06-01T00:00:00Z",
       "next_token": null,
-      "status": "pending",
-      "pages_fetched": 0,
-      "posts_returned": 0,
-      "posts_added": 0
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 13,
+      "posts_added": 0,
+      "last_input_token": "b26v89c19zqg8o3juengbzsx83p19dx15qh5obl3s6hrx",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2026-05-01T00:00:00Z",
+        "end_time": "2026-06-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juengbzsx83p19dx15qh5obl3s6hrx",
+        "window_label": "2026-05"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "alexandr_wang",
@@ -3341,10 +3752,24 @@
       "start_time": "2026-06-01T00:00:00Z",
       "end_time": "2026-07-01T00:00:00Z",
       "next_token": null,
-      "status": "pending",
-      "pages_fetched": 0,
-      "posts_returned": 0,
-      "posts_added": 0
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 4,
+      "posts_added": 0,
+      "last_input_token": "b26v89c19zqg8o3jueqhskg3vwlhyyenpygtoikbni6il",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2026-06-01T00:00:00Z",
+        "end_time": "2026-07-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3jueqhskg3vwlhyyenpygtoikbni6il",
+        "window_label": "2026-06"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "alexandr_wang",
@@ -3354,10 +3779,24 @@
       "start_time": "2026-07-01T00:00:00Z",
       "end_time": "2026-08-01T00:00:00Z",
       "next_token": null,
-      "status": "pending",
-      "pages_fetched": 0,
-      "posts_returned": 0,
-      "posts_added": 0
+      "status": "exhausted",
+      "pages_fetched": 11,
+      "posts_returned": 226,
+      "posts_added": 226,
+      "last_input_token": "b26v89c19zqg8o3juetgqds17j1fq2wcjr1mv49rjg0ot",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2026-07-01T00:00:00Z",
+        "end_time": "2026-08-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juetgqds17j1fq2wcjr1mv49rjg0ot",
+        "window_label": "2026-07"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "alexandr_wang",
@@ -3367,10 +3806,24 @@
       "start_time": "2026-08-01T00:00:00Z",
       "end_time": "2026-09-01T00:00:00Z",
       "next_token": null,
-      "status": "pending",
-      "pages_fetched": 0,
-      "posts_returned": 0,
-      "posts_added": 0
+      "status": "exhausted",
+      "pages_fetched": 6,
+      "posts_returned": 113,
+      "posts_added": 88,
+      "last_input_token": "b26v89c19zqg8o3juewhr9mfpc49862h722d7cp12rqm5",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2026-08-01T00:00:00Z",
+        "end_time": "2026-09-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juewhr9mfpc49862h722d7cp12rqm5",
+        "window_label": "2026-08"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "alexandr_wang",
@@ -3380,10 +3833,24 @@
       "start_time": "2026-09-01T00:00:00Z",
       "end_time": "2026-10-01T00:00:00Z",
       "next_token": null,
-      "status": "pending",
-      "pages_fetched": 0,
-      "posts_returned": 0,
-      "posts_added": 0
+      "status": "exhausted",
+      "pages_fetched": 30,
+      "posts_returned": 688,
+      "posts_added": 662,
+      "last_input_token": "b26v89c19zqg8o3juezh4eyhfjpfqdqafy22qn2sd7bzx",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2026-09-01T00:00:00Z",
+        "end_time": "2026-10-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juezh4eyhfjpfqdqafy22qn2sd7bzx",
+        "window_label": "2026-09"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "alexandr_wang",
@@ -3393,10 +3860,24 @@
       "start_time": "2026-10-01T00:00:00Z",
       "end_time": "2026-11-01T00:00:00Z",
       "next_token": null,
-      "status": "pending",
-      "pages_fetched": 0,
-      "posts_returned": 0,
-      "posts_added": 0
+      "status": "exhausted",
+      "pages_fetched": 16,
+      "posts_returned": 353,
+      "posts_added": 329,
+      "last_input_token": "b26v89c19zqg8o3juzixwamui113iliuep2814y3rsc59",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2026-10-01T00:00:00Z",
+        "end_time": "2026-11-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juzixwamui113iliuep2814y3rsc59",
+        "window_label": "2026-10"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "alexandr_wang",
@@ -3406,10 +3887,24 @@
       "start_time": "2026-11-01T00:00:00Z",
       "end_time": "2026-11-25T00:00:00Z",
       "next_token": null,
-      "status": "pending",
-      "pages_fetched": 0,
-      "posts_returned": 0,
-      "posts_added": 0
+      "status": "exhausted",
+      "pages_fetched": 6,
+      "posts_returned": 92,
+      "posts_added": 42,
+      "last_input_token": "b26v89c19zqg8o3juzly3ed7igbdn8dgp6ioxntu0wxh9",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2026-11-01T00:00:00Z",
+        "end_time": "2026-11-25T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juzly3ed7igbdn8dgp6ioxntu0wxh9",
+        "window_label": "2026-11"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "alexandr_wang",
@@ -3419,12 +3914,26 @@
       "start_time": "2012-06-23T00:00:00Z",
       "end_time": "2015-01-01T00:00:00Z",
       "next_token": null,
-      "status": "not_proven_exhausted",
-      "pages_fetched": 2,
-      "posts_returned": 1,
+      "status": "exhausted",
+      "pages_fetched": 4,
+      "posts_returned": 2,
       "posts_added": 1,
-      "note": "First pass: 1 post on 2012-06-23, next page result_count=0. Treated as exhausted for this query.",
-      "exhaustion_note": "Only one stored post in this window. A later empty page was treated as exhausted in the first pass, but the input pagination token for that empty page was not saved, so exhaustion is not provable. Do not treat as complete. Re-open from start_time if needed."
+      "last_input_token": "1jzu9lk96gu5npvzzaovghxu9ilsl0q9nm5w4syxkz25",
+      "exhaustion_note": "Only one stored post in this window. A later empty page was treated as exhausted in the first pass, but the input pagination token for that empty page was not saved, so exhaustion is not provable. Do not treat as complete. Re-open from start_time if needed.",
+      "day6_reopen_note": "Day-6 reopen from start_time 2012-06-23T00:00:00Z end_time 2015-01-01T00:00:00Z with NO pagination token (prior empty-page input token was never saved). Historical first-pass pages_fetched/posts_added left in place and will increment.",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2012-06-23T00:00:00Z",
+        "end_time": "2015-01-01T00:00:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "1jzu9lk96gu5npvzzaovghxu9ilsl0q9nm5w4syxkz25",
+        "window_label": "2012-2014"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     },
     {
       "handle": "alexandr_wang",
@@ -3438,7 +3947,6 @@
       "pages_fetched": 1,
       "posts_returned": 0,
       "posts_added": 0,
-      "note": "New day2 incremental window, does not reopen exhausted monthly parents; overlaps day1 capture tail for safe dedup.",
       "last_input_token": null,
       "last_request": {
         "query": "from:alexandr_wang",
@@ -3453,76 +3961,75 @@
         null,
         null
       ]
-    }
-  ],
-  "open_or_blocked_windows": [
+    },
     {
       "handle": "alexandr_wang",
       "user_id": "615818451",
-      "label": "2012-2014",
+      "label": "day4-inc-2026-11-25T0035to2359",
       "query": "from:alexandr_wang",
-      "start_time": "2012-06-23T00:00:00Z",
-      "end_time": "2015-01-01T00:00:00Z",
+      "start_time": "2026-11-25T00:35:00Z",
+      "end_time": "2026-11-25T23:59:00Z",
       "next_token": null,
-      "status": "not_proven_exhausted",
+      "status": "exhausted",
+      "pages_fetched": 1,
+      "posts_returned": 0,
+      "posts_added": 0,
+      "last_input_token": null,
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2026-11-25T00:35:00Z",
+        "end_time": "2026-11-25T23:59:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": null,
+        "window_label": "day4-inc-2026-11-25T0035to2359"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "alexandr_wang",
+      "user_id": "615818451",
+      "label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650",
+      "query": "from:alexandr_wang",
+      "start_time": "2026-11-25T23:59:00Z",
+      "end_time": "2026-12-02T06:50:00Z",
+      "next_token": null,
+      "status": "exhausted",
       "pages_fetched": 2,
-      "posts_returned": 1,
-      "posts_added": 1,
-      "note": "First pass: 1 post on 2012-06-23, next page result_count=0. Treated as exhausted for this query.",
-      "exhaustion_note": "Only one stored post in this window. A later empty page was treated as exhausted in the first pass, but the input pagination token for that empty page was not saved, so exhaustion is not provable. Do not treat as complete. Re-open from start_time if needed."
+      "posts_returned": 11,
+      "posts_added": 11,
+      "last_input_token": "b26v89c19zqg8o3juzoya5dbl06sikol9kk6fhtjo18jh",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2026-11-25T23:59:00Z",
+        "end_time": "2026-12-02T06:50:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juzoya5dbl06sikol9kk6fhtjo18jh",
+        "window_label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     }
   ],
-  "pending_window_labels": [
-    "2024-01",
-    "2024-02",
-    "2024-03",
-    "2024-04",
-    "2024-05",
-    "2024-06",
-    "2024-07",
-    "2024-08",
-    "2024-09",
-    "2024-10",
-    "2024-11",
-    "2024-12",
-    "2025-01",
-    "2025-02",
-    "2025-03",
-    "2025-04",
-    "2025-05",
-    "2025-06",
-    "2025-07",
-    "2025-08",
-    "2025-09",
-    "2025-10",
-    "2025-11",
-    "2025-12",
-    "2026-01",
-    "2026-02",
-    "2026-03",
-    "2026-04",
-    "2026-05",
-    "2026-06",
-    "2026-07",
-    "2026-08",
-    "2026-09",
-    "2026-10",
-    "2026-11"
-  ],
+  "open_or_blocked_windows": [],
+  "pending_window_labels": [],
   "calendar_windows_with_no_job_yet": [],
   "coverage_notes": [
-    "True budget stop:75 daily reads remain,0 usable to reserve. No new collection before reset or explicit changed budget. No pending fetched pages.",
-    "Reset Nov26 08:00 Asia/Shanghai. No routine was created here; previous routine fired/deleted itself.",
-    "Continue current saved open dated jobs after reset, then unstarted pending/no-job months. Do not rewalk overlapping recent timeline tokens while monthly coverage is terminal.",
-    "Both new accounts2026 Jan-Nov terminal through captured bounds. TA all2025 terminal. THANK2025 March remains open; other2025 months terminal.",
-    "SF2025 May/June/July and III2026 July/September/Aug01to27 terminal. All Wang2016Dec/2017months and2018Jan-Oct/2019Aug priority tails terminal.",
-    "SF2024 March/June/July/August/September open. TA2024 September/October/November open. THANK2024 April/July open. Tokens/query/bounds copied exactly below.",
-    "Do not open redundant SF pending2026Nov. Never reuse exhausted/stalled parents, including III2026Aug and SF2023Sep/2026Jul. Unproven Wang2012-2014 requires a separately documented coverage audit, not blind parent-token reuse.",
-    "Former calendar no-job list contained17 months before Wang account creation; retained in excluded_precreation_calendar_windows, removed from actionable gap counts. No posts were removed.",
-    "Prior ZIPs immutable. No GitHub writes. PR1 merged main fb75058962f33f1c176f0297e47eb4cfde74d929; parent later uses NEW PR from main, no merge authorization.",
-    "Audited inherited corrections only: literal U+2028 restored in one SF post;3 pinned-post provenance path corrections. See day2_literal_corrections.json.",
-    "Synthesis is selective, source-linked and explicitly partial, not a manual reread of34913 posts. Performance and underlying market facts remain unverified unless explicitly sourced."
+    "Explicitly partial. Day6 finished the five-handle increment and the Wang 2012-2014 reopen on 2026-12-02 afternoon Asia/Shanghai (not a 75-read reserve stop; last footer daily 982 / usable 907).",
+    "Profile lookup lifetime counts are not missing-count proofs. Profiles were not refreshed on day3 or day4.",
+    "Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day6 packaging. Day-3, day-4, and day-5 findings in analysis.md are retained; day-6 addenda cover only newly collected material.",
+    "2026-09 was exhausted on day4 (p30 +662, of which 126 were new). Incremental day4-inc-2026-11-25T0035to2359 was exhausted with 0 new Wang posts. 2012-2014 remains not_proven_exhausted. 17 pre-creation placeholders are excluded, not missing posts. No Meta or Scale leadership page was fetched on day4."
   ],
-  "stopping_reason": "Real live75-read reserve reached; explicitly partial, not all windows exhausted. No pending ingest.",
-  "last_collection_footer": "X reads left for this user: 22 of 30 this minute (resets at 2026-11-25T01:37:00.000Z), 75 of 1000 today (resets at 2026-11-26T00:00:00.000Z)."
+  "stopping_reason": "day6_increment_and_wang_2012_2014_reopen_finished",
+  "last_collection_footer": "X reads left for this user: 29 of 30 this minute (resets at 2026-12-02T06:53:00.000Z), 982 of 1000 today (resets at 2026-12-03T00:00:00.000Z).",
+  "day3_added_vs_day2": 1704,
+  "day4_added_vs_day3": 126,
+  "day5_added_vs_day4": 0,
+  "day6_added_vs_day5": 11
 }

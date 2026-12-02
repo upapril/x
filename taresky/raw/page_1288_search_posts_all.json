@@ -1,0 +1,122 @@
+{
+  "collected_at_utc": "2026-11-27T01:41:18Z",
+  "collected_at_shanghai": "2026-11-27T09:41:18+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "/cursor/stores/user/grok-bot/agents/898997d6-7db9-4848-8f4f-e163f93ec083/assets/01M8DAKNVP3JMRMW05DSHWBYHH.txt",
+  "request": {
+    "query": "from:taresky",
+    "start_time": "2017-11-01T00:00:00Z",
+    "end_time": "2017-12-01T00:00:00Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": "1jzu9lk96gu5npw44egiyzbdux0m8x5h1dsosrj1rq0t",
+    "window_label": "2017-11"
+  },
+  "data": [
+    {
+      "attachments": {
+        "media_keys": [
+          "3_925708837784510466"
+        ]
+      },
+      "author_id": "368245720",
+      "conversation_id": "925708842242994176",
+      "created_at": "2017-11-01T12:59:21.000Z",
+      "edit_history_tweet_ids": [
+        "925708842242994176"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/yMddEZuy8c",
+            "end": 55,
+            "expanded_url": "https://x.com/taresky/status/925708842242994176/photo/1",
+            "media_key": "3_925708837784510466",
+            "start": 32,
+            "url": "https://t.co/yMddEZuy8c"
+          }
+        ]
+      },
+      "id": "925708842242994176",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "text": "“转转” 的 Android 客户端，希望垃圾闲鱼早日被干死。 https://t.co/yMddEZuy8c",
+      "url": "https://x.com/taresky/status/925708842242994176"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "925532793878167552",
+      "created_at": "2017-11-01T01:39:39.000Z",
+      "edit_history_tweet_ids": [
+        "925537789701009408"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "133731293",
+            "start": 0,
+            "username": "humiaozuzu"
+          }
+        ]
+      },
+      "id": "925537789701009408",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@humiaozuzu 上海想吃点辣的，重口的太麻烦了。",
+      "url": "https://x.com/taresky/status/925537789701009408"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "925532793878167552",
+      "created_at": "2017-11-01T01:19:48.000Z",
+      "edit_history_tweet_ids": [
+        "925532793878167552"
+      ],
+      "id": "925532793878167552",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "text": "北京第三天早饭的感慨：在这里想减肥比上海难太多。",
+      "url": "https://x.com/taresky/status/925532793878167552"
+    }
+  ],
+  "includes": {
+    "users": [
+      {
+        "id": "368245720",
+        "name": "𝘁𝗮𝗿𝗲𝘀𝗸𝘆",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1218904499315564544/hdVJuLX-_normal.jpg",
+        "username": "taresky",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "925708842242994176",
+    "next_token": "1jzu9lk96gu5npw44egiup9c9jjhjhivrqq4lqvhysfx",
+    "oldest_id": "925532793878167552",
+    "result_count": 3
+  },
+  "errors": []
+}

@@ -1,0 +1,115 @@
+{
+  "collected_at_utc": "2026-11-27T01:16:15Z",
+  "collected_at_shanghai": "2026-11-27T09:16:15+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "/cursor/stores/user/grok-bot/agents/898997d6-7db9-4848-8f4f-e163f93ec083/assets/01M8D95S7YEYNB4MRFX9HW1GNT.txt",
+  "request": {
+    "query": "from:taresky",
+    "start_time": "2019-06-01T00:00:00Z",
+    "end_time": "2019-07-01T00:00:00Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": "b26v89c19zqg8o3fnlu1d2t0672jplwhxkw1i6or0i4xp",
+    "window_label": "2019-06"
+  },
+  "data": [
+    {
+      "author_id": "368245720",
+      "conversation_id": "1135162861213249536",
+      "created_at": "2019-06-02T14:10:08.000Z",
+      "edit_history_tweet_ids": [
+        "1135186843635314688"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 8,
+            "id": "1586998626223796224",
+            "start": 0,
+            "username": "Jellxyz"
+          }
+        ]
+      },
+      "id": "1135186843635314688",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@Jellxyz 毕竟过了18岁。",
+      "url": "https://x.com/taresky/status/1135186843635314688"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1135162861213249536",
+      "created_at": "2019-06-02T12:34:51.000Z",
+      "edit_history_tweet_ids": [
+        "1135162861213249536"
+      ],
+      "id": "1135162861213249536",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "手机落在滴滴上，10分钟后发现了，最终寻回，全程只紧张了30秒。看来滴滴给我很大的安全感？",
+      "url": "https://x.com/taresky/status/1135162861213249536"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "1135082701864677376",
+      "created_at": "2019-06-02T10:12:32.000Z",
+      "edit_history_tweet_ids": [
+        "1135127047133466624"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "197405973",
+            "start": 0,
+            "username": "Se7en_YXS"
+          }
+        ]
+      },
+      "id": "1135127047133466624",
+      "lang": "ja",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "@Se7en_YXS 丑！",
+      "url": "https://x.com/taresky/status/1135127047133466624"
+    }
+  ],
+  "includes": {
+    "users": [
+      {
+        "id": "368245720",
+        "name": "𝘁𝗮𝗿𝗲𝘀𝗸𝘆",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1218904499315564544/hdVJuLX-_normal.jpg",
+        "username": "taresky",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "1135186843635314688",
+    "next_token": "b26v89c19zqg8o3fnlu1cwd114pc49sdie5bka3mzn2bh",
+    "oldest_id": "1135127047133466624",
+    "result_count": 3
+  },
+  "errors": []
+}
