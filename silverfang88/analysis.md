@@ -55,3 +55,9 @@ The SEPA “never average down” versus “越跌越买” conflict recorded on
 Day6 added **36** posts, all from the exhausted increment `day6-inc-2026-11-25T2359-to-2026-12-02T0650` (2026-11-26T03:06:57Z–2026-12-02T02:26:05Z; 26 original, 9 quote, 1 reply). The 19,857 day5 posts and prior findings are unchanged. UTC 2026 year count is now 3,265.
 
 The new material includes a travel-culture essay, comments on Buffett’s death and planned donations, and dated pre-market notes such as “开始走逼空剧本了,” “之前仓位都打满了 也都套了,” and “这波赚了我就撤杠杆了.” Those are **explicit dated commentary**, not a new standing rule, sizing method, or backtest. No risk percents are invented here. The earlier “越跌越买” slogan documented on day3 is not restated or retracted in this increment. The stalled 2023-09 and 2026-07 parents were not reused; the pending 2026-11 window was not opened.
+
+## Day-7 addendum (6 Dec 2026, Asia/Shanghai)
+
+Day7 added **52** posts, all from the exhausted increment `day7-inc-2026-12-02T0650-to-2026-12-06T1250` (2026-12-02T07:00:26Z–2026-12-06T04:01:47Z; 30 original, 16 quote, 6 reply). The 19,893 day6 posts and prior findings are unchanged.
+
+New dated commentary includes Anthropic/quantum-crypto and ETF-redemption speculation, a “比特币短期没有底部 不要抄底” warning, and a reply that he “梭哈了谷歌” while saying he would not call crypto. Those are **explicit dated commentary**, not a new standing rule, sizing method, or backtest. No risk percents are invented here. The earlier “越跌越买” slogan is not restated or retracted in this increment. Stalled parents were not reused; the pending 2026-11 window was not opened.

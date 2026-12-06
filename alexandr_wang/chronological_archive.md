@@ -1,7 +1,20 @@
 # @alexandr_wang chronological index
 
-3762 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+3775 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2129313212281839701` | 2026-12-06 04:33:25 GMT+8 | quote | https://x.com/alexandr_wang/status/2129313212281839701 | the reception to the muse charm has been spectacular!!  obviously this is a first device and there’s a lot to improve, but really excited to see everyone liking
+- `2128899141518623106` | 2026-12-05 01:08:03 GMT+8 | quote | https://x.com/alexandr_wang/status/2128899141518623106 | you have got to be kidding me… https://t.co/k3kmVaYryk https://t.co/zZHVKTNQYw
+- `2128890294150300148` | 2026-12-05 00:32:53 GMT+8 | original | https://x.com/alexandr_wang/status/2128890294150300148 | “all press is good press, alex”  the press: https://t.co/kWg03bPk2g
+- `2128575376754667619` | 2026-12-04 03:41:31 GMT+8 | quote | https://x.com/alexandr_wang/status/2128575376754667619 | muse charm is the most delightful little camera 📸 ♥️ https://t.co/oasfBgjANE
+- `2128571619237138797` | 2026-12-04 03:26:35 GMT+8 | quote | https://x.com/alexandr_wang/status/2128571619237138797 | the early birds are loving the muse charm!  excited to keep improving it for everyone! https://t.co/obVLBUWsKQ
+- `2128571464567947761` | 2026-12-04 03:25:58 GMT+8 | quote | https://x.com/alexandr_wang/status/2128571464567947761 | look at that little thang  you know you want one https://t.co/tR7QuGldj7
+- `2128571329943334950` | 2026-12-04 03:25:26 GMT+8 | quote | https://x.com/alexandr_wang/status/2128571329943334950 | lots of fun little details in the muse charm ♥️ https://t.co/6dnz7jvrqe
+- `2128570734620651734` | 2026-12-04 03:23:04 GMT+8 | repost | https://x.com/alexandr_wang/status/2128570734620651734 | RT @ai_insider_leak: Many people are misconstruing a few of the points in my earlier post, partly because I was limited by the character co…
+- `2128536818081755305` | 2026-12-04 01:08:18 GMT+8 | original | https://x.com/alexandr_wang/status/2128536818081755305 | 🚨 MUSE LAUNCH ALERT 🚨  bom dia brasil, muse is live!! 🇧🇷 keep it away from the caipirinhas 🍸 https://t.co/hObLVKWlhu
+- `2128377922230870471` | 2026-12-03 14:36:54 GMT+8 | quote | https://x.com/alexandr_wang/status/2128377922230870471 | many are saying https://t.co/QW8OKkaapF
+- `2128179623368466822` | 2026-12-03 01:28:56 GMT+8 | reply | https://x.com/alexandr_wang/status/2128179623368466822 | @TheJoeJett why hello
+- `2128163426531000549` | 2026-12-03 00:24:34 GMT+8 | original | https://x.com/alexandr_wang/status/2128163426531000549 | hello internet i would like to find my spotify wrapped audio twin pls https://t.co/KYizLoS81R
+- `2128163274537709703` | 2026-12-03 00:23:58 GMT+8 | original | https://x.com/alexandr_wang/status/2128163274537709703 | hello internet i would like to find my spotify wrapped audio twin pls  do ur thing!! https://t.co/OdRJaEY1qe
 - `2128001284838220015` | 2026-12-02 13:40:17 GMT+8 | reply | https://x.com/alexandr_wang/status/2128001284838220015 | @BEBischof too late mfers
 - `2127966224776859969` | 2026-12-02 11:20:58 GMT+8 | repost | https://x.com/alexandr_wang/status/2127966224776859969 | RT @0xtigs: many such cases  ever wonder how ur canonical random YC data company with 0 expertise hits 100M ARR out of the gate with no pro…
 - `2127966215427809693` | 2026-12-02 11:20:56 GMT+8 | repost | https://x.com/alexandr_wang/status/2127966215427809693 | RT @deanwball: This is distillation with higher transaction costs. It seems clear to me that USG should look into it, particularly to the e…

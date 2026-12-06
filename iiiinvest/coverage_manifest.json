@@ -1,35 +1,36 @@
 {
   "handle": "iiiinvest",
   "user_id": "1589763597705437184",
-  "packaged_at_shanghai": "2026-12-02T14:54:48.139270+08:00",
+  "packaged_at_shanghai": "2026-12-06T21:01:05.643859+08:00",
   "claim_all_tweets": false,
-  "unique_posts_stored": 4900,
+  "unique_posts_stored": 4915,
   "profile_post_count_at_first_lookup": 4858,
   "profile_not_refetched_day2": true,
   "profile_not_refetched_day3": true,
   "profile_not_refetched_day4": true,
   "profile_not_refetched_day5": true,
   "profile_not_refetched_day6": true,
+  "profile_not_refetched_day7": true,
   "post_count_is_not_a_missing_count_proof": true,
   "span_utc": [
     "2022-11-22T08:48:28.000Z",
-    "2026-12-02T01:17:08.000Z"
+    "2026-12-06T09:56:00.000Z"
   ],
   "span_shanghai": [
     "2022-11-22 16:48:28 GMT+8",
-    "2026-12-02 09:17:08 GMT+8"
+    "2026-12-06 17:56:00 GMT+8"
   ],
   "years_utc": {
     "2022": 408,
     "2023": 37,
     "2024": 21,
     "2025": 207,
-    "2026": 4227
+    "2026": 4242
   },
   "types": {
-    "reply": 2558,
-    "original": 1637,
-    "quote": 661,
+    "quote": 663,
+    "original": 1644,
+    "reply": 2564,
     "repost": 44
   },
   "earliest": {
@@ -38,12 +39,12 @@
     "created_at_shanghai": "2022-11-22 16:48:28 GMT+8"
   },
   "latest": {
-    "id": "2127935061916110897",
-    "created_at_utc": "2026-12-02T01:17:08.000Z",
-    "created_at_shanghai": "2026-12-02 09:17:08 GMT+8"
+    "id": "2129515190131786022",
+    "created_at_utc": "2026-12-06T09:56:00.000Z",
+    "created_at_shanghai": "2026-12-06 17:56:00 GMT+8"
   },
   "expand_job_status_counts": {
-    "exhausted": 52,
+    "exhausted": 53,
     "pagination_stalled": 1
   },
   "windows": [
@@ -1396,7 +1397,8 @@
       "last_span": [
         null,
         null
-      ]
+      ],
+      "note": "Subwindow after 2026-08 pagination_stalled. Do not reuse stalled token. end_time is oldest timestamp of the duplicate stalled page."
     },
     {
       "handle": "iiiinvest",
@@ -1423,7 +1425,8 @@
       "last_span": [
         null,
         null
-      ]
+      ],
+      "note": "New day2 incremental window, does not reopen exhausted monthly parents; overlaps day1 capture tail for safe dedup."
     },
     {
       "handle": "iiiinvest",
@@ -1477,7 +1480,36 @@
       "last_span": [
         null,
         null
-      ]
+      ],
+      "note": "Day-6 increment; 1-second inclusive overlap with exhausted day4-inc ending 2026-11-25T23:59:00Z; dedup drops repeats. Do not reopen prior increment through 2026-11-25T00:35:00Z or day4-inc-2026-11-25T0035to2359."
+    },
+    {
+      "handle": "iiiinvest",
+      "user_id": "1589763597705437184",
+      "label": "day7-inc-2026-12-02T0650-to-2026-12-06T1250",
+      "query": "from:iiiinvest",
+      "start_time": "2026-12-02T06:50:00Z",
+      "end_time": "2026-12-06T12:50:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 15,
+      "posts_added": 15,
+      "last_input_token": "b26v89c19zqg8o3juzoyp6pt1d21utpifhrvux41am6pp",
+      "last_request": {
+        "query": "from:iiiinvest",
+        "start_time": "2026-12-02T06:50:00Z",
+        "end_time": "2026-12-06T12:50:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juzoyp6pt1d21utpifhrvux41am6pp",
+        "window_label": "day7-inc-2026-12-02T0650-to-2026-12-06T1250"
+      },
+      "last_span": [
+        null,
+        null
+      ],
+      "note": "Day-7 increment; 1-second inclusive overlap with exhausted day6-inc ending 2026-12-02T06:50:00Z; dedup drops repeats. Do not reopen day6-inc or earlier exhausted windows. Do not walk deferred timeline-recent cursors."
     }
   ],
   "open_or_blocked_windows": [
@@ -1485,29 +1517,28 @@
       "handle": "iiiinvest",
       "label": "2026-08",
       "status": "pagination_stalled",
-      "next_token": "b26v89c19zqg8o3juezgoudctnrq3quemi6wf56f1d5dp",
-      "note": "Never reuse. Child 2026-08-01to27 already exhausted."
+      "next_token": "b26v89c19zqg8o3juezgoudctnrq3quemi6wf56f1d5dp"
     },
     {
       "handle": "iiiinvest",
       "label": "2026-08",
       "status": "pagination_stalled",
-      "next_token": "b26v89c19zqg8o3juezgp0sqjwdnag097te7ltdd0hzlp",
-      "note": "Never reuse. Child 2026-08-01to27 already exhausted."
+      "next_token": "b26v89c19zqg8o3juezgp0sqjwdnag097te7ltdd0hzlp"
     }
   ],
   "pending_window_labels": [],
   "calendar_windows_with_no_job_yet": [],
   "coverage_notes": [
-    "Explicitly partial. Day6 finished the five-handle increment and the Wang 2012-2014 reopen on 2026-12-02 afternoon Asia/Shanghai (not a 75-read reserve stop; last footer daily 982 / usable 907).",
+    "Explicitly partial. Day7 finished the five-handle forward increment on 2026-12-06 evening Asia/Shanghai (not a 75-read reserve stop; last footer daily 986 / usable 911).",
     "Profile lookup lifetime counts are not missing-count proofs. Profiles were not refreshed on day3 or day4.",
-    "Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day6 packaging. Day-3, day-4, and day-5 findings in analysis.md are retained; day-6 addenda cover only newly collected material.",
+    "Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day7 packaging. Day-3 through day-6 findings in analysis.md are retained; day-7 addenda cover only newly collected material.",
     "Never reuse stalled 2026-08 parent tokens. Incremental day4-inc-2026-11-25T0035to2359 was exhausted (+3 posts). Previously walked monthly jobs remain exhausted."
   ],
-  "stopping_reason": "day6_increment_and_wang_2012_2014_reopen_finished",
-  "last_collection_footer": "X reads left for this user: 29 of 30 this minute (resets at 2026-12-02T06:53:00.000Z), 982 of 1000 today (resets at 2026-12-03T00:00:00.000Z).",
+  "stopping_reason": "day7_increment_finished",
+  "last_collection_footer": "X reads left for this user: 29 of 30 this minute (resets at 2026-12-06T13:00:00.000Z), 986 of 1000 today (resets at 2026-12-07T00:00:00.000Z).",
   "day3_added_vs_day2": 138,
   "day4_added_vs_day3": 3,
   "day5_added_vs_day4": 0,
-  "day6_added_vs_day5": 47
+  "day6_added_vs_day5": 47,
+  "day7_added_vs_day6": 15
 }

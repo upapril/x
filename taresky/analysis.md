@@ -62,3 +62,9 @@ This slice is personal and tech/culture commentary (VPN/Twitter access, jailbrea
 Day6 added **25** posts, all from the exhausted increment `day6-inc-2026-11-25T2359-to-2026-12-02T0650` (2026-11-26T01:20:07Z–2026-12-01T10:54:44Z; 15 reply, 7 quote, 3 original). The 33,276 day5 posts and day-3/4/5 findings are unchanged. UTC 2026 year count is now 3,147.
 
 The increment is mostly short replies and quotes: a jab at “投资网红” and “仅退款,” a note that “各渠道的 usdc redeem 免费额度都在收紧,” and routine conversation. None of this is a new trading rule, sizing method, backtest, or risk percent. The deferred timeline-recent cursor `7140dibdnow9c7btwp0gm9gqgrurrob7n4a5eytlynzg0` was not walked.
+
+## Day-7 addendum (6 Dec 2026, Asia/Shanghai)
+
+Day7 added **35** posts, all from the exhausted increment `day7-inc-2026-12-02T0650-to-2026-12-06T1250` (2026-12-03T02:19:58Z–2026-12-06T12:27:48Z; 22 reply, 7 original, 6 quote). The 33,301 day6 posts and earlier findings are unchanged.
+
+The increment is mostly short replies and quotes, including a Buffett-memory aside and a joking “我梭哈.” None of this is a new trading rule, sizing method, backtest, or risk percent. The deferred timeline-recent cursor was not walked.

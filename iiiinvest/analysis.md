@@ -57,3 +57,9 @@ The new posts describe a 25 Nov 2026 semiconductor selloff (SOXL “从盘前42�
 Day6 added **47** posts, all from the exhausted increment `day6-inc-2026-11-25T2359-to-2026-12-02T0650` (2026-11-26T00:36:12Z–2026-12-02T01:17:08Z; 29 reply, 11 original, 7 quote). The 4,853 day5 posts and the documented “越跌越买 / 越跌越补” language stay in force; none of the new posts restates or retracts that slogan. UTC 2026 year count is now 4,227.
 
 New originals include a 2 Dec 2026 note on Buffett’s death and “借价值投资之名的掮客,” and a 1 Dec 2026 tape comment “空头不停，上涨不止…这时候最忌乱动.” Those are dated market comments, not a revised averaging doctrine and not a backtest. Keep the day3 contrast with SEPA’s “never average down” explicit; do not declare a winner. Self-reported P&L is not a verified edge. The stalled 2026-08 parents were not reused.
+
+## Day-7 addendum (6 Dec 2026, Asia/Shanghai)
+
+Day7 added **15** posts, all from the exhausted increment `day7-inc-2026-12-02T0650-to-2026-12-06T1250` (2026-12-02T07:53:22Z–2026-12-06T09:56:00Z; 7 original, 6 reply, 2 quote). The 4,900 day6 posts and the documented “越跌越买 / 越跌越补” language stay in force; none of the new posts restates or retracts that slogan.
+
+New material includes rebound/建仓 plan notes, a Buffett “能睡得着觉的投资” line, and a 5 Dec 2026 note that bitcoin “跌到4万了.” Those are dated market comments, not a revised averaging doctrine and not a backtest. Keep the day3 contrast with SEPA’s “never average down” explicit; do not declare a winner. Self-reported P&L is not a verified edge. Stalled 2026-08 parents were not reused.

@@ -59,3 +59,9 @@ Day6 added **11** posts, all from the exhausted increment `day6-inc-2026-11-25T2
 The new posts are operator/product and industry commentary (a Muse Charm order note; a Scale AI CFO welcome repost; short replies and quotes). **@alexandr_wang remains an operator, not a presumed trader**, and is not placed in the trader comparison. No new trading rules, risk percents, or backtests are invented from this increment.
 
 The previously unproven 2012-2014 window (`start_time` 2012-06-23T00:00:00Z, `end_time` 2015-01-01T00:00:00Z) was reopened with **no pagination token**. The first page returned the already-stored 2012-06-23T02:48:05Z post (dedup added=0) and next_token `1jzu9lk96gu5npvzzaovghxu9ilsl0q9nm5w4syxkz25` (unusual `1jzu9lk...` prefix, followed exactly). The follow-up page was a true terminal (`result_count` 0, no next_token). The window is now exhausted; 0 new unique posts were added from the reopen. The 17 pre-creation placeholders stay excluded, not missing posts. The 2012 year count remains 1.
+
+## Day-7 addendum (6 Dec 2026, Asia/Shanghai)
+
+Day7 added **13** posts, all from the exhausted increment `day7-inc-2026-12-02T0650-to-2026-12-06T1250` (2026-12-02T16:23:58Z–2026-12-05T20:33:25Z; 7 quote, 4 original, 1 repost, 1 reply). The 3,762 day6 posts are retained.
+
+The new posts are operator/product commentary (Muse Charm reception and camera notes; press reactions). **@alexandr_wang remains an operator, not a presumed trader**, and is not placed in the trader comparison. No new trading rules, risk percents, or backtests are invented. Wang 2012-2014 was left exhausted and was not reopened.

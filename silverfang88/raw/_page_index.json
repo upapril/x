@@ -41746,8 +41746,118 @@
       "type_counts": {},
       "errors_count": 0,
       "collected_at_utc": "2026-12-02T06:49:29Z"
+    },
+    {
+      "page": 928,
+      "file": "page_0928_search_posts_all.json",
+      "tool": "search_posts_all",
+      "result_count": 25,
+      "returned": 25,
+      "added": 25,
+      "duplicates_in_page": 0,
+      "newest_id": "2129426046936338569",
+      "oldest_id": "2128886562838728993",
+      "newest_created_at": "2026-12-06T04:01:47.000Z",
+      "oldest_created_at": "2026-12-04T16:18:04.000Z",
+      "next_token": "b26v89c19zqg8o3juzoypnt496fpcoypyni1aq521kby5",
+      "input_token": null,
+      "query": "from:silverfang88",
+      "start_time": "2026-12-02T06:50:00Z",
+      "end_time": "2026-12-06T12:50:00Z",
+      "window_label": "day7-inc-2026-12-02T0650-to-2026-12-06T1250",
+      "type_counts": {
+        "original": 12,
+        "quote": 8,
+        "reply": 5
+      },
+      "errors_count": 0,
+      "collected_at_utc": "2026-12-06T12:57:01Z"
+    },
+    {
+      "page": 929,
+      "file": "page_0929_search_posts_all.json",
+      "tool": "search_posts_all",
+      "result_count": 23,
+      "returned": 23,
+      "added": 23,
+      "duplicates_in_page": 0,
+      "newest_id": "2128886446799097982",
+      "oldest_id": "2128358866467631395",
+      "newest_created_at": "2026-12-04T16:17:36.000Z",
+      "oldest_created_at": "2026-12-03T05:21:11.000Z",
+      "next_token": "b26v89c19zqg8o3juzoypd4l8ae4crit5opcuen9fz7nh",
+      "input_token": "b26v89c19zqg8o3juzoypnt496fpcoypyni1aq521kby5",
+      "query": "from:silverfang88",
+      "start_time": "2026-12-02T06:50:00Z",
+      "end_time": "2026-12-06T12:50:00Z",
+      "window_label": "day7-inc-2026-12-02T0650-to-2026-12-06T1250",
+      "type_counts": {
+        "original": 15,
+        "quote": 7,
+        "reply": 1
+      },
+      "errors_count": 1,
+      "collected_at_utc": "2026-12-06T12:57:12Z",
+      "errors": [
+        {
+          "detail": "Could not find tweet with referenced_tweets.id: [2128334047273480583].",
+          "parameter": "referenced_tweets.id",
+          "resource_id": "2128334047273480583",
+          "resource_type": "tweet",
+          "title": "Not Found Error",
+          "type": "https://api.x.com/2/problems/resource-not-found",
+          "value": "2128334047273480583"
+        }
+      ]
+    },
+    {
+      "page": 930,
+      "file": "page_0930_search_posts_all.json",
+      "tool": "search_posts_all",
+      "result_count": 4,
+      "returned": 4,
+      "added": 4,
+      "duplicates_in_page": 0,
+      "newest_id": "2128190605876727912",
+      "oldest_id": "2128021454159810870",
+      "newest_created_at": "2026-12-02T18:12:34.000Z",
+      "oldest_created_at": "2026-12-02T07:00:26.000Z",
+      "next_token": "b26v89c19zqg8o3juzoyp6pi4d67sh9r26zm9pgaekqkd",
+      "input_token": "b26v89c19zqg8o3juzoypd4l8ae4crit5opcuen9fz7nh",
+      "query": "from:silverfang88",
+      "start_time": "2026-12-02T06:50:00Z",
+      "end_time": "2026-12-06T12:50:00Z",
+      "window_label": "day7-inc-2026-12-02T0650-to-2026-12-06T1250",
+      "type_counts": {
+        "quote": 1,
+        "original": 3
+      },
+      "errors_count": 0,
+      "collected_at_utc": "2026-12-06T12:57:23Z"
+    },
+    {
+      "page": 931,
+      "file": "page_0931_search_posts_all.json",
+      "tool": "search_posts_all",
+      "result_count": 0,
+      "returned": 0,
+      "added": 0,
+      "duplicates_in_page": 0,
+      "newest_id": null,
+      "oldest_id": null,
+      "newest_created_at": null,
+      "oldest_created_at": null,
+      "next_token": null,
+      "input_token": "b26v89c19zqg8o3juzoyp6pi4d67sh9r26zm9pgaekqkd",
+      "query": "from:silverfang88",
+      "start_time": "2026-12-02T06:50:00Z",
+      "end_time": "2026-12-06T12:50:00Z",
+      "window_label": "day7-inc-2026-12-02T0650-to-2026-12-06T1250",
+      "type_counts": {},
+      "errors_count": 0,
+      "collected_at_utc": "2026-12-06T12:57:36Z"
     }
   ],
   "latest_next_token": null,
-  "updated_at_utc": "2026-12-02T06:49:29Z"
+  "updated_at_utc": "2026-12-06T12:57:36Z"
 }

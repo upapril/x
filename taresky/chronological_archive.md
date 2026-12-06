@@ -1,7 +1,42 @@
 # @taresky chronological index
 
-33301 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+33336 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2129553391491985674` | 2026-12-06 20:27:48 GMT+8 | reply | https://x.com/taresky/status/2129553391491985674 | @OKxiaohai @Limichange2 应该都是对冲的吧
+- `2129527216568668471` | 2026-12-06 18:43:47 GMT+8 | reply | https://x.com/taresky/status/2129527216568668471 | @0xLoki_Zeng 美化 SBF 的都是穷逼，因为他们是真的没钱可被骗。
+- `2129526835960762464` | 2026-12-06 18:42:17 GMT+8 | reply | https://x.com/taresky/status/2129526835960762464 | @CuiMao @chaozuoye 越模糊，越是真相
+- `2129510018026483949` | 2026-12-06 17:35:27 GMT+8 | reply | https://x.com/taresky/status/2129510018026483949 | @i0czf 不会，仅自用比较安全
+- `2129472167326961739` | 2026-12-06 15:05:03 GMT+8 | original | https://x.com/taresky/status/2129472167326961739 | iOS4 用户会懂。 https://t.co/fSh5V0nZOw
+- `2129459268894294470` | 2026-12-06 14:13:47 GMT+8 | quote | https://x.com/taresky/status/2129459268894294470 | 还剩一点卤牛肉，简单吃碗螺蛳粉。 https://t.co/0hY9PyGa5o https://t.co/eaxf1ETb7Z
+- `2129457844768645461` | 2026-12-06 14:08:08 GMT+8 | original | https://x.com/taresky/status/2129457844768645461 | 已经两年没有过下雨天开车出门了。  回来的路上天很灰，看雨打在城市建筑上，整片气雾蒙蒙。  家里会有地暖，干燥，还有狗在等。
+- `2129399108695949552` | 2026-12-06 10:14:44 GMT+8 | original | https://x.com/taresky/status/2129399108695949552 | #投资   这几天的 AI、密码学、波动。  世界是混乱无序的，所以你要有自己的秩序。
+- `2129395752078299394` | 2026-12-06 10:01:24 GMT+8 | quote | https://x.com/taresky/status/2129395752078299394 | “比特币在现实世界中有真正广泛、可大规模落地的实用场景”  这件事情永远不会发生啊。  你要不信任政府，才能理解 BTC。  不管任何政府，都不会允许这种想法成为主流。 https://t.co/QZkI6sifgX
+- `2129364881598210418` | 2026-12-06 07:58:44 GMT+8 | quote | https://x.com/taresky/status/2129364881598210418 | 公众不需要被代表哈，自己怀念自己的就行了😓  没看过巴菲特写的书，最多听别人谈起过只言片语，不觉得骄傲，也不觉得羞愧。 https://t.co/QvPpYRL6jx
+- `2129328394227814808` | 2026-12-06 05:33:44 GMT+8 | reply | https://x.com/taresky/status/2129328394227814808 | @oscargong1995 @theSpringApp 主账号吗，有点怕封号
+- `2129191900918006201` | 2026-12-05 20:31:22 GMT+8 | reply | https://x.com/taresky/status/2129191900918006201 | @Limichange2 已经想不起来了，某一次看到的时候点进去的。
+- `2129179938008019159` | 2026-12-05 19:43:50 GMT+8 | original | https://x.com/taresky/status/2129179938008019159 | 之前在 timeline 看到 iOS 语音输入法无需跳转的新特性，豆包语音输入法已经跟进了。（TestFlight 版本） https://t.co/Xl6dqMrU6Y
+- `2129174923713400947` | 2026-12-05 19:23:54 GMT+8 | reply | https://x.com/taresky/status/2129174923713400947 | @lunaritabeijing 那肯定不行，WISE 本身就很坑。都是对比谷歌汇率的。
+- `2129079456413413845` | 2026-12-05 13:04:33 GMT+8 | reply | https://x.com/taresky/status/2129079456413413845 | @lunaritabeijing 3.9% 磨损
+- `2129079088073851185` | 2026-12-05 13:03:05 GMT+8 | reply | https://x.com/taresky/status/2129079088073851185 | @lunaritabeijing 这个不对，汇率好像还宰了一刀。
+- `2129063777714987453` | 2026-12-05 12:02:15 GMT+8 | reply | https://x.com/taresky/status/2129063777714987453 | @dotyyds1234 指数是可怕的
+- `2129061050679263260` | 2026-12-05 11:51:25 GMT+8 | reply | https://x.com/taresky/status/2129061050679263260 | @bgm38 @bgm38 当然有的。这个音效文件我存了 10 年。
+- `2129036595240358278` | 2026-12-05 10:14:14 GMT+8 | quote | https://x.com/taresky/status/2129036595240358278 | 除了 API 太贵，一切都好 https://t.co/ntW9Q9Kfaw https://t.co/5l8xaPY6ck
+- `2128924720045474145` | 2026-12-05 02:49:41 GMT+8 | original | https://x.com/taresky/status/2128924720045474145 | 做一点怀旧的交互。 https://t.co/m9f4HB4jcg
+- `2128789042888360120` | 2026-12-04 17:50:33 GMT+8 | reply | https://x.com/taresky/status/2128789042888360120 | @missuo 哈哈哈哈哈，卖不卖配套网络？
+- `2128640122426155150` | 2026-12-04 07:58:48 GMT+8 | reply | https://x.com/taresky/status/2128640122426155150 | @liuxiao63287062 知足常乐
+- `2128640061717848542` | 2026-12-04 07:58:33 GMT+8 | reply | https://x.com/taresky/status/2128640061717848542 | @riverleaf88 三角洲的枪皮。
+- `2128523247331561777` | 2026-12-04 00:14:22 GMT+8 | reply | https://x.com/taresky/status/2128523247331561777 | @missuo 什么意思！
+- `2128522836176437616` | 2026-12-04 00:12:44 GMT+8 | reply | https://x.com/taresky/status/2128522836176437616 | @liuxiao63287062 奥迪 A6，排面
+- `2128522037853651022` | 2026-12-04 00:09:34 GMT+8 | original | https://x.com/taresky/status/2128522037853651022 | 花五千多块买了一个游戏皮肤。  我真是有钱了，牛逼。
+- `2128442724609294536` | 2026-12-03 18:54:24 GMT+8 | reply | https://x.com/taresky/status/2128442724609294536 | @cr0ath 忍不了，我梭哈
+- `2128442087372648719` | 2026-12-03 18:51:52 GMT+8 | reply | https://x.com/taresky/status/2128442087372648719 | @cr0ath 你细品吧
+- `2128403005511016853` | 2026-12-03 16:16:34 GMT+8 | reply | https://x.com/taresky/status/2128403005511016853 | @sin952204814464 @blackyneko 传统的助听器有什么推荐的品牌型号吗？
+- `2128400396251250923` | 2026-12-03 16:06:12 GMT+8 | reply | https://x.com/taresky/status/2128400396251250923 | @Ethan_YYG 我记得激活的时候就要做听力测试，然后调节强度，这个部分怎么解决呢？
+- `2128399960798605773` | 2026-12-03 16:04:29 GMT+8 | reply | https://x.com/taresky/status/2128399960798605773 | @bC5pdJpH 我记得激活的时候就要做听力测试，然后调节强度，这个部分怎么解决呢？
+- `2128391764734349395` | 2026-12-03 15:31:54 GMT+8 | original | https://x.com/taresky/status/2128391764734349395 | 《搭配 AirPods Pro 2 或 AirPods Pro 3 使用听力健康功能》  请问大家有没有在国内实际配置和使用过这个功能，查资料是说中国还没开放。 https://t.co/9ZiPhv7esC
+- `2128374851341885451` | 2026-12-03 14:24:42 GMT+8 | reply | https://x.com/taresky/status/2128374851341885451 | @juransir 是很好😃
+- `2128359942075871281` | 2026-12-03 13:25:27 GMT+8 | quote | https://x.com/taresky/status/2128359942075871281 | 惠州😆 https://t.co/DzkiV98gWL https://t.co/r0FWqU1aOg
+- `2128313260571291701` | 2026-12-03 10:19:58 GMT+8 | quote | https://x.com/taresky/status/2128313260571291701 | 真的 https://t.co/hQclViD1WX
 - `2127718030847402298` | 2026-12-01 18:54:44 GMT+8 | quote | https://x.com/taresky/status/2127718030847402298 | 想到很多投资网红，韭菜付钱的时候留好凭证，以后有机会仅退款。 https://t.co/xsRVW0Vko3
 - `2127367002784494060` | 2026-11-30 19:39:52 GMT+8 | reply | https://x.com/taresky/status/2127367002784494060 | @Limichange2 @wwwgoubuli 厘米铲哥
 - `2127221927853047981` | 2026-11-30 10:03:24 GMT+8 | original | https://x.com/taresky/status/2127221927853047981 | #Crypto   那就好好地告个别吧。 https://t.co/FkRJnD1Qc7

@@ -11002,8 +11002,67 @@
       "type_counts": {},
       "errors_count": 0,
       "collected_at_utc": "2026-12-02T06:49:59Z"
+    },
+    {
+      "page": 290,
+      "file": "page_0290_search_posts_all.json",
+      "tool": "search_posts_all",
+      "result_count": 15,
+      "returned": 15,
+      "added": 15,
+      "duplicates_in_page": 0,
+      "newest_id": "2129515190131786022",
+      "oldest_id": "2128034778612187580",
+      "newest_created_at": "2026-12-06T09:56:00.000Z",
+      "oldest_created_at": "2026-12-02T07:53:22.000Z",
+      "next_token": "b26v89c19zqg8o3juzoyp6pt1d21utpifhrvux41am6pp",
+      "input_token": null,
+      "query": "from:iiiinvest",
+      "start_time": "2026-12-02T06:50:00Z",
+      "end_time": "2026-12-06T12:50:00Z",
+      "window_label": "day7-inc-2026-12-02T0650-to-2026-12-06T1250",
+      "type_counts": {
+        "quote": 2,
+        "original": 7,
+        "reply": 6
+      },
+      "errors_count": 1,
+      "collected_at_utc": "2026-12-06T12:57:45Z",
+      "errors": [
+        {
+          "detail": "Could not find tweet with referenced_tweets.id: [2128662450891534480].",
+          "parameter": "referenced_tweets.id",
+          "resource_id": "2128662450891534480",
+          "resource_type": "tweet",
+          "title": "Not Found Error",
+          "type": "https://api.x.com/2/problems/resource-not-found",
+          "value": "2128662450891534480"
+        }
+      ]
+    },
+    {
+      "page": 291,
+      "file": "page_0291_search_posts_all.json",
+      "tool": "search_posts_all",
+      "result_count": 0,
+      "returned": 0,
+      "added": 0,
+      "duplicates_in_page": 0,
+      "newest_id": null,
+      "oldest_id": null,
+      "newest_created_at": null,
+      "oldest_created_at": null,
+      "next_token": null,
+      "input_token": "b26v89c19zqg8o3juzoyp6pt1d21utpifhrvux41am6pp",
+      "query": "from:iiiinvest",
+      "start_time": "2026-12-02T06:50:00Z",
+      "end_time": "2026-12-06T12:50:00Z",
+      "window_label": "day7-inc-2026-12-02T0650-to-2026-12-06T1250",
+      "type_counts": {},
+      "errors_count": 0,
+      "collected_at_utc": "2026-12-06T12:57:56Z"
     }
   ],
   "latest_next_token": null,
-  "updated_at_utc": "2026-12-02T06:49:59Z"
+  "updated_at_utc": "2026-12-06T12:57:56Z"
 }

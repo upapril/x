@@ -2,7 +2,7 @@
   "started_at_utc": "2026-11-24T11:15:10Z",
   "strategy": "Fresh monthly search_posts_all windows, paginate each until no next_token. Dedup into existing JSONL. Do not modify firstpass.zip. Leave ~75 daily-read reserve.",
   "max_results": 25,
-  "calls_this_pass": 3689,
+  "calls_this_pass": 3703,
   "jobs": [
     {
       "handle": "silverfang88",
@@ -16025,6 +16025,146 @@
         "max_results": 25,
         "input_token": "b26v89c19zqg8o3juzoxg4tda12q0i2u9za72bdypju65",
         "window_label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "silverfang88",
+      "user_id": "1435990322702520320",
+      "label": "day7-inc-2026-12-02T0650-to-2026-12-06T1250",
+      "query": "from:silverfang88",
+      "start_time": "2026-12-02T06:50:00Z",
+      "end_time": "2026-12-06T12:50:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 4,
+      "posts_returned": 52,
+      "posts_added": 52,
+      "last_input_token": "b26v89c19zqg8o3juzoyp6pi4d67sh9r26zm9pgaekqkd",
+      "note": "Day-7 increment; 1-second inclusive overlap with exhausted day6-inc ending 2026-12-02T06:50:00Z; dedup drops repeats. Do not reopen day6-inc or earlier exhausted windows. Do not walk deferred timeline-recent cursors.",
+      "last_request": {
+        "query": "from:silverfang88",
+        "start_time": "2026-12-02T06:50:00Z",
+        "end_time": "2026-12-06T12:50:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juzoyp6pi4d67sh9r26zm9pgaekqkd",
+        "window_label": "day7-inc-2026-12-02T0650-to-2026-12-06T1250"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "iiiinvest",
+      "user_id": "1589763597705437184",
+      "label": "day7-inc-2026-12-02T0650-to-2026-12-06T1250",
+      "query": "from:iiiinvest",
+      "start_time": "2026-12-02T06:50:00Z",
+      "end_time": "2026-12-06T12:50:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 15,
+      "posts_added": 15,
+      "last_input_token": "b26v89c19zqg8o3juzoyp6pt1d21utpifhrvux41am6pp",
+      "note": "Day-7 increment; 1-second inclusive overlap with exhausted day6-inc ending 2026-12-02T06:50:00Z; dedup drops repeats. Do not reopen day6-inc or earlier exhausted windows. Do not walk deferred timeline-recent cursors.",
+      "last_request": {
+        "query": "from:iiiinvest",
+        "start_time": "2026-12-02T06:50:00Z",
+        "end_time": "2026-12-06T12:50:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juzoyp6pt1d21utpifhrvux41am6pp",
+        "window_label": "day7-inc-2026-12-02T0650-to-2026-12-06T1250"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "alexandr_wang",
+      "user_id": "615818451",
+      "label": "day7-inc-2026-12-02T0650-to-2026-12-06T1250",
+      "query": "from:alexandr_wang",
+      "start_time": "2026-12-02T06:50:00Z",
+      "end_time": "2026-12-06T12:50:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 13,
+      "posts_added": 13,
+      "last_input_token": "b26v89c19zqg8o3juzoyp8vfifgb5d8y78dpzgfg282v1",
+      "note": "Day-7 increment; 1-second inclusive overlap with exhausted day6-inc ending 2026-12-02T06:50:00Z; dedup drops repeats. Do not reopen day6-inc or earlier exhausted windows. Do not walk deferred timeline-recent cursors.",
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2026-12-02T06:50:00Z",
+        "end_time": "2026-12-06T12:50:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juzoyp8vfifgb5d8y78dpzgfg282v1",
+        "window_label": "day7-inc-2026-12-02T0650-to-2026-12-06T1250"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "day7-inc-2026-12-02T0650-to-2026-12-06T1250",
+      "query": "from:taresky",
+      "start_time": "2026-12-02T06:50:00Z",
+      "end_time": "2026-12-06T12:50:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 3,
+      "posts_returned": 35,
+      "posts_added": 35,
+      "last_input_token": "b26v89c19zqg8o3juzoypd3duyhzs8gvv8i74h2woseil",
+      "note": "Day-7 increment; 1-second inclusive overlap with exhausted day6-inc ending 2026-12-02T06:50:00Z; dedup drops repeats. Do not reopen day6-inc or earlier exhausted windows. Do not walk deferred timeline-recent cursors.",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2026-12-02T06:50:00Z",
+        "end_time": "2026-12-06T12:50:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juzoypd3duyhzs8gvv8i74h2woseil",
+        "window_label": "day7-inc-2026-12-02T0650-to-2026-12-06T1250"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "thankUcrypto",
+      "user_id": "705564530936418304",
+      "label": "day7-inc-2026-12-02T0650-to-2026-12-06T1250",
+      "query": "from:thankUcrypto",
+      "start_time": "2026-12-02T06:50:00Z",
+      "end_time": "2026-12-06T12:50:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 3,
+      "posts_returned": 28,
+      "posts_added": 28,
+      "last_input_token": "b26v89c19zqg8o3juzoz4efkv0r950kajknyh2bewqkxp",
+      "note": "Day-7 increment; 1-second inclusive overlap with exhausted day6-inc ending 2026-12-02T06:50:00Z; dedup drops repeats. Do not reopen day6-inc or earlier exhausted windows. Do not walk deferred timeline-recent cursors.",
+      "last_request": {
+        "query": "from:thankUcrypto",
+        "start_time": "2026-12-02T06:50:00Z",
+        "end_time": "2026-12-06T12:50:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juzoz4efkv0r950kajknyh2bewqkxp",
+        "window_label": "day7-inc-2026-12-02T0650-to-2026-12-06T1250"
       },
       "last_span": [
         null,

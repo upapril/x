@@ -51,3 +51,9 @@ The 25 Nov 2026 posts include detailed **self-reported** balances and trade stor
 Day6 added **116** posts, all from the exhausted increment `day6-inc-2026-11-25T2359-to-2026-12-02T0650` (2026-11-26T00:30:20Z–2026-12-01T10:15:24Z). The 8,061 day5 posts and the day3 2023–2026 process tensions, including “越跌越买” beside “不马丁,” remain the current reading. UTC 2026 year count is now 1,756.
 
 New material includes market commentary (MSTR/MSCI, a 1 Dec 2026 note that “估计这附近 65000-67000 还是会去探一次看看反弹力度”), a self-described same-error trade on Hynix/MSCI rebalance, and an anecdote about a former colleague’s leverage. Those figures and trade stories are the author’s statements. **Self-reported P&L is not a verified edge** and is not a backtest. No new iron rule or risk percent is invented here. The deferred timeline-recent cursor `7140dibdnow9c7btwp0gm9i8sjoq8m9keuzhjjx1ftyr8` was not walked. Do not invent 2016-02, 2016-01, 2015 months, or 2019-01.
+
+## Day-7 addendum (6 Dec 2026, Asia/Shanghai)
+
+Day7 added **28** posts, all from the exhausted increment `day7-inc-2026-12-02T0650-to-2026-12-06T1250` (2026-12-05T06:56:54Z–2026-12-06T12:43:39Z; 20 original, 7 reply, 1 quote). The 8,177 day6 posts and day3 process tensions, including “越跌越买” beside “不马丁,” remain the current reading.
+
+New material includes self-described leverage and P&L claims (e.g. “调成 20 倍名义杠杆做多比特币,” “亏 100 万美金认了,” “我最大回撤 70%”), plus level commentary around 4万. Those figures are the author’s statements. **Self-reported P&L is not a verified edge** and is not a backtest. No new iron rule or risk percent is invented here. The deferred timeline-recent cursor was not walked.

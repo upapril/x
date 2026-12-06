@@ -98736,8 +98736,94 @@
       "type_counts": {},
       "errors_count": 0,
       "collected_at_utc": "2026-12-02T06:50:40Z"
+    },
+    {
+      "page": 1605,
+      "file": "page_1605_search_posts_all.json",
+      "tool": "search_posts_all",
+      "result_count": 25,
+      "returned": 25,
+      "added": 25,
+      "duplicates_in_page": 0,
+      "newest_id": "2129553391491985674",
+      "oldest_id": "2128522836176437616",
+      "newest_created_at": "2026-12-06T12:27:48.000Z",
+      "oldest_created_at": "2026-12-03T16:12:44.000Z",
+      "next_token": "b26v89c19zqg8o3juzoyphd4wkg9ftv5bbdyui1as53lp",
+      "input_token": null,
+      "query": "from:taresky",
+      "start_time": "2026-12-02T06:50:00Z",
+      "end_time": "2026-12-06T12:50:00Z",
+      "window_label": "day7-inc-2026-12-02T0650-to-2026-12-06T1250",
+      "type_counts": {
+        "reply": 16,
+        "original": 5,
+        "quote": 4
+      },
+      "errors_count": 1,
+      "collected_at_utc": "2026-12-06T12:58:20Z",
+      "errors": [
+        {
+          "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2129063371014361490].",
+          "parameter": "referenced_tweets.id",
+          "resource_id": "2129063371014361490",
+          "resource_type": "tweet",
+          "section": "includes",
+          "title": "Authorization Error",
+          "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+          "value": "2129063371014361490"
+        }
+      ]
+    },
+    {
+      "page": 1606,
+      "file": "page_1606_search_posts_all.json",
+      "tool": "search_posts_all",
+      "result_count": 10,
+      "returned": 10,
+      "added": 10,
+      "duplicates_in_page": 0,
+      "newest_id": "2128522037853651022",
+      "oldest_id": "2128313260571291701",
+      "newest_created_at": "2026-12-03T16:09:34.000Z",
+      "oldest_created_at": "2026-12-03T02:19:58.000Z",
+      "next_token": "b26v89c19zqg8o3juzoypd3duyhzs8gvv8i74h2woseil",
+      "input_token": "b26v89c19zqg8o3juzoyphd4wkg9ftv5bbdyui1as53lp",
+      "query": "from:taresky",
+      "start_time": "2026-12-02T06:50:00Z",
+      "end_time": "2026-12-06T12:50:00Z",
+      "window_label": "day7-inc-2026-12-02T0650-to-2026-12-06T1250",
+      "type_counts": {
+        "original": 2,
+        "reply": 6,
+        "quote": 2
+      },
+      "errors_count": 0,
+      "collected_at_utc": "2026-12-06T12:58:29Z"
+    },
+    {
+      "page": 1607,
+      "file": "page_1607_search_posts_all.json",
+      "tool": "search_posts_all",
+      "result_count": 0,
+      "returned": 0,
+      "added": 0,
+      "duplicates_in_page": 0,
+      "newest_id": null,
+      "oldest_id": null,
+      "newest_created_at": null,
+      "oldest_created_at": null,
+      "next_token": null,
+      "input_token": "b26v89c19zqg8o3juzoypd3duyhzs8gvv8i74h2woseil",
+      "query": "from:taresky",
+      "start_time": "2026-12-02T06:50:00Z",
+      "end_time": "2026-12-06T12:50:00Z",
+      "window_label": "day7-inc-2026-12-02T0650-to-2026-12-06T1250",
+      "type_counts": {},
+      "errors_count": 0,
+      "collected_at_utc": "2026-12-06T12:58:42Z"
     }
   ],
   "latest_next_token": null,
-  "updated_at_utc": "2026-12-02T06:50:40Z"
+  "updated_at_utc": "2026-12-06T12:58:42Z"
 }
