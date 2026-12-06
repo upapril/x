@@ -18,8 +18,8 @@ STALL_FIXED = [
     {"handle":"iiiinvest","label":"2026-08","token":"b26v89c19zqg8o3juezgp0sqjwdnag097te7ltdd0hzlp"},
     {"handle":"iiiinvest","label":"2026-08","token":"b26v89c19zqg8o3juezgoudctnrq3quemi6wf56f1d5dp"},
 ]
-PACKAGED = 70033  # immutable day6-final unique total
-BASE_CALLS_BEFORE_DATA_CHUNK = 3689  # expand_jobs calls_this_pass at day6 close; day7 chunk starts at 0
+PACKAGED = 70176  # immutable day7-final unique total
+BASE_CALLS_BEFORE_DATA_CHUNK = 3703  # expand_jobs calls_this_pass at day7 close; day8 chunk starts at 0
 
 def main():
     ap = argparse.ArgumentParser()
@@ -121,7 +121,7 @@ def main():
     ckpt = {
         "written_at_shanghai": now_sh,
         "written_at_utc": datetime.now(timezone.utc).isoformat(),
-        "pass": "data-collection-day7-2026-12-06",
+        "pass": "data-collection-day8-2026-12-06",
         "stop_reason": "in_progress",
         "authoritative_footer": last,
         "daily_remaining": daily,
@@ -145,7 +145,7 @@ def main():
         "pending_by_handle": pending,
         "notes": [
             "Do not open silverfang88 pending 2026-11 (overlaps exhausted 2026-11-01to08 and 2026-11-08to25).",
-            "Never reuse stalled parent tokens or reopen exhausted child windows. Read current expand_jobs.json and remaining_jobs_day7.json (or remaining_jobs_day6.json until a day7 remaining-jobs file is written) for exact job/token status. Do not treat remaining_jobs_day3.json, remaining_jobs_day2.json, or stale budget numbers as live.",
+            "Never reuse stalled parent tokens or reopen exhausted child windows. Read current expand_jobs.json and remaining_jobs_day8.json (or remaining_jobs_day7.json until a day8 remaining-jobs file is written) for exact job/token status. Do not treat remaining_jobs_day3.json, remaining_jobs_day2.json, or stale budget numbers as live.",
             "Data-collection only; no analysis/archive rebuild, no new zip, no Meta refetch, no GitHub writes.",
             "latest.zip left immutable. SHA256 1ab3fc4aaee8667c42d833543a85f86f54ff9dabe165f6305d56769aed4d8e58",
         ],

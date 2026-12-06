@@ -1,6 +1,6 @@
-# @thankUcrypto coverage — day7 increment close
+# @thankUcrypto coverage — day8 increment close
 
-Written 2026-12-06T21:01:05.643859+08:00 (Asia/Shanghai). **Explicitly partial.** 8,205 unique posts. Profile lookup lifetime count 8,097 is not a missing-count proof. Profile not refreshed on day3 or day4.
+Written 2026-12-06T21:27:51.795608+08:00 (Asia/Shanghai). **Explicitly partial.** 8,205 unique posts. Profile lookup lifetime count 8,097 is not a missing-count proof. Profile not refreshed on day3 or day4.
 
 Stored span: 2016-03-05 16:51:53 GMT+8 → 2026-12-06 20:43:39 GMT+8.
 
@@ -26,10 +26,10 @@ Types: {'original': 3415, 'reply': 3977, 'quote': 744, 'repost': 69}.
 
 ## Notes
 
-- Explicitly partial. Day7 finished the five-handle forward increment on 2026-12-06 evening Asia/Shanghai (not a 75-read reserve stop; last footer daily 986 / usable 911).
+- Explicitly partial. Day8 finished the short five-handle forward increment on 2026-12-06 evening Asia/Shanghai (not a 75-read reserve stop; last footer daily 980 / usable 905).
 - Profile lookup lifetime counts are not missing-count proofs. Profiles were not refreshed on day3 or day4.
-- Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day7 packaging. Day-3 through day-6 findings in analysis.md are retained; day-7 addenda cover only newly collected material.
+- Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day8 packaging. Day-3 through day-7 findings in analysis.md are retained; day-8 addenda cover only newly collected material.
 - thankUcrypto has 0 remaining unattempted calendar windows. Walked 2016-03 through 2022-11 (and already-exhausted 2018-12, 2022-12, 2016-12, 2016-11) are closed. Do not invent 2016-02, 2016-01, 2015 months, or 2019-01. The timeline-recent cursor stays deferred. Incremental day4-inc-2026-11-25T0035to2359 was exhausted (+31 posts).
 
-Machine-readable companion: `coverage_manifest.json`. Remaining-job authority: `../logs/remaining_jobs_day7.json`.
+Machine-readable companion: `coverage_manifest.json`. Remaining-job authority: `../logs/remaining_jobs_day8.json`.
 

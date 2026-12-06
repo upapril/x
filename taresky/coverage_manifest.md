@@ -1,6 +1,6 @@
-# @taresky coverage — day7 increment close
+# @taresky coverage — day8 increment close
 
-Written 2026-12-06T21:01:05.643859+08:00 (Asia/Shanghai). **Explicitly partial.** 33,336 unique posts. Profile lookup lifetime count 34,003 is not a missing-count proof. Profile not refreshed on day3 or day4.
+Written 2026-12-06T21:27:51.795608+08:00 (Asia/Shanghai). **Explicitly partial.** 33,336 unique posts. Profile lookup lifetime count 34,003 is not a missing-count proof. Profile not refreshed on day3 or day4.
 
 Stored span: 2012-01-31 15:10:24 GMT+8 → 2026-12-06 20:27:48 GMT+8.
 
@@ -34,10 +34,10 @@ Types: {'reply': 18176, 'original': 11441, 'quote': 2787, 'repost': 932}.
 
 ## Notes
 
-- Explicitly partial. Day7 finished the five-handle forward increment on 2026-12-06 evening Asia/Shanghai (not a 75-read reserve stop; last footer daily 986 / usable 911).
+- Explicitly partial. Day8 finished the short five-handle forward increment on 2026-12-06 evening Asia/Shanghai (not a 75-read reserve stop; last footer daily 980 / usable 905).
 - Profile lookup lifetime counts are not missing-count proofs. Profiles were not refreshed on day3 or day4.
-- Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day7 packaging. Day-3 through day-6 findings in analysis.md are retained; day-7 addenda cover only newly collected material.
-- All walked 2011-09 through 2015 windows and 2016-01 through 2022-11 (plus already-exhausted 2022-12, 2021-01, 2016-12) remain exhausted. Day6 and day7 increments are exhausted (day7 p3 +35). No remaining unattempted calendar windows. The earliest stored post is 2012-01-31. The timeline-recent cursor stays deferred.
+- Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day8 packaging. Day-3 through day-7 findings in analysis.md are retained; day-8 addenda cover only newly collected material.
+- All walked 2011-09 through 2015 windows and 2016-01 through 2022-11 (plus already-exhausted 2022-12, 2021-01, 2016-12) remain exhausted. Day6–day8 increments are exhausted (day8 p1 +0). No remaining unattempted calendar windows. The earliest stored post is 2012-01-31. The timeline-recent cursor stays deferred.
 
-Machine-readable companion: `coverage_manifest.json`. Remaining-job authority: `../logs/remaining_jobs_day7.json`.
+Machine-readable companion: `coverage_manifest.json`. Remaining-job authority: `../logs/remaining_jobs_day8.json`.
 

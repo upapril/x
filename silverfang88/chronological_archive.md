@@ -1,7 +1,8 @@
 # @silverfang88 chronological index
 
-19945 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+19946 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2129565451072241788` | 2026-12-06 21:15:43 GMT+8 | quote | https://x.com/silverfang88/status/2129565451072241788 | 喂 @ChloeTalk1  被吓得删一天帖子了？ 你删完了没啊？  可憋死我了  那之后不得不讲讲加密无畏金缕春 做主动做市商和消息贩子  当然重点还是 和他的消息渠道女伴们 你们也是真吃得下去…  这个人非常擅长装作人畜无害的样子 通过把大佬a的秘密说给b 再换来大佬b的秘密说给c这样的模式 在这个市场攫取了 上百
 - `2129426046936338569` | 2026-12-06 12:01:47 GMT+8 | original | https://x.com/silverfang88/status/2129426046936338569 | “爸爸，为什么你们都知道房子要跌，有的还烂尾了，为什么还不卖呢？  “爸爸，为什么你们知道btc…”
 - `2129420857932239114` | 2026-12-06 11:41:09 GMT+8 | original | https://x.com/silverfang88/status/2129420857932239114 | 我懂了…. 虽然anthropic公告出来了 BTC还被压着没大反弹 大概是市场在等 一个美联储（大概率要减缓加息了） 一个就是BTC ETF赎回…  他们在等美国人疯狂赎回跑路 还有这一层利空压着  ETF出货量在这种情况会有多大影响？  @grok
 - `2129411253269602315` | 2026-12-06 11:02:59 GMT+8 | original | https://x.com/silverfang88/status/2129411253269602315 | 谷歌声明 从明年3月15日起 将停止信任采用 ECDSA P-256 secp256r1的证书颁发机构CA密钥

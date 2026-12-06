@@ -1,7 +1,7 @@
 {
   "handle": "iiiinvest",
   "user_id": "1589763597705437184",
-  "packaged_at_shanghai": "2026-12-06T21:01:05.643859+08:00",
+  "packaged_at_shanghai": "2026-12-06T21:27:51.795608+08:00",
   "claim_all_tweets": false,
   "unique_posts_stored": 4915,
   "profile_post_count_at_first_lookup": 4858,
@@ -11,6 +11,7 @@
   "profile_not_refetched_day5": true,
   "profile_not_refetched_day6": true,
   "profile_not_refetched_day7": true,
+  "profile_not_refetched_day8": true,
   "post_count_is_not_a_missing_count_proof": true,
   "span_utc": [
     "2022-11-22T08:48:28.000Z",
@@ -44,7 +45,7 @@
     "created_at_shanghai": "2026-12-06 17:56:00 GMT+8"
   },
   "expand_job_status_counts": {
-    "exhausted": 53,
+    "exhausted": 54,
     "pagination_stalled": 1
   },
   "windows": [
@@ -1510,6 +1511,34 @@
         null
       ],
       "note": "Day-7 increment; 1-second inclusive overlap with exhausted day6-inc ending 2026-12-02T06:50:00Z; dedup drops repeats. Do not reopen day6-inc or earlier exhausted windows. Do not walk deferred timeline-recent cursors."
+    },
+    {
+      "handle": "iiiinvest",
+      "user_id": "1589763597705437184",
+      "label": "day8-inc-2026-12-06T1250-to-2026-12-06T1325",
+      "query": "from:iiiinvest",
+      "start_time": "2026-12-06T12:50:00Z",
+      "end_time": "2026-12-06T13:25:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 1,
+      "posts_returned": 0,
+      "posts_added": 0,
+      "last_input_token": null,
+      "last_request": {
+        "query": "from:iiiinvest",
+        "start_time": "2026-12-06T12:50:00Z",
+        "end_time": "2026-12-06T13:25:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": null,
+        "window_label": "day8-inc-2026-12-06T1250-to-2026-12-06T1325"
+      },
+      "last_span": [
+        null,
+        null
+      ],
+      "note": "Day-8 short forward increment; 1-second inclusive overlap with exhausted day7-inc ending 2026-12-06T12:50:00Z; dedup drops repeats. Do not reopen day7-inc or walk deferred timeline-recent."
     }
   ],
   "open_or_blocked_windows": [
@@ -1529,16 +1558,17 @@
   "pending_window_labels": [],
   "calendar_windows_with_no_job_yet": [],
   "coverage_notes": [
-    "Explicitly partial. Day7 finished the five-handle forward increment on 2026-12-06 evening Asia/Shanghai (not a 75-read reserve stop; last footer daily 986 / usable 911).",
+    "Explicitly partial. Day8 finished the short five-handle forward increment on 2026-12-06 evening Asia/Shanghai (not a 75-read reserve stop; last footer daily 980 / usable 905).",
     "Profile lookup lifetime counts are not missing-count proofs. Profiles were not refreshed on day3 or day4.",
-    "Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day7 packaging. Day-3 through day-6 findings in analysis.md are retained; day-7 addenda cover only newly collected material.",
+    "Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day8 packaging. Day-3 through day-7 findings in analysis.md are retained; day-8 addenda cover only newly collected material.",
     "Never reuse stalled 2026-08 parent tokens. Incremental day4-inc-2026-11-25T0035to2359 was exhausted (+3 posts). Previously walked monthly jobs remain exhausted."
   ],
-  "stopping_reason": "day7_increment_finished",
-  "last_collection_footer": "X reads left for this user: 29 of 30 this minute (resets at 2026-12-06T13:00:00.000Z), 986 of 1000 today (resets at 2026-12-07T00:00:00.000Z).",
+  "stopping_reason": "day8_increment_finished",
+  "last_collection_footer": "X reads left for this user: 29 of 30 this minute (resets at 2026-12-06T13:28:00.000Z), 980 of 1000 today (resets at 2026-12-07T00:00:00.000Z).",
   "day3_added_vs_day2": 138,
   "day4_added_vs_day3": 3,
   "day5_added_vs_day4": 0,
   "day6_added_vs_day5": 47,
-  "day7_added_vs_day6": 15
+  "day7_added_vs_day6": 15,
+  "day8_added_vs_day7": 0
 }

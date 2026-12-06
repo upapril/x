@@ -61,3 +61,9 @@ The new material includes a travel-culture essay, comments on Buffett’s death 
 Day7 added **52** posts, all from the exhausted increment `day7-inc-2026-12-02T0650-to-2026-12-06T1250` (2026-12-02T07:00:26Z–2026-12-06T04:01:47Z; 30 original, 16 quote, 6 reply). The 19,893 day6 posts and prior findings are unchanged.
 
 New dated commentary includes Anthropic/quantum-crypto and ETF-redemption speculation, a “比特币短期没有底部 不要抄底” warning, and a reply that he “梭哈了谷歌” while saying he would not call crypto. Those are **explicit dated commentary**, not a new standing rule, sizing method, or backtest. No risk percents are invented here. The earlier “越跌越买” slogan is not restated or retracted in this increment. Stalled parents were not reused; the pending 2026-11 window was not opened.
+
+## Day-8 addendum (6 Dec 2026, Asia/Shanghai)
+
+Day8 added **1** post from the exhausted short increment `day8-inc-2026-12-06T1250-to-2026-12-06T1325` (quote, 2026-12-06T13:15:43Z, id 2129565451072241788). The 19,945 day7 posts and prior findings are unchanged.
+
+The new quote is industry-gossip commentary about alleged info-broker / market-maker behavior (“加密无畏金缕春”). It is **dated commentary**, not a trading rule, sizing method, backtest, or risk percent. No “越跌越买” restatement or retraction. Stalled parents were not reused; the pending 2026-11 window was not opened.

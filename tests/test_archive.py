@@ -23,6 +23,7 @@ PRIOR_FIVE = (
     "8d416747a13006041498f30b2ae3b6e5dfecd8d3",
     "ccd861eeacc0046fb199205a246fbbb8c25ca374",
     "8f2080559599189171a3e6a4a62c91ac694edeef",
+    "28771d83b59acf975565f88ffd36b45c403c8e3d",
 )
 
 
@@ -36,10 +37,10 @@ class ArchiveValidationTest(unittest.TestCase):
 
     def test_counts(self):
         summary = self.report["summary"]
-        self.assertEqual(summary["total_posts"], 70176)
+        self.assertEqual(summary["total_posts"], 70177)
         self.assertEqual(summary["handles"]["alexandr_wang"]["posts"], 3775)
         self.assertEqual(summary["handles"]["iiiinvest"]["posts"], 4915)
-        self.assertEqual(summary["handles"]["silverfang88"]["posts"], 19945)
+        self.assertEqual(summary["handles"]["silverfang88"]["posts"], 19946)
         self.assertEqual(summary["handles"]["taresky"]["posts"], 33336)
         self.assertEqual(summary["handles"]["thankUcrypto"]["posts"], 8205)
         self.assertLess(
@@ -76,12 +77,12 @@ class ArchiveValidationTest(unittest.TestCase):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         lowered = readme.lower()
         self.assertIn("partial", lowered)
-        self.assertIn("19,945", readme)
+        self.assertIn("19,946", readme)
         self.assertIn("3,775", readme)
         self.assertIn("4,915", readme)
         self.assertIn("33,336", readme)
         self.assertIn("8,205", readme)
-        self.assertIn("70,176", readme)
+        self.assertIn("70,177", readme)
         self.assertIn("partial", lowered)
         self.assertIn("INSIGHTS.md", readme)
         self.assertIn("FINANCE_SKILLS_COMPARISON.md", readme)

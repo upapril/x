@@ -1,6 +1,6 @@
-# @alexandr_wang coverage — day7 increment close
+# @alexandr_wang coverage — day8 increment close
 
-Written 2026-12-06T21:01:05.643859+08:00 (Asia/Shanghai). **Explicitly partial.** 3,775 unique posts. Profile lookup lifetime count 3,762 is not a missing-count proof. Profile not refreshed on day3 or day4.
+Written 2026-12-06T21:27:51.795608+08:00 (Asia/Shanghai). **Explicitly partial.** 3,775 unique posts. Profile lookup lifetime count 3,762 is not a missing-count proof. Profile not refreshed on day3 or day4.
 
 Stored span: 2012-06-23 10:48:05 GMT+8 → 2026-12-06 04:33:25 GMT+8.
 
@@ -32,10 +32,10 @@ Types: {'quote': 891, 'original': 999, 'repost': 568, 'reply': 1317}.
 
 ## Notes
 
-- Explicitly partial. Day7 finished the five-handle forward increment on 2026-12-06 evening Asia/Shanghai (not a 75-read reserve stop; last footer daily 986 / usable 911).
+- Explicitly partial. Day8 finished the short five-handle forward increment on 2026-12-06 evening Asia/Shanghai (not a 75-read reserve stop; last footer daily 980 / usable 905).
 - Profile lookup lifetime counts are not missing-count proofs. Profiles were not refreshed on day3 or day4.
-- Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day7 packaging. Day-3 through day-6 findings in analysis.md are retained; day-7 addenda cover only newly collected material.
+- Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day8 packaging. Day-3 through day-7 findings in analysis.md are retained; day-8 addenda cover only newly collected material.
 - 2026-09 was exhausted on day4 (p30 +662, of which 126 were new). Incremental day4-inc-2026-11-25T0035to2359 was exhausted with 0 new Wang posts. 2012-2014 remains not_proven_exhausted. 17 pre-creation placeholders are excluded, not missing posts. No Meta or Scale leadership page was fetched on day4.
 
-Machine-readable companion: `coverage_manifest.json`. Remaining-job authority: `../logs/remaining_jobs_day7.json`.
+Machine-readable companion: `coverage_manifest.json`. Remaining-job authority: `../logs/remaining_jobs_day8.json`.
 

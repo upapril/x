@@ -62,3 +62,9 @@ No day-6 post changes the documented conflict between SEPA’s “never average 
 Day7 added **143** unique posts versus the day6 package (70,033 → 70,176), all from the five-handle increment `day7-inc-2026-12-02T0650-to-2026-12-06T1250`: silverfang88 +52, iiiinvest +15, alexandr_wang +13, taresky +35, thankUcrypto +28. Day-3 through day-6 findings are retained.
 
 No day-7 post changes the documented conflict between SEPA’s “never average down” and @iiiinvest’s “越跌越买/越跌越补.” Keep both wordings explicit. New @silverfang88 “不要抄底” / Google “梭哈” notes, @iiiinvest rebound plans, and @thankUcrypto leverage and drawdown claims are dated commentary or self-reported trade stories, not new iron rules and not verified edges. @alexandr_wang’s increment is operator/product commentary; he remains an operator, not a presumed trader. No risk percents are invented here. The archive is still explicitly partial (deferred timeline-recent cursors, blocked SF 2026-11, stalled parents).
+
+## Day-8 addendum (6 Dec 2026, Asia/Shanghai)
+
+Day8 added **1** unique post versus the day7 package (70,176 → 70,177), all from the short five-handle increment `day8-inc-2026-12-06T1250-to-2026-12-06T1325`: silverfang88 +1; iiiinvest/alexandr_wang/taresky/thankUcrypto +0. Day-3 through day-7 findings are retained.
+
+No day-8 post changes the SEPA “never average down” vs @iiiinvest “越跌越买/越跌越补” conflict. The single new @silverfang88 quote is industry-gossip commentary, not a new iron rule. @alexandr_wang remains an operator, not a presumed trader. Self-reported P&L remains unverified. No risk percents invented. Archive still explicitly partial.
