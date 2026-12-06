@@ -1,0 +1,176 @@
+{
+  "collected_at_utc": "2026-11-27T02:01:43Z",
+  "collected_at_shanghai": "2026-11-27T10:01:43+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "/cursor/stores/user/grok-bot/agents/898997d6-7db9-4848-8f4f-e163f93ec083/assets/01M8DBRWVPNXVWKW4AVRV7EEZ6.txt",
+  "request": {
+    "query": "from:taresky",
+    "start_time": "2016-07-01T00:00:00Z",
+    "end_time": "2016-08-01T00:00:00Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": "1jzu9lk96gu5npw2xzp3dk9co1rd0yejdv69jpb133i5",
+    "window_label": "2016-07"
+  },
+  "data": [
+    {
+      "attachments": {
+        "media_keys": [
+          "3_748899136204709888"
+        ]
+      },
+      "author_id": "368245720",
+      "conversation_id": "748899145352482817",
+      "created_at": "2016-07-01T15:20:44.000Z",
+      "edit_history_tweet_ids": [
+        "748899145352482817"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "fast.com",
+            "end": 23,
+            "expanded_url": "http://fast.com",
+            "start": 0,
+            "url": "https://t.co/FF0kWz4aJh"
+          },
+          {
+            "display_url": "pic.x.com/mHrm0oIX8V",
+            "end": 50,
+            "expanded_url": "https://x.com/taresky/status/748899145352482817/photo/1",
+            "media_key": "3_748899136204709888",
+            "start": 27,
+            "url": "https://t.co/mHrm0oIX8V"
+          }
+        ]
+      },
+      "id": "748899145352482817",
+      "lang": "ja",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "https://t.co/FF0kWz4aJh 测速 https://t.co/mHrm0oIX8V",
+      "url": "https://x.com/taresky/status/748899145352482817"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "748750536048910336",
+      "created_at": "2016-07-01T05:30:13.000Z",
+      "edit_history_tweet_ids": [
+        "748750536048910336"
+      ],
+      "id": "748750536048910336",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "text": "选择美区作为苹果主 ID，是多么明智的选择。",
+      "url": "https://x.com/taresky/status/748750536048910336"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "748749350621188096",
+      "created_at": "2016-07-01T05:25:30.000Z",
+      "edit_history_tweet_ids": [
+        "748749350621188096"
+      ],
+      "id": "748749350621188096",
+      "lang": "ja",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@gongziheng1995 嘘",
+      "url": "https://x.com/taresky/status/748749350621188096"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "748738423498764288",
+      "created_at": "2016-07-01T04:42:05.000Z",
+      "edit_history_tweet_ids": [
+        "748738423498764288"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 8,
+            "id": "8154052",
+            "start": 3,
+            "username": "iJoy"
+          }
+        ]
+      },
+      "id": "748738423498764288",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 29
+      },
+      "referenced_tweets": [
+        {
+          "id": "748735306875047937",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @iJoy: “你别生气”这句话真糟糕啊。1，预先认定你生气了，你会觉得被冤枉受指责，感到委屈愤怒。2，默认自己是交往中正常的一方，表面是我在放低姿态关心你，其实并不关心你到底有什么情绪。还可以推卸责任，接下来发生的争吵都是因为你生气了，是你不理智。3，其实在反复提醒对方…",
+      "url": "https://x.com/taresky/status/748738423498764288"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "author_id": "8154052",
+        "conversation_id": "748735306875047937",
+        "created_at": "2016-07-01T04:29:42.000Z",
+        "edit_history_tweet_ids": [
+          "748735306875047937"
+        ],
+        "id": "748735306875047937",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 30,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 29
+        },
+        "text": "“你别生气”这句话真糟糕啊。1，预先认定你生气了，你会觉得被冤枉受指责，感到委屈愤怒。2，默认自己是交往中正常的一方，表面是我在放低姿态关心你，其实并不关心你到底有什么情绪。还可以推卸责任，接下来发生的争吵都是因为你生气了，是你不理智。3，其实在反复提醒对方你生气了，加强生气体验"
+      }
+    ],
+    "users": [
+      {
+        "id": "368245720",
+        "name": "𝘁𝗮𝗿𝗲𝘀𝗸𝘆",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1218904499315564544/hdVJuLX-_normal.jpg",
+        "username": "taresky",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "748899145352482817",
+    "next_token": "1jzu9lk96gu5npw2xzoomui87b1fpijsl8bzhtxgz1q5",
+    "oldest_id": "748738423498764288",
+    "result_count": 4
+  },
+  "errors": []
+}

@@ -1,42 +1,64 @@
-# Five-account insights — day2 reserve close, explicitly partial
+# INSIGHTS — day3, explicitly partial
 
-**25 Nov 2026, Asia/Shanghai.** This is selective source-linked synthesis, not a claim to have manually read every post or verified a trading edge. Exact literal records, attribution and raw provenance are the primary evidence. Self-reported returns, fills, flow explanations and accusations are not independently established facts. No private legal names are inferred.
+**26 Nov 2026, Asia/Shanghai (GMT+8).** 53,706 unique posts after 925 ingested day3 collection calls, stopped at the true 75-read reserve (usable 0). Reset: 2026-11-27 08:00 Asia/Shanghai. These are evidence-led readings, not proven edges and not investment advice. Self-reported profit is not a verified edge.
 
-## Corpus and navigation
+## What day3 actually changes
 
-| Public handle | Stored unique IDs | Added day2 | Best use of the captured evidence |
-|---|---:|---:|---|
-| [@silverfang88](silverfang88/analysis.md) | 12,862 | 3,623 | Narrative/cost advantage, attention versus executable opportunity, now deeper mid-2024 and May–Jul2025 |
-| [@iiiinvest](iiiinvest/analysis.md) | 4,712 | 856 | 2026 dated plans, one explicit stop/follow-up pair, holding versus taking profit, aggressive capital-tier advice |
-| [@alexandr_wang](alexandr_wang/analysis.md) | 1,921 | 48 | Operator/customer/API evidence; **not a trader**; recent Meta claims remain source-bound |
-| [@taresky](taresky/analysis.md) | 8,551 | 8,327 | Arb, risk budget, redemption mechanics and a dated move beyond the absolute2022 exposure rule |
-| [@thankUcrypto](thankUcrypto/analysis.md) | 6,867 | 6,689 | Discretionary leverage, stop execution, follower-fill/business constraints and anti-martingale inconsistency |
-| **Total** | **34,913** | **19,543** | Day1 baseline15,370 retained; only four audited inherited corrections |
+1. **@taresky’s “no exposure” slogan was already qualified in January 2023, not only in 2024.** Day2 had almost no 2023 sample (1 post) and dated the broadening to November 2024. Day3’s 5,117 posts in 2023 include a 9 Jan 2023 reply describing “利润部分的风险敞口” and 0.5–2 leverage, plus a self-reported 200万→20万 CNY profit drawdown the same day, and a 1 Feb 2023 “仓位太重，该戒赌了” warning. **Interpretation:** treat the 28 Dec 2022 manifesto as a dated baseline, not a continuous verified policy. The January numbers remain unverified. [profit-side exposure](https://x.com/taresky/status/1612305248680574981) · [self-reported drawdown](https://x.com/taresky/status/1612450319736397825) · [position warning](https://x.com/taresky/status/1620612998535716865).
 
-Each folder: `analysis.md`, `coverage_manifest.md/.json`, `chronological_archive.md`, yearly full-text `archives/YYYY.md`, `normalized/posts.jsonl`, `provenance.json` and `raw/`. [Finance comparison](FINANCE_COMPARISON.md). [Methods](METHODOLOGY.md). [Exact unfinished jobs](logs/DAY2_FINAL_REMAINING_JOBS.json).
+2. **“越跌越买 / 越跌越补” is explicit, repeated, and not unique to one slogan date.** @iiiinvest continues planned dip-buying through 24 Nov 2026, also uses “越跌越补,” and sometimes withholds averaging when he lacks bounce confidence. @silverfang88 already wrote “很简单 越跌越买” on 6 Jun 2023. @thankUcrypto uses “越跌越买” in November 2026 beside the older “不马丁” and the 24 Nov 2026 “相当于马丁一直加仓” line. Keep the conflict with SEPA’s documented “never average down” iron rule explicit; do not declare a winner. [iiiinvest 24 Nov](https://x.com/iiiinvest/status/2125158673203048455) · [越跌越补](https://x.com/iiiinvest/status/2037361082038362440) · [SF 2023](https://x.com/silverfang88/status/1665886693008998400) · [thankU 9 Nov](https://x.com/thankUcrypto/status/2119589527400616209).
 
-## Five valuable NEW findings
+3. **@alexandr_wang’s 2024–2026 public record is now much denser and still is not a trading book.** 34 of 35 monthly jobs in that range are exhausted; 2026-09 remains open. The added posts thicken operator/product/policy speech. They do not authorize treating him as a trader, and they do not refresh Meta leadership-page HTML. See [analysis](alexandr_wang/analysis.md) and [public_sources_wang.md](public_sources_wang.md).
 
-1. **Taresky's exposure rule had already broadened in2024.** The2022 “只套利，不承担风险敞口” is no longer best read as a timeless policy. On **9 Nov2024** he explicitly says he researched strategies with less-certain exposure and longer cycles, accepting some drawdown. By **26 Jun2025** he describes rare directional exceptions. This is dated self-described evolution, not proof of a hidden loss or that all arb ended inJune2025. [2024 admission](https://x.com/taresky/status/1855145990510329859) · [2025 exceptions](https://x.com/taresky/status/1938213833245659239).
+4. **Silverfang’s 2024–2026 narrative archive is now continuous enough to study selection, not just slogans.** Day3 filled large 2024 and 2025 gaps, including the 2025-04 tail. The day2 points still hold: attention is not automatically a good trade ([Pump checklist](https://x.com/silverfang88/status/1943173189305274473)); Circle “认知套利” can still be “卖飞” ([Circle](https://x.com/silverfang88/status/1935565562832375826)). The new 2023 averaging slogan should be read beside later, more selective screens, not erased by them.
 
-2. **Copy-trading mechanics explain an important thankUcrypto tension.** On **22 Jul2024** he says “我又不马丁,” while explaining how stops make followers leave and reduce profit-share income. On **24 Nov2026**, in a different market, he describes adding “相当于马丁.” The contradiction is in his words; the business pressures are a plausible interpretation, not a demonstrated cause. [2024 process/economics](https://x.com/thankUcrypto/status/1815223717531918486) · [2026 A-share add](https://x.com/thankUcrypto/status/2125183975757119963).
+5. **@thankUcrypto’s 2023 slice is finally non-trivial (584 posts) but does not rewrite the 2024–2026 process tensions.** Coverage of 2024 April/July and 2025 March that were open on day2 is now terminal with the other walked months. The interesting conflict remains process language versus later averaging / martingale-like wording, plus copy-trading constraints.
 
-3. **iiiinvest now has an unusually useful plan → reported losing execution pair.** On **3 Sep2026** he specifies a full stop above150; on **4 Sep** he reports that the overnight stop triggered and calls the short round a loss. This supports public invalidation/follow-through in that case, not verified fills or portfolio-wide discipline. The following day's leveraged all-in advice for small accounts prevents calling the whole method conservative. [Plan](https://x.com/iiiinvest/status/2095515428634464402) · [Reported stop](https://x.com/iiiinvest/status/2095721109156995262) · [Sizing warning](https://x.com/iiiinvest/status/2096170727707648118).
+## Limits that did not go away
 
-4. **Silverfang separates a loud story from a good trade more clearly than the older slogan alone.** On **10 Jul2025** he describes attention-driven liquidity aroundPump, yet lists token-claim/exchange-credit timing and squeeze risks and calls it “以大搏小.” This is negative-selection evidence, not a Pump forecast verified here. His JuneCircle “认知套利” is domain knowledge crossing venues, not riskless paired arb. [Pump checklist](https://x.com/silverfang88/status/1943173189305274473) · [Circle/early sale](https://x.com/silverfang88/status/1935565562832375826).
-
-5. **Wang's new2017 posts are concrete customer/product evidence, not trading doctrine.** The June reply asks about requirements; the October reply offers an API for human image segmentation. These improve the early operator chronology without inventing a finance method from later prestige. [Customer requirements](https://x.com/alexandr_wang/status/880514207153741824) · [API description](https://x.com/alexandr_wang/status/915051465659400192).
-
-## What the larger sample changes—and does not
-
-- Both newer accounts'2025/2026 histories are now substantial rather than224/178-post initial samples. Older years are still highly uneven. Taresky2025 is terminal in attempted monthly searches; thankUcrypto2025 March is still open. Search exhaustion is a property of saved windows, not the account's entire history.
-- Process slogans do not imply sizing discipline. “Plan,” “stop,” “arb,” “low risk” and “hold” refer to different horizons and risk objects. The [comparison](FINANCE_COMPARISON.md) keeps them separate.
-- Same text under different IDs remains separate, including repeated2024 closure posts. Reposts and quoted authors are not credited as original words of the folder account.
-- Significant Meta claims stay source-bound. No new Meta-page read occurred on day 2. HTML captured from the leadership URL on 24 Nov 2026 supports the Chief AI Officer title and a short vision sentence, and does not contain “first-ever,” “June 2025,” or “Meta Superintelligence Labs.” A retained packaging note attributes that longer sentence to the same URL. Both versions are in [public_sources_wang.md](public_sources_wang.md). The 1 Jul 2025 post states the title and does not establish “first-ever” or a June start.
+- Process slogans do not imply sizing discipline. “Plan,” “stop,” “arb,” “low risk” and “hold” refer to different horizons and risk objects. The [comparison](FINANCE_COMPARISON.md) and [finance-skills note](FINANCE_SKILLS_COMPARISON.md) keep them separate.
+- Same text under different IDs remains separate, including repeated 2024 closure posts. Reposts and quoted authors are not credited as original words of the folder account.
+- Significant Meta claims are restricted to literal captured X statements and the inherited sourced wording in [public_sources_wang.md](public_sources_wang.md). No new Meta-page read or independent audit occurred on day3. The July title announcement alone does not establish “first-ever” or a June start. Do not conflate leadership HTML with packaging notes.
 - We did not verify complete account equity, deposits/withdrawals, fees/funding, slippage, causal market impact, linked article contents or every media attachment. No win-rate or P&L ranking is warranted.
 
 ## Actual stop and next state
 
-Collection reached the **real75-read daily reserve** at **25 Nov2026 09:36 Asia/Shanghai**. **924** day2 collection calls are ingested, none pending. Next daily reset: **26 Nov2026 08:00 Asia/Shanghai**. No routine was created here.
+Collection reached the **real 75-read daily reserve** at **26 Nov 2026 09:31:16 GMT+8 Asia/Shanghai**. **925** day3 collection calls are ingested, none pending. Authoritative footer: `X reads left for this user: 29 of 30 this minute (resets at 2026-11-26T01:32:00.000Z), 75 of 1000 today (resets at 2026-11-27T00:00:00.000Z).` Usable 0. Next daily reset: **27 Nov 2026 08:00 Asia/Shanghai**. Collection is stopped until after that reset. No routine was created here.
 
-Exact unfinished work: **11 open dated cursors**, **2 overlapping recent-timeline cursors** (defer), **93 actionable pending jobs**, **210 calendar months with no job yet**; plus3 stalled parents and1 unproven historical bucket needing coverage audit. The94th pending label is redundantSF2026-Nov and must not be started. Seventeen inherited calendar placeholders beforeWang account creation are excluded, not missing-post claims. Prior ZIPs are immutable. Current/live authority is `logs/remaining_jobs_day2.json` + `logs/expand_jobs.json`; the final ZIP freezes `logs/DAY2_FINAL_REMAINING_JOBS.json`.
+Exact unfinished work after reset (do not walk in this packaging pass): **1 open dated cursor** — Wang 2026-09 p23 +536, next_token `b26v89c19zqg8o3juezidpc17rh8q611r4x6m7qlzhd31` (2026-09-01T00:00:00Z–2026-10-01T00:00:00Z), still open after a 25-result Full-text pointer page; then unstarted incremental **2026-11-25T00:35:00Z–2026-11-25T23:59:00Z** (prior increment through 2026-11-25T00:35:00Z stays terminal). **2 deferred** timeline-recent cursors (taresky, thankUcrypto). **0 actionable pending.** **1 blocked** SF 2026-11. **360 exhausted.** **3 pagination_stalled.** **210 no-job calendar windows.** **17 excluded** pre-creation Wang placeholders. Wang 2012–2014 remains not_proven_exhausted. Never reuse SF 2023-09, SF 2026-07 parent, or III 2026-08 parents; never open SF 2026-11.
+
+Prior ZIPs are immutable. Live job authority remains `logs/remaining_jobs_day3.json` + `logs/expand_jobs.json` + `logs/live_budget.json`. This package freezes those job tokens as of the 09:31 reserve close; it does not rewrite day2 remaining-job files.
+
+
+## Day-4 addendum (27 Nov 2026, Asia/Shanghai)
+
+Day4 collection added **16,060** unique posts (total **69,766**) after 923 ingested day-4 data-chunk calls, then stopped at the true 75-read reserve (usable 0). Reset: 2026-11-28 08:00 Asia/Shanghai. Day3 findings above are kept. These remain evidence-led readings, not proven edges and not investment advice. Self-reported profit is not a verified edge. @alexandr_wang is an operator, not a presumed trader.
+
+1. **Most of the new volume is @taresky 2012–2022 history, not a rewrite of the 2023–2026 qualifications.** 15,712 new taresky posts fill previously unattempted months from 2012-01-31 through 2022-11-30. The day3 point that the Dec 2022 “no exposure” manifesto was already qualified in January 2023 still stands. A keyword pass on the new historical slice did not surface a new standing averaging rule; leave 2012 incomplete because **2012-06 is still open mid-month** at the reserve stop.
+
+2. **The SEPA “never average down” versus iiiinvest “越跌越买/越跌越补” disagreement is unchanged.** The three new @iiiinvest posts (25 Nov 2026) describe a semiconductor/SOXL selloff and a self-reported short that was stopped near the start of the decline. They do not restate or retract “越跌越买.” @silverfang88’s nine new posts include “目前抄底就是搏杀了,” which is dated commentary beside the older slogan, not a replacement for it. Do not declare a winner.
+
+3. **@alexandr_wang 2026-09 is now exhausted and is still not a trading book.** 126 new posts (1–8 Sep 2026) add Muse Voice Transcribe and Muse security/bug-bounty operator speech. No Meta/Scale leadership HTML was fetched on day4; the packaging-note versus leadership-page discrepancy is not merged.
+
+4. **@thankUcrypto’s 25 Nov 2026 increment is dense with self-reported balances and trade stories.** Treat every figure as unverified. The account now has 0 remaining unattempted calendar windows; 2016-03 is a one-post stub, not a missing-year proof of earlier process.
+
+Limits that did not go away still apply. After the 2026-11-28 08:00 Asia/Shanghai reset, resume from the open taresky 2012-06 token only; do not burn a reserved read before then.
+
+
+## Day-5 addendum (1 Dec 2026, Asia/Shanghai)
+
+Day5 collected **32** new posts, all @taresky, finishing the open 2012-06 window and walking 2011-12 through 2011-09 (all empty terminals). Unique total is now **69,798** (+32 vs the day-4 packaged 69,766). No new posts were added for @silverfang88, @iiiinvest, @alexandr_wang, or @thankUcrypto.
+
+This is **not** a 75-read reserve stop. The last live footer was 993 of 1000 daily reads remaining (usable 918), resetting at 2026-12-02 08:00 Asia/Shanghai (2026-12-02T00:00:00.000Z). Remaining actionable calendar windows are finished. Timeline-recent cursors stay deferred; silverfang88 pending 2026-11 stays blocked; Wang 2012-2014 remains not_proven_exhausted; stalled parents were not reused. The archive is still explicitly partial. Day-3 and day-4 findings, including the SEPA “never average down” vs iiiinvest “越跌越买/越跌越补” disagreement, are unchanged. @alexandr_wang remains an operator, not a presumed trader. Self-reported P&L is not a verified edge.
+
+## Day-6 addendum (2 Dec 2026, Asia/Shanghai)
+
+Day6 added **235** unique posts versus the day5 package (69,798 → 70,033), all from the five-handle increment `day6-inc-2026-11-25T2359-to-2026-12-02T0650`: silverfang88 +36, iiiinvest +47, alexandr_wang +11, taresky +25, thankUcrypto +116. The Wang 2012-2014 reopen added 0 new unique posts and is now exhausted. Day-3, day-4, and day-5 findings are retained.
+
+No day-6 post changes the documented conflict between SEPA’s “never average down” and @iiiinvest’s “越跌越买/越跌越补.” Keep both wordings explicit. New @silverfang88 pre-market comments about a full/underwater book and later “撤杠杆,” @iiiinvest’s “最忌乱动,” and @thankUcrypto’s market levels and self-described Hynix mistake are dated commentary or self-reported trade stories, not new iron rules and not verified edges. @alexandr_wang’s increment is operator/product commentary; he remains an operator, not a presumed trader. No risk percents are invented here. The archive is still explicitly partial (deferred timeline-recent cursors, blocked SF 2026-11, stalled parents).
+
+## Day-7 addendum (6 Dec 2026, Asia/Shanghai)
+
+Day7 added **143** unique posts versus the day6 package (70,033 → 70,176), all from the five-handle increment `day7-inc-2026-12-02T0650-to-2026-12-06T1250`: silverfang88 +52, iiiinvest +15, alexandr_wang +13, taresky +35, thankUcrypto +28. Day-3 through day-6 findings are retained.
+
+No day-7 post changes the documented conflict between SEPA’s “never average down” and @iiiinvest’s “越跌越买/越跌越补.” Keep both wordings explicit. New @silverfang88 “不要抄底” / Google “梭哈” notes, @iiiinvest rebound plans, and @thankUcrypto leverage and drawdown claims are dated commentary or self-reported trade stories, not new iron rules and not verified edges. @alexandr_wang’s increment is operator/product commentary; he remains an operator, not a presumed trader. No risk percents are invented here. The archive is still explicitly partial (deferred timeline-recent cursors, blocked SF 2026-11, stalled parents).

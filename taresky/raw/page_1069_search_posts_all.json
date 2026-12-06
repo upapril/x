@@ -1,0 +1,981 @@
+{
+  "collected_at_utc": "2026-11-27T00:58:29Z",
+  "collected_at_shanghai": "2026-11-27T08:58:29+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "/cursor/stores/user/grok-bot/agents/898997d6-7db9-4848-8f4f-e163f93ec083/assets/01M8D85821SXVYTSPRMPRQJAS2.txt",
+  "request": {
+    "query": "from:taresky",
+    "start_time": "2020-06-01T00:00:00Z",
+    "end_time": "2020-07-01T00:00:00Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": "b26v89c19zqg8o3fo7gdiud0prs09fwsbyqxzwbwm8ozh",
+    "window_label": "2020-06"
+  },
+  "data": [
+    {
+      "author_id": "368245720",
+      "created_at": "2020-06-14T14:08:16.000Z",
+      "edit_history_tweet_ids": [
+        "1272168983592964099"
+      ],
+      "id": "1272168983592964099",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1272163677374836738",
+          "type": "quoted"
+        }
+      ],
+      "text": "其实隐私这点我也不太理解。\n\n稍微对隐私安全有顾虑的，都不太可能会去用带联网功能的摄像头和“智能音箱”。能联网也会禁用它的网络权限。\n\n除此之外，用电数据/如厕数据之类的隐私值得花这么多精力去对付吗？ https://t.co/tdKt7aBZ70",
+      "url": "https://x.com/taresky/status/1272168983592964099"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-06-14T13:34:09.000Z",
+      "edit_history_tweet_ids": [
+        "1272160398427320322"
+      ],
+      "id": "1272160398427320322",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 0,
+        "like_count": 10,
+        "quote_count": 1,
+        "reply_count": 2,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "1271841449718366209",
+          "type": "quoted"
+        }
+      ],
+      "text": "哪怕是几个常用固定判断又怎么样，\n确实做到了啊。\n\n以前只有少数Geek能折腾出来的玩具，现在以极低价格极低使用门槛进入普通人的生活。 https://t.co/mYDzw1XSnG",
+      "url": "https://x.com/taresky/status/1272160398427320322"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-06-14T12:30:10.000Z",
+      "edit_history_tweet_ids": [
+        "1272144298268520453"
+      ],
+      "id": "1272144298268520453",
+      "in_reply_to_user_id": "123922598",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1272124939391229952",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@249902 url-test 应该有吧，不过我偏好使用 fall-back",
+      "url": "https://x.com/taresky/status/1272144298268520453"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-06-14T07:18:33.000Z",
+      "edit_history_tweet_ids": [
+        "1272065876791922688"
+      ],
+      "id": "1272065876791922688",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "@miluoZ 全家用美区省钱呀",
+      "url": "https://x.com/taresky/status/1272065876791922688"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-06-14T07:15:27.000Z",
+      "edit_history_tweet_ids": [
+        "1272065098266185728"
+      ],
+      "id": "1272065098266185728",
+      "in_reply_to_user_id": "368245720",
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 0,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1272064997099593728",
+          "type": "replied_to"
+        }
+      ],
+      "text": "设计审美上：1. 更符合直觉的 UI 和交互。2. 展开说，在产品设计时，我会偏好整个系统大致分为三层：后端/代理层/前端，其中前端或客户端尽可能只做展示，将基础功能的变型或频繁修改的需求放在代理层，而不是前端后端。在 Surge 和 QX 中，Surge 符合类似的感受，QX 更像是在不断地堆高积木。",
+      "url": "https://x.com/taresky/status/1272065098266185728"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-06-14T07:15:03.000Z",
+      "edit_history_tweet_ids": [
+        "1272064997099593728"
+      ],
+      "id": "1272064997099593728",
+      "in_reply_to_user_id": "368245720",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 0,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1272064949448085506",
+          "type": "replied_to"
+        }
+      ],
+      "text": "功能使用上：1. Surge 符合我更细化的需求：snell 协议/router-ip-suspend/外部控制器（遥控）/hijack-dns/always-real-ip。2. 主力双平台支持让维护更方便，或者是既然 Surge Mac 无法被取代，那 iOS 也不换了。",
+      "url": "https://x.com/taresky/status/1272064997099593728"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-06-14T07:14:52.000Z",
+      "edit_history_tweet_ids": [
+        "1272064949448085506"
+      ],
+      "id": "1272064949448085506",
+      "in_reply_to_user_id": "368245720",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 0,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1272064917995053057",
+          "type": "replied_to"
+        }
+      ],
+      "text": "3. 论性价比的话 QX 比 Surge 高，所以如果给现实里的小白朋友配置手机翻墙，下载 QX+ 填写我配置好的远程链接就可以很好使用了。4. 不过这远不到迁移的程度，下详：",
+      "url": "https://x.com/taresky/status/1272064949448085506"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-06-14T07:14:44.000Z",
+      "edit_history_tweet_ids": [
+        "1272064917995053057"
+      ],
+      "id": "1272064917995053057",
+      "in_reply_to_user_id": "368245720",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1272022274468544512",
+          "type": "replied_to"
+        }
+      ],
+      "text": "测完了。1. QX 多出来的两个主要功能是：资源解析器和策略组正则筛选，前者是将其他格式的订阅转化成QX支持的格式，后者是用正则表达式筛选订阅节点。2. 这两个功能原本由机场/公共API/自建程序来实现，客户端能直接满足需求挺好的。",
+      "url": "https://x.com/taresky/status/1272064917995053057"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-06-14T05:58:30.000Z",
+      "edit_history_tweet_ids": [
+        "1272045730123771905"
+      ],
+      "id": "1272045730123771905",
+      "in_reply_to_user_id": "1484296250",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1272044564157620224",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@D0nA1dJ0hNT3UmP 哈哈，谢谢。我这会在看 notion 那个，跳着看。",
+      "url": "https://x.com/taresky/status/1272045730123771905"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-06-14T04:25:17.000Z",
+      "edit_history_tweet_ids": [
+        "1272022274468544512"
+      ],
+      "id": "1272022274468544512",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 0,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 4,
+        "retweet_count": 0
+      },
+      "text": "看到好几次 QX 超越 Surge 的说法，得实际体验折腾一下了。之前发布时的版本调过一次没什么特别的，新版本/新特性各位有没有文档可以推荐？",
+      "url": "https://x.com/taresky/status/1272022274468544512"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-06-14T04:12:46.000Z",
+      "edit_history_tweet_ids": [
+        "1272019121840873473"
+      ],
+      "id": "1272019121840873473",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 0
+      },
+      "text": "@BUGWOR 核心功能追不上具体指的是 qx 的哪个功能？",
+      "url": "https://x.com/taresky/status/1272019121840873473"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-06-13T11:31:24.000Z",
+      "edit_history_tweet_ids": [
+        "1271767119265329152"
+      ],
+      "id": "1271767119265329152",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "@wangziyi @icyleaf 有备无患型",
+      "url": "https://x.com/taresky/status/1271767119265329152"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-06-13T06:54:41.000Z",
+      "edit_history_tweet_ids": [
+        "1271697483429634049"
+      ],
+      "id": "1271697483429634049",
+      "in_reply_to_user_id": "130818618",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1271697311123439616",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Lynx_0C 我的设备一个小箱子能装满哈哈",
+      "url": "https://x.com/taresky/status/1271697483429634049"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-06-13T06:50:48.000Z",
+      "edit_history_tweet_ids": [
+        "1271696505544433664"
+      ],
+      "id": "1271696505544433664",
+      "in_reply_to_user_id": "817386500",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1271694245653434369",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@iSunnyyoung 设备少，使用频率低，这是穷办法应付一下。",
+      "url": "https://x.com/taresky/status/1271696505544433664"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-06-13T06:23:13.000Z",
+      "edit_history_tweet_ids": [
+        "1271689563887435776"
+      ],
+      "id": "1271689563887435776",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "上海梅雨季要来了，由于去年添置了相机和镜头，今年得做一点简单的防潮措施：比如买变色硅胶干燥剂，加双层密封袋封起来。\n变色硅胶很便宜，十几块一斤。潮湿了之后，放微波炉加热干燥可以重复使用。",
+      "url": "https://x.com/taresky/status/1271689563887435776"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-06-13T06:04:49.000Z",
+      "edit_history_tweet_ids": [
+        "1271684931194744833"
+      ],
+      "id": "1271684931194744833",
+      "in_reply_to_user_id": "1169680566905532416",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1271554223927222273",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@NotShriek 对，万科那个就可以，但是不能省钱了",
+      "url": "https://x.com/taresky/status/1271684931194744833"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-06-13T01:19:51.000Z",
+      "edit_history_tweet_ids": [
+        "1271613219946164224"
+      ],
+      "id": "1271613219946164224",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 79
+      },
+      "referenced_tweets": [
+        {
+          "id": "1271569785747374080",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @ryannystrom: We have like 2,000 seats open in the @github iOS beta. Come join if you want to play with pre-release features and help s…",
+      "url": "https://x.com/taresky/status/1271613219946164224"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-06-12T18:10:38.000Z",
+      "edit_history_tweet_ids": [
+        "1271505202743402496"
+      ],
+      "id": "1271505202743402496",
+      "in_reply_to_user_id": "2186887148",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1271504013549113348",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@HPKpTV9Bg8nb4F 我是觉得他的测试过程有说服力，测试数据值得看。\n\n别的大部分测评都是“业余感受”，忽悠普通消费者还行，爱好者/发烧友看了会笑。",
+      "url": "https://x.com/taresky/status/1271505202743402496"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-06-12T17:11:20.000Z",
+      "edit_history_tweet_ids": [
+        "1271490280244404224"
+      ],
+      "id": "1271490280244404224",
+      "public_metrics": {
+        "bookmark_count": 4,
+        "impression_count": 0,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "先看测评（Mr厉害）是国内少数能看值得看的测评。（我认为",
+      "url": "https://x.com/taresky/status/1271490280244404224"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-06-12T12:55:10.000Z",
+      "edit_history_tweet_ids": [
+        "1271425814056202240"
+      ],
+      "id": "1271425814056202240",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@fengchuiluoye 是",
+      "url": "https://x.com/taresky/status/1271425814056202240"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-06-12T12:33:51.000Z",
+      "edit_history_tweet_ids": [
+        "1271420447813320706"
+      ],
+      "id": "1271420447813320706",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "1125406001073541125",
+          "type": "quoted"
+        }
+      ],
+      "text": "这才过去一年，发现很多公司小区物业已经升级，此办法已经无法应对了。 https://t.co/qweEx5BZvy",
+      "url": "https://x.com/taresky/status/1271420447813320706"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-06-12T12:29:52.000Z",
+      "edit_history_tweet_ids": [
+        "1271419444447727617"
+      ],
+      "id": "1271419444447727617",
+      "public_metrics": {
+        "bookmark_count": 3,
+        "impression_count": 0,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "1271411434912509952",
+          "type": "quoted"
+        }
+      ],
+      "text": "看了下小区门禁卡是 ufuid，批发一点来备用。\n另外某些万科的门禁卡似乎没有好的办法，淘宝商家说无法破解的只能拆塑料卡制作卡贴。 https://t.co/88PSAWXZme",
+      "url": "https://x.com/taresky/status/1271419444447727617"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-06-12T08:46:57.000Z",
+      "edit_history_tweet_ids": [
+        "1271363348664184839"
+      ],
+      "id": "1271363348664184839",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 4
+      },
+      "referenced_tweets": [
+        {
+          "id": "1271362486076231681",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @goldengrape: @Mstarlee @yurii_yu 之前讲过, 那我就再讲一遍好了:\n以前出急诊的时候, 看过一个病人, 布线的时候用导丝穿过墙洞, 导丝在里面打卷, 送出时突然弹出, 他正好守在洞口用眼睛看, 角膜被导丝切开了.",
+      "url": "https://x.com/taresky/status/1271363348664184839"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-06-12T03:48:04.000Z",
+      "edit_history_tweet_ids": [
+        "1271288131266863104"
+      ],
+      "id": "1271288131266863104",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 43
+      },
+      "referenced_tweets": [
+        {
+          "id": "1271109921472253953",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @chouch00u: CPU 过热 kernel_task 吃完、充电插错边 kernel_task 吃完、显示器不兼容 kernel_task 吃完、TB SoC 过热 kernel_task 吃完、硬件故障 kernel_task 吃完、你也不知道干嘛了 kerne…",
+      "url": "https://x.com/taresky/status/1271288131266863104"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-06-11T13:25:03.000Z",
+      "edit_history_tweet_ids": [
+        "1271070947114577920"
+      ],
+      "id": "1271070947114577920",
+      "in_reply_to_user_id": "2910214196",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1271063493987336192",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@nasaboy56 没有公网IP可太惨了",
+      "url": "https://x.com/taresky/status/1271070947114577920"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "author_id": "2937980100",
+        "created_at": "2020-06-14T13:47:11.000Z",
+        "edit_history_tweet_ids": [
+          "1272163677374836738"
+        ],
+        "id": "1272163677374836738",
+        "in_reply_to_user_id": "368245720",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1272160398427320322",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 对的 抛开一切 目前国内想要兼顾质量价格和方便的的确只有选择小米……这一套里很多东西我表哥都在家里装了 虽然我也知道隐私安全没有保障 但是真的很方便啊"
+      },
+      {
+        "author_id": "123922598",
+        "created_at": "2020-06-14T11:13:15.000Z",
+        "edit_history_tweet_ids": [
+          "1272124939391229952"
+        ],
+        "id": "1272124939391229952",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "@taresky ⭕️❌只有健康检查和负载均衡，我觉得没有surge 的auto测速选最低延迟节点好用"
+      },
+      {
+        "author_id": "368245720",
+        "created_at": "2020-06-14T07:15:03.000Z",
+        "edit_history_tweet_ids": [
+          "1272064997099593728"
+        ],
+        "id": "1272064997099593728",
+        "in_reply_to_user_id": "368245720",
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 0,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1272064949448085506",
+            "type": "replied_to"
+          }
+        ],
+        "text": "功能使用上：1. Surge 符合我更细化的需求：snell 协议/router-ip-suspend/外部控制器（遥控）/hijack-dns/always-real-ip。2. 主力双平台支持让维护更方便，或者是既然 Surge Mac 无法被取代，那 iOS 也不换了。"
+      },
+      {
+        "author_id": "368245720",
+        "created_at": "2020-06-14T07:14:52.000Z",
+        "edit_history_tweet_ids": [
+          "1272064949448085506"
+        ],
+        "id": "1272064949448085506",
+        "in_reply_to_user_id": "368245720",
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 0,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1272064917995053057",
+            "type": "replied_to"
+          }
+        ],
+        "text": "3. 论性价比的话 QX 比 Surge 高，所以如果给现实里的小白朋友配置手机翻墙，下载 QX+ 填写我配置好的远程链接就可以很好使用了。4. 不过这远不到迁移的程度，下详："
+      },
+      {
+        "author_id": "368245720",
+        "created_at": "2020-06-14T07:14:44.000Z",
+        "edit_history_tweet_ids": [
+          "1272064917995053057"
+        ],
+        "id": "1272064917995053057",
+        "in_reply_to_user_id": "368245720",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1272022274468544512",
+            "type": "replied_to"
+          }
+        ],
+        "text": "测完了。1. QX 多出来的两个主要功能是：资源解析器和策略组正则筛选，前者是将其他格式的订阅转化成QX支持的格式，后者是用正则表达式筛选订阅节点。2. 这两个功能原本由机场/公共API/自建程序来实现，客户端能直接满足需求挺好的。"
+      },
+      {
+        "author_id": "368245720",
+        "created_at": "2020-06-14T04:25:17.000Z",
+        "edit_history_tweet_ids": [
+          "1272022274468544512"
+        ],
+        "id": "1272022274468544512",
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 0,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "text": "看到好几次 QX 超越 Surge 的说法，得实际体验折腾一下了。之前发布时的版本调过一次没什么特别的，新版本/新特性各位有没有文档可以推荐？"
+      },
+      {
+        "author_id": "1484296250",
+        "created_at": "2020-06-14T05:53:52.000Z",
+        "edit_history_tweet_ids": [
+          "1272044564157620224"
+        ],
+        "id": "1272044564157620224",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "@taresky 示例配置文件通读一遍就够了，另外就是几个热门的repo搜一下也能找到，至于那个notion文档我建议还是别看了，毫无条理乱的不行并且内容过于手把手导致内容过于庞杂"
+      },
+      {
+        "author_id": "817386500",
+        "created_at": "2020-06-13T06:41:49.000Z",
+        "edit_history_tweet_ids": [
+          "1271694245653434369"
+        ],
+        "id": "1271694245653434369",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "@taresky 直接买个防潮箱/盒比较省事"
+      },
+      {
+        "author_id": "68596536",
+        "created_at": "2020-06-12T22:27:16.000Z",
+        "edit_history_tweet_ids": [
+          "1271569785747374080"
+        ],
+        "id": "1271569785747374080",
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 0,
+          "like_count": 115,
+          "quote_count": 5,
+          "reply_count": 15,
+          "retweet_count": 79
+        },
+        "text": "We have like 2,000 seats open in the @github iOS beta. Come join if you want to play with pre-release features and help shape the app! RT's appreciated.\n\nhttps://t.co/vL518ZCEOd"
+      },
+      {
+        "author_id": "2186887148",
+        "created_at": "2020-06-12T18:05:54.000Z",
+        "edit_history_tweet_ids": [
+          "1271504013549113348"
+        ],
+        "id": "1271504013549113348",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "@taresky 大部分评测节目是给爱好者看的，而他从爱否离开，只做众测导购，更适合所有消费者。"
+      },
+      {
+        "author_id": "368245720",
+        "created_at": "2019-05-06T14:24:34.000Z",
+        "edit_history_tweet_ids": [
+          "1125406001073541125"
+        ],
+        "id": "1125406001073541125",
+        "in_reply_to_user_id": "23386642",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1125399775338061824",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@scomper 如果是这类门禁系统，Apple Pay 的公交卡也可以，而且迁移设备后不用重新录入。"
+      },
+      {
+        "author_id": "22107872",
+        "created_at": "2020-06-12T08:43:32.000Z",
+        "edit_history_tweet_ids": [
+          "1271362486076231681"
+        ],
+        "id": "1271362486076231681",
+        "in_reply_to_user_id": "1243410990",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 6,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "1271361495776079873",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@Mstarlee @yurii_yu 之前讲过, 那我就再讲一遍好了:\n以前出急诊的时候, 看过一个病人, 布线的时候用导丝穿过墙洞, 导丝在里面打卷, 送出时突然弹出, 他正好守在洞口用眼睛看, 角膜被导丝切开了."
+      },
+      {
+        "author_id": "348493137",
+        "created_at": "2020-06-11T15:59:56.000Z",
+        "edit_history_tweet_ids": [
+          "1271109921472253953"
+        ],
+        "id": "1271109921472253953",
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 0,
+          "like_count": 70,
+          "quote_count": 7,
+          "reply_count": 6,
+          "retweet_count": 43
+        },
+        "referenced_tweets": [
+          {
+            "id": "1271042209270259712",
+            "type": "quoted"
+          }
+        ],
+        "text": "CPU 过热 kernel_task 吃完、充电插错边 kernel_task 吃完、显示器不兼容 kernel_task 吃完、TB SoC 过热 kernel_task 吃完、硬件故障 kernel_task 吃完、你也不知道干嘛了 kernel_task 吃完。你说这个设计哪巧妙了，简直弱智啥提示都没。 https://t.co/1vIPva3lBU"
+      },
+      {
+        "author_id": "2910214196",
+        "created_at": "2020-06-11T12:55:26.000Z",
+        "edit_history_tweet_ids": [
+          "1271063493987336192"
+        ],
+        "id": "1271063493987336192",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "太感动了，anydesk终于连上了，我好像找到规律了，联通连联通就可以，算是流畅，电信到联通就不行，电信到电信好像也不太行。"
+      }
+    ],
+    "users": [
+      {
+        "id": "368245720",
+        "name": "𝘁𝗮𝗿𝗲𝘀𝗸𝘆",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1218904499315564544/hdVJuLX-_normal.jpg",
+        "username": "taresky",
+        "verified": false
+      },
+      {
+        "id": "123922598",
+        "name": "Sweet",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1122857279/___normal.jpg",
+        "username": "249902",
+        "verified": false
+      },
+      {
+        "id": "1484296250",
+        "name": "花​贝（名字搞长一点可以搞长一点）",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041095743625457664/V_o7iIxI_normal.jpg",
+        "username": "0xBCD18E",
+        "verified": false
+      },
+      {
+        "id": "130818618",
+        "name": "Lynx",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1151582155782402048/94qwkLJQ_normal.jpg",
+        "username": "Lynx_0C",
+        "verified": false
+      },
+      {
+        "id": "817386500",
+        "name": "Sunny Young",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1053349222878048257/86-QwUd-_normal.jpg",
+        "username": "isunnyyoung",
+        "verified": false
+      },
+      {
+        "id": "1169680566905532416",
+        "name": "Nick",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1506431295798218755/kglwJVeM_normal.jpg",
+        "username": "decompose_life",
+        "verified": false
+      },
+      {
+        "id": "2186887148",
+        "name": "KC",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1885943108279648256/qWcKrluy_normal.jpg",
+        "username": "_Y__K_C_",
+        "verified": false
+      },
+      {
+        "id": "2910214196",
+        "name": "nasaboy",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972884825821650944/1fq4IKRC_normal.jpg",
+        "username": "nasaboy56",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "1272168983592964099",
+    "next_token": "b26v89c19zqg8o3fo7gd3mmcne8qmnbxu3ltoqd2oq1dp",
+    "oldest_id": "1271070947114577920",
+    "result_count": 25
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1271841449718366209].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1271841449718366209",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "1271841449718366209"
+    },
+    {
+      "detail": "Could not find tweet with referenced_tweets.id: [1271697311123439616].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1271697311123439616",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1271697311123439616"
+    },
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1271554223927222273].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1271554223927222273",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "1271554223927222273"
+    },
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1271411434912509952].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "1271411434912509952",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "1271411434912509952"
+    }
+  ]
+}

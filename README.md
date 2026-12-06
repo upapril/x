@@ -1,34 +1,115 @@
-# Public X research — five accounts, day2 reserve close
+# Five-account public X archive — day7 package, explicitly partial
 
-**25 Nov2026, Asia/Shanghai (GMT+8). Explicitly partial; not all retrievable windows are finished.**
+**6 Dec 2026, Asia/Shanghai (GMT+8).** 70,176 unique posts after 14 ingested day7 data-chunk calls, stopped because the day-7 forward increment finished (not a 75-read reserve; last footer 986 of 1000 daily reads remaining, usable 911). Reset: 2026-12-07 08:00 Asia/Shanghai. Day6 packaged 70,033 posts; day7 adds 143 (silverfang88 +52, iiiinvest +15, alexandr_wang +13, taresky +35, thankUcrypto +28). All 143 new posts came from the exhausted increment `day7-inc-2026-12-02T0650-to-2026-12-06T1250` (`2026-12-02T06:50:00Z` through `2026-12-06T12:50:00Z`).
 
-**34,913 unique post IDs**; **19,543 added** versus immutable day1 package. Counts: silverfang88 **12,862**; iiiinvest **4,712**; alexandr_wang **1,921**; taresky **8,551**; thankUcrypto **6,867**. All day1 IDs retained. Text/attribution/raw provenance validated; four inherited literal/path corrections are explicitly audited. Distinct IDs with the same text are retained.
+Stored now: silverfang88 19,945; iiiinvest 4,915; alexandr_wang 3,775; taresky 33,336; thankUcrypto 8,205. Profile `post_count` is not a missing-post census.
+
+This is still explicitly partial. No complete-history claim. @alexandr_wang is an operator, not a presumed trader.
+
+## Still not walked
+
+- Deferred taresky timeline-recent `7140dibdnow9c7btwp0gm9gqgrurrob7n4a5eytlynzg0` and thankUcrypto timeline-recent `7140dibdnow9c7btwp0gm9i8sjoq8m9keuzhjjx1ftyr8`. Do not walk them.
+- Blocked silverfang88 pending `2026-11`. Do not open it.
+- Stalled parent tokens must not be reused.
+- 17 pre-creation Wang month labels stay excluded and are not missing posts.
+
+Exact state: `logs/remaining_jobs_day7.json`.
+
+- [PACKAGE_README.md](PACKAGE_README.md) — how to extract the ZIP / split parts
+- [METHODOLOGY.md](METHODOLOGY.md)
+- [INSIGHTS.md](INSIGHTS.md)
+- [FINANCE_COMPARISON.md](FINANCE_COMPARISON.md) — stated methods, including SEPA “never average down” vs “越跌越买/越跌越补”
+- [FINANCE_SKILLS_COMPARISON.md](FINANCE_SKILLS_COMPARISON.md) — skill docs, not executed
+- Each `analysis.md`
+
+Day7 full zip (not stored in git): 60,640,810 bytes, SHA-256 `f15aed6c3abe2f3f28e0c485f1063b2c21a2517f2778702ca412e2cc771b02e7`. Parts: part01 24,996,355 `9e07d988ac29c9e5abbc3daa47418b7ca80066b81178919503bd8d50c7f80fb7`; part02 24,997,002 `0d9cc1379d46a792ec56e022216b76b17799c6c29d3b152c20302e54f2a411ed`; part03 10,647,497 `554669a32ad2889b4a4fe5908d52826ffadc2b428190cfd86125610fa98cf878`.
+
+## Prior immutable packages (do not modify)
+
+firstpass `455936b9cb14f9e9f5f899510342c03dea127ad3b868e60da825cf9f868ec976`; expanded `d601957063b3610067d2dafd6cab0a6effb63e771bd642df57233b5e44fee6c7`; latest `1ab3fc4aaee8667c42d833543a85f86f54ff9dabe165f6305d56769aed4d8e58`; day1-final `537597c2d1c295f18773fb2099d751338f78a354be982b65a26aaf7367efea37`; day2-final `7b4523860662a9744cc4d52df7642fee4728d6af0fa059a4a108a8fa71302e0b`; day2 part01 `7c9c77173aa0acaddf16c715f5048c2e55b8f52685ceeb39b63a87f63febd1e3`; day2 part02 `61c135dd16dae48692414d5435f9fe59568c3d96d327e5a9c5531de2599410b2`; day3-final `e37536576af4c59f0340c90c3e8eab97e76fa612aa7b023e51af230f0c9c98a7`; day3 part01 `8a4cb4752c827dde6343abfb066a2488a4061369702a47393c44edd47dc2d571`; day3 part02 `f21e6dc6b1db4fc33d7f2a2bd9a4dc99a74a121d1a5743d63874eaedec082d12`; day4-final `0052f3e0995f08b461237dac4f6f4659e1c06653ece07805ca9d5b4dbc544d34`; day4 part01 `b64f9424c7dfacb33e4e1dec2e73c1c4274292bd9bd27903812baf1b35acca0c`; day4 part02 `350ec6a432033d59a6974226dc1b150db66a2a93bee976b97f00bffa416b3a02`; day4 part03 `9e027cf12acac11ed901b95fac4b387ad492abb7ba9182436138cd0416c33c26`; day5-final `e2fe2e3b10b537fb3dd40c792709120e6ad6c24827affb20f628482492068b79`; day5 part01 `9e502330ce137713ecbb7f7f2f7df7b73e374812dc07ed56a109758edd5c50f6`; day5 part02 `47e01168331127835e15439fef8b3234a268b3f5eb5d29cd64adfe6619825c62`; day5 part03 `5208b6d71c368d05ffabe4fe2f41c23a2e0c6de8946ab85bfe96b2267384bee7`; day6-final `9ec52025ef2f539543bf14a21925d88ba33db3b0bf2d02f4392755c4ffe9645a`; day6 part01 `3188c2aa27aa041b212c4b8632a045f28992faf3777efffa8f2e3bb0834d0330`; day6 part02 `2a20ce9a21cee8a23844ba4c4605bb395126b361d16c8472d6199467465d62bc`; day6 part03 `72ffe4df4b8d252254f474a473bfe7d4f3b6f620b9abfb448a13c97ea23847b5`.
+
+The original day6 README text follows as a historical snapshot.
+
+# Five-account public X archive — day6 package, explicitly partial
+
+**2 Dec 2026, Asia/Shanghai (GMT+8).** 70,033 unique posts after 18 ingested day6 data-chunk calls, stopped because the day-6 increment and the @alexandr_wang 2012-2014 reopen finished (not a 75-read reserve; last footer 982 of 1000 daily reads remaining, usable 907). Reset: 2026-12-03 08:00 Asia/Shanghai. Day5 packaged 69,798 posts; day6 adds 235 (silverfang88 +36, iiiinvest +47, alexandr_wang +11, taresky +25, thankUcrypto +116). The Wang 2012-2014 reopen added 0 new unique posts and is now exhausted.
+
+This is still explicitly partial. Deferred timeline-recent cursors, the blocked silverfang88 2026-11 window, and stalled parent tokens remain. No complete-history claim.
+
+- [PACKAGE_README.md](PACKAGE_README.md) — how to extract the ZIP / split parts
+- [METHODOLOGY.md](METHODOLOGY.md)
+- [INSIGHTS.md](INSIGHTS.md)
+- [FINANCE_COMPARISON.md](FINANCE_COMPARISON.md)
+
+## Prior immutable packages (do not modify)
+
+firstpass `455936b9cb14f9e9f5f899510342c03dea127ad3b868e60da825cf9f868ec976`; expanded `d601957063b3610067d2dafd6cab0a6effb63e771bd642df57233b5e44fee6c7`; latest `1ab3fc4aaee8667c42d833543a85f86f54ff9dabe165f6305d56769aed4d8e58`; day1-final `537597c2d1c295f18773fb2099d751338f78a354be982b65a26aaf7367efea37`; day2-final `7b4523860662a9744cc4d52df7642fee4728d6af0fa059a4a108a8fa71302e0b`; day2 part01 `7c9c77173aa0acaddf16c715f5048c2e55b8f52685ceeb39b63a87f63febd1e3`; day2 part02 `61c135dd16dae48692414d5435f9fe59568c3d96d327e5a9c5531de2599410b2`; day3-final `e37536576af4c59f0340c90c3e8eab97e76fa612aa7b023e51af230f0c9c98a7`; day3 part01 `8a4cb4752c827dde6343abfb066a2488a4061369702a47393c44edd47dc2d571`; day3 part02 `f21e6dc6b1db4fc33d7f2a2bd9a4dc99a74a121d1a5743d63874eaedec082d12`; day4-final `0052f3e0995f08b461237dac4f6f4659e1c06653ece07805ca9d5b4dbc544d34`; day4 part01 `b64f9424c7dfacb33e4e1dec2e73c1c4274292bd9bd27903812baf1b35acca0c`; day4 part02 `350ec6a432033d59a6974226dc1b150db66a2a93bee976b97f00bffa416b3a02`; day4 part03 `9e027cf12acac11ed901b95fac4b387ad492abb7ba9182436138cd0416c33c26`; day5-final `e2fe2e3b10b537fb3dd40c792709120e6ad6c24827affb20f628482492068b79`; day5 part01 `9e502330ce137713ecbb7f7f2f7df7b73e374812dc07ed56a109758edd5c50f6`; day5 part02 `47e01168331127835e15439fef8b3234a268b3f5eb5d29cd64adfe6619825c62`; day5 part03 `5208b6d71c368d05ffabe4fe2f41c23a2e0c6de8946ab85bfe96b2267384bee7`.
+
+The original day5 README text follows as a historical snapshot of the 1 Dec 2026 day5 package.
+
+# Five-account public X archive — day5 package, explicitly partial
+
+**1 Dec 2026, Asia/Shanghai (GMT+8).** 69,798 unique posts after 7 ingested day5 data-chunk calls, stopped because remaining actionable calendar windows were finished (not a 75-read reserve; last footer 993 of 1000 daily reads remaining, usable 918). Reset: 2026-12-02 08:00 Asia/Shanghai. Day4 packaged 69,766 posts; day5 adds 32, all @taresky (silverfang88 +0, iiiinvest +0, alexandr_wang +0, taresky +32, thankUcrypto +0).
+
+This is still explicitly partial. Deferred timeline-recent cursors, the blocked silverfang88 2026-11 window, stalled parent tokens, and Wang 2012-2014 not_proven_exhausted remain. No complete-history claim.
+
+- [PACKAGE_README.md](PACKAGE_README.md) — how to extract the ZIP / split parts
+- [METHODOLOGY.md](METHODOLOGY.md)
+- [INSIGHTS.md](INSIGHTS.md)
+- [FINANCE_COMPARISON.md](FINANCE_COMPARISON.md)
+
+## Prior immutable packages (do not modify)
+
+firstpass `455936b9cb14f9e9f5f899510342c03dea127ad3b868e60da825cf9f868ec976`; expanded `d601957063b3610067d2dafd6cab0a6effb63e771bd642df57233b5e44fee6c7`; latest `1ab3fc4aaee8667c42d833543a85f86f54ff9dabe165f6305d56769aed4d8e58`; day1-final `537597c2d1c295f18773fb2099d751338f78a354be982b65a26aaf7367efea37`; day2-final `7b4523860662a9744cc4d52df7642fee4728d6af0fa059a4a108a8fa71302e0b`; day2 part01 `7c9c77173aa0acaddf16c715f5048c2e55b8f52685ceeb39b63a87f63febd1e3`; day2 part02 `61c135dd16dae48692414d5435f9fe59568c3d96d327e5a9c5531de2599410b2`; day3-final `e37536576af4c59f0340c90c3e8eab97e76fa612aa7b023e51af230f0c9c98a7`; day3 part01 `8a4cb4752c827dde6343abfb066a2488a4061369702a47393c44edd47dc2d571`; day3 part02 `f21e6dc6b1db4fc33d7f2a2bd9a4dc99a74a121d1a5743d63874eaedec082d12`; day4-final `0052f3e0995f08b461237dac4f6f4659e1c06653ece07805ca9d5b4dbc544d34`; day4 part01 `b64f9424c7dfacb33e4e1dec2e73c1c4274292bd9bd27903812baf1b35acca0c`; day4 part02 `350ec6a432033d59a6974226dc1b150db66a2a93bee976b97f00bffa416b3a02`; day4 part03 `9e027cf12acac11ed901b95fac4b387ad492abb7ba9182436138cd0416c33c26`.
+
+The original day4 README text follows as a historical snapshot of the 1 Dec 2026 day4 package (collection stopped 27 Nov 2026).
+
+# Five-account public X archive — day4 package, explicitly partial
+
+**27 Nov 2026, Asia/Shanghai (GMT+8).** 69,766 unique posts after 923 ingested day4 data-chunk calls, stopped at the true 75-read reserve (usable 0). Reset: 2026-11-28 08:00 Asia/Shanghai. Day3 packaged 53,706 posts; day4 adds 16,060 (silverfang88 +9, iiiinvest +3, alexandr_wang +126, taresky +15,712, thankUcrypto +210).
+
+This is a sourced archive and reading guide, not a complete history, not an audited track record, and not investment advice. Self-reported profit is not a verified edge. @alexandr_wang is an operator, not a presumed trader.
 
 ## Start here
 
-- [INSIGHTS.md](INSIGHTS.md): five NEW findings and evidence boundaries.
-- [FINANCE_SKILLS_COMPARISON.md](FINANCE_SKILLS_COMPARISON.md): account rules next to the vendored finance-skills docs, including SEPA “never average down.” [FINANCE_COMPARISON.md](FINANCE_COMPARISON.md) is the day-2 account-to-account comparison. Neither verifies P&L.
-- [`vendor/finance-skills/`](vendor/finance-skills/) is the unchanged MIT copy. Provenance: [`vendor/finance-skills.PROVENANCE.md`](vendor/finance-skills.PROVENANCE.md). Not installed or run.
-- Account analyses: [silverfang88](silverfang88/analysis.md), [iiiinvest](iiiinvest/analysis.md), [alexandr_wang](alexandr_wang/analysis.md), [taresky](taresky/analysis.md), [thankUcrypto](thankUcrypto/analysis.md).
-- Each folder: `profile.json`, `PROVENANCE.md` / `provenance.json`, `coverage_manifest.md/.json`, `chronological_archive.md`, full-text yearly `archives/YYYY.md`, normalized full/liteJSONL and captured `raw/` responses.
-- [METHODOLOGY.md](METHODOLOGY.md): constraints, literal preservation, validation and exact live footer.
-- [logs/DAY2_FINAL_REMAINING_JOBS.json](logs/DAY2_FINAL_REMAINING_JOBS.json): frozen reproducible unfinished windows/query/bounds/tokens for **26Nov2026 08:00 Asia/Shanghai** continuation. Live files: `logs/remaining_jobs_day2.json` + `logs/expand_jobs.json`.
-- [public_sources_wang.md](public_sources_wang.md): inherited day1 source notes; **not newly verified onday2**. Significant Meta claims are never strengthened beyond literal captured wording.
+- [PACKAGE_README.md](PACKAGE_README.md) — how to extract the ZIP / split parts
+- [METHODOLOGY.md](METHODOLOGY.md) — collection, validation, remaining windows (day3 plus the day-4 addendum)
+- [INSIGHTS.md](INSIGHTS.md) — what day3 changed, plus the day-4 addendum
+- [FINANCE_COMPARISON.md](FINANCE_COMPARISON.md) — stated methods, including SEPA “never average down” vs “越跌越买/越跌越补”
+- [FINANCE_SKILLS_COMPARISON.md](FINANCE_SKILLS_COMPARISON.md) — himself65/finance-skills docs review; not executed on day3 or day4
+- Per account: `analysis.md` (day3 body plus a day-4 addendum), `coverage_manifest.md`, `chronological_archive.md`, `archives/<year>.md`, `normalized/posts.jsonl`
 
-## Actual budget stop
+## Remaining work (after 2026-11-28 08:00 Asia/Shanghai reset; not walked now)
 
-**75/1,000 daily reads remain;0 usable to the75 reserve**, last collection **25Nov2026 09:36 Asia/Shanghai**. **924 day2 collection calls ingested**, none pending. Daily reset **26Nov2026 08:00 Asia/Shanghai**. No routine was created here. This is a real reserve stop, not a context stop or a completion claim.
+Follow the open taresky 2012-06 cursor `1jzu9lk96gu5npvzzanm3xv7nxvpxvpqi095bckztcvx` (do not reuse last_input_token `1jzu9lk96gu5npvzzao158uyzgd8qu0oxkp1ukpijtdp`; mid-month, not terminal). Then register 2011-12 backward (4 months). Defer taresky/thankUcrypto timeline-recent. Never reuse SF 2023-09, SF 2026-07 parent, III 2026-08 parents; never open SF 2026-11; Wang 2012–2014 remains not_proven_exhausted. Exact tokens: `logs/remaining_jobs_day4.json`.
 
-Remaining:11 open dated cursors plus2 overlapping recent timeline cursors,93 actionable pending jobs,210 no-job calendar months;3 stalled parents and1 unproven historical bucket. SF2026-Nov parent is redundant and blocked.17 erroneous pre-creation calendar placeholders forWang are excluded from actionable work, not removed posts. Exact state in the manifest supersedes old NEXT_FIRE narratives.
+## Prior immutable packages (do not modify)
 
-## Package and historical artifacts
+firstpass `455936b9cb14f9e9f5f899510342c03dea127ad3b868e60da825cf9f868ec976`; expanded `d601957063b3610067d2dafd6cab0a6effb63e771bd642df57233b5e44fee6c7`; latest `1ab3fc4aaee8667c42d833543a85f86f54ff9dabe165f6305d56769aed4d8e58`; day1-final `537597c2d1c295f18773fb2099d751338f78a354be982b65a26aaf7367efea37`; day2-final `7b4523860662a9744cc4d52df7642fee4728d6af0fa059a4a108a8fa71302e0b`; day2 part01 `7c9c77173aa0acaddf16c715f5048c2e55b8f52685ceeb39b63a87f63febd1e3`; day2 part02 `61c135dd16dae48692414d5435f9fe59568c3d96d327e5a9c5531de2599410b2`; day3-final `e37536576af4c59f0340c90c3e8eab97e76fa612aa7b023e51af230f0c9c98a7`; day3 part01 `8a4cb4752c827dde6343abfb066a2488a4061369702a47393c44edd47dc2d571`; day3 part02 `f21e6dc6b1db4fc33d7f2a2bd9a4dc99a74a121d1a5743d63874eaedec082d12`.
 
-NEW artifact stem: `/workspace/x-research-day2-final` (ZIP, or independently extractable numbered ZIP volumes under25MB; see the adjacent artifact manifest). Extract **all** volumes into the same destination; each has paths rooted at `x-research/`. Combine volumes before using cross-file provenance links.
+---
 
-Immutable prior ZIPs are unchanged:
-- `x-research-firstpass.zip` SHA256 `455936b9cb14f9e9f5f899510342c03dea127ad3b868e60da825cf9f868ec976`
-- `x-research-expanded.zip` SHA256 `d601957063b3610067d2dafd6cab0a6effb63e771bd642df57233b5e44fee6c7`
-- `x-research-latest.zip` SHA256 `1ab3fc4aaee8667c42d833543a85f86f54ff9dabe165f6305d56769aed4d8e58`
-- `x-research-day1-final.zip` SHA256 `537597c2d1c295f18773fb2099d751338f78a354be982b65a26aaf7367efea37`
+The original day3 README text follows as a historical snapshot of the 26 Nov 2026 package.
 
-Day1 narratives are historical snapshots in `logs/historical_narratives_day1/`, not current coverage authority. Day2 does not re-audit every older assertion. No GitHub writes or messages occurred. PR1 was already merged by the parent; later integration must use a NEW PR from main, with no future merge authorization.
+# Five-account public X post research — day3 package
+
+**26 Nov 2026, Asia/Shanghai (GMT+8).** Explicitly partial. 53,706 unique captured public posts from `@silverfang88` (19,848), `@iiiinvest` (4,850), `@alexandr_wang` (3,625), `@taresky` (17,532) and `@thankUcrypto` (7,851). +18,793 versus the day2 package (34,913). Collection stopped at the true 75-read daily reserve on 26 Nov 2026 09:31:16 GMT+8 Asia/Shanghai. Reset: **2026-11-27 08:00 Asia/Shanghai**. No new X reads were made in this packaging pass.
+
+This is a sourced archive and reading guide, not a complete history, not an audited track record, and not investment advice. Self-reported profit is not a verified edge. @alexandr_wang is an operator, not a presumed trader.
+
+## Start here
+
+- [PACKAGE_README.md](PACKAGE_README.md) — how to extract the ZIP / split parts
+- [METHODOLOGY.md](METHODOLOGY.md) — collection, validation, remaining windows
+- [INSIGHTS.md](INSIGHTS.md) — what day3 changes, with caveats
+- [FINANCE_COMPARISON.md](FINANCE_COMPARISON.md) — stated methods, including SEPA “never average down” vs “越跌越买/越跌越补”
+- [FINANCE_SKILLS_COMPARISON.md](FINANCE_SKILLS_COMPARISON.md) — himself65/finance-skills docs review, not executed on day3
+- Per account: `analysis.md`, `coverage_manifest.md`, `chronological_archive.md`, `archives/<year>.md`, `normalized/posts.jsonl`
+
+## Remaining work (after reset; not walked now)
+
+Wang 2026-09 is still open (`b26v89c19zqg8o3juezidpc17rh8q611r4x6m7qlzhd31`). Then unstarted incremental 2026-11-25T00:35:00Z–2026-11-25T23:59:00Z. Defer taresky/thankUcrypto timeline-recent. Never reuse SF 2023-09, SF 2026-07 parent, III 2026-08 parents; never open SF 2026-11; Wang 2012–2014 remains not_proven_exhausted. Exact tokens: `logs/remaining_jobs_day3.json`.
+
+## Prior immutable packages (do not modify)
+
+firstpass `455936b9cb14f9e9f5f899510342c03dea127ad3b868e60da825cf9f868ec976`; expanded `d601957063b3610067d2dafd6cab0a6effb63e771bd642df57233b5e44fee6c7`; latest `1ab3fc4aaee8667c42d833543a85f86f54ff9dabe165f6305d56769aed4d8e58`; day1-final `537597c2d1c295f18773fb2099d751338f78a354be982b65a26aaf7367efea37`; day2-final `7b4523860662a9744cc4d52df7642fee4728d6af0fa059a4a108a8fa71302e0b`; day2 part01 `7c9c77173aa0acaddf16c715f5048c2e55b8f52685ceeb39b63a87f63febd1e3`; day2 part02 `61c135dd16dae48692414d5435f9fe59568c3d96d327e5a9c5531de2599410b2`.

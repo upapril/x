@@ -1,0 +1,365 @@
+{
+  "written_at_shanghai": "2026-12-06T21:01:18.956991+08:00",
+  "pass_name": "day7-id-attribution-retention-audit",
+  "unique_total": 70176,
+  "expected_total": 70176,
+  "accounts": {
+    "alexandr_wang": {
+      "count": 3775,
+      "unique_ids": 3775,
+      "expected": 3775,
+      "day3_packaged": 3625,
+      "new_vs_day3": 150,
+      "duplicate_ids": 0,
+      "nonstring_ids": 0,
+      "author_mismatches": 0,
+      "author_mismatch_sample": []
+    },
+    "iiiinvest": {
+      "count": 4915,
+      "unique_ids": 4915,
+      "expected": 4915,
+      "day3_packaged": 4850,
+      "new_vs_day3": 65,
+      "duplicate_ids": 0,
+      "nonstring_ids": 0,
+      "author_mismatches": 0,
+      "author_mismatch_sample": []
+    },
+    "silverfang88": {
+      "count": 19945,
+      "unique_ids": 19945,
+      "expected": 19945,
+      "day3_packaged": 19848,
+      "new_vs_day3": 97,
+      "duplicate_ids": 0,
+      "nonstring_ids": 0,
+      "author_mismatches": 0,
+      "author_mismatch_sample": []
+    },
+    "taresky": {
+      "count": 33336,
+      "unique_ids": 33336,
+      "expected": 33336,
+      "day3_packaged": 17532,
+      "new_vs_day3": 15804,
+      "duplicate_ids": 0,
+      "nonstring_ids": 0,
+      "author_mismatches": 0,
+      "author_mismatch_sample": []
+    },
+    "thankUcrypto": {
+      "count": 8205,
+      "unique_ids": 8205,
+      "expected": 8205,
+      "day3_packaged": 7851,
+      "new_vs_day3": 354,
+      "duplicate_ids": 0,
+      "nonstring_ids": 0,
+      "author_mismatches": 0,
+      "author_mismatch_sample": []
+    }
+  },
+  "global_cross_account_duplicate_count": 0,
+  "retention_of_packaged_ids": {
+    "day1": {
+      "alexandr_wang": {
+        "packaged_count": 1873,
+        "missing_count": 0,
+        "missing_sample": []
+      },
+      "iiiinvest": {
+        "packaged_count": 3856,
+        "missing_count": 0,
+        "missing_sample": []
+      },
+      "silverfang88": {
+        "packaged_count": 9239,
+        "missing_count": 0,
+        "missing_sample": []
+      },
+      "taresky": {
+        "packaged_count": 224,
+        "missing_count": 0,
+        "missing_sample": []
+      },
+      "thankUcrypto": {
+        "packaged_count": 178,
+        "missing_count": 0,
+        "missing_sample": []
+      }
+    },
+    "day2": {
+      "alexandr_wang": {
+        "packaged_count": 1921,
+        "missing_count": 0,
+        "missing_sample": []
+      },
+      "iiiinvest": {
+        "packaged_count": 4712,
+        "missing_count": 0,
+        "missing_sample": []
+      },
+      "silverfang88": {
+        "packaged_count": 12862,
+        "missing_count": 0,
+        "missing_sample": []
+      },
+      "taresky": {
+        "packaged_count": 8551,
+        "missing_count": 0,
+        "missing_sample": []
+      },
+      "thankUcrypto": {
+        "packaged_count": 6867,
+        "missing_count": 0,
+        "missing_sample": []
+      }
+    },
+    "day3": {
+      "alexandr_wang": {
+        "packaged_count": 3625,
+        "missing_count": 0,
+        "missing_sample": []
+      },
+      "iiiinvest": {
+        "packaged_count": 4850,
+        "missing_count": 0,
+        "missing_sample": []
+      },
+      "silverfang88": {
+        "packaged_count": 19848,
+        "missing_count": 0,
+        "missing_sample": []
+      },
+      "taresky": {
+        "packaged_count": 17532,
+        "missing_count": 0,
+        "missing_sample": []
+      },
+      "thankUcrypto": {
+        "packaged_count": 7851,
+        "missing_count": 0,
+        "missing_sample": []
+      }
+    },
+    "day4": {
+      "alexandr_wang": {
+        "packaged_count": 3751,
+        "missing_count": 0,
+        "missing_sample": []
+      },
+      "iiiinvest": {
+        "packaged_count": 4853,
+        "missing_count": 0,
+        "missing_sample": []
+      },
+      "silverfang88": {
+        "packaged_count": 19857,
+        "missing_count": 0,
+        "missing_sample": []
+      },
+      "taresky": {
+        "packaged_count": 33244,
+        "missing_count": 0,
+        "missing_sample": []
+      },
+      "thankUcrypto": {
+        "packaged_count": 8061,
+        "missing_count": 0,
+        "missing_sample": []
+      }
+    },
+    "day5": {
+      "alexandr_wang": {
+        "packaged_count": 3751,
+        "missing_count": 0,
+        "missing_sample": []
+      },
+      "iiiinvest": {
+        "packaged_count": 4853,
+        "missing_count": 0,
+        "missing_sample": []
+      },
+      "silverfang88": {
+        "packaged_count": 19857,
+        "missing_count": 0,
+        "missing_sample": []
+      },
+      "taresky": {
+        "packaged_count": 33276,
+        "missing_count": 0,
+        "missing_sample": []
+      },
+      "thankUcrypto": {
+        "packaged_count": 8061,
+        "missing_count": 0,
+        "missing_sample": []
+      }
+    },
+    "day6": {
+      "alexandr_wang": {
+        "packaged_count": 3762,
+        "missing_count": 0,
+        "missing_sample": []
+      },
+      "iiiinvest": {
+        "packaged_count": 4900,
+        "missing_count": 0,
+        "missing_sample": []
+      },
+      "silverfang88": {
+        "packaged_count": 19893,
+        "missing_count": 0,
+        "missing_sample": []
+      },
+      "taresky": {
+        "packaged_count": 33301,
+        "missing_count": 0,
+        "missing_sample": []
+      },
+      "thankUcrypto": {
+        "packaged_count": 8177,
+        "missing_count": 0,
+        "missing_sample": []
+      }
+    }
+  },
+  "prior_zip_hashes": {
+    "/workspace/x-research-firstpass.zip": {
+      "sha256": "455936b9cb14f9e9f5f899510342c03dea127ad3b868e60da825cf9f868ec976",
+      "expected": "455936b9cb14f9e9f5f899510342c03dea127ad3b868e60da825cf9f868ec976",
+      "unchanged": true,
+      "size_bytes": 1522349
+    },
+    "/workspace/x-research-expanded.zip": {
+      "sha256": "d601957063b3610067d2dafd6cab0a6effb63e771bd642df57233b5e44fee6c7",
+      "expected": "d601957063b3610067d2dafd6cab0a6effb63e771bd642df57233b5e44fee6c7",
+      "unchanged": true,
+      "size_bytes": 7442168
+    },
+    "/workspace/x-research-latest.zip": {
+      "sha256": "1ab3fc4aaee8667c42d833543a85f86f54ff9dabe165f6305d56769aed4d8e58",
+      "expected": "1ab3fc4aaee8667c42d833543a85f86f54ff9dabe165f6305d56769aed4d8e58",
+      "unchanged": true,
+      "size_bytes": 8750359
+    },
+    "/workspace/x-research-day1-final.zip": {
+      "sha256": "537597c2d1c295f18773fb2099d751338f78a354be982b65a26aaf7367efea37",
+      "expected": "537597c2d1c295f18773fb2099d751338f78a354be982b65a26aaf7367efea37",
+      "unchanged": true,
+      "size_bytes": 14001851
+    },
+    "/workspace/x-research-day2-final.zip": {
+      "sha256": "7b4523860662a9744cc4d52df7642fee4728d6af0fa059a4a108a8fa71302e0b",
+      "expected": "7b4523860662a9744cc4d52df7642fee4728d6af0fa059a4a108a8fa71302e0b",
+      "unchanged": true,
+      "size_bytes": 31600038
+    },
+    "/workspace/x-research-day2-final-part01.zip": {
+      "sha256": "7c9c77173aa0acaddf16c715f5048c2e55b8f52685ceeb39b63a87f63febd1e3",
+      "expected": "7c9c77173aa0acaddf16c715f5048c2e55b8f52685ceeb39b63a87f63febd1e3",
+      "unchanged": true,
+      "size_bytes": 23800015
+    },
+    "/workspace/x-research-day2-final-part02.zip": {
+      "sha256": "61c135dd16dae48692414d5435f9fe59568c3d96d327e5a9c5531de2599410b2",
+      "expected": "61c135dd16dae48692414d5435f9fe59568c3d96d327e5a9c5531de2599410b2",
+      "unchanged": true,
+      "size_bytes": 7800045
+    },
+    "/workspace/x-research-day3-final.zip": {
+      "sha256": "e37536576af4c59f0340c90c3e8eab97e76fa612aa7b023e51af230f0c9c98a7",
+      "expected": "e37536576af4c59f0340c90c3e8eab97e76fa612aa7b023e51af230f0c9c98a7",
+      "unchanged": true,
+      "size_bytes": 48814621
+    },
+    "/workspace/x-research-day3-final-part01.zip": {
+      "sha256": "8a4cb4752c827dde6343abfb066a2488a4061369702a47393c44edd47dc2d571",
+      "expected": "8a4cb4752c827dde6343abfb066a2488a4061369702a47393c44edd47dc2d571",
+      "unchanged": true,
+      "size_bytes": 24995354
+    },
+    "/workspace/x-research-day3-final-part02.zip": {
+      "sha256": "f21e6dc6b1db4fc33d7f2a2bd9a4dc99a74a121d1a5743d63874eaedec082d12",
+      "expected": "f21e6dc6b1db4fc33d7f2a2bd9a4dc99a74a121d1a5743d63874eaedec082d12",
+      "unchanged": true,
+      "size_bytes": 23819289
+    },
+    "/workspace/x-research-day4-final.zip": {
+      "sha256": "0052f3e0995f08b461237dac4f6f4659e1c06653ece07805ca9d5b4dbc544d34",
+      "expected": "0052f3e0995f08b461237dac4f6f4659e1c06653ece07805ca9d5b4dbc544d34",
+      "unchanged": true,
+      "size_bytes": 59936974
+    },
+    "/workspace/x-research-day4-final-part01.zip": {
+      "sha256": "b64f9424c7dfacb33e4e1dec2e73c1c4274292bd9bd27903812baf1b35acca0c",
+      "expected": "b64f9424c7dfacb33e4e1dec2e73c1c4274292bd9bd27903812baf1b35acca0c",
+      "unchanged": true,
+      "size_bytes": 24997625
+    },
+    "/workspace/x-research-day4-final-part02.zip": {
+      "sha256": "350ec6a432033d59a6974226dc1b150db66a2a93bee976b97f00bffa416b3a02",
+      "expected": "350ec6a432033d59a6974226dc1b150db66a2a93bee976b97f00bffa416b3a02",
+      "unchanged": true,
+      "size_bytes": 24999105
+    },
+    "/workspace/x-research-day4-final-part03.zip": {
+      "sha256": "9e027cf12acac11ed901b95fac4b387ad492abb7ba9182436138cd0416c33c26",
+      "expected": "9e027cf12acac11ed901b95fac4b387ad492abb7ba9182436138cd0416c33c26",
+      "unchanged": true,
+      "size_bytes": 9940288
+    },
+    "/workspace/x-research-day5-final.zip": {
+      "sha256": "e2fe2e3b10b537fb3dd40c792709120e6ad6c24827affb20f628482492068b79",
+      "expected": "e2fe2e3b10b537fb3dd40c792709120e6ad6c24827affb20f628482492068b79",
+      "unchanged": true,
+      "size_bytes": 60055463
+    },
+    "/workspace/x-research-day5-final-part01.zip": {
+      "sha256": "9e502330ce137713ecbb7f7f2f7df7b73e374812dc07ed56a109758edd5c50f6",
+      "expected": "9e502330ce137713ecbb7f7f2f7df7b73e374812dc07ed56a109758edd5c50f6",
+      "unchanged": true,
+      "size_bytes": 24999443
+    },
+    "/workspace/x-research-day5-final-part02.zip": {
+      "sha256": "47e01168331127835e15439fef8b3234a268b3f5eb5d29cd64adfe6619825c62",
+      "expected": "47e01168331127835e15439fef8b3234a268b3f5eb5d29cd64adfe6619825c62",
+      "unchanged": true,
+      "size_bytes": 24995332
+    },
+    "/workspace/x-research-day5-final-part03.zip": {
+      "sha256": "5208b6d71c368d05ffabe4fe2f41c23a2e0c6de8946ab85bfe96b2267384bee7",
+      "expected": "5208b6d71c368d05ffabe4fe2f41c23a2e0c6de8946ab85bfe96b2267384bee7",
+      "unchanged": true,
+      "size_bytes": 10060732
+    },
+    "/workspace/x-research-day6-final.zip": {
+      "sha256": "9ec52025ef2f539543bf14a21925d88ba33db3b0bf2d02f4392755c4ffe9645a",
+      "expected": "9ec52025ef2f539543bf14a21925d88ba33db3b0bf2d02f4392755c4ffe9645a",
+      "unchanged": true,
+      "size_bytes": 60399550
+    },
+    "/workspace/x-research-day6-final-part01.zip": {
+      "sha256": "3188c2aa27aa041b212c4b8632a045f28992faf3777efffa8f2e3bb0834d0330",
+      "expected": "3188c2aa27aa041b212c4b8632a045f28992faf3777efffa8f2e3bb0834d0330",
+      "unchanged": true,
+      "size_bytes": 24995215
+    },
+    "/workspace/x-research-day6-final-part02.zip": {
+      "sha256": "2a20ce9a21cee8a23844ba4c4605bb395126b361d16c8472d6199467465d62bc",
+      "expected": "2a20ce9a21cee8a23844ba4c4605bb395126b361d16c8472d6199467465d62bc",
+      "unchanged": true,
+      "size_bytes": 24995822
+    },
+    "/workspace/x-research-day6-final-part03.zip": {
+      "sha256": "72ffe4df4b8d252254f474a473bfe7d4f3b6f620b9abfb448a13c97ea23847b5",
+      "expected": "72ffe4df4b8d252254f474a473bfe7d4f3b6f620b9abfb448a13c97ea23847b5",
+      "unchanged": true,
+      "size_bytes": 10408557
+    }
+  },
+  "ok": true,
+  "errors": [],
+  "warnings": []
+}

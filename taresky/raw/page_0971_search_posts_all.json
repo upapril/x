@@ -1,0 +1,53 @@
+{
+  "collected_at_utc": "2026-11-27T00:43:52Z",
+  "collected_at_shanghai": "2026-11-27T08:43:52+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "/cursor/stores/user/grok-bot/agents/898997d6-7db9-4848-8f4f-e163f93ec083/assets/01M8D7AHYSH2H22GTEBB0W9YG5.txt",
+  "request": {
+    "query": "from:taresky",
+    "start_time": "2021-07-01T00:00:00Z",
+    "end_time": "2021-08-01T00:00:00Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": "b26v89c19zqg8o3fpdj6p8zltn4bizljamaok13ou7qm5",
+    "window_label": "2021-07"
+  },
+  "data": [
+    {
+      "author_id": "368245720",
+      "created_at": "2021-07-01T17:18:00.000Z",
+      "edit_history_tweet_ids": [
+        "1410648899883208712"
+      ],
+      "id": "1410648899883208712",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 4,
+        "retweet_count": 0
+      },
+      "text": "想到 Surge 最应该支持的平台是 tvOS 😂",
+      "url": "https://x.com/taresky/status/1410648899883208712"
+    }
+  ],
+  "includes": {
+    "users": [
+      {
+        "id": "368245720",
+        "name": "𝘁𝗮𝗿𝗲𝘀𝗸𝘆",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1218904499315564544/hdVJuLX-_normal.jpg",
+        "username": "taresky",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "1410648899883208712",
+    "next_token": "b26v89c19zqg8o3fpdj6p2l4rakdi3njw0tyu2djum931",
+    "oldest_id": "1410648899883208712",
+    "result_count": 1
+  },
+  "errors": []
+}

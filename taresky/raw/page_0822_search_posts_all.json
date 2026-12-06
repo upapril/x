@@ -1,0 +1,1208 @@
+{
+  "collected_at_utc": "2026-11-27T00:20:14Z",
+  "collected_at_shanghai": "2026-11-27T08:20:14+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "/cursor/stores/user/grok-bot/agents/898997d6-7db9-4848-8f4f-e163f93ec083/assets/01M8D5Z8QR14XEPYCZ4TS8GH26.txt",
+  "request": {
+    "query": "from:taresky",
+    "start_time": "2022-07-01T00:00:00Z",
+    "end_time": "2022-08-01T00:00:00Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": "b26v89c19zqg8o3fpz2nps3yu63wrwj83c4oadzhnlo59",
+    "window_label": "2022-07"
+  },
+  "data": [
+    {
+      "author_id": "368245720",
+      "created_at": "2022-07-17T15:23:49.000Z",
+      "edit_history_tweet_ids": [
+        "1548689940682506242"
+      ],
+      "id": "1548689940682506242",
+      "in_reply_to_user_id": "368245720",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 4,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1548199174482513920",
+          "type": "replied_to"
+        }
+      ],
+      "text": "新的测试：给主机装了 Unraid，打上 Intel GVT-g 驱动，使用 nyanmisaka/jellyfinDocker，加载设备 /dev/dri/。\n\n性能还是一样，4K HEVC 65Mbps 片源跑在 50-60fps，但响应变快了，Win 下要 7 秒+，现在是 4 秒以内。\n\n应该是和启动延迟有关，在 Unraid+Docker 下，点开视频 iGPU 立刻在工作。 https://t.co/T2iqc4Q1wH",
+      "url": "https://x.com/taresky/status/1548689940682506242"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2022-07-17T06:54:03.000Z",
+      "edit_history_tweet_ids": [
+        "1548561654190772224"
+      ],
+      "id": "1548561654190772224",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 15
+      },
+      "referenced_tweets": [
+        {
+          "id": "1548555665375129600",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @FreiheitYu: @windrose @songma @ALei1123 当你谈论业主的时候，你抠的是白纸黑字的法律条文，不谈现实困境\n当你谈论银行和开发商的时候，你列举的是现实的复杂，说明法规条文不具备可操作性\n法律不应该是这个样子用的",
+      "url": "https://x.com/taresky/status/1548561654190772224"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2022-07-17T05:18:45.000Z",
+      "edit_history_tweet_ids": [
+        "1548537667415343104"
+      ],
+      "id": "1548537667415343104",
+      "in_reply_to_user_id": "2910214196",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1548536750246862848",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@nasaboy56 嗯嗯，没事我自己去弄个试试，thx",
+      "url": "https://x.com/taresky/status/1548537667415343104"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2022-07-17T05:11:53.000Z",
+      "edit_history_tweet_ids": [
+        "1548535942381989888"
+      ],
+      "id": "1548535942381989888",
+      "in_reply_to_user_id": "2910214196",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1548535129227677696",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@nasaboy56 晚高峰速度能跑多少？",
+      "url": "https://x.com/taresky/status/1548535942381989888"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2022-07-16T14:37:36.000Z",
+      "edit_history_tweet_ids": [
+        "1548315922544627715"
+      ],
+      "id": "1548315922544627715",
+      "in_reply_to_user_id": "875869272",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "1548315127279063050",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@keaising 京东买的蜂糖李不错",
+      "url": "https://x.com/taresky/status/1548315922544627715"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2022-07-16T13:22:57.000Z",
+      "edit_history_tweet_ids": [
+        "1548297132687298564"
+      ],
+      "id": "1548297132687298564",
+      "in_reply_to_user_id": "3749356514",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1548293995758899201",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@jiubaotianwansh https://t.co/pgJN0ymQin",
+      "url": "https://x.com/taresky/status/1548297132687298564"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2022-07-16T11:18:56.000Z",
+      "edit_history_tweet_ids": [
+        "1548265924217618435"
+      ],
+      "id": "1548265924217618435",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "@mrbleem_eth 爱格板，找的官网授权的一个本地商家，阳台柜整体 3400。",
+      "url": "https://x.com/taresky/status/1548265924217618435"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2022-07-16T09:24:50.000Z",
+      "edit_history_tweet_ids": [
+        "1548237211875053569"
+      ],
+      "id": "1548237211875053569",
+      "in_reply_to_user_id": "20484009",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1548232291263995904",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@river_leaves 花7元买了 HEVC 解码器哈哈，用Windows自带电影与电视秒切，非常快。请问怎么看能解码帧数呢？（对比和 Jellyfin 的性能）",
+      "url": "https://x.com/taresky/status/1548237211875053569"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2022-07-16T09:15:21.000Z",
+      "edit_history_tweet_ids": [
+        "1548234822086426624"
+      ],
+      "id": "1548234822086426624",
+      "in_reply_to_user_id": "1072397595748646912",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1548234438709878785",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Z1ZNAH 我有个类似小风扇，噪音不小，你这个咋样",
+      "url": "https://x.com/taresky/status/1548234822086426624"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2022-07-16T09:10:51.000Z",
+      "edit_history_tweet_ids": [
+        "1548233689544667136"
+      ],
+      "id": "1548233689544667136",
+      "in_reply_to_user_id": "20484009",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1548233410283331586",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@river_leaves 好，我试试。",
+      "url": "https://x.com/taresky/status/1548233689544667136"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2022-07-16T09:09:31.000Z",
+      "edit_history_tweet_ids": [
+        "1548233355044745216"
+      ],
+      "id": "1548233355044745216",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1548232675130912770",
+          "type": "quoted"
+        }
+      ],
+      "text": "哈哈哈哈哈哈哈哈哈 https://t.co/0M047VAMlW",
+      "url": "https://x.com/taresky/status/1548233355044745216"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2022-07-16T09:07:43.000Z",
+      "edit_history_tweet_ids": [
+        "1548232901493665792"
+      ],
+      "id": "1548232901493665792",
+      "in_reply_to_user_id": "20484009",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1548232291263995904",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@river_leaves 跑的 Jellyfin Server，在其他设备播放。 https://t.co/0hwTZ2ZvWU",
+      "url": "https://x.com/taresky/status/1548232901493665792"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2022-07-16T09:06:18.000Z",
+      "edit_history_tweet_ids": [
+        "1548232545040728064"
+      ],
+      "id": "1548232545040728064",
+      "in_reply_to_user_id": "368245720",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1545830278832091137",
+          "type": "replied_to"
+        }
+      ],
+      "text": "变色镜片蛮好玩的，出门感觉像是戴了浅色墨镜，遛狗非常合适。",
+      "url": "https://x.com/taresky/status/1548232545040728064"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2022-07-16T09:02:58.000Z",
+      "edit_history_tweet_ids": [
+        "1548231707958325248"
+      ],
+      "id": "1548231707958325248",
+      "in_reply_to_user_id": "1025421907233890305",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1548229890797109248",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Reeve_Mi 厨房好爽！",
+      "url": "https://x.com/taresky/status/1548231707958325248"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2022-07-16T09:01:47.000Z",
+      "edit_history_tweet_ids": [
+        "1548231411320369152"
+      ],
+      "id": "1548231411320369152",
+      "in_reply_to_user_id": "20484009",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1548229382958772225",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@river_leaves 2666-3200 差距有点小哎，比如现在卡顿 5 秒，快到 3 秒我也觉得是故障情况。看到 Xe 别人秒开才对。",
+      "url": "https://x.com/taresky/status/1548231411320369152"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2022-07-16T08:51:50.000Z",
+      "edit_history_tweet_ids": [
+        "1548228905504428034"
+      ],
+      "id": "1548228905504428034",
+      "in_reply_to_user_id": "20484009",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1548206827690569729",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@river_leaves 默认2666跑，可能会有啥问题呢？",
+      "url": "https://x.com/taresky/status/1548228905504428034"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2022-07-16T07:20:35.000Z",
+      "edit_history_tweet_ids": [
+        "1548205942159749121"
+      ],
+      "id": "1548205942159749121",
+      "in_reply_to_user_id": "1267316476689518592",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1548199671830822912",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Munro_Gan @biantaishabi 天赋型厨师",
+      "url": "https://x.com/taresky/status/1548205942159749121"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2022-07-16T06:53:42.000Z",
+      "edit_history_tweet_ids": [
+        "1548199174482513920"
+      ],
+      "id": "1548199174482513920",
+      "in_reply_to_user_id": "368245720",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 9,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1546883370093019136",
+          "type": "replied_to"
+        }
+      ],
+      "text": "到手测试：\n1. 单内存核显是 UHD，双通道才变成 Xe，需要更新驱动。\n2. 解码性能出乎意料的低，4K HDR 只能跑 60fps，拉进度条要 5 秒以上。完全不像是 80eu 的性能，很奇怪。",
+      "url": "https://x.com/taresky/status/1548199174482513920"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2022-07-15T04:29:06.000Z",
+      "edit_history_tweet_ids": [
+        "1547800400019230720"
+      ],
+      "id": "1547800400019230720",
+      "in_reply_to_user_id": "20484009",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1547799583912169479",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@river_leaves 常备冰镇小罐汽水😂",
+      "url": "https://x.com/taresky/status/1547800400019230720"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2022-07-15T04:06:18.000Z",
+      "edit_history_tweet_ids": [
+        "1547794660948844544"
+      ],
+      "id": "1547794660948844544",
+      "in_reply_to_user_id": "20484009",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1547794407771889665",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@river_leaves 得等了，我纯粹为了 Xe 核显买的，只装 Windows 玩。",
+      "url": "https://x.com/taresky/status/1547794660948844544"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2022-07-15T03:58:59.000Z",
+      "edit_history_tweet_ids": [
+        "1547792818642780162"
+      ],
+      "id": "1547792818642780162",
+      "in_reply_to_user_id": "368245720",
+      "public_metrics": {
+        "bookmark_count": 3,
+        "impression_count": 0,
+        "like_count": 13,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 2
+      },
+      "referenced_tweets": [
+        {
+          "id": "1547792182186508288",
+          "type": "replied_to"
+        }
+      ],
+      "text": "补充：1. 保留好前后完整截图证据。2. 我是JD重度消费用户，可能对客服评判有帮助。3.京东客服第一轮同样想甩锅，要工号，要求升级处理，要求交出商家信息，不满意走消协。",
+      "url": "https://x.com/taresky/status/1547792818642780162"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2022-07-15T03:56:27.000Z",
+      "edit_history_tweet_ids": [
+        "1547792182186508288"
+      ],
+      "id": "1547792182186508288",
+      "public_metrics": {
+        "bookmark_count": 4,
+        "impression_count": 0,
+        "like_count": 32,
+        "quote_count": 0,
+        "reply_count": 5,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1546883370093019136",
+          "type": "quoted"
+        }
+      ],
+      "text": "#HP想耍猴可我不是猴\n\n1.预约 2599 元，秒杀时变成 3799 元，标准耍猴套路。\n2.东西抢到了，先按 3799 付款，东西收到了不拆封先扣住。\n3.很快 HP 把描述改为了“前50台优惠”，把 2599 图片下架，客服回应“因为我没抢到特价的”。\n4.京东客服投诉，来回 2 轮升级投诉搞定，退 1200 元差价。 https://t.co/zUAjj49qcf https://t.co/32J03BJmv0",
+      "url": "https://x.com/taresky/status/1547792182186508288"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2022-07-15T03:24:36.000Z",
+      "edit_history_tweet_ids": [
+        "1547784167295156226"
+      ],
+      "id": "1547784167295156226",
+      "in_reply_to_user_id": "95391884",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1547784057526034433",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@iamClaudeGu 好了我删了，用一天是一天。",
+      "url": "https://x.com/taresky/status/1547784167295156226"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2022-07-15T03:18:40.000Z",
+      "edit_history_tweet_ids": [
+        "1547782675070861314"
+      ],
+      "id": "1547782675070861314",
+      "in_reply_to_user_id": "1267316476689518592",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1547778407597240321",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Munro_Gan Vizio 很早前买的外貌机，现在不用考虑了，看 Sony+LG 即可。",
+      "url": "https://x.com/taresky/status/1547782675070861314"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2022-07-15T03:17:15.000Z",
+      "edit_history_tweet_ids": [
+        "1547782317988794369"
+      ],
+      "id": "1547782317988794369",
+      "in_reply_to_user_id": "1238396049128972289",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1547776595129094145",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@BajinHash 🙃",
+      "url": "https://x.com/taresky/status/1547782317988794369"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "author_id": "368245720",
+        "created_at": "2022-07-16T06:53:42.000Z",
+        "edit_history_tweet_ids": [
+          "1548199174482513920"
+        ],
+        "id": "1548199174482513920",
+        "in_reply_to_user_id": "368245720",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1546883370093019136",
+            "type": "replied_to"
+          }
+        ],
+        "text": "到手测试：\n1. 单内存核显是 UHD，双通道才变成 Xe，需要更新驱动。\n2. 解码性能出乎意料的低，4K HDR 只能跑 60fps，拉进度条要 5 秒以上。完全不像是 80eu 的性能，很奇怪。"
+      },
+      {
+        "author_id": "26455273",
+        "created_at": "2022-07-17T06:30:16.000Z",
+        "edit_history_tweet_ids": [
+          "1548555665375129600"
+        ],
+        "id": "1548555665375129600",
+        "in_reply_to_user_id": "2801021",
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 0,
+          "like_count": 74,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 15
+        },
+        "referenced_tweets": [
+          {
+            "id": "1547941468966248453",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@windrose @songma @ALei1123 当你谈论业主的时候，你抠的是白纸黑字的法律条文，不谈现实困境\n当你谈论银行和开发商的时候，你列举的是现实的复杂，说明法规条文不具备可操作性\n法律不应该是这个样子用的"
+      },
+      {
+        "author_id": "2910214196",
+        "created_at": "2022-07-17T05:15:06.000Z",
+        "edit_history_tweet_ids": [
+          "1548536750246862848"
+        ],
+        "id": "1548536750246862848",
+        "in_reply_to_user_id": "368245720",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1548535942381989888",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 蹭的别人的wifi，不稳定，没测过，我一般就YouTube看个4k，都可以流畅看，可以开个端口给你，你测一下。"
+      },
+      {
+        "author_id": "2910214196",
+        "created_at": "2022-07-17T05:08:39.000Z",
+        "edit_history_tweet_ids": [
+          "1548535129227677696"
+        ],
+        "id": "1548535129227677696",
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 0,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "text": "Amazon light sail新加坡用了有一个多月了，还算流畅，部署的shadowsocks-rust，偶尔会被gfw封ip 封端口，封完我就换IP，可以随意换ip，不用折腾重开实例，还有ipv6可以用，ipv6就没有被封过，不过ipv6的延迟比v4高一点，基本也是在100ms左右。"
+      },
+      {
+        "author_id": "875869272",
+        "created_at": "2022-07-16T14:34:27.000Z",
+        "edit_history_tweet_ids": [
+          "1548315127279063050"
+        ],
+        "id": "1548315127279063050",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "今年的李子是真的不行。。。买了三次都不好吃"
+      },
+      {
+        "author_id": "3749356514",
+        "created_at": "2022-07-16T13:10:29.000Z",
+        "edit_history_tweet_ids": [
+          "1548293995758899201"
+        ],
+        "id": "1548293995758899201",
+        "in_reply_to_user_id": "368245720",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1546147653234597888",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 筒灯非常赞，有链接吗？谢谢"
+      },
+      {
+        "author_id": "20484009",
+        "created_at": "2022-07-16T09:05:17.000Z",
+        "edit_history_tweet_ids": [
+          "1548232291263995904"
+        ],
+        "id": "1548232291263995904",
+        "in_reply_to_user_id": "368245720",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1548231411320369152",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 用什么播放器测的？Windows自带电影与电视试试呢。也许是copy模式导致的内存瓶颈，zero-copy可能就没问题了。"
+      },
+      {
+        "author_id": "1072397595748646912",
+        "created_at": "2022-07-16T09:13:49.000Z",
+        "edit_history_tweet_ids": [
+          "1548234438709878785"
+        ],
+        "id": "1548234438709878785",
+        "in_reply_to_user_id": "368245720",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1544976282487701504",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 买了一个这个风扇 夹在了弱电箱上对着软路由吹 一直担心啥时候会挂 已经运行一个星期了 功率3w 风还挺大的 个人感觉风力比较集中比我笔记本散热器效果好 感觉应该没啥问题 有智能家居搞个自动化应该不错 （usb接口 插在了光猫usb口）活动的时候11块8毛2买的 https://t.co/Jr2ZuTb6ua"
+      },
+      {
+        "author_id": "20484009",
+        "created_at": "2022-07-16T09:09:44.000Z",
+        "edit_history_tweet_ids": [
+          "1548233410283331586"
+        ],
+        "id": "1548233410283331586",
+        "in_reply_to_user_id": "368245720",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "1548232901493665792",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 这可能是因为Jellyfin的Windows版硬件加速转码有点问题，你可以查查文档。先测一下自带应用解码有没有问题。\n我的1135G7，jellyfin在Linux下跑解码可以4K HDR 100fps+"
+      },
+      {
+        "author_id": "893331398",
+        "created_at": "2022-07-16T09:06:49.000Z",
+        "edit_history_tweet_ids": [
+          "1548232675130912770"
+        ],
+        "id": "1548232675130912770",
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 0,
+          "like_count": 37,
+          "quote_count": 2,
+          "reply_count": 3,
+          "retweet_count": 5
+        },
+        "text": "转卖我手上的一批机械硬盘，Chia 挖矿太惨淡了准备退出跑路，硬盘卖掉差不多能回本😅\n\n型号、价格、通电时间都整理好在表格里，可以说非常划算。有意向的朋友私聊我，推友还能再打点折。\n\nhttps://t.co/Q5d1xxS6Yi"
+      },
+      {
+        "author_id": "368245720",
+        "created_at": "2022-07-09T18:00:33.000Z",
+        "edit_history_tweet_ids": [
+          "1545830278832091137"
+        ],
+        "id": "1545830278832091137",
+        "public_metrics": {
+          "bookmark_count": 16,
+          "impression_count": 0,
+          "like_count": 50,
+          "quote_count": 2,
+          "reply_count": 8,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "1545810567226462208",
+            "type": "quoted"
+          }
+        ],
+        "text": "这家我也聊了，感觉靠谱。\n\n目前作业，我选了 2 ：\n\n1.一副，康耐特莱宝膜\n\n2.一副，尝鲜变色：全真膜变不防蓝光\n\n思路是只配一副眼镜，要么普通镜片，要么尽量无底色的变色镜片\n\n3. 两幅，不开车：莱宝膜 + 康耐特瞬非膜变\n\n4. 两幅，开车：莱宝膜 + 双感光车内变色\n\n思路是一副普通，一副变色 https://t.co/nnqLqAQDmT"
+      },
+      {
+        "author_id": "1025421907233890305",
+        "created_at": "2022-07-16T08:55:45.000Z",
+        "edit_history_tweet_ids": [
+          "1548229890797109248"
+        ],
+        "id": "1548229890797109248",
+        "in_reply_to_user_id": "1025421907233890305",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 31,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1548229408531808256",
+            "type": "replied_to"
+          }
+        ],
+        "text": "还有厨房 https://t.co/D5UQHsRQAm"
+      },
+      {
+        "author_id": "20484009",
+        "created_at": "2022-07-16T08:53:44.000Z",
+        "edit_history_tweet_ids": [
+          "1548229382958772225"
+        ],
+        "id": "1548229382958772225",
+        "in_reply_to_user_id": "368245720",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1548228905504428034",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 这核显可能没有3200发挥不出性能。NUC都跑在3200"
+      },
+      {
+        "author_id": "20484009",
+        "created_at": "2022-07-16T07:24:06.000Z",
+        "edit_history_tweet_ids": [
+          "1548206827690569729"
+        ],
+        "id": "1548206827690569729",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "text": "@taresky 估计内存幺蛾子了"
+      },
+      {
+        "author_id": "1267316476689518592",
+        "created_at": "2022-07-16T06:55:40.000Z",
+        "edit_history_tweet_ids": [
+          "1548199671830822912"
+        ],
+        "id": "1548199671830822912",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1547942355474710528",
+            "type": "quoted"
+          }
+        ],
+        "text": "室友真是太厉害了，在外面吃一次回来马上就能复刻。\n嗷呜嗷呜 爱了！ https://t.co/Cv7nZT686j https://t.co/RUoTqrIIXv"
+      },
+      {
+        "author_id": "368245720",
+        "created_at": "2022-07-12T15:45:09.000Z",
+        "edit_history_tweet_ids": [
+          "1546883370093019136"
+        ],
+        "id": "1546883370093019136",
+        "public_metrics": {
+          "bookmark_count": 40,
+          "impression_count": 0,
+          "like_count": 134,
+          "quote_count": 2,
+          "reply_count": 14,
+          "retweet_count": 10
+        },
+        "text": "不用等 NUC12 了，这款价格非常香，除掉内存和硬盘，就跟 NUC11 同价甚至更低，也会低于 NUC12。\n\n相比 11 代，CPU 增强，核显性能一致，散热噪音改善。 https://t.co/7AMkjrUTKj"
+      },
+      {
+        "author_id": "20484009",
+        "created_at": "2022-07-15T04:25:52.000Z",
+        "edit_history_tweet_ids": [
+          "1547799583912169479"
+        ],
+        "id": "1547799583912169479",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 36,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "text": "这种天气，对外卖员我都是说五遍谢谢。"
+      },
+      {
+        "author_id": "20484009",
+        "created_at": "2022-07-15T04:05:18.000Z",
+        "edit_history_tweet_ids": [
+          "1547794407771889665"
+        ],
+        "id": "1547794407771889665",
+        "in_reply_to_user_id": "368245720",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1547792182186508288",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 新款iGPU的图形性能是很好，但头大的是Linux/BSD的虚拟化GPU/Passthrough都还不支持"
+      },
+      {
+        "author_id": "368245720",
+        "created_at": "2022-07-15T03:56:27.000Z",
+        "edit_history_tweet_ids": [
+          "1547792182186508288"
+        ],
+        "id": "1547792182186508288",
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 0,
+          "like_count": 32,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1546883370093019136",
+            "type": "quoted"
+          }
+        ],
+        "text": "#HP想耍猴可我不是猴\n\n1.预约 2599 元，秒杀时变成 3799 元，标准耍猴套路。\n2.东西抢到了，先按 3799 付款，东西收到了不拆封先扣住。\n3.很快 HP 把描述改为了“前50台优惠”，把 2599 图片下架，客服回应“因为我没抢到特价的”。\n4.京东客服投诉，来回 2 轮升级投诉搞定，退 1200 元差价。 https://t.co/zUAjj49qcf https://t.co/32J03BJmv0"
+      },
+      {
+        "author_id": "95391884",
+        "created_at": "2022-07-15T03:24:10.000Z",
+        "edit_history_tweet_ids": [
+          "1547784057526034433"
+        ],
+        "id": "1547784057526034433",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "@taresky omg真的吗，我的恒生&amp;中银香港银联 在内地取rmb要收费，而且每次/每日上限很低🤣"
+      },
+      {
+        "author_id": "1267316476689518592",
+        "created_at": "2022-07-15T03:01:43.000Z",
+        "edit_history_tweet_ids": [
+          "1547778407597240321"
+        ],
+        "id": "1547778407597240321",
+        "in_reply_to_user_id": "368245720",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1546147653234597888",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 电视是什么呀"
+      },
+      {
+        "author_id": "1238396049128972289",
+        "created_at": "2022-07-15T02:54:31.000Z",
+        "edit_history_tweet_ids": [
+          "1547776595129094145"
+        ],
+        "id": "1547776595129094145",
+        "in_reply_to_user_id": "368245720",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1547597663973294080",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 你好凶哦，我好喜欢"
+      }
+    ],
+    "users": [
+      {
+        "id": "368245720",
+        "name": "𝘁𝗮𝗿𝗲𝘀𝗸𝘆",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1218904499315564544/hdVJuLX-_normal.jpg",
+        "username": "taresky",
+        "verified": false
+      },
+      {
+        "id": "2910214196",
+        "name": "nasaboy",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972884825821650944/1fq4IKRC_normal.jpg",
+        "username": "nasaboy56",
+        "verified": false
+      },
+      {
+        "id": "875869272",
+        "name": "大河萌虎",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1326405385243201537/Om0P56Vu_normal.jpg",
+        "username": "keaising",
+        "verified": false
+      },
+      {
+        "id": "3749356514",
+        "name": "JW",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/649612676956422144/grLe5GhT_normal.jpg",
+        "username": "jiubaotianwansh",
+        "verified": false
+      },
+      {
+        "id": "20484009",
+        "name": "River Leaf",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1596851019316572160/lJmC6W-M_normal.jpg",
+        "username": "riverleaf88",
+        "verified": false
+      },
+      {
+        "id": "1072397595748646912",
+        "name": "OKAY",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1226695844495118336/q4cBy01N_normal.jpg",
+        "username": "Z1ZNAH",
+        "verified": false
+      },
+      {
+        "id": "1025421907233890305",
+        "name": "Reeve Mi",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1292068455978381313/Qd_T_Q5F_normal.jpg",
+        "username": "Reeve_Mi",
+        "verified": false
+      },
+      {
+        "id": "1267316476689518592",
+        "name": "Juniper",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1599743928269508608/dHE-BTz0_normal.jpg",
+        "username": "Juniper_Gan",
+        "verified": false
+      },
+      {
+        "id": "95391884",
+        "name": "老古.hl",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054784234225897472/bqtHxQpu_normal.jpg",
+        "username": "0xCLaudeG",
+        "verified": false
+      },
+      {
+        "id": "1238396049128972289",
+        "name": "Bajin(Ξ,發）",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1536321820991045632/rU4iG34S_normal.jpg",
+        "username": "BajinHash",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "1548689940682506242",
+    "next_token": "b26v89c19zqg8o3fpz2naomg6y65gqr3pv1ovsk5iyc8t",
+    "oldest_id": "1547782317988794369",
+    "result_count": 25
+  },
+  "errors": [
+    {
+      "detail": "The 'in_reply_to_user_id' field could not be fully resolved for this request and may be missing or incomplete on returned tweets. Retrying the request may resolve the data.",
+      "field": "in_reply_to_user_id",
+      "resource_type": "tweet",
+      "section": "data",
+      "title": "Field Hydration Error",
+      "type": "https://api.x.com/2/problems/field-hydration-failure"
+    },
+    {
+      "detail": "The 'referenced_tweets' field could not be fully resolved for this request and may be missing or incomplete on returned tweets. Retrying the request may resolve the data.",
+      "field": "referenced_tweets",
+      "resource_type": "tweet",
+      "section": "data",
+      "title": "Field Hydration Error",
+      "type": "https://api.x.com/2/problems/field-hydration-failure"
+    }
+  ]
+}

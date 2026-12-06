@@ -1,0 +1,114 @@
+{
+  "collected_at_utc": "2026-11-27T01:04:20Z",
+  "collected_at_shanghai": "2026-11-27T09:04:20+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "/cursor/stores/user/grok-bot/agents/898997d6-7db9-4848-8f4f-e163f93ec083/assets/01M8D8G4S76QJZGMXK5CQ3G5KM.txt",
+  "request": {
+    "query": "from:taresky",
+    "start_time": "2020-03-01T00:00:00Z",
+    "end_time": "2020-04-01T00:00:00Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": "b26v89c19zqg8o3fo74f9y6e04x3eom24geegc2n51pq5",
+    "window_label": "2020-03"
+  },
+  "data": [
+    {
+      "author_id": "368245720",
+      "created_at": "2020-03-03T05:12:18.000Z",
+      "edit_history_tweet_ids": [
+        "1234708155331821569"
+      ],
+      "id": "1234708155331821569",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@kevinzhow 太好了",
+      "url": "https://x.com/taresky/status/1234708155331821569"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-03-03T03:01:32.000Z",
+      "edit_history_tweet_ids": [
+        "1234675245237145602"
+      ],
+      "id": "1234675245237145602",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "@Tanrky 惨啊",
+      "url": "https://x.com/taresky/status/1234675245237145602"
+    },
+    {
+      "author_id": "368245720",
+      "created_at": "2020-03-02T03:22:47.000Z",
+      "edit_history_tweet_ids": [
+        "1234318204639465472"
+      ],
+      "id": "1234318204639465472",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "1234213632474398720",
+          "type": "quoted"
+        }
+      ],
+      "text": "好看 https://t.co/b7NM1SO9hX",
+      "url": "https://x.com/taresky/status/1234318204639465472"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "author_id": "220290180",
+        "created_at": "2020-03-01T20:27:15.000Z",
+        "edit_history_tweet_ids": [
+          "1234213632474398720"
+        ],
+        "id": "1234213632474398720",
+        "public_metrics": {
+          "bookmark_count": 26,
+          "impression_count": 0,
+          "like_count": 323,
+          "quote_count": 67,
+          "reply_count": 40,
+          "retweet_count": 103
+        },
+        "text": "不夸张地说，这应该是互联网亚文化圈里的一次史诗级的事件了，在3月1日这个特殊的日子里，以一个非常诡异的角度爆发，算是愤怒的路人自发对饭圈战狼的一次围剿，真是 #活久见 的教科书内容，突然想到一个词：养蛊成患。\n\n《肖战粉丝偷袭AO3始末》\nhttps://t.co/yb2RobtzYy"
+      }
+    ],
+    "users": [
+      {
+        "id": "368245720",
+        "name": "𝘁𝗮𝗿𝗲𝘀𝗸𝘆",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1218904499315564544/hdVJuLX-_normal.jpg",
+        "username": "taresky",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "1234708155331821569",
+    "next_token": "b26v89c19zqg8o3fo74f9pns780tkmda0zd9xrapa0pz1",
+    "oldest_id": "1234318204639465472",
+    "result_count": 3
+  },
+  "errors": []
+}

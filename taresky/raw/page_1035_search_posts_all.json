@@ -1,0 +1,65 @@
+{
+  "collected_at_utc": "2026-11-27T00:53:05Z",
+  "collected_at_shanghai": "2026-11-27T08:53:05+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "/cursor/stores/user/grok-bot/agents/898997d6-7db9-4848-8f4f-e163f93ec083/assets/01M8D7VDEGFD3CQF7AYWYRSHX5.txt",
+  "request": {
+    "query": "from:taresky",
+    "start_time": "2020-09-01T00:00:00Z",
+    "end_time": "2020-10-01T00:00:00Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": "b26v89c19zqg8o3fos5sliavcj30qblawz7lyqfwd9z0d",
+    "window_label": "2020-09"
+  },
+  "data": [
+    {
+      "author_id": "368245720",
+      "conversation_id": "1300621415960293376",
+      "created_at": "2020-09-01T02:32:20.000Z",
+      "edit_history_tweet_ids": [
+        "1300622488179625984"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 8,
+            "id": "5393032",
+            "start": 0,
+            "username": "icyleaf"
+          }
+        ]
+      },
+      "id": "1300622488179625984",
+      "lang": "ja",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "@icyleaf 24-105 oss 防抖好很多，看看长焦是不是很需要了。",
+      "url": "https://x.com/taresky/status/1300622488179625984"
+    }
+  ],
+  "includes": {
+    "users": [
+      {
+        "id": "368245720",
+        "name": "𝘁𝗮𝗿𝗲𝘀𝗸𝘆",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1218904499315564544/hdVJuLX-_normal.jpg",
+        "username": "taresky",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "1300622488179625984",
+    "next_token": "b26v89c19zqg8o3fos5sle143dxpdmhvc54907jwsmovx",
+    "oldest_id": "1300622488179625984",
+    "result_count": 1
+  },
+  "errors": []
+}

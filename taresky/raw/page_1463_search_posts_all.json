@@ -1,0 +1,53 @@
+{
+  "collected_at_utc": "2026-11-27T02:22:58Z",
+  "collected_at_shanghai": "2026-11-27T10:22:58+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "/cursor/stores/user/grok-bot/agents/898997d6-7db9-4848-8f4f-e163f93ec083/assets/01M8DCZY0G1NHA22D5HMBAEMYF.txt",
+  "request": {
+    "query": "from:taresky",
+    "start_time": "2015-01-01T00:00:00Z",
+    "end_time": "2015-02-01T00:00:00Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": null,
+    "window_label": "2015-01"
+  },
+  "data": [
+    {
+      "author_id": "368245720",
+      "created_at": "2015-01-13T10:51:09.000Z",
+      "edit_history_tweet_ids": [
+        "554953793024954369"
+      ],
+      "id": "554953793024954369",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@paveo 老用户续费涨吗？",
+      "url": "https://x.com/taresky/status/554953793024954369"
+    }
+  ],
+  "includes": {
+    "users": [
+      {
+        "id": "368245720",
+        "name": "𝘁𝗮𝗿𝗲𝘀𝗸𝘆",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1218904499315564544/hdVJuLX-_normal.jpg",
+        "username": "taresky",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "554953793024954369",
+    "next_token": "1jzu9lk96gu5npw1rhu4fpjqqfncn7mov6fdkdhne4cd",
+    "oldest_id": "554953793024954369",
+    "result_count": 1
+  },
+  "errors": []
+}

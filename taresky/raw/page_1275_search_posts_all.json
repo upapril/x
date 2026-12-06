@@ -1,0 +1,891 @@
+{
+  "collected_at_utc": "2026-11-27T01:40:00Z",
+  "collected_at_shanghai": "2026-11-27T09:40:00+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "/cursor/stores/user/grok-bot/agents/898997d6-7db9-4848-8f4f-e163f93ec083/assets/01M8DAH92RY55EEE42GBCZY6XX.txt",
+  "request": {
+    "query": "from:taresky",
+    "start_time": "2017-09-01T00:00:00Z",
+    "end_time": "2017-10-01T00:00:00Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": "1jzu9lk96gu5npw44bfh9bc245ku7b520afkxqvfxs3h",
+    "window_label": "2017-09"
+  },
+  "data": [
+    {
+      "author_id": "368245720",
+      "conversation_id": "912109961852809216",
+      "created_at": "2017-09-25T00:28:31.000Z",
+      "edit_history_tweet_ids": [
+        "912111537514414080"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 6,
+            "id": "53921636",
+            "start": 0,
+            "username": "xream"
+          }
+        ]
+      },
+      "id": "912111537514414080",
+      "in_reply_to_user_id": "53921636",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "912109961852809216",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@xream 谁用充电宝会需要无线充电啊…",
+      "url": "https://x.com/taresky/status/912111537514414080"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "912099475442753536",
+      "created_at": "2017-09-24T23:40:35.000Z",
+      "edit_history_tweet_ids": [
+        "912099475442753536"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/ayamy_garubinu…",
+            "end": 27,
+            "expanded_url": "https://x.com/ayamy_garubinu/status/911456901971435520",
+            "start": 4,
+            "url": "https://t.co/925c2NzSQm"
+          }
+        ]
+      },
+      "id": "912099475442753536",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "911456901971435520",
+          "type": "quoted"
+        }
+      ],
+      "text": "很写实 https://t.co/925c2NzSQm",
+      "url": "https://x.com/taresky/status/912099475442753536"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "911999101130158082",
+      "created_at": "2017-09-24T23:39:24.000Z",
+      "edit_history_tweet_ids": [
+        "912099176418119681"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 7,
+            "id": "18580813",
+            "start": 0,
+            "username": "momocj"
+          }
+        ]
+      },
+      "id": "912099176418119681",
+      "in_reply_to_user_id": "18580813",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "911999101130158082",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@momocj 生日快乐🎈🎈🎈",
+      "url": "https://x.com/taresky/status/912099176418119681"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "911996055050268677",
+      "created_at": "2017-09-24T23:38:40.000Z",
+      "edit_history_tweet_ids": [
+        "912098990774091777"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "94074003",
+            "start": 0,
+            "username": "bryanwongxin"
+          }
+        ]
+      },
+      "id": "912098990774091777",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@bryanwongxin 首发买的啊…",
+      "url": "https://x.com/taresky/status/912098990774091777"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "911919944845058048",
+      "created_at": "2017-09-24T16:00:40.000Z",
+      "edit_history_tweet_ids": [
+        "911983734101966848"
+      ],
+      "id": "911983734101966848",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@tzenwahon 看到那个新闻 😓",
+      "url": "https://x.com/taresky/status/911983734101966848"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "911955064473894914",
+      "created_at": "2017-09-24T15:50:50.000Z",
+      "edit_history_tweet_ids": [
+        "911981258401398785"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "2473708561",
+            "start": 0,
+            "username": "VnetLink"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "d.pr/i/GmSinR",
+            "end": 52,
+            "expanded_url": "http://d.pr/i/GmSinR",
+            "start": 29,
+            "url": "https://t.co/JQmy9qRTzl"
+          }
+        ]
+      },
+      "id": "911981258401398785",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@VnetLink 无线充电也好，高频带着手机离开工位。 https://t.co/JQmy9qRTzl",
+      "url": "https://x.com/taresky/status/911981258401398785"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "911955064473894914",
+      "created_at": "2017-09-24T14:12:33.000Z",
+      "edit_history_tweet_ids": [
+        "911956524238495745"
+      ],
+      "id": "911956524238495745",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@Alexs7_cpp 在小区拍了下不行，可能灯光太弱了，哪天上街试试。",
+      "url": "https://x.com/taresky/status/911956524238495745"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "911955064473894914",
+      "created_at": "2017-09-24T14:06:45.000Z",
+      "edit_history_tweet_ids": [
+        "911955064473894914"
+      ],
+      "id": "911955064473894914",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "8P 作为普通迭代升级款蛮好的啊，大家都在挤牙膏不是么。\n\nTrue Tone 和 HDR 10 真不错。",
+      "url": "https://x.com/taresky/status/911955064473894914"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "911919944845058048",
+      "created_at": "2017-09-24T13:59:05.000Z",
+      "edit_history_tweet_ids": [
+        "911953136977244163"
+      ],
+      "id": "911953136977244163",
+      "in_reply_to_user_id": "1146613820",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "911950369382555652",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@tzenwahon 能铺的这么稳的编剧肯定不胡来。😂",
+      "url": "https://x.com/taresky/status/911953136977244163"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "911919944845058048",
+      "created_at": "2017-09-24T11:47:12.000Z",
+      "edit_history_tweet_ids": [
+        "911919944845058048"
+      ],
+      "id": "911919944845058048",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 1,
+        "reply_count": 4,
+        "retweet_count": 0
+      },
+      "text": "毒枭第二季里 Pablo 失去势力的剧情推动的太棒了。如果他死了这剧还怎么看…",
+      "url": "https://x.com/taresky/status/911919944845058048"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "911585521142398976",
+      "created_at": "2017-09-24T11:17:47.000Z",
+      "edit_history_tweet_ids": [
+        "911912542263427072"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/taresky/status…",
+            "end": 49,
+            "expanded_url": "https://x.com/taresky/status/911585521142398976",
+            "start": 26,
+            "url": "https://t.co/Kw5qt6ctFe"
+          }
+        ]
+      },
+      "id": "911912542263427072",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "911585521142398976",
+          "type": "quoted"
+        }
+      ],
+      "text": "降级D5，还没习惯抢断键，以前都是无脑按改不过来。 https://t.co/Kw5qt6ctFe",
+      "url": "https://x.com/taresky/status/911912542263427072"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "911867394888306694",
+      "created_at": "2017-09-24T08:26:58.000Z",
+      "edit_history_tweet_ids": [
+        "911869555726721024"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "817386500",
+            "start": 0,
+            "username": "iSunnyyoung"
+          }
+        ]
+      },
+      "id": "911869555726721024",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "@iSunnyyoung 等于普通用户第一次如果没抢到，后面就不用想了。 - =",
+      "url": "https://x.com/taresky/status/911869555726721024"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "911867394888306694",
+      "created_at": "2017-09-24T08:23:56.000Z",
+      "edit_history_tweet_ids": [
+        "911868791411286017"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "817386500",
+            "start": 0,
+            "username": "iSunnyyoung"
+          }
+        ]
+      },
+      "id": "911868791411286017",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "@iSunnyyoung 申请内测！",
+      "url": "https://x.com/taresky/status/911868791411286017"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "911749047253221376",
+      "created_at": "2017-09-24T03:21:19.000Z",
+      "edit_history_tweet_ids": [
+        "911792638474383360"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "197405973",
+            "start": 0,
+            "username": "Se7en_YXS"
+          }
+        ]
+      },
+      "id": "911792638474383360",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "@Se7en_YXS 少数派的用户质量么…可以想像。",
+      "url": "https://x.com/taresky/status/911792638474383360"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "911585521142398976",
+      "created_at": "2017-09-23T13:38:19.000Z",
+      "edit_history_tweet_ids": [
+        "911585521142398976"
+      ],
+      "id": "911585521142398976",
+      "lang": "ja",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 1,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "FIFA 踢到 D4 就一直输啊…",
+      "url": "https://x.com/taresky/status/911585521142398976"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "911495931224252416",
+      "created_at": "2017-09-23T07:42:19.000Z",
+      "edit_history_tweet_ids": [
+        "911495931224252416"
+      ],
+      "id": "911495931224252416",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 0,
+        "like_count": 1,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 2
+      },
+      "text": "收拾了一下通知中心，按以下标准。\n\n1.是否有广告：总开关\n2.是否重要：角标；锁屏推送\n3.是否有时效性：声音\n4.是否紧急：持续横幅",
+      "url": "https://x.com/taresky/status/911495931224252416"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "911461046648320000",
+      "created_at": "2017-09-23T05:23:42.000Z",
+      "edit_history_tweet_ids": [
+        "911461046648320000"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "d.pr/i/f5gOib",
+            "end": 39,
+            "expanded_url": "http://d.pr/i/f5gOib",
+            "start": 16,
+            "url": "https://t.co/NujoJ4utoi"
+          }
+        ]
+      },
+      "id": "911461046648320000",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "text": "电信 200M 自己越来越快。 https://t.co/NujoJ4utoi",
+      "url": "https://x.com/taresky/status/911461046648320000"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "911407654999695360",
+      "created_at": "2017-09-23T02:00:09.000Z",
+      "edit_history_tweet_ids": [
+        "911409820825149440"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "877337426",
+            "start": 0,
+            "username": "joycezt13"
+          }
+        ]
+      },
+      "id": "911409820825149440",
+      "lang": "ja",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@joycezt13 PS4 Pro 或者 Chromecast Ultra 都可以看 4K NF。等苹果把资源整合好了很爽。",
+      "url": "https://x.com/taresky/status/911409820825149440"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "911223844572033029",
+      "created_at": "2017-09-22T14:04:28.000Z",
+      "edit_history_tweet_ids": [
+        "911229716144693248"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "197405973",
+            "start": 0,
+            "username": "Se7en_YXS"
+          }
+        ]
+      },
+      "id": "911229716144693248",
+      "in_reply_to_user_id": "197405973",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "911223844572033029",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Se7en_YXS 买",
+      "url": "https://x.com/taresky/status/911229716144693248"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "911047357034139648",
+      "created_at": "2017-09-22T11:01:47.000Z",
+      "edit_history_tweet_ids": [
+        "911183740306563072"
+      ],
+      "id": "911183740306563072",
+      "in_reply_to_user_id": "17414184",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "911183105318252544",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@zhouxcy 不是，你的整个过程没有看到从 iCloud 恢复的字样吗？就两台手机对传结束？",
+      "url": "https://x.com/taresky/status/911183740306563072"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "911047357034139648",
+      "created_at": "2017-09-22T10:57:52.000Z",
+      "edit_history_tweet_ids": [
+        "911182755890737152"
+      ],
+      "id": "911182755890737152",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "@zhouxcy 啥？我今天用这个迁移就是 iCloud 恢复啊？",
+      "url": "https://x.com/taresky/status/911182755890737152"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "911165940292763648",
+      "created_at": "2017-09-22T09:51:03.000Z",
+      "edit_history_tweet_ids": [
+        "911165940292763648"
+      ],
+      "id": "911165940292763648",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "iOS 和 Mac 上的邮件客户端一直不错。\n\n但第三方客户端和邮箱服务商自己的客户端有一个鸿沟：广告过滤。",
+      "url": "https://x.com/taresky/status/911165940292763648"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "910084293967224833",
+      "created_at": "2017-09-22T08:18:37.000Z",
+      "edit_history_tweet_ids": [
+        "911142680633122817"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "197405973",
+            "start": 0,
+            "username": "Se7en_YXS"
+          }
+        ]
+      },
+      "id": "911142680633122817",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@Se7en_YXS 腾讯不好用，用回落格了…",
+      "url": "https://x.com/taresky/status/911142680633122817"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "911110916145418240",
+      "created_at": "2017-09-22T08:08:54.000Z",
+      "edit_history_tweet_ids": [
+        "911140233512607744"
+      ],
+      "id": "911140233512607744",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "@zhouxcy 不知道，我用的自制铃声。",
+      "url": "https://x.com/taresky/status/911140233512607744"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "911136459100348416",
+      "created_at": "2017-09-22T07:53:54.000Z",
+      "edit_history_tweet_ids": [
+        "911136459100348416"
+      ],
+      "id": "911136459100348416",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "text": "浦发 39 买的 Amazon Prime 仅限新用户使用，并且在条款里没有任何说明。\n\n飞客茶馆里浦发的奴才多，口口声声没毛病。毕竟是撸毛为生。",
+      "url": "https://x.com/taresky/status/911136459100348416"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "attachments": {
+          "media_keys": [
+            "3_911456842374459392"
+          ]
+        },
+        "author_id": "214708125",
+        "conversation_id": "911456901971435520",
+        "created_at": "2017-09-23T05:07:14.000Z",
+        "edit_history_tweet_ids": [
+          "911456901971435520"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/oMo1wdy0bH",
+              "end": 35,
+              "expanded_url": "https://x.com/ayamy_garubinu/status/911456901971435520/photo/1",
+              "media_key": "3_911456842374459392",
+              "start": 12,
+              "url": "https://t.co/oMo1wdy0bH"
+            }
+          ]
+        },
+        "id": "911456901971435520",
+        "lang": "ja",
+        "public_metrics": {
+          "bookmark_count": 35,
+          "impression_count": 0,
+          "like_count": 58524,
+          "quote_count": 202,
+          "reply_count": 217,
+          "retweet_count": 17868
+        },
+        "text": "スバルくんだけですよー https://t.co/oMo1wdy0bH"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "911585521142398976",
+        "created_at": "2017-09-23T13:38:19.000Z",
+        "edit_history_tweet_ids": [
+          "911585521142398976"
+        ],
+        "id": "911585521142398976",
+        "lang": "ja",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "text": "FIFA 踢到 D4 就一直输啊…"
+      },
+      {
+        "author_id": "17414184",
+        "conversation_id": "911047357034139648",
+        "created_at": "2017-09-22T10:59:15.000Z",
+        "edit_history_tweet_ids": [
+          "911183105318252544"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "911183105318252544",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "911182755890737152",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 是吗，可是真的是快，我看是拷贝了基本的数据过去，app是开机之后才下载的，新手机上没有直接从iCloud设置新手机这个选项了。"
+      }
+    ],
+    "users": [
+      {
+        "id": "368245720",
+        "name": "𝘁𝗮𝗿𝗲𝘀𝗸𝘆",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1218904499315564544/hdVJuLX-_normal.jpg",
+        "username": "taresky",
+        "verified": false
+      },
+      {
+        "id": "53921636",
+        "name": "小一",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/777191738536374273/g3TcTzYi_normal.jpg",
+        "username": "xream",
+        "verified": false
+      },
+      {
+        "id": "18580813",
+        "name": "橘子不酸不好吃",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1486418832562409472/PBcx7zcD_normal.jpg",
+        "username": "momocj",
+        "verified": false
+      },
+      {
+        "id": "1146613820",
+        "name": "𝚃𝚉𝙴𝙽𝚆𝙰𝙷𝙾𝙽",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/760745435073949697/SJLNnSMs_normal.jpg",
+        "username": "honwahwah",
+        "verified": false
+      },
+      {
+        "id": "197405973",
+        "name": "松",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/732670755679272961/ksuXl1Yp_normal.jpg",
+        "username": "Se7en_YXS",
+        "verified": false
+      },
+      {
+        "id": "17414184",
+        "name": "Zhou Hong",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1849357602481913856/I6j86hcJ_normal.jpg",
+        "username": "zhouhongxmn",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "912111537514414080",
+    "next_token": "1jzu9lk96gu5npw44bf23pe6jpq7g4etbgou7e9yu3y5",
+    "oldest_id": "911136459100348416",
+    "result_count": 25
+  },
+  "errors": [
+    {
+      "detail": "Could not find tweet with referenced_tweets.id: [912109961852809216].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "912109961852809216",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "912109961852809216"
+    },
+    {
+      "detail": "Could not find tweet with referenced_tweets.id: [911999101130158082].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "911999101130158082",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "911999101130158082"
+    },
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [911950369382555652].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "911950369382555652",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "911950369382555652"
+    },
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [911223844572033029].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "911223844572033029",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "911223844572033029"
+    }
+  ]
+}
