@@ -1,3 +1,9 @@
+# Package readme — x-research-day10-final
+
+**7 Dec 2026, Asia/Shanghai (GMT+8).** Day10 snapshot on the open pull request. 70,248 unique posts. Still explicitly partial. Day9 packaged 70,233 and is included here. Both deferred timeline-recent cursors are exhausted. The silverfang88 `2026-11` parent was not opened. Remaining jobs: `logs/remaining_jobs_day10.json`.
+
+The original day8 package note follows.
+
 # Package readme — x-research-day8-final
 
 **6 Dec 2026, Asia/Shanghai (GMT+8).** NEW day8 package. Do not overwrite prior ZIPs, including day7-final and earlier.

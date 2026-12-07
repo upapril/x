@@ -1,10 +1,10 @@
-# @alexandr_wang coverage — day8 increment close
+# @alexandr_wang coverage — day10 deferred-cursor close
 
-Written 2026-12-06T21:27:51.795608+08:00 (Asia/Shanghai). **Explicitly partial.** 3,775 unique posts. Profile lookup lifetime count 3,762 is not a missing-count proof. Profile not refreshed on day3 or day4.
+Written 2026-12-07T21:55:14.047484+08:00 (Asia/Shanghai). **Explicitly partial.** 3,776 unique posts. Profile lookup lifetime count 3,762 is not a missing-count proof. Profile not refreshed on day3–day10.
 
-Stored span: 2012-06-23 10:48:05 GMT+8 → 2026-12-06 04:33:25 GMT+8.
+Stored span: 2012-06-23 10:48:05 GMT+8 → 2026-12-07 17:01:07 GMT+8.
 
-Types: {'quote': 891, 'original': 999, 'repost': 568, 'reply': 1317}.
+Types: {'original': 1000, 'quote': 891, 'repost': 568, 'reply': 1317}.
 
 ## UTC year indexes
 
@@ -22,7 +22,7 @@ Types: {'quote': 891, 'original': 999, 'repost': 568, 'reply': 1317}.
 | 2023 | 352 | [full text](archives/2023.md) |
 | 2024 | 345 | [full text](archives/2024.md) |
 | 2025 | 152 | [full text](archives/2025.md) |
-| 2026 | 1643 | [full text](archives/2026.md) |
+| 2026 | 1644 | [full text](archives/2026.md) |
 
 ## Exact open / blocked / deferred / stalled windows
 
@@ -32,10 +32,10 @@ Types: {'quote': 891, 'original': 999, 'repost': 568, 'reply': 1317}.
 
 ## Notes
 
-- Explicitly partial. Day8 finished the short five-handle forward increment on 2026-12-06 evening Asia/Shanghai (not a 75-read reserve stop; last footer daily 980 / usable 905).
+- Explicitly partial. Day10 exhausted both deferred timeline-recent cursors (taresky p128 + thankUcrypto p31) on 2026-12-07 evening Asia/Shanghai (not a 75-read reserve stop; last footer daily 830 / usable 755).
 - Profile lookup lifetime counts are not missing-count proofs. Profiles were not refreshed on day3 or day4.
-- Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day8 packaging. Day-3 through day-7 findings in analysis.md are retained; day-8 addenda cover only newly collected material.
+- Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day10 packaging. Day-3 through day-9 findings in analysis.md are retained; day-10 addenda cover only newly collected material.
 - 2026-09 was exhausted on day4 (p30 +662, of which 126 were new). Incremental day4-inc-2026-11-25T0035to2359 was exhausted with 0 new Wang posts. 2012-2014 remains not_proven_exhausted. 17 pre-creation placeholders are excluded, not missing posts. No Meta or Scale leadership page was fetched on day4.
 
-Machine-readable companion: `coverage_manifest.json`. Remaining-job authority: `../logs/remaining_jobs_day8.json`.
+Machine-readable companion: `coverage_manifest.json`. Remaining-job authority: `../logs/remaining_jobs_day10.json`.
 

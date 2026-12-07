@@ -1,7 +1,8 @@
 # @alexandr_wang chronological index
 
-3775 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+3776 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2129863766187930091` | 2026-12-07 17:01:07 GMT+8 | original | https://x.com/alexandr_wang/status/2129863766187930091 | EU 👀
 - `2129313212281839701` | 2026-12-06 04:33:25 GMT+8 | quote | https://x.com/alexandr_wang/status/2129313212281839701 | the reception to the muse charm has been spectacular!!  obviously this is a first device and there’s a lot to improve, but really excited to see everyone liking
 - `2128899141518623106` | 2026-12-05 01:08:03 GMT+8 | quote | https://x.com/alexandr_wang/status/2128899141518623106 | you have got to be kidding me… https://t.co/k3kmVaYryk https://t.co/zZHVKTNQYw
 - `2128890294150300148` | 2026-12-05 00:32:53 GMT+8 | original | https://x.com/alexandr_wang/status/2128890294150300148 | “all press is good press, alex”  the press: https://t.co/kWg03bPk2g

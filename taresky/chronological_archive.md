@@ -1,7 +1,15 @@
 # @taresky chronological index
 
-33336 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+33359 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2129869033029914879` | 2026-12-07 17:22:03 GMT+8 | reply | https://x.com/taresky/status/2129869033029914879 | @DIGITALYCHEE @LightCavalryCZ 下单了这个 https://t.co/hRaRGQSAO9
+- `2129864549641982119` | 2026-12-07 17:04:14 GMT+8 | reply | https://x.com/taresky/status/2129864549641982119 | @DIGITALYCHEE @LightCavalryCZ 只有瑞士军刀，感觉这个多功能战术钳实用很多！
+- `2129825414201934068` | 2026-12-07 14:28:43 GMT+8 | reply | https://x.com/taresky/status/2129825414201934068 | @ecrivaine_k 其实没想。不过我觉得... 以这辈子在国内练就的战斗力，在哪里应该都还好。
+- `2129822729599914002` | 2026-12-07 14:18:03 GMT+8 | reply | https://x.com/taresky/status/2129822729599914002 | @ecrivaine_k 是的，烂了再选其他地方
+- `2129795087815328121` | 2026-12-07 12:28:13 GMT+8 | reply | https://x.com/taresky/status/2129795087815328121 | @xuanwo @HiTw93 现在就看
+- `2129790415134216531` | 2026-12-07 12:09:39 GMT+8 | reply | https://x.com/taresky/status/2129790415134216531 | @ohyishi 哎呀可爱捏
+- `2129785462994935810` | 2026-12-07 11:49:58 GMT+8 | original | https://x.com/taresky/status/2129785462994935810 | 当时移民考虑去哪里的时候，就没考虑过欧美。  我移民是为了过更好的日子，不是为了跟着一起维权，改善别人的国家和社会。
+- `2129623861369196802` | 2026-12-07 01:07:49 GMT+8 | reply | https://x.com/taresky/status/2129623861369196802 | @kevinzhow @Edison_aware 可以的呀，价格贵 20~100 倍，就像 Claude API 计费。
 - `2129553391491985674` | 2026-12-06 20:27:48 GMT+8 | reply | https://x.com/taresky/status/2129553391491985674 | @OKxiaohai @Limichange2 应该都是对冲的吧
 - `2129527216568668471` | 2026-12-06 18:43:47 GMT+8 | reply | https://x.com/taresky/status/2129527216568668471 | @0xLoki_Zeng 美化 SBF 的都是穷逼，因为他们是真的没钱可被骗。
 - `2129526835960762464` | 2026-12-06 18:42:17 GMT+8 | reply | https://x.com/taresky/status/2129526835960762464 | @CuiMao @chaozuoye 越模糊，越是真相
@@ -714,6 +722,9 @@
 - `2104731378097193260` | 2026-09-29 08:33:59 GMT+8 | reply | https://x.com/taresky/status/2104731378097193260 | @limxn6 把 API 抽出来自己做吧
 - `2104726190015857020` | 2026-09-29 08:13:22 GMT+8 | reply | https://x.com/taresky/status/2104726190015857020 | @maiff20 我觉得就是做了数据导向的 AB，但是他们导向的是运营结果，而不是让工具变好用。
 - `2104698446464831982` | 2026-09-29 06:23:07 GMT+8 | reply | https://x.com/taresky/status/2104698446464831982 | 当然幸好 AI 加持，Binance 已变成工具组件之一了。眼不见心不烦。
+- `2104568952802386092` | 2026-09-28 21:48:34 GMT+8 | reply | https://x.com/taresky/status/2104568952802386092 | @9ine11_turbos 留啊 96 自己用 ，512 倒卖
+- `2104564581611999656` | 2026-09-28 21:31:11 GMT+8 | reply | https://x.com/taresky/status/2104564581611999656 | @dingyi Linux 微信客户端
+- `2104561106916438332` | 2026-09-28 21:17:23 GMT+8 | original | https://x.com/taresky/status/2104561106916438332 | #AI   最近 Grok Bot 用得还挺爽的：  微信群聊汇总、回微信消息、盯数码产品上货、查邮件、管理日历、下单买东西、预定服务。 https://t.co/wOZ4dDZkwd
 - `2104552117428191602` | 2026-09-28 20:41:40 GMT+8 | quote | https://x.com/taresky/status/2104552117428191602 | #Crypto   事后更新，可能对你有启发。 https://t.co/NUdPt8b3yS https://t.co/iDPwVlCGg7
 - `2104550102933356705` | 2026-09-28 20:33:39 GMT+8 | original | https://x.com/taresky/status/2104550102933356705 | 未来中国离境税发布的那一天，当天零点就会执行，到了白天都是拍大腿的声音。
 - `2104436278502818045` | 2026-09-28 13:01:21 GMT+8 | original | https://x.com/taresky/status/2104436278502818045 | #AI   我们 AI 订阅者都是识时务的。 https://t.co/6QLkHEkHCE
@@ -1310,6 +1321,7 @@
 - `2082642557784485969` | 2026-07-30 09:40:54 GMT+8 | original | https://x.com/taresky/status/2082642557784485969 | #AI   搞硬件太好玩了。  美中不足是我得作为测试人肉臂，在旁边待命。 https://t.co/4nMc9mSkXr
 - `2082640770553794717` | 2026-07-30 09:33:47 GMT+8 | reply | https://x.com/taresky/status/2082640770553794717 | @1ittlecup 是只开了两个🤔
 - `2082639734724268068` | 2026-07-30 09:29:40 GMT+8 | reply | https://x.com/taresky/status/2082639734724268068 | @1ittlecup 立刻反馈一个 bug. 融合模式下 两个微信程序，其中一个正常能打字，另外一个只能打 英文字母，两个右下角都有 AndroMeld 键盘。
+- `2082638186321473966` | 2026-07-30 09:23:31 GMT+8 | reply | https://x.com/taresky/status/2082638186321473966 | @passluo 仅演示，仅演示
 - `2082635269875077562` | 2026-07-30 09:11:56 GMT+8 | quote | https://x.com/taresky/status/2082635269875077562 | 举个最简单的例子吧 —— 微信多开。  直接用手机厂商自带的分身功能开 5 个微信，这也是唯一稳定无风险的办法，因为厂商肯定拿到了白名单。  再加上本身就支持 AI MCP，你想做的微信群消息监控、信息整理，分分钟不就搞出来了吗？ https://t.co/yoTXYcOs5i https://t.co/S1VBp2h
 - `2082629135365705736` | 2026-07-30 08:47:33 GMT+8 | quote | https://x.com/taresky/status/2082629135365705736 | 试用了 3 分钟，毫不犹豫购买了终身版。  iOS 远控设备还没到。安卓完全可以通过 ADB 方案了。  可以把闲置的各种手机通过 AI 做有意思的事情。 https://t.co/r6FZXG1xob https://t.co/L6CvshAstn
 - `2082600085347795046` | 2026-07-30 06:52:07 GMT+8 | reply | https://x.com/taresky/status/2082600085347795046 | @strrlthedev 好，你这是领先的感受。
@@ -2467,6 +2479,17 @@
 - `2051525264308588581` | 2026-05-05 12:51:53 GMT+8 | quote | https://x.com/taresky/status/2051525264308588581 | Sam altman 和 Sam bankman 完全是一类人🌚 https://t.co/OGLyKD46zR
 - `2051519673968312667` | 2026-05-05 12:29:40 GMT+8 | original | https://x.com/taresky/status/2051519673968312667 | #DeFi   ENA S5 完全 0 参与，捡了点 S4 等待期间的残渣积分。  以及 Dex Aggregator 的体验竟然比 2021 年还差劲得多，这些年 DeFi 确实没有任何一丁点长进。 https://t.co/7jXPRgoizG
 - `2051124857774162057` | 2026-05-04 10:20:48 GMT+8 | quote | https://x.com/taresky/status/2051124857774162057 | 看原视频看得很憋屈。  一个人想要杀掉你，并且已经付诸行动了，只是你运气好，他没有成功。  但几乎不用付出任何代价。 https://t.co/IZ50jHtnTM
+- `2050965474255724620` | 2026-05-03 23:47:28 GMT+8 | reply | https://x.com/taresky/status/2050965474255724620 | @Womanhood1877 哈哈哈，背后黄色鸭鸭有同款
+- `2050826917012791428` | 2026-05-03 14:36:54 GMT+8 | reply | https://x.com/taresky/status/2050826917012791428 | @Womanhood1877 8 岁了😂
+- `2050814750347706399` | 2026-05-03 13:48:33 GMT+8 | reply | https://x.com/taresky/status/2050814750347706399 | @derrrrrrrq @Liyizhou2023210 不是 4% 区别，是四倍的区别
+- `2050747015827730814` | 2026-05-03 09:19:24 GMT+8 | reply | https://x.com/taresky/status/2050747015827730814 | @OKxiaohai 不是封号，是最新那个改动不让第三方工具去用
+- `2050733183067632114` | 2026-05-03 08:24:26 GMT+8 | original | https://x.com/taresky/status/2050733183067632114 | #AI  迫于最近 CC 各种 AI 第三方工具被封杀，iPad mini + VNC 客户端又成为使用主力😅
+- `2050546125816610897` | 2026-05-02 20:01:08 GMT+8 | reply | https://x.com/taresky/status/2050546125816610897 | @youyouearn_ @KkkkEth 不是一回事
+- `2050496734313525487` | 2026-05-02 16:44:52 GMT+8 | quote | https://x.com/taresky/status/2050496734313525487 | 客服说 5 月份开始攒积分而不是返现了。  具体的兑换规则还没出来，希望别大砍。 https://t.co/MeJNCy7iZK https://t.co/JWWnLkwQhx
+- `2050480092846211529` | 2026-05-02 15:38:44 GMT+8 | original | https://x.com/taresky/status/2050480092846211529 | LG 的 Studio Display XDR 可以买了，售价连苹果牌的 1/3 都不要。  说实话太便宜了，我原本以为苹果的半价。 https://t.co/grbxv7FXHt
+- `2050441769146531924` | 2026-05-02 13:06:27 GMT+8 | reply | https://x.com/taresky/status/2050441769146531924 | @yueshensiwo 我这里显示的已经是0了。
+- `2050441695855317265` | 2026-05-02 13:06:10 GMT+8 | reply | https://x.com/taresky/status/2050441695855317265 | @KkkkEth 有看到公告之类的吗？
+- `2050440978524450949` | 2026-05-02 13:03:19 GMT+8 | original | https://x.com/taresky/status/2050440978524450949 | 你们的 ready card 这个月还有返现吗？我看我的几个号返现比例都是零了。
 - `2050251165284356404` | 2026-05-02 00:29:04 GMT+8 | reply | https://x.com/taresky/status/2050251165284356404 | #AI   是 subagent 开发模式，也没有卡住，就是在一直写，但是速度明显感觉变慢了。  以前一个 session 的额度一小时能干完，大概得准备 3 个 200U 账号轮流用。现在 session 的额度刷新了都用不完了...
 - `2050250330995400809` | 2026-05-02 00:25:45 GMT+8 | reply | https://x.com/taresky/status/2050250330995400809 | @22333D 那不是应该更快吗？
 - `2050250251303555558` | 2026-05-02 00:25:26 GMT+8 | reply | https://x.com/taresky/status/2050250251303555558 | @derrrrrrrq 没有，是一直在正常跑的

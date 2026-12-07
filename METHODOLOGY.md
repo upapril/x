@@ -98,3 +98,13 @@ Day7 (6 Dec 2026, Asia/Shanghai) was a forward-increment pass after later daily 
 Day8 (6 Dec 2026 ~21:25 Asia/Shanghai) was a short forward-increment pass after PR #3 was already merged by the parent. Five pending jobs labeled `day8-inc-2026-12-06T1250-to-2026-12-06T1325` were registered before the first ingest (`start_time` 2026-12-06T12:50:00Z, inclusive 1-second overlap with exhausted day7-inc; `end_time` 2026-12-06T13:25:00Z). All five windows were walked to true terminals.
 
 6 public X reads were ingested (calls_this_pass 3709 = 3703 + 6). Last live footer: 980 of 1000 daily reads remaining (usable 905). Collection stopped because the planned day-8 increment finished, not because the reserve was hit. Deferred timeline-recent cursors and blocked SF 2026-11 were not opened; stalled parents were not reused. No GitHub writes from the box; parent will open a NEW PR later if needed (do not update merged PR #3). Prior immutable zips were not modified.
+
+## Day-9 addendum (7 Dec 2026, Asia/Shanghai)
+
+Collected forward increment `day9-inc-2026-12-06T1325-to-2026-12-07T1306` (start_time 2026-12-06T13:25:00Z, end_time 2026-12-07T13:06:00Z; 1s inclusive overlap with exhausted day-8 increment; dedup handled). All five handles walked to terminal empty pages (result_count 0, no next_token).
+
+11 public X reads were ingested (calls_this_pass 3720 = 3709 + 11). Last live footer: 989 of 1000 daily reads remaining (usable 914). Collection stopped because the planned day-9 increment finished, not because the reserve was hit. Deferred timeline-recent cursors and blocked SF 2026-11 were not opened; stalled parents were not reused. No GitHub writes from the box; parent will update open PR #4 in place if still open (or open a NEW PR from then-current main if already merged). Do not merge PR #4. Prior immutable zips including day8-final were not modified.
+
+## Day-10 note (7 Dec 2026, Asia/Shanghai)
+
+Deferred `7140…` tokens are **`get_users_posts` pagination_tokens** (user id + pagination_token). `search_posts_all` rejects them as Invalid next_token (two probes burned daily reads before the switch). Walked both deferred timeline-recent cursors to true terminals with public shared `x` only; `write_to_file` + `checkpoint_batch.py` ingest. Stopped because both cursors exhausted (last live footer daily 830 / usable 755), not the 75-read reserve. Day-9 finals left immutable.

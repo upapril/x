@@ -1,8 +1,8 @@
-> Day8 audit boundary (6 Dec 2026, Asia/Shanghai): no Meta page, Scale page, Reuters article, or profile was fetched on day8. The packaging-note versus leadership-page HTML discrepancy is not merged. @alexandr_wang remains an operator, not a presumed trader.
+> Day10 audit boundary (7 Dec 2026, Asia/Shanghai): no Meta page, Scale page, Reuters article, or profile was fetched on day10. The packaging-note versus leadership-page HTML discrepancy is not merged. @alexandr_wang remains an operator, not a presumed trader.
 >
 > HTML captured from https://www.meta.com/about/leadership/alexandr-wang/ on 24 Nov 2026 contains the title “Alexandr Wang, Chief AI Officer” and a short vision sentence. It does **not** contain “first-ever,” “June 2025,” or “Meta Superintelligence Labs.” The longer sentence in the table below remains the packaging note. The two versions are not combined.
 >
-> Day7 audit boundary (6 Dec 2026, Asia/Shanghai): no Meta page, Scale page, Reuters article, or profile was fetched on day7. The packaging-note versus leadership-page HTML discrepancy is not merged. @alexandr_wang remains an operator, not a presumed trader.
+> Day8 audit boundary (6 Dec 2026, Asia/Shanghai): no Meta page, Scale page, Reuters article, or profile was fetched on day8. The packaging-note versus leadership-page HTML discrepancy is not merged. @alexandr_wang remains an operator, not a presumed trader.
 >
 > Day4 audit boundary (27 Nov 2026, Asia/Shanghai): no Meta page, Scale page, Reuters article, or profile was fetched or re-fetched on day4. The packaging-note versus leadership-page HTML discrepancy is not merged. No additional significant Meta fact is asserted. @alexandr_wang remains an operator, not a presumed trader.
 
