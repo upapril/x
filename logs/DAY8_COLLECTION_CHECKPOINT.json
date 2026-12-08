@@ -1,0 +1,88 @@
+{
+  "title": "DAY8 collection checkpoint after short increment",
+  "written_at_shanghai": "2026-12-06 21:27:33 GMT+8",
+  "written_at_shanghai_label": "Asia/Shanghai (GMT+8)",
+  "stop_reason": "day8_increment_finished",
+  "explicitly_partial": true,
+  "daily_reset_shanghai": "2026-12-07 08:00 Asia/Shanghai",
+  "daily_reset_utc": "2026-12-07T00:00:00.000Z",
+  "authoritative_last_collection_footer": "X reads left for this user: 29 of 30 this minute (resets at 2026-12-06T13:28:00.000Z), 980 of 1000 today (resets at 2026-12-07T00:00:00.000Z).",
+  "footer_captured_at_shanghai": "2026-12-06 21:27:33 GMT+8",
+  "daily_remaining": 980,
+  "reserve": 75,
+  "usable_to_reserve": 905,
+  "unique_total": 70177,
+  "unique_posts": {
+    "silverfang88": 19946,
+    "iiiinvest": 4915,
+    "alexandr_wang": 3775,
+    "taresky": 33336,
+    "thankUcrypto": 8205
+  },
+  "new_since_day7": 1,
+  "new_since_day7_by_handle": {
+    "silverfang88": 1,
+    "iiiinvest": 0,
+    "alexandr_wang": 0,
+    "taresky": 0,
+    "thankUcrypto": 0
+  },
+  "collection_calls_this_day8_chunk": 6,
+  "calls_this_pass": 3709,
+  "base_calls_before_data_chunk": 3703,
+  "day7_packaged_total": 70176,
+  "day6_packaged_total": 70033,
+  "no_pending_ingest": true,
+  "remaining_manifest": "logs/remaining_jobs_day8.json",
+  "authority": [
+    "logs/remaining_jobs_day8.json",
+    "logs/DAY8_COLLECTION_CHECKPOINT.json",
+    "logs/expand_jobs.json",
+    "logs/live_budget.json"
+  ],
+  "do_not_treat_as_live": [
+    "logs/remaining_jobs_day7.json",
+    "logs/DAY7_COLLECTION_CHECKPOINT.json",
+    "logs/remaining_jobs_day6.json",
+    "logs/DAY6_COLLECTION_CHECKPOINT.json"
+  ],
+  "all_jobs_status_counts": {
+    "exhausted": 593,
+    "pagination_stalled": 3,
+    "pending": 1,
+    "open": 2
+  },
+  "open_dated_cursors": [],
+  "deferred_timeline_cursors": [
+    {
+      "handle": "taresky",
+      "label": "timeline-recent",
+      "next_token": "7140dibdnow9c7btwp0gm9gqgrurrob7n4a5eytlynzg0",
+      "note": "Defer. Not walked on day8."
+    },
+    {
+      "handle": "thankUcrypto",
+      "label": "timeline-recent",
+      "next_token": "7140dibdnow9c7btwp0gm9i8sjoq8m9keuzhjjx1ftyr8",
+      "note": "Defer. Not walked on day8."
+    }
+  ],
+  "actionable_pending": 0,
+  "blocked_sf_2026_11": true,
+  "wang_2012_2014_exhausted": true,
+  "packaging_status": "complete",
+  "no_day8_package_yet": false,
+  "do_not_modify_prior_zips": true,
+  "notes": [
+    "Day-8 short increment finished; +1 unique (SF). Reserve not hit (usable 905).",
+    "Do not walk deferred timeline-recent. Do not open SF 2026-11. Do not reuse stalled parents.",
+    "No GitHub writes, no PR, no modification of prior immutable zips. Parent already merged PR #3; do not update it."
+  ],
+  "packaged_at_shanghai": "2026-12-06 21:28:07 GMT+8",
+  "day8_package": {
+    "full_zip": "/workspace/x-research-day8-final.zip",
+    "parts_pattern": "/workspace/x-research-day8-final-partNN.zip",
+    "artifacts": "/workspace/x-research-day8-final.artifacts.json",
+    "note": "ZIP sizes/SHA256 in artifacts JSON; planned paths only here."
+  }
+}

@@ -92,3 +92,27 @@ Day6 (2 Dec 2026, Asia/Shanghai) was an increment-plus-reopen pass after the 202
 Day7 (6 Dec 2026, Asia/Shanghai) was a forward-increment pass after later daily resets. Five pending jobs labeled `day7-inc-2026-12-02T0650-to-2026-12-06T1250` were registered before the first ingest (`start_time` 2026-12-02T06:50:00Z, inclusive 1-second overlap with the exhausted day6 increment; `end_time` 2026-12-06T12:50:00Z). Dedup dropped any repeat at the overlap second. All five windows were walked with `search_posts_all`, max_results 25, sort recency, and every next_token — including short pages — until a true terminal page (result_count 0 and no next_token).
 
 14 public X reads were ingested (calls_this_pass 3703 = 3689 + 14). Last live footer: 986 of 1000 daily reads remaining (usable 911 to the 75-read reserve). Collection stopped because the planned day-7 increment finished, not because the reserve was hit. Deferred timeline-recent cursors and the blocked silverfang88 2026-11 window were not opened; stalled parents were not reused; Wang 2012-2014 was left exhausted. Public shared `x` tools only; no browser login, no user-X plugin, no bearer, no GitHub writes. Prior immutable zips were not modified.
+
+## Day-8 addendum (6 Dec 2026, Asia/Shanghai)
+
+Day8 (6 Dec 2026 ~21:25 Asia/Shanghai) was a short forward-increment pass after PR #3 was already merged by the parent. Five pending jobs labeled `day8-inc-2026-12-06T1250-to-2026-12-06T1325` were registered before the first ingest (`start_time` 2026-12-06T12:50:00Z, inclusive 1-second overlap with exhausted day7-inc; `end_time` 2026-12-06T13:25:00Z). All five windows were walked to true terminals.
+
+6 public X reads were ingested (calls_this_pass 3709 = 3703 + 6). Last live footer: 980 of 1000 daily reads remaining (usable 905). Collection stopped because the planned day-8 increment finished, not because the reserve was hit. Deferred timeline-recent cursors and blocked SF 2026-11 were not opened; stalled parents were not reused. No GitHub writes from the box; parent will open a NEW PR later if needed (do not update merged PR #3). Prior immutable zips were not modified.
+
+## Day-9 addendum (7 Dec 2026, Asia/Shanghai)
+
+Collected forward increment `day9-inc-2026-12-06T1325-to-2026-12-07T1306` (start_time 2026-12-06T13:25:00Z, end_time 2026-12-07T13:06:00Z; 1s inclusive overlap with exhausted day-8 increment; dedup handled). All five handles walked to terminal empty pages (result_count 0, no next_token).
+
+11 public X reads were ingested (calls_this_pass 3720 = 3709 + 11). Last live footer: 989 of 1000 daily reads remaining (usable 914). Collection stopped because the planned day-9 increment finished, not because the reserve was hit. Deferred timeline-recent cursors and blocked SF 2026-11 were not opened; stalled parents were not reused. No GitHub writes from the box; parent will update open PR #4 in place if still open (or open a NEW PR from then-current main if already merged). Do not merge PR #4. Prior immutable zips including day8-final were not modified.
+
+## Day-10 note (7 Dec 2026, Asia/Shanghai)
+
+Deferred `7140…` tokens are **`get_users_posts` pagination_tokens** (user id + pagination_token). `search_posts_all` rejects them as Invalid next_token (two probes burned daily reads before the switch). Walked both deferred timeline-recent cursors to true terminals with public shared `x` only; `write_to_file` + `checkpoint_batch.py` ingest. Stopped because both cursors exhausted (last live footer daily 830 / usable 755), not the 75-read reserve. Day-9 finals left immutable.
+
+## Day-11 note (8 Dec 2026, Asia/Shanghai)
+
+Five-handle forward search_posts_all window `day11-inc-2026-12-07T1306-to-2026-12-08T0415` (start 2026-12-07T13:06:00Z, end 2026-12-08T04:15:00Z / 12:15 Asia/Shanghai). One-second inclusive overlap with exhausted day9-inc end; dedup drops repeats. Day-10 was deferred-cursor only (no forward window). Short pages with next_token were followed to true empty terminals. Stopped because the planned increment finished (last live footer daily 990 / usable 915), not the 75-read reserve. Prior day-10/day-9 finals left immutable.
+
+## Day-12 note (8 Dec 2026, Asia/Shanghai)
+
+Five-handle forward search_posts_all window `day12-inc-2026-12-08T0415-to-2026-12-08T1008` (start 2026-12-08T04:15:00Z / 12:15 Asia/Shanghai, end 2026-12-08T10:08:00Z / 18:08 Asia/Shanghai). One-second inclusive overlap with exhausted day11-inc end; dedup drops repeats. 8 public shared `x` calls: iiiinvest and alexandr_wang returned an empty first page with no next_token (exhausted, +0); silverfang88, taresky and thankUcrypto returned short first pages with a next_token, and each second page was empty with no next_token (exhausted). Added 6 unique posts (silverfang88 +3, taresky +1, thankUcrypto +2); archive total 70,273. Stopped because the planned increment finished (last live footer daily 982 / usable 907), not the 75-read reserve. SF 2026-11 parent not opened; stalled parent tokens not reused. Prior day-11 and earlier finals left immutable.

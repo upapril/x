@@ -1,0 +1,119 @@
+{
+  "title": "DAY12_COLLECTION_CHECKPOINT",
+  "written_at_shanghai": "2026-12-08 18:10:18 GMT+8",
+  "explicitly_partial": true,
+  "stop_reason": "day12_increment_finished",
+  "increment_label": "day12-inc-2026-12-08T0415-to-2026-12-08T1008",
+  "start_time": "2026-12-08T04:15:00Z",
+  "end_time": "2026-12-08T10:08:00Z",
+  "counts": {
+    "silverfang88": 19967,
+    "iiiinvest": 4917,
+    "alexandr_wang": 3780,
+    "taresky": 33367,
+    "thankUcrypto": 8242
+  },
+  "unique_total": 70273,
+  "new_since_day11": 6,
+  "new_since_day11_by_handle": {
+    "silverfang88": 3,
+    "iiiinvest": 0,
+    "alexandr_wang": 0,
+    "taresky": 1,
+    "thankUcrypto": 2
+  },
+  "calls_this_pass": 3895,
+  "base_calls_before_day12": 3887,
+  "collection_calls_this_day12_chunk": 8,
+  "authoritative_last_collection_footer": "X reads left for this user: 27 of 30 this minute (resets at 2026-12-08T10:10:00.000Z), 982 of 1000 today (resets at 2026-12-09T00:00:00.000Z).",
+  "daily_remaining": 982,
+  "usable_to_reserve": 907,
+  "reserve": 75,
+  "daily_reset_shanghai": "2026-12-09 08:00 Asia/Shanghai",
+  "authority": [
+    "logs/remaining_jobs_day12.json",
+    "logs/DAY12_COLLECTION_CHECKPOINT.json",
+    "logs/expand_jobs.json",
+    "logs/live_budget.json"
+  ],
+  "blocked_pending": [
+    {
+      "handle": "silverfang88",
+      "user_id": "1435990322702520320",
+      "label": "2026-11",
+      "query": "from:silverfang88",
+      "start_time": "2026-11-01T00:00:00Z",
+      "end_time": "2026-11-25T00:00:00Z",
+      "next_token": null,
+      "status": "pending",
+      "pages_fetched": 0,
+      "posts_returned": 0,
+      "posts_added": 0,
+      "last_span": null,
+      "last_input_token": null,
+      "note": null,
+      "do_not_open": true,
+      "coverage_conclusion": "Stored posts cover every calendar day 2026-11-01 through 2026-11-30. Exhausted splits cover the parent window. No proven hole. Do not open parent."
+    }
+  ],
+  "pagination_stalled": [
+    {
+      "handle": "silverfang88",
+      "user_id": "1435990322702520320",
+      "label": "2023-09",
+      "query": "from:silverfang88",
+      "start_time": "2023-09-01T00:00:00Z",
+      "end_time": "2023-10-01T00:00:00Z",
+      "next_token": "b26v89c19zqg8o3fr5beqknfiduf3z8svkzzdfjkf2ttp",
+      "status": "pagination_stalled",
+      "pages_fetched": 6,
+      "posts_returned": 150,
+      "posts_added": 125,
+      "last_span": [
+        "2023-09-14T03:35:08.000Z",
+        "2023-09-15T05:50:57.000Z"
+      ],
+      "last_input_token": "b26v89c19zqg8o3fr5beqknfiduf3z8svkzzdfjkf2ttp",
+      "note": null
+    },
+    {
+      "handle": "silverfang88",
+      "user_id": "1435990322702520320",
+      "label": "2026-07",
+      "query": "from:silverfang88",
+      "start_time": "2026-07-01T00:00:00Z",
+      "end_time": "2026-08-01T00:00:00Z",
+      "next_token": "b26v89c19zqg8o3juewg2tl5lpfe021lawn2fn8ar26pp",
+      "status": "pagination_stalled",
+      "pages_fetched": 3,
+      "posts_returned": 75,
+      "posts_added": 50,
+      "last_span": [
+        "2026-07-26T15:21:49.000Z",
+        "2026-07-28T19:54:35.000Z"
+      ],
+      "last_input_token": "b26v89c19zqg8o3juewg2tl5lpfe021lawn2fn8ar26pp",
+      "note": null
+    },
+    {
+      "handle": "iiiinvest",
+      "user_id": "1589763597705437184",
+      "label": "2026-08",
+      "query": "from:iiiinvest",
+      "start_time": "2026-08-01T00:00:00Z",
+      "end_time": "2026-09-01T00:00:00Z",
+      "next_token": "b26v89c19zqg8o3juezgoudctnrq3quemi6wf56f1d5dp",
+      "status": "pagination_stalled",
+      "pages_fetched": 4,
+      "posts_returned": 100,
+      "posts_added": 75,
+      "last_span": [
+        "2026-08-27T16:04:47.000Z",
+        "2026-08-28T14:41:31.000Z"
+      ],
+      "last_input_token": "b26v89c19zqg8o3juezgoudctnrq3quemi6wf56f1d5dp",
+      "note": null
+    }
+  ],
+  "deferred_overlapping_timeline_cursors": []
+}

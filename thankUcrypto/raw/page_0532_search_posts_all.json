@@ -1,0 +1,177 @@
+{
+  "collected_at_utc": "2026-12-08T04:16:16Z",
+  "collected_at_shanghai": "2026-12-08T12:16:16+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "/cursor/stores/user/grok-bot/agents/898997d6-7db9-4848-8f4f-e163f93ec083/assets/01M99XVC22AVB75WH1RY1GAKKM.txt",
+  "request": {
+    "query": "from:thankUcrypto",
+    "start_time": "2026-12-07T13:06:00Z",
+    "end_time": "2026-12-08T04:15:00Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": null,
+    "window_label": "day11-inc-2026-12-07T1306-to-2026-12-08T0415"
+  },
+  "data": [
+    {
+      "author_id": "705564530936418304",
+      "conversation_id": "2129942188314571036",
+      "created_at": "2026-12-07T14:12:44.000Z",
+      "edit_history_tweet_ids": [
+        "2129942188314571036"
+      ],
+      "id": "2129942188314571036",
+      "lang": "zh",
+      "note_tweet": {
+        "text": "美股今天有点儿太弱了，加密叠加宏观风险下做出避险走势也正常，希望是震荡一段时间而不是直接给新低。\n\n如果美股科技也在这周开始崩，就要持续调整看法了。\n世界主流资产是相互关联影响的在 23年以前加密市场去看 CPI ppi 数据的都特别少，到了现在美联储什么叼会都要去看看去蹲蹲数据。所以持续更新自己认知跟上版本是非常有必要的。\n\n如果你以前大牛市赚过钱，这些年再也没 21 年的高光时刻，本质就是你只能牛市流动性溢出的时候赚钱，而不是能力得来。\n一定要脑子够快，跑的够快，才能在这种市场赚钱。"
+      },
+      "public_metrics": {
+        "bookmark_count": 80,
+        "impression_count": 126552,
+        "like_count": 673,
+        "quote_count": 2,
+        "reply_count": 82,
+        "retweet_count": 28
+      },
+      "text": "美股今天有点儿太弱了，加密叠加宏观风险下做出避险走势也正常，希望是震荡一段时间而不是直接给新低。\n\n如果美股科技也在这周开始崩，就要持续调整看法了。\n世界主流资产是相互关联影响的在 23年以前加密市场去看 CPI ppi",
+      "url": "https://x.com/thankUcrypto/status/2129942188314571036"
+    },
+    {
+      "author_id": "705564530936418304",
+      "conversation_id": "2129928049802236307",
+      "created_at": "2026-12-07T13:18:31.000Z",
+      "edit_history_tweet_ids": [
+        "2129928544721801646"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 16,
+            "id": "1746894595718602753",
+            "start": 0,
+            "username": "fn0397966693225"
+          }
+        ]
+      },
+      "id": "2129928544721801646",
+      "in_reply_to_user_id": "1746894595718602753",
+      "lang": "ja",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 17420,
+        "like_count": 16,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2129928236088103245",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@fn0397966693225 平了一半",
+      "url": "https://x.com/thankUcrypto/status/2129928544721801646"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2129927997843275776"
+        ]
+      },
+      "author_id": "705564530936418304",
+      "conversation_id": "2129928049802236307",
+      "created_at": "2026-12-07T13:16:33.000Z",
+      "edit_history_tweet_ids": [
+        "2129928049802236307"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/O5DJLVt70Y",
+            "end": 39,
+            "expanded_url": "https://x.com/thankUcrypto/status/2129928049802236307/photo/1",
+            "media_key": "3_2129927997843275776",
+            "start": 16,
+            "url": "https://t.co/O5DJLVt70Y"
+          }
+        ]
+      },
+      "id": "2129928049802236307",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 16,
+        "impression_count": 145383,
+        "like_count": 299,
+        "quote_count": 1,
+        "reply_count": 105,
+        "retweet_count": 3
+      },
+      "text": "这下糟糕了，鹰子这周要解套了。 https://t.co/O5DJLVt70Y",
+      "url": "https://x.com/thankUcrypto/status/2129928049802236307"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "author_id": "1746894595718602753",
+        "conversation_id": "2129928049802236307",
+        "created_at": "2026-12-07T13:17:18.000Z",
+        "edit_history_tweet_ids": [
+          "2129928236088103245"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "705564530936418304",
+              "start": 0,
+              "username": "thankUcrypto"
+            }
+          ]
+        },
+        "id": "2129928236088103245",
+        "in_reply_to_user_id": "705564530936418304",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 15509,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129928049802236307",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@thankUcrypto 我以为你平仓了呢。鹰神"
+      }
+    ],
+    "users": [
+      {
+        "id": "705564530936418304",
+        "name": "allincrypto 熬鹰资本 🇨🇳",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1653241236827033600/2sCvAcOH_normal.jpg",
+        "username": "thankUcrypto",
+        "verified": false
+      },
+      {
+        "id": "1746894595718602753",
+        "name": "阿蛮",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1805606612771782657/ux4SOaOc_normal.jpg",
+        "username": "fn0397966693225",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2129942188314571036",
+    "next_token": "b26v89c19zqg8o3juzoz4vhzo0bnz4dj6elx393i0h75p",
+    "oldest_id": "2129928049802236307",
+    "result_count": 3
+  },
+  "errors": []
+}

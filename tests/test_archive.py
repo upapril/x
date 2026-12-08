@@ -23,6 +23,10 @@ PRIOR_FIVE = (
     "8d416747a13006041498f30b2ae3b6e5dfecd8d3",
     "ccd861eeacc0046fb199205a246fbbb8c25ca374",
     "8f2080559599189171a3e6a4a62c91ac694edeef",
+    "28771d83b59acf975565f88ffd36b45c403c8e3d",
+    "aa29670049be7d6c9a26f2c9351c19511d6b453f",
+    "c7cc86fc74dad01e7a74baaacd77d49f10225c99",
+    "5e779d16105a70d7ace30a9345524ddbc83b9424",
 )
 
 
@@ -36,12 +40,12 @@ class ArchiveValidationTest(unittest.TestCase):
 
     def test_counts(self):
         summary = self.report["summary"]
-        self.assertEqual(summary["total_posts"], 70176)
-        self.assertEqual(summary["handles"]["alexandr_wang"]["posts"], 3775)
-        self.assertEqual(summary["handles"]["iiiinvest"]["posts"], 4915)
-        self.assertEqual(summary["handles"]["silverfang88"]["posts"], 19945)
-        self.assertEqual(summary["handles"]["taresky"]["posts"], 33336)
-        self.assertEqual(summary["handles"]["thankUcrypto"]["posts"], 8205)
+        self.assertEqual(summary["total_posts"], 70273)
+        self.assertEqual(summary["handles"]["alexandr_wang"]["posts"], 3780)
+        self.assertEqual(summary["handles"]["iiiinvest"]["posts"], 4917)
+        self.assertEqual(summary["handles"]["silverfang88"]["posts"], 19967)
+        self.assertEqual(summary["handles"]["taresky"]["posts"], 33367)
+        self.assertEqual(summary["handles"]["thankUcrypto"]["posts"], 8242)
         self.assertLess(
             summary["handles"]["taresky"]["posts"],
             summary["handles"]["taresky"]["profile_post_count"],
@@ -76,16 +80,52 @@ class ArchiveValidationTest(unittest.TestCase):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         lowered = readme.lower()
         self.assertIn("partial", lowered)
-        self.assertIn("19,945", readme)
-        self.assertIn("3,775", readme)
-        self.assertIn("4,915", readme)
-        self.assertIn("33,336", readme)
-        self.assertIn("8,205", readme)
-        self.assertIn("70,176", readme)
+        self.assertIn("19,967", readme)
+        self.assertIn("3,780", readme)
+        self.assertIn("4,917", readme)
+        self.assertIn("33,367", readme)
+        self.assertIn("8,242", readme)
+        self.assertIn("70,273", readme)
+        self.assertIn("70,267", readme)
         self.assertIn("partial", lowered)
         self.assertIn("INSIGHTS.md", readme)
         self.assertIn("FINANCE_SKILLS_COMPARISON.md", readme)
         self.assertIn("remaining", lowered)
+
+    def test_day9_packaged_ids_remain(self):
+        day8 = set()
+        for handle in HANDLES:
+            old = subprocess.check_output(
+                ["git", "show", f"aa29670049be7d6c9a26f2c9351c19511d6b453f:{handle}/normalized/posts.jsonl"],
+                cwd=ROOT,
+            ).decode("utf-8")
+            day8.update(json.loads(line)["id"] for line in old.splitlines() if line.strip())
+        day9_pages = set()
+        for handle in HANDLES:
+            for path in (ROOT / handle / "raw").glob("page_*.json"):
+                doc = json.loads(path.read_text(encoding="utf-8"))
+                label = str((doc.get("request") or {}).get("window_label") or "")
+                if not label.startswith("day9-inc"):
+                    continue
+                for item in doc.get("data") or []:
+                    if isinstance(item, dict) and item.get("id"):
+                        day9_pages.add(str(item["id"]))
+        day9 = day8 | day9_pages
+        self.assertEqual(len(day8), 70177)
+        self.assertEqual(len(day9_pages - day8), 56)
+        self.assertEqual(len(day9), 70233)
+        current = set()
+        added = {"day9": 0, "day10": 0}
+        for handle in HANDLES:
+            manifest = json.loads((ROOT / handle / "coverage_manifest.json").read_text(encoding="utf-8"))
+            added["day9"] += manifest["day9_added_vs_day8"]
+            added["day10"] += manifest["day10_added_vs_day9"]
+            for line in (ROOT / handle / "normalized" / "posts.jsonl").read_text(encoding="utf-8").splitlines():
+                if line.strip():
+                    current.add(json.loads(line)["id"])
+        self.assertEqual(added["day9"], 56)
+        self.assertEqual(added["day10"], 15)
+        self.assertFalse(day9 - current, f"dropped {len(day9 - current)} day-9 ids")
 
     def test_expanded_store_keeps_first_pass_ids(self):
         plan = [(commit, ("alexandr_wang", "iiiinvest", "silverfang88")) for commit in PRIOR_THREE]

@@ -62,3 +62,61 @@ No day-6 post changes the documented conflict between SEPA’s “never average 
 Day7 added **143** unique posts versus the day6 package (70,033 → 70,176), all from the five-handle increment `day7-inc-2026-12-02T0650-to-2026-12-06T1250`: silverfang88 +52, iiiinvest +15, alexandr_wang +13, taresky +35, thankUcrypto +28. Day-3 through day-6 findings are retained.
 
 No day-7 post changes the documented conflict between SEPA’s “never average down” and @iiiinvest’s “越跌越买/越跌越补.” Keep both wordings explicit. New @silverfang88 “不要抄底” / Google “梭哈” notes, @iiiinvest rebound plans, and @thankUcrypto leverage and drawdown claims are dated commentary or self-reported trade stories, not new iron rules and not verified edges. @alexandr_wang’s increment is operator/product commentary; he remains an operator, not a presumed trader. No risk percents are invented here. The archive is still explicitly partial (deferred timeline-recent cursors, blocked SF 2026-11, stalled parents).
+
+## Day-8 addendum (6 Dec 2026, Asia/Shanghai)
+
+Day8 added **1** unique post versus the day7 package (70,176 → 70,177), all from the short five-handle increment `day8-inc-2026-12-06T1250-to-2026-12-06T1325`: silverfang88 +1; iiiinvest/alexandr_wang/taresky/thankUcrypto +0. Day-3 through day-7 findings are retained.
+
+No day-8 post changes the SEPA “never average down” vs @iiiinvest “越跌越买/越跌越补” conflict. The single new @silverfang88 quote is industry-gossip commentary, not a new iron rule. @alexandr_wang remains an operator, not a presumed trader. Self-reported P&L remains unverified. No risk percents invented. Archive still explicitly partial.
+
+## Day-9 addendum (7 Dec 2026, Asia/Shanghai)
+
+Day-9 forward increment `day9-inc-2026-12-06T1325-to-2026-12-07T1306` added **56** unique posts (silverfang88 +14, iiiinvest +1, alexandr_wang +1, taresky +8, thankUcrypto +32). Archive total **70,233**. Explicitly partial.
+
+### Explicit advice vs commentary vs unverified P&L (day-9 only)
+
+- **@iiiinvest (advice / behavioral):** post `2129862455933435994` (2026-12-07T08:55:55Z) — “如何应对割裂行情”: after a large drop, stop staring at the market; Stanford “candy experiment” analogy; “适当远离… Be smart, bro.” This is process/behavioral advice, not a new averaging or risk-percent rule.
+- **@thankUcrypto (commentary + self-reported / unverified P&L):**
+  - `2129577651912511714` — take-profit ladder toward 52000; expects Monday bounce to fill BlackRock ETF gap ~48700; self-reports remaining ~$1.5M position and 80 BTC spot. **Unverified P&L / position claims.**
+  - `2129592396401041542` — self-reports “昨天 4M” short P&L with “没任何对冲”. **Unverified.**
+  - `2129588139425747366` — self-describes ~99% drawdown history and many losing trades. **Unverified autobiography, not a verified edge.**
+  - `2129881405698322863` / `2129883369366552587` — explanatory commentary on why ~48700 (BlackRock ETF Friday close) mattered vs older CME-gap folklore.
+  - `2129907021541749215` — “守财，消费是余生最重要的事，财富增长次之” (wealth-preservation commentary).
+- **@silverfang88 (commentary):** SpaceX/Tesla merger gossip and NVDA rumor (`2129912190845309239`); AI-capex / Google “大而不能倒” risk thought (`2129804460805517325`); industry-gossip threads. No new iron trading rule.
+- **@alexandr_wang:** `2129863766187930091` — “EU 👀”. Operator/signal-style post only; **not** treated as trader advice.
+- **@taresky:** lifestyle/immigration replies and a tool purchase; no trading doctrine in this increment.
+
+No day-9 post changes the SEPA “never average down” vs @iiiinvest “越跌越买/越跌越补” conflict. @alexandr_wang remains an operator, not a presumed trader. Self-reported P&L remains unverified. No risk percents invented. Meta leadership HTML vs packaging-note discrepancy stays unmerged.
+
+## Day-10 addendum (7 Dec 2026, Asia/Shanghai)
+
+Day-10 walked the two deferred `timeline-recent` cursors Simon authorized at t30u (“Go get it”). Unique total **70,248** (+15 vs day-9 70,233). All +15 are `@taresky`; `@thankUcrypto` +0 (full overlap with already-ingested calendar months). Day-3 through day-9 findings are retained.
+
+### Cursor outcomes
+- **@taresky** `get_users_posts` timeline-recent: continued from page-2 token `7140…lynzg0` through **128** pages / **3177** returned / job_added 40 (includes day-1 page1). True terminal: short final page (4 posts, span 2025-12-20→2025-12-21) with **no next_token**. Unique new vs day-9: **15**.
+- **@thankUcrypto** same pattern from `7140…ftyr8`: **31** pages / **732** returned / job_added 24 (= day-1 page1 only). True terminal: empty/zero page, previous_token only. Unique new vs day-9: **0**.
+
+### New dated @taresky material only (day-10)
+Search-calendar gaps the timeline walk filled (not trading doctrine):
+- **2026-05-02 / 05-03:** Ready Card cashback → points transition; LG Studio Display XDR price comment; replies on AI third-party tool restrictions and iPad mini + VNC workaround.
+- **2026-07-30:** short “仅演示” reply.
+- **2026-09-28:** `#AI` note that Grok Bot was useful for WeChat summarization, mail, calendar, shopping, bookings; Linux WeChat client reply; hardware keep-vs-flip reply.
+
+No day-10 post changes SEPA vs @iiiinvest averaging conflict. No new risk percents. Self-reported P&L elsewhere remains unverified. Meta leadership HTML vs packaging-note discrepancy stays unmerged.
+
+### silverfang88 2026-11 parent
+Optional hole-check from stored posts: **every calendar day 2026-11-01 through 2026-11-30** has ≥1 post. Exhausted splits `2026-11-01to08` and `2026-11-08to25` already cover the pending parent window. **Do not open** the `2026-11` parent. No hole opened.
+
+## Day-11 addendum (8 Dec 2026, Asia/Shanghai)
+
+Day-11 forward increment `day11-inc-2026-12-07T1306-to-2026-12-08T0415` (2026-12-07T13:06:00Z → 2026-12-08T04:15:00Z) added **19** unique posts (silverfang88 +4, iiiinvest +1, alexandr_wang +4, taresky +7, thankUcrypto +3). Archive total **70,267**. Explicitly partial. Day-3 through day-10 findings retained.
+
+### Explicit advice vs commentary vs unverified P&L (day-11 only)
+
+- **@iiiinvest (advice / behavioral):** `2130137564514603120` (2026-12-08T03:09:06Z) — profitability is the *result*; the *process* (psychological changes ↔ corresponding actions) matters so the next hard stretch is less scary. Process/behavioral advice, not a new averaging or risk-percent rule.
+- **@taresky (commentary / process):** `2129984296094142792` — investment interview reaction; “懂就是懂 / FOMO·猜·被影响·恐惧·怀疑·变来变去 = 不懂.” Philosophy/process commentary, not a trading rule. Also AI-subscription stack note (`2130130000724869257`) and X read-only + Grok Bot list workflow (`2130120211399594464`) — tooling, not markets.
+- **@thankUcrypto (commentary):** `2129942188314571036` — US equities weak; crypto + macro risk-off; hopes for chop not new lows; if US tech also collapses this week, will revise views. Macro commentary, not a new iron rule. Earlier “鹰子这周要解套” / “平了一半” are situational position notes (**unverified**).
+- **@silverfang88 (commentary):** US equity divergence; A-share “价值投资” quip; gold move ahead of Fed decision day. No new iron trading rule.
+- **@alexandr_wang:** Muse EU/Switzerland/CarPlay launch alerts — **operator/product posts only**, not trader advice.
+
+No day-11 post changes the SEPA “never average down” vs @iiiinvest “越跌越买/越跌越补” conflict. Self-reported P&L remains unverified. No risk percents invented. Meta leadership HTML vs packaging-note discrepancy stays unmerged.

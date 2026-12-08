@@ -75,3 +75,12 @@ No day-6 post changes the documented conflict between SEPA’s “never average 
 ## Day-7 addendum (6 Dec 2026, Asia/Shanghai)
 
 No day-7 post changes the documented conflict between SEPA’s “never average down” iron rule and @iiiinvest’s “越跌越买/越跌越补.” Keep both wordings explicit. @iiiinvest’s rebound/建仓 notes and @silverfang88’s “不要抄底” / Google “梭哈” comments are dated commentary, not revised doctrines and not backtests. @thankUcrypto’s increment includes self-described 20x notional leverage, a claimed $1M loss, and a 70% max drawdown; **self-reported P&L is not a verified edge**. No risk percents are invented here. @alexandr_wang is still not placed in the trader comparison.
+
+## Day-8 addendum (6 Dec 2026, Asia/Shanghai)
+
+No day-8 post changes the documented conflict between SEPA’s “never average down” and @iiiinvest’s “越跌越买/越跌越补.” The only new unique post is a @silverfang88 industry-gossip quote with no new averaging doctrine, risk percent, or verified P&L. @alexandr_wang is still not placed in the trader comparison.
+
+## Day-9 addendum (7 Dec 2026, Asia/Shanghai)
+
+No day-9 post changes the documented conflict between SEPA’s “never average down” and @iiiinvest’s “越跌越买/越跌越补.” New @iiiinvest material is behavioral (“远离糖果/市场”) rather than an averaging doctrine. @thankUcrypto added self-reported short P&L and position/ladder commentary that remains **unverified** and is not treated as a proven edge. @alexandr_wang is still not placed in the trader comparison. No invented risk percents.
+

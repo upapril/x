@@ -19,11 +19,11 @@ from zoneinfo import ZoneInfo
 
 HANDLES = ("alexandr_wang", "iiiinvest", "silverfang88", "taresky", "thankUcrypto")
 EXPECTED_POSTS = {
-    "alexandr_wang": 3775,
-    "iiiinvest": 4915,
-    "silverfang88": 19945,
-    "taresky": 33336,
-    "thankUcrypto": 8205,
+    "alexandr_wang": 3780,
+    "iiiinvest": 4917,
+    "silverfang88": 19967,
+    "taresky": 33367,
+    "thankUcrypto": 8242,
 }
 URL_LINE_RE = re.compile(r"^- url: https://x\.com/\S+/status/(\d+)\s*$", re.I | re.M)
 INDEX_LINE_RE = re.compile(r"^- `(\d+)` \|", re.M)
@@ -293,7 +293,10 @@ def validate(root: Path | None = None) -> dict:
                 if str(query).startswith("from:"):
                     if not str(query).startswith(f"from:{handle}"):
                         errors.append(f"{handle}: {path.name} query is not from:{handle}")
-                    for key in ("start_time", "end_time", "window_label"):
+                    # timeline-recent pages are get_users_posts cursor walks. They keep
+                    # from:handle and a window label, and they have no search time bounds.
+                    required = ("window_label",) if request.get("window_label") == "timeline-recent" else ("start_time", "end_time", "window_label")
+                    for key in required:
                         if not request.get(key):
                             errors.append(f"{handle}: {path.name} request missing {key}")
                 if request.get("input_token") not in (None, "") and not isinstance(request.get("input_token"), str):
@@ -347,8 +350,8 @@ def validate(root: Path | None = None) -> dict:
         text = comparison.read_text(encoding="utf-8")
         if "never average down" not in text.lower() or "越跌越买" not in text:
             errors.append("comparison does not keep the average-down conflict explicit")
-        if "70,176" not in text:
-            errors.append("comparison does not state the day-7 total")
+        if "70,273" not in text:
+            errors.append("comparison does not state the day-12 total")
         if "只套利" not in text or "不马丁" not in text:
             errors.append("comparison does not ground taresky and thankUcrypto in their stated lines")
     for name in ("INSIGHTS.md", "METHODOLOGY.md", "public_sources_wang.md", "FINANCE_SKILLS_COMPARISON.md", "README.md"):
@@ -356,8 +359,8 @@ def validate(root: Path | None = None) -> dict:
         if missing:
             errors.append(f"{name} cites missing ids {missing[:8]}")
 
-    if summary["total_posts"] != 70176:
-        errors.append(f"total posts {summary['total_posts']} != 70176")
+    if summary["total_posts"] != 70273:
+        errors.append(f"total posts {summary['total_posts']} != 70273")
     return {"ok": not errors, "error_count": len(errors), "errors": errors, "summary": summary}
 
 

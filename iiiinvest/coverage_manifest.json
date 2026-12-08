@@ -1,9 +1,9 @@
 {
   "handle": "iiiinvest",
   "user_id": "1589763597705437184",
-  "packaged_at_shanghai": "2026-12-06T21:01:05.643859+08:00",
+  "packaged_at_shanghai": "2026-12-08T18:10:36.279626+08:00",
   "claim_all_tweets": false,
-  "unique_posts_stored": 4915,
+  "unique_posts_stored": 4917,
   "profile_post_count_at_first_lookup": 4858,
   "profile_not_refetched_day2": true,
   "profile_not_refetched_day3": true,
@@ -11,25 +11,28 @@
   "profile_not_refetched_day5": true,
   "profile_not_refetched_day6": true,
   "profile_not_refetched_day7": true,
+  "profile_not_refetched_day8": true,
+  "profile_not_refetched_day11": true,
+  "profile_not_refetched_day12": true,
   "post_count_is_not_a_missing_count_proof": true,
   "span_utc": [
     "2022-11-22T08:48:28.000Z",
-    "2026-12-06T09:56:00.000Z"
+    "2026-12-08T03:09:06.000Z"
   ],
   "span_shanghai": [
     "2022-11-22 16:48:28 GMT+8",
-    "2026-12-06 17:56:00 GMT+8"
+    "2026-12-08 11:09:06 GMT+8"
   ],
   "years_utc": {
     "2022": 408,
     "2023": 37,
     "2024": 21,
     "2025": 207,
-    "2026": 4242
+    "2026": 4244
   },
   "types": {
+    "original": 1646,
     "quote": 663,
-    "original": 1644,
     "reply": 2564,
     "repost": 44
   },
@@ -39,12 +42,12 @@
     "created_at_shanghai": "2022-11-22 16:48:28 GMT+8"
   },
   "latest": {
-    "id": "2129515190131786022",
-    "created_at_utc": "2026-12-06T09:56:00.000Z",
-    "created_at_shanghai": "2026-12-06 17:56:00 GMT+8"
+    "id": "2130137564514603120",
+    "created_at_utc": "2026-12-08T03:09:06.000Z",
+    "created_at_shanghai": "2026-12-08 11:09:06 GMT+8"
   },
   "expand_job_status_counts": {
-    "exhausted": 53,
+    "exhausted": 57,
     "pagination_stalled": 1
   },
   "windows": [
@@ -60,20 +63,12 @@
       "pages_fetched": 16,
       "posts_returned": 366,
       "posts_added": 353,
-      "last_input_token": "b26v89c19zqg8o3fpzhkws7rf5qufmxqcj2ez7iyybgcd",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2022-11-07T00:00:00Z",
-        "end_time": "2022-12-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3fpzhkws7rf5qufmxqcj2ez7iyybgcd",
-        "window_label": "2022-11"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": "b26v89c19zqg8o3fpzhkws7rf5qufmxqcj2ez7iyybgcd",
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -87,20 +82,12 @@
       "pages_fetched": 3,
       "posts_returned": 42,
       "posts_added": 5,
-      "last_input_token": "b26v89c19zqg8o3fpzhmlcjenh93wr8mgkiwdhivnhl6l",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2022-12-01T00:00:00Z",
-        "end_time": "2023-01-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3fpzhmlcjenh93wr8mgkiwdhivnhl6l",
-        "window_label": "2022-12"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": "b26v89c19zqg8o3fpzhmlcjenh93wr8mgkiwdhivnhl6l",
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -114,20 +101,12 @@
       "pages_fetched": 2,
       "posts_returned": 1,
       "posts_added": 1,
-      "last_input_token": "b26v89c19zqg8o3fqk13dcffd3higyobf56o7yv57mpvh",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2023-01-01T00:00:00Z",
-        "end_time": "2023-02-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3fqk13dcffd3higyobf56o7yv57mpvh",
-        "window_label": "2023-01"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": "b26v89c19zqg8o3fqk13dcffd3higyobf56o7yv57mpvh",
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -141,20 +120,12 @@
       "pages_fetched": 2,
       "posts_returned": 1,
       "posts_added": 1,
-      "last_input_token": "b26v89c19zqg8o3fqk6zz19q0bj1ix05f3gzk3dmsp75p",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2023-02-01T00:00:00Z",
-        "end_time": "2023-03-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3fqk6zz19q0bj1ix05f3gzk3dmsp75p",
-        "window_label": "2023-02"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": "b26v89c19zqg8o3fqk6zz19q0bj1ix05f3gzk3dmsp75p",
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -168,20 +139,12 @@
       "pages_fetched": 2,
       "posts_returned": 1,
       "posts_added": 1,
-      "last_input_token": "b26v89c19zqg8o3fqka10e5cbhdbqpeg1xwjzdk7tp8xp",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2023-03-01T00:00:00Z",
-        "end_time": "2023-04-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3fqka10e5cbhdbqpeg1xwjzdk7tp8xp",
-        "window_label": "2023-03"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": "b26v89c19zqg8o3fqka10e5cbhdbqpeg1xwjzdk7tp8xp",
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -195,20 +158,12 @@
       "pages_fetched": 2,
       "posts_returned": 5,
       "posts_added": 5,
-      "last_input_token": "b26v89c19zqg8o3fqkd0cpl3ut644m4vz04jndo7u76nx",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2023-04-01T00:00:00Z",
-        "end_time": "2023-05-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3fqkd0cpl3ut644m4vz04jndo7u76nx",
-        "window_label": "2023-04"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": "b26v89c19zqg8o3fqkd0cpl3ut644m4vz04jndo7u76nx",
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -222,20 +177,12 @@
       "pages_fetched": 2,
       "posts_returned": 2,
       "posts_added": 2,
-      "last_input_token": "b26v89c19zqg8o3fqkg0k1x2qfo4qbxzdg54mlx62ksjh",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2023-05-01T00:00:00Z",
-        "end_time": "2023-06-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3fqkg0k1x2qfo4qbxzdg54mlx62ksjh",
-        "window_label": "2023-05"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": "b26v89c19zqg8o3fqkg0k1x2qfo4qbxzdg54mlx62ksjh",
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -249,20 +196,12 @@
       "pages_fetched": 2,
       "posts_returned": 5,
       "posts_added": 2,
-      "last_input_token": "b26v89c19zqg8o3fqkj0btotl1oie02l0ejrjssg0cwvx",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2023-06-01T00:00:00Z",
-        "end_time": "2023-07-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3fqkj0btotl1oie02l0ejrjssg0cwvx",
-        "window_label": "2023-06"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": "b26v89c19zqg8o3fqkj0btotl1oie02l0ejrjssg0cwvx",
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -276,20 +215,12 @@
       "pages_fetched": 1,
       "posts_returned": 0,
       "posts_added": 0,
-      "last_input_token": null,
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2023-07-01T00:00:00Z",
-        "end_time": "2023-08-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": null,
-        "window_label": "2023-07"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": null,
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -303,20 +234,12 @@
       "pages_fetched": 2,
       "posts_returned": 13,
       "posts_added": 0,
-      "last_input_token": "b26v89c19zqg8o3fqkrxyr2alkk2sal9qknyrl94ri2rh",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2023-08-01T00:00:00Z",
-        "end_time": "2023-09-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3fqkrxyr2alkk2sal9qknyrl94ri2rh",
-        "window_label": "2023-08"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": "b26v89c19zqg8o3fqkrxyr2alkk2sal9qknyrl94ri2rh",
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -330,20 +253,12 @@
       "pages_fetched": 2,
       "posts_returned": 3,
       "posts_added": 0,
-      "last_input_token": "b26v89c19zqg8o3fqks0wnx3x3yhwddiee7c4gcjmhhtp",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2023-09-01T00:00:00Z",
-        "end_time": "2023-10-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3fqks0wnx3x3yhwddiee7c4gcjmhhtp",
-        "window_label": "2023-09"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": "b26v89c19zqg8o3fqks0wnx3x3yhwddiee7c4gcjmhhtp",
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -357,20 +272,12 @@
       "pages_fetched": 2,
       "posts_returned": 4,
       "posts_added": 0,
-      "last_input_token": "b26v89c19zqg8o3fr5eey3bs0fdagr4dndlk5gf2wjh4t",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2023-10-01T00:00:00Z",
-        "end_time": "2023-11-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3fr5eey3bs0fdagr4dndlk5gf2wjh4t",
-        "window_label": "2023-10"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": "b26v89c19zqg8o3fr5eey3bs0fdagr4dndlk5gf2wjh4t",
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -384,20 +291,12 @@
       "pages_fetched": 2,
       "posts_returned": 2,
       "posts_added": 0,
-      "last_input_token": "b26v89c19zqg8o3fr5hdvfm6n7scaynxq2bhqdsvv5dvh",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2023-11-01T00:00:00Z",
-        "end_time": "2023-12-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3fr5hdvfm6n7scaynxq2bhqdsvv5dvh",
-        "window_label": "2023-11"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": "b26v89c19zqg8o3fr5hdvfm6n7scaynxq2bhqdsvv5dvh",
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -411,20 +310,12 @@
       "pages_fetched": 1,
       "posts_returned": 0,
       "posts_added": 0,
-      "last_input_token": null,
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2023-12-01T00:00:00Z",
-        "end_time": "2024-01-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": null,
-        "window_label": "2023-12"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": null,
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -438,20 +329,12 @@
       "pages_fetched": 1,
       "posts_returned": 0,
       "posts_added": 0,
-      "last_input_token": null,
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2024-01-01T00:00:00Z",
-        "end_time": "2024-02-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": null,
-        "window_label": "2024-01"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": null,
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -465,20 +348,12 @@
       "pages_fetched": 1,
       "posts_returned": 0,
       "posts_added": 0,
-      "last_input_token": null,
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2024-02-01T00:00:00Z",
-        "end_time": "2024-03-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": null,
-        "window_label": "2024-02"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": null,
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -492,20 +367,12 @@
       "pages_fetched": 2,
       "posts_returned": 1,
       "posts_added": 0,
-      "last_input_token": "b26v89c19zqg8o3fr5tf2y6kfl1s6lgrfqcyi0z6if98d",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2024-03-01T00:00:00Z",
-        "end_time": "2024-04-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3fr5tf2y6kfl1s6lgrfqcyi0z6if98d",
-        "window_label": "2024-03"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": "b26v89c19zqg8o3fr5tf2y6kfl1s6lgrfqcyi0z6if98d",
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -519,20 +386,12 @@
       "pages_fetched": 2,
       "posts_returned": 3,
       "posts_added": 0,
-      "last_input_token": "b26v89c19zqg8o3fr5wef9q8hje9y7cyy9d1dap71fhq5",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2024-04-01T00:00:00Z",
-        "end_time": "2024-05-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3fr5wef9q8hje9y7cyy9d1dap71fhq5",
-        "window_label": "2024-04"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": "b26v89c19zqg8o3fr5wef9q8hje9y7cyy9d1dap71fhq5",
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -546,20 +405,12 @@
       "pages_fetched": 1,
       "posts_returned": 0,
       "posts_added": 0,
-      "last_input_token": null,
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2024-05-01T00:00:00Z",
-        "end_time": "2024-06-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": null,
-        "window_label": "2024-05"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": null,
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -573,20 +424,12 @@
       "pages_fetched": 2,
       "posts_returned": 1,
       "posts_added": 0,
-      "last_input_token": "b26v89c19zqg8o3fr62eeoekukud3v6wutq12q2pfberh",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2024-06-01T00:00:00Z",
-        "end_time": "2024-07-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3fr62eeoekukud3v6wutq12q2pfberh",
-        "window_label": "2024-06"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": "b26v89c19zqg8o3fr62eeoekukud3v6wutq12q2pfberh",
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -600,20 +443,12 @@
       "pages_fetched": 2,
       "posts_returned": 1,
       "posts_added": 0,
-      "last_input_token": "b26v89c19zqg8o3frqou3nv1jdpde98oc2m7a3wmk8519",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2024-07-01T00:00:00Z",
-        "end_time": "2024-08-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3frqou3nv1jdpde98oc2m7a3wmk8519",
-        "window_label": "2024-07"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": "b26v89c19zqg8o3frqou3nv1jdpde98oc2m7a3wmk8519",
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -627,20 +462,12 @@
       "pages_fetched": 1,
       "posts_returned": 0,
       "posts_added": 0,
-      "last_input_token": null,
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2024-08-01T00:00:00Z",
-        "end_time": "2024-09-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": null,
-        "window_label": "2024-08"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": null,
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -654,20 +481,12 @@
       "pages_fetched": 1,
       "posts_returned": 0,
       "posts_added": 0,
-      "last_input_token": null,
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2024-09-01T00:00:00Z",
-        "end_time": "2024-10-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": null,
-        "window_label": "2024-09"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": null,
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -681,20 +500,12 @@
       "pages_fetched": 1,
       "posts_returned": 0,
       "posts_added": 0,
-      "last_input_token": null,
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2024-10-01T00:00:00Z",
-        "end_time": "2024-11-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": null,
-        "window_label": "2024-10"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": null,
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -708,20 +519,12 @@
       "pages_fetched": 2,
       "posts_returned": 14,
       "posts_added": 0,
-      "last_input_token": "b26v89c19zqg8o3frr0tmhv7ygrfoet9ywtl3181me0sd",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2024-11-01T00:00:00Z",
-        "end_time": "2024-12-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3frr0tmhv7ygrfoet9ywtl3181me0sd",
-        "window_label": "2024-11"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": "b26v89c19zqg8o3frr0tmhv7ygrfoet9ywtl3181me0sd",
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -735,20 +538,12 @@
       "pages_fetched": 2,
       "posts_returned": 1,
       "posts_added": 0,
-      "last_input_token": "b26v89c19zqg8o3frr3temfmeeqy1t86ixq9v64ezdabh",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2024-12-01T00:00:00Z",
-        "end_time": "2025-01-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3frr3temfmeeqy1t86ixq9v64ezdabh",
-        "window_label": "2024-12"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": "b26v89c19zqg8o3frr3temfmeeqy1t86ixq9v64ezdabh",
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -762,20 +557,12 @@
       "pages_fetched": 1,
       "posts_returned": 0,
       "posts_added": 0,
-      "last_input_token": null,
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2025-01-01T00:00:00Z",
-        "end_time": "2025-02-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": null,
-        "window_label": "2025-01"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": null,
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -789,20 +576,12 @@
       "pages_fetched": 1,
       "posts_returned": 0,
       "posts_added": 0,
-      "last_input_token": null,
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2025-02-01T00:00:00Z",
-        "end_time": "2025-03-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": null,
-        "window_label": "2025-02"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": null,
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -816,20 +595,12 @@
       "pages_fetched": 4,
       "posts_returned": 64,
       "posts_added": 39,
-      "last_input_token": "b26v89c19zqg8o3frrcsbbcy0mtelhzj7zi6pzw80ejct",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2025-03-01T00:00:00Z",
-        "end_time": "2025-04-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3frrcsbbcy0mtelhzj7zi6pzw80ejct",
-        "window_label": "2025-03"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": "b26v89c19zqg8o3frrcsbbcy0mtelhzj7zi6pzw80ejct",
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -843,20 +614,12 @@
       "pages_fetched": 4,
       "posts_returned": 55,
       "posts_added": 55,
-      "last_input_token": "b26v89c19zqg8o3fsbw9hzuwbrp5szlw3zomjuwl4avzx",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2025-04-01T00:00:00Z",
-        "end_time": "2025-05-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3fsbw9hzuwbrp5szlw3zomjuwl4avzx",
-        "window_label": "2025-04"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": "b26v89c19zqg8o3fsbw9hzuwbrp5szlw3zomjuwl4avzx",
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -870,20 +633,12 @@
       "pages_fetched": 4,
       "posts_returned": 64,
       "posts_added": 44,
-      "last_input_token": "b26v89c19zqg8o3fsbz9a8mngdl9nnzius5hl7zoom6wt",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2025-05-01T00:00:00Z",
-        "end_time": "2025-06-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3fsbz9a8mngdl9nnzius5hl7zoom6wt",
-        "window_label": "2025-05"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": "b26v89c19zqg8o3fsbz9a8mngdl9nnzius5hl7zoom6wt",
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -897,20 +652,12 @@
       "pages_fetched": 2,
       "posts_returned": 5,
       "posts_added": 0,
-      "last_input_token": "b26v89c19zqg8o3fsc55vge8momxqdzt9thnidx1fjed9",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2025-06-01T00:00:00Z",
-        "end_time": "2025-07-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3fsc55vge8momxqdzt9thnidx1fjed9",
-        "window_label": "2025-06"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": "b26v89c19zqg8o3fsc55vge8momxqdzt9thnidx1fjed9",
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -924,20 +671,12 @@
       "pages_fetched": 2,
       "posts_returned": 13,
       "posts_added": 0,
-      "last_input_token": "b26v89c19zqg8o3fsc85np8ov41pj2ai20nx6ilbgh9q5",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2025-07-01T00:00:00Z",
-        "end_time": "2025-08-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3fsc85np8ov41pj2ai20nx6ilbgh9q5",
-        "window_label": "2025-07"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": "b26v89c19zqg8o3fsc85np8ov41pj2ai20nx6ilbgh9q5",
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -951,20 +690,12 @@
       "pages_fetched": 1,
       "posts_returned": 0,
       "posts_added": 0,
-      "last_input_token": null,
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2025-08-01T00:00:00Z",
-        "end_time": "2025-09-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": null,
-        "window_label": "2025-08"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": null,
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -978,20 +709,12 @@
       "pages_fetched": 2,
       "posts_returned": 6,
       "posts_added": 0,
-      "last_input_token": "b26v89c19zqg8o3fsce61m537lec7d8006wilofahv531",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2025-09-01T00:00:00Z",
-        "end_time": "2025-10-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3fsce61m537lec7d8006wilofahv531",
-        "window_label": "2025-09"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": "b26v89c19zqg8o3fsce61m537lec7d8006wilofahv531",
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -1005,20 +728,12 @@
       "pages_fetched": 1,
       "posts_returned": 0,
       "posts_added": 0,
-      "last_input_token": null,
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2025-10-01T00:00:00Z",
-        "end_time": "2025-11-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": null,
-        "window_label": "2025-10"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": null,
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -1032,20 +747,12 @@
       "pages_fetched": 1,
       "posts_returned": 0,
       "posts_added": 0,
-      "last_input_token": null,
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2025-11-01T00:00:00Z",
-        "end_time": "2025-12-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": null,
-        "window_label": "2025-11"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": null,
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -1059,20 +766,12 @@
       "pages_fetched": 1,
       "posts_returned": 0,
       "posts_added": 0,
-      "last_input_token": null,
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2025-12-01T00:00:00Z",
-        "end_time": "2026-01-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": null,
-        "window_label": "2025-12"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": null,
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -1086,20 +785,12 @@
       "pages_fetched": 5,
       "posts_returned": 90,
       "posts_added": 90,
-      "last_input_token": "b26v89c19zqg8o3jue8ktwt4vvdae8pxyekax8ue8mxdp",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2026-01-01T00:00:00Z",
-        "end_time": "2026-02-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3jue8ktwt4vvdae8pxyekax8ue8mxdp",
-        "window_label": "2026-01"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": "b26v89c19zqg8o3jue8ktwt4vvdae8pxyekax8ue8mxdp",
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -1113,20 +804,12 @@
       "pages_fetched": 13,
       "posts_returned": 292,
       "posts_added": 292,
-      "last_input_token": "b26v89c19zqg8o3juebklkbpz5b9unaorfoufk2ptm8al",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2026-02-01T00:00:00Z",
-        "end_time": "2026-03-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3juebklkbpz5b9unaorfoufk2ptm8al",
-        "window_label": "2026-02"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": "b26v89c19zqg8o3juebklkbpz5b9unaorfoufk2ptm8al",
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -1140,20 +823,12 @@
       "pages_fetched": 10,
       "posts_returned": 207,
       "posts_added": 182,
-      "last_input_token": "b26v89c19zqg8o3jueekde7ak9gusfwjmrjmdaxyu5mkd",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2026-03-01T00:00:00Z",
-        "end_time": "2026-04-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3jueekde7ak9gusfwjmrjmdaxyu5mkd",
-        "window_label": "2026-03"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": "b26v89c19zqg8o3jueekde7ak9gusfwjmrjmdaxyu5mkd",
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -1167,20 +842,12 @@
       "pages_fetched": 13,
       "posts_returned": 285,
       "posts_added": 285,
-      "last_input_token": "b26v89c19zqg8o3juehkkhzgfrswjbeqcq6auhgdrkku5",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2026-04-01T00:00:00Z",
-        "end_time": "2026-05-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3juehkkhzgfrswjbeqcq6auhgdrkku5",
-        "window_label": "2026-04"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": "b26v89c19zqg8o3juehkkhzgfrswjbeqcq6auhgdrkku5",
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -1194,20 +861,12 @@
       "pages_fetched": 8,
       "posts_returned": 174,
       "posts_added": 174,
-      "last_input_token": "b26v89c19zqg8o3juengbtfy0txa5zqruekn1oyed5if1",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2026-05-01T00:00:00Z",
-        "end_time": "2026-06-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3juengbtfy0txa5zqruekn1oyed5if1",
-        "window_label": "2026-05"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": "b26v89c19zqg8o3juengbtfy0txa5zqruekn1oyed5if1",
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -1221,20 +880,12 @@
       "pages_fetched": 16,
       "posts_returned": 354,
       "posts_added": 329,
-      "last_input_token": "b26v89c19zqg8o3jueqgizdfhynzfzhaq4iedynmshmyl",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2026-06-01T00:00:00Z",
-        "end_time": "2026-07-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3jueqgizdfhynzfzhaq4iedynmshmyl",
-        "window_label": "2026-06"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": "b26v89c19zqg8o3jueqgizdfhynzfzhaq4iedynmshmyl",
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -1248,20 +899,12 @@
       "pages_fetched": 34,
       "posts_returned": 808,
       "posts_added": 808,
-      "last_input_token": "b26v89c19zqg8o3juetgpytr20v2s9peqovmhw0z9ige5",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2026-07-01T00:00:00Z",
-        "end_time": "2026-08-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3juetgpytr20v2s9peqovmhw0z9ige5",
-        "window_label": "2026-07"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": "b26v89c19zqg8o3juetgpytr20v2s9peqovmhw0z9ige5",
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -1275,21 +918,12 @@
       "pages_fetched": 4,
       "posts_returned": 100,
       "posts_added": 75,
-      "last_input_token": "b26v89c19zqg8o3juezgoudctnrq3quemi6wf56f1d5dp",
-      "stall_note": "API returned the same next_token as the input_token and a duplicate page. Do not reuse this token. Subdivide the remaining earlier window instead.",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2026-08-01T00:00:00Z",
-        "end_time": "2026-09-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3juezgoudctnrq3quemi6wf56f1d5dp",
-        "window_label": "2026-08"
-      },
       "last_span": [
         "2026-08-27T16:04:47.000Z",
         "2026-08-28T14:41:31.000Z"
-      ]
+      ],
+      "last_input_token": "b26v89c19zqg8o3juezgoudctnrq3quemi6wf56f1d5dp",
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -1303,20 +937,12 @@
       "pages_fetched": 32,
       "posts_returned": 761,
       "posts_added": 736,
-      "last_input_token": "b26v89c19zqg8o3juezh4ap14wfexet78457ipmor4igt",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2026-09-01T00:00:00Z",
-        "end_time": "2026-10-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3juezh4ap14wfexet78457ipmor4igt",
-        "window_label": "2026-09"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": "b26v89c19zqg8o3juezh4ap14wfexet78457ipmor4igt",
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -1330,20 +956,12 @@
       "pages_fetched": 10,
       "posts_returned": 216,
       "posts_added": 215,
-      "last_input_token": "b26v89c19zqg8o3juzixw6d3i09f1ihfcz2eq1q9ao9dp",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2026-10-01T00:00:00Z",
-        "end_time": "2026-11-01T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3juzixw6d3i09f1ihfcz2eq1q9ao9dp",
-        "window_label": "2026-10"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": "b26v89c19zqg8o3juzixw6d3i09f1ihfcz2eq1q9ao9dp",
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -1357,20 +975,12 @@
       "pages_fetched": 14,
       "posts_returned": 304,
       "posts_added": 179,
-      "last_input_token": "b26v89c19zqg8o3juzly3ed7gxh5yi7yfp13vjok1254t",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2026-11-01T00:00:00Z",
-        "end_time": "2026-11-25T00:00:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3juzly3ed7gxh5yi7yfp13vjok1254t",
-        "window_label": "2026-11"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": "b26v89c19zqg8o3juzly3ed7gxh5yi7yfp13vjok1254t",
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -1384,20 +994,11 @@
       "pages_fetched": 26,
       "posts_returned": 611,
       "posts_added": 611,
-      "last_input_token": "b26v89c19zqg8o3juewgx4sfox1dam5rded2k2a0dci9p",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2026-08-01T00:00:00Z",
-        "end_time": "2026-08-27T16:04:47Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3juewgx4sfox1dam5rded2k2a0dci9p",
-        "window_label": "2026-08-01to27"
-      },
       "last_span": [
         null,
         null
       ],
+      "last_input_token": "b26v89c19zqg8o3juewgx4sfox1dam5rded2k2a0dci9p",
       "note": "Subwindow after 2026-08 pagination_stalled. Do not reuse stalled token. end_time is oldest timestamp of the duplicate stalled page."
     },
     {
@@ -1412,20 +1013,11 @@
       "pages_fetched": 1,
       "posts_returned": 0,
       "posts_added": 0,
-      "last_input_token": null,
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2026-11-24T12:00:00Z",
-        "end_time": "2026-11-25T00:35:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": null,
-        "window_label": "day2-new-2026-11-24T12to25T0035"
-      },
       "last_span": [
         null,
         null
       ],
+      "last_input_token": null,
       "note": "New day2 incremental window, does not reopen exhausted monthly parents; overlaps day1 capture tail for safe dedup."
     },
     {
@@ -1440,20 +1032,12 @@
       "pages_fetched": 2,
       "posts_returned": 3,
       "posts_added": 3,
-      "last_input_token": "b26v89c19zqg8o3juzoxfwbnud8na9xj1cji4btck8z25",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2026-11-25T00:35:00Z",
-        "end_time": "2026-11-25T23:59:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3juzoxfwbnud8na9xj1cji4btck8z25",
-        "window_label": "day4-inc-2026-11-25T0035to2359"
-      },
       "last_span": [
         null,
         null
-      ]
+      ],
+      "last_input_token": "b26v89c19zqg8o3juzoxfwbnud8na9xj1cji4btck8z25",
+      "note": null
     },
     {
       "handle": "iiiinvest",
@@ -1467,20 +1051,11 @@
       "pages_fetched": 3,
       "posts_returned": 47,
       "posts_added": 47,
-      "last_input_token": "b26v89c19zqg8o3juzoxg4tnqaegbcz3teueygs7c1zel",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2026-11-25T23:59:00Z",
-        "end_time": "2026-12-02T06:50:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3juzoxg4tnqaegbcz3teueygs7c1zel",
-        "window_label": "day6-inc-2026-11-25T2359-to-2026-12-02T0650"
-      },
       "last_span": [
         null,
         null
       ],
+      "last_input_token": "b26v89c19zqg8o3juzoxg4tnqaegbcz3teueygs7c1zel",
       "note": "Day-6 increment; 1-second inclusive overlap with exhausted day4-inc ending 2026-11-25T23:59:00Z; dedup drops repeats. Do not reopen prior increment through 2026-11-25T00:35:00Z or day4-inc-2026-11-25T0035to2359."
     },
     {
@@ -1495,50 +1070,129 @@
       "pages_fetched": 2,
       "posts_returned": 15,
       "posts_added": 15,
-      "last_input_token": "b26v89c19zqg8o3juzoyp6pt1d21utpifhrvux41am6pp",
-      "last_request": {
-        "query": "from:iiiinvest",
-        "start_time": "2026-12-02T06:50:00Z",
-        "end_time": "2026-12-06T12:50:00Z",
-        "sort_order": "recency",
-        "max_results": 25,
-        "input_token": "b26v89c19zqg8o3juzoyp6pt1d21utpifhrvux41am6pp",
-        "window_label": "day7-inc-2026-12-02T0650-to-2026-12-06T1250"
-      },
       "last_span": [
         null,
         null
       ],
+      "last_input_token": "b26v89c19zqg8o3juzoyp6pt1d21utpifhrvux41am6pp",
       "note": "Day-7 increment; 1-second inclusive overlap with exhausted day6-inc ending 2026-12-02T06:50:00Z; dedup drops repeats. Do not reopen day6-inc or earlier exhausted windows. Do not walk deferred timeline-recent cursors."
+    },
+    {
+      "handle": "iiiinvest",
+      "user_id": "1589763597705437184",
+      "label": "day8-inc-2026-12-06T1250-to-2026-12-06T1325",
+      "query": "from:iiiinvest",
+      "start_time": "2026-12-06T12:50:00Z",
+      "end_time": "2026-12-06T13:25:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 1,
+      "posts_returned": 0,
+      "posts_added": 0,
+      "last_span": [
+        null,
+        null
+      ],
+      "last_input_token": null,
+      "note": "Day-8 short forward increment; 1-second inclusive overlap with exhausted day7-inc ending 2026-12-06T12:50:00Z; dedup drops repeats. Do not reopen day7-inc or walk deferred timeline-recent."
+    },
+    {
+      "handle": "iiiinvest",
+      "user_id": "1589763597705437184",
+      "label": "day9-inc-2026-12-06T1325-to-2026-12-07T1306",
+      "query": "from:iiiinvest",
+      "start_time": "2026-12-06T13:25:00Z",
+      "end_time": "2026-12-07T13:06:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 1,
+      "posts_added": 1,
+      "last_span": [
+        null,
+        null
+      ],
+      "last_input_token": "b26v89c19zqg8o3juzoz4tegfazbyzn90qyiko4wictq5",
+      "note": "Day-9 forward increment; 1-second inclusive overlap with exhausted day8-inc ending 2026-12-06T13:25:00Z; dedup drops repeats. Do not reopen day8-inc or walk deferred timeline-recent."
+    },
+    {
+      "handle": "iiiinvest",
+      "user_id": "1589763597705437184",
+      "label": "day11-inc-2026-12-07T1306-to-2026-12-08T0415",
+      "query": "from:iiiinvest",
+      "start_time": "2026-12-07T13:06:00Z",
+      "end_time": "2026-12-08T04:15:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 1,
+      "posts_added": 1,
+      "last_span": [
+        null,
+        null
+      ],
+      "last_input_token": "b26v89c19zqg8o3juzrv3w0710aoxqqluz606fy6p6pvh",
+      "note": "Day-11 forward increment; 1-second inclusive overlap with exhausted day9-inc ending 2026-12-07T13:06:00Z; dedup drops repeats. Day-10 was deferred-cursor only. Do not reopen day9-inc, day10 cursors, SF 2026-11 parent, or stalled parents."
+    },
+    {
+      "handle": "iiiinvest",
+      "user_id": "1589763597705437184",
+      "label": "day12-inc-2026-12-08T0415-to-2026-12-08T1008",
+      "query": "from:iiiinvest",
+      "start_time": "2026-12-08T04:15:00Z",
+      "end_time": "2026-12-08T10:08:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 1,
+      "posts_returned": 0,
+      "posts_added": 0,
+      "last_span": [
+        null,
+        null
+      ],
+      "last_input_token": null,
+      "note": "Day-12 forward increment; 1-second inclusive overlap with exhausted day11-inc ending 2026-12-08T04:15:00Z; dedup drops repeats. Do not reopen day11-inc, day9-inc, day10 cursors, SF 2026-11 parent, or stalled parents."
     }
   ],
   "open_or_blocked_windows": [
     {
       "handle": "iiiinvest",
+      "user_id": "1589763597705437184",
       "label": "2026-08",
+      "query": "from:iiiinvest",
+      "start_time": "2026-08-01T00:00:00Z",
+      "end_time": "2026-09-01T00:00:00Z",
+      "next_token": "b26v89c19zqg8o3juezgoudctnrq3quemi6wf56f1d5dp",
       "status": "pagination_stalled",
-      "next_token": "b26v89c19zqg8o3juezgoudctnrq3quemi6wf56f1d5dp"
-    },
-    {
-      "handle": "iiiinvest",
-      "label": "2026-08",
-      "status": "pagination_stalled",
-      "next_token": "b26v89c19zqg8o3juezgp0sqjwdnag097te7ltdd0hzlp"
+      "pages_fetched": 4,
+      "posts_returned": 100,
+      "posts_added": 75,
+      "last_span": [
+        "2026-08-27T16:04:47.000Z",
+        "2026-08-28T14:41:31.000Z"
+      ],
+      "last_input_token": "b26v89c19zqg8o3juezgoudctnrq3quemi6wf56f1d5dp",
+      "note": null
     }
   ],
   "pending_window_labels": [],
   "calendar_windows_with_no_job_yet": [],
   "coverage_notes": [
-    "Explicitly partial. Day7 finished the five-handle forward increment on 2026-12-06 evening Asia/Shanghai (not a 75-read reserve stop; last footer daily 986 / usable 911).",
+    "Explicitly partial. Day12 finished five-handle forward increment day12-inc-2026-12-08T0415-to-2026-12-08T1008 on 2026-12-08 evening Asia/Shanghai (not a 75-read reserve stop; last footer daily 982 / usable 907).",
     "Profile lookup lifetime counts are not missing-count proofs. Profiles were not refreshed on day3 or day4.",
-    "Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day7 packaging. Day-3 through day-6 findings in analysis.md are retained; day-7 addenda cover only newly collected material.",
+    "Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day12 packaging. Day-3 through day-11 findings in analysis.md are retained; day-12 addenda cover only newly collected material.",
     "Never reuse stalled 2026-08 parent tokens. Incremental day4-inc-2026-11-25T0035to2359 was exhausted (+3 posts). Previously walked monthly jobs remain exhausted."
   ],
-  "stopping_reason": "day7_increment_finished",
-  "last_collection_footer": "X reads left for this user: 29 of 30 this minute (resets at 2026-12-06T13:00:00.000Z), 986 of 1000 today (resets at 2026-12-07T00:00:00.000Z).",
+  "stopping_reason": "day12_increment_finished",
+  "last_collection_footer": "X reads left for this user: 27 of 30 this minute (resets at 2026-12-08T10:10:00.000Z), 982 of 1000 today (resets at 2026-12-09T00:00:00.000Z).",
   "day3_added_vs_day2": 138,
   "day4_added_vs_day3": 3,
   "day5_added_vs_day4": 0,
   "day6_added_vs_day5": 47,
-  "day7_added_vs_day6": 15
+  "day7_added_vs_day6": 15,
+  "day8_added_vs_day7": 0,
+  "day12_added_vs_day11": 0,
+  "day11_added_vs_day10": 1,
+  "day10_added_vs_day9": 0,
+  "day9_added_vs_day8": 1
 }

@@ -1,19 +1,19 @@
-# Five-account public X archive — day7 package, explicitly partial
+# Five-account public X archive — day12 package, explicitly partial
 
-**6 Dec 2026, Asia/Shanghai (GMT+8).** 70,176 unique posts after 14 ingested day7 data-chunk calls, stopped because the day-7 forward increment finished (not a 75-read reserve; last footer 986 of 1000 daily reads remaining, usable 911). Reset: 2026-12-07 08:00 Asia/Shanghai. Day6 packaged 70,033 posts; day7 adds 143 (silverfang88 +52, iiiinvest +15, alexandr_wang +13, taresky +35, thankUcrypto +28). All 143 new posts came from the exhausted increment `day7-inc-2026-12-02T0650-to-2026-12-06T1250` (`2026-12-02T06:50:00Z` through `2026-12-06T12:50:00Z`).
+**8 Dec 2026, Asia/Shanghai (GMT+8).** 70,273 unique posts after 8 ingested day-12 collection calls, stopped because the day-12 forward increment finished (not a 75-read reserve; last footer 982 of 1000 daily reads remaining, usable 907). Reset: 2026-12-09 08:00 Asia/Shanghai. Day11 had 70,267 posts; day12 adds 6 (silverfang88 +3, iiiinvest +0, alexandr_wang +0, taresky +1, thankUcrypto +2). All 6 came from the exhausted increment `day12-inc-2026-12-08T0415-to-2026-12-08T1008` (`2026-12-08T04:15:00Z` through `2026-12-08T10:08:00Z`).
 
-Stored now: silverfang88 19,945; iiiinvest 4,915; alexandr_wang 3,775; taresky 33,336; thankUcrypto 8,205. Profile `post_count` is not a missing-post census.
+Stored now: silverfang88 19,967; iiiinvest 4,917; alexandr_wang 3,780; taresky 33,367; thankUcrypto 8,242. Profile `post_count` is not a missing-post census.
 
 This is still explicitly partial. No complete-history claim. @alexandr_wang is an operator, not a presumed trader.
 
 ## Still not walked
 
-- Deferred taresky timeline-recent `7140dibdnow9c7btwp0gm9gqgrurrob7n4a5eytlynzg0` and thankUcrypto timeline-recent `7140dibdnow9c7btwp0gm9i8sjoq8m9keuzhjjx1ftyr8`. Do not walk them.
-- Blocked silverfang88 pending `2026-11`. Do not open it.
+- No deferred timeline-recent cursors remain. Both stay exhausted.
+- Silverfang88 parent `2026-11` was not opened. Exhausted splits `2026-11-01to08` and `2026-11-08to25` already cover it. No proven hole.
 - Stalled parent tokens must not be reused.
-- 17 pre-creation Wang month labels stay excluded and are not missing posts.
+- Wang `2012-2014` stays exhausted. 17 pre-creation Wang month labels stay excluded and are not missing posts.
 
-Exact state: `logs/remaining_jobs_day7.json`.
+Exact state: `logs/remaining_jobs_day12.json`.
 
 - [PACKAGE_README.md](PACKAGE_README.md) — how to extract the ZIP / split parts
 - [METHODOLOGY.md](METHODOLOGY.md)
@@ -22,7 +22,37 @@ Exact state: `logs/remaining_jobs_day7.json`.
 - [FINANCE_SKILLS_COMPARISON.md](FINANCE_SKILLS_COMPARISON.md) — skill docs, not executed
 - Each `analysis.md`
 
-Day7 full zip (not stored in git): 60,640,810 bytes, SHA-256 `f15aed6c3abe2f3f28e0c485f1063b2c21a2517f2778702ca412e2cc771b02e7`. Parts: part01 24,996,355 `9e07d988ac29c9e5abbc3daa47418b7ca80066b81178919503bd8d50c7f80fb7`; part02 24,997,002 `0d9cc1379d46a792ec56e022216b76b17799c6c29d3b152c20302e54f2a411ed`; part03 10,647,497 `554669a32ad2889b4a4fe5908d52826ffadc2b428190cfd86125610fa98cf878`.
+Day12 full zip (not stored in git): 62,533,791 bytes, SHA-256 `6ba6340a478f03033d3742efc7766bf9238b1673fe0090c04f5c9cb4d721468c`. Parts: part01 24,998,491 `a845a2297fd6c627e0e8086a32d429e987d0c1745d81be0a61890b74fee9ba64`; part02 24,998,699 `76d5ec5bc1afe271f562c5e1332d0f9ade9d6a7f3f1c7e87e92406459837ae3c`; part03 12,536,645 `61464f3089c3468d79fa5ca6bf75345825c0a14be62d5a6f7a0b164901515f1e`.
+
+The original day8 README text follows as a historical snapshot.
+
+# Five-account public X archive — day8 package, explicitly partial
+
+**6 Dec 2026, Asia/Shanghai (GMT+8).** 70,177 unique posts after 6 ingested day8 data-chunk calls, stopped because the short day-8 forward increment finished (not a 75-read reserve; last footer 980 of 1000 daily reads remaining, usable 905). Reset: 2026-12-07 08:00 Asia/Shanghai. Day7 packaged 70,176 posts; day8 adds 1 (silverfang88 +1; others +0).
+
+This is still explicitly partial. Deferred timeline-recent cursors, the blocked silverfang88 2026-11 window, and stalled parent tokens remain. No complete-history claim.
+
+- [PACKAGE_README.md](PACKAGE_README.md)
+- [METHODOLOGY.md](METHODOLOGY.md)
+- [INSIGHTS.md](INSIGHTS.md)
+- [FINANCE_COMPARISON.md](FINANCE_COMPARISON.md)
+
+## Prior immutable packages (do not modify)
+
+day7-final `f15aed6c3abe2f3f28e0c485f1063b2c21a2517f2778702ca412e2cc771b02e7`; day7 part01 `9e07d988ac29c9e5abbc3daa47418b7ca80066b81178919503bd8d50c7f80fb7`; day7 part02 `0d9cc1379d46a792ec56e022216b76b17799c6c29d3b152c20302e54f2a411ed`; day7 part03 `554669a32ad2889b4a4fe5908d52826ffadc2b428190cfd86125610fa98cf878`; day6-final `9ec52025ef2f539543bf14a21925d88ba33db3b0bf2d02f4392755c4ffe9645a` and earlier hashes as listed in prior README snapshots.
+
+The original day7 README text follows as a historical snapshot.
+
+# Five-account public X archive — day7 package, explicitly partial
+
+**6 Dec 2026, Asia/Shanghai (GMT+8).** 70,176 unique posts after 14 ingested day7 data-chunk calls, stopped because the day-7 forward increment finished (not a 75-read reserve; last footer 986 of 1000 daily reads remaining, usable 911). Reset: 2026-12-07 08:00 Asia/Shanghai. Day6 packaged 70,033 posts; day7 adds 143 (silverfang88 +52, iiiinvest +15, alexandr_wang +13, taresky +35, thankUcrypto +28).
+
+This is still explicitly partial. Deferred timeline-recent cursors, the blocked silverfang88 2026-11 window, and stalled parent tokens remain. No complete-history claim.
+
+- [PACKAGE_README.md](PACKAGE_README.md)
+- [METHODOLOGY.md](METHODOLOGY.md)
+- [INSIGHTS.md](INSIGHTS.md)
+- [FINANCE_COMPARISON.md](FINANCE_COMPARISON.md)
 
 ## Prior immutable packages (do not modify)
 

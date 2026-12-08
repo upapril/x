@@ -1,0 +1,1883 @@
+{
+  "collected_at_utc": "2026-12-07T13:38:38Z",
+  "collected_at_shanghai": "2026-12-07T21:38:38+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "/cursor/stores/user/grok-bot/agents/898997d6-7db9-4848-8f4f-e163f93ec083/assets/01M98BMFF21AGMRCCDTJHEDDNJ.txt",
+  "request": {
+    "query": "from:taresky",
+    "start_time": null,
+    "end_time": null,
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": "7140dibdnow9c7btwoxiy9pifed4m0kms4bquaerryhq1",
+    "window_label": "timeline-recent"
+  },
+  "data": [
+    {
+      "author_id": "368245720",
+      "conversation_id": "2075017473460748788",
+      "created_at": "2026-07-09T04:03:54.000Z",
+      "edit_history_tweet_ids": [
+        "2075068401035391200"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 14,
+            "id": "1963434136145989634",
+            "start": 0,
+            "username": "biantaishabi5"
+          }
+        ]
+      },
+      "id": "2075068401035391200",
+      "in_reply_to_user_id": "1963434136145989634",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 1671,
+        "like_count": 6,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2075067826885496994",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@biantaishabi5 你感觉这是不是共同一个问题。\n\n你用了一个非标产品，导致了现在奇怪的体验。\n\n那人自己创造了一个更奇葩的非标流程，去推荐别人用。\n\n越框越死了",
+      "url": "https://x.com/taresky/status/2075068401035391200"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2075017473460748788",
+      "created_at": "2026-07-09T04:00:22.000Z",
+      "edit_history_tweet_ids": [
+        "2075067511469695221"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 14,
+            "id": "1963434136145989634",
+            "start": 0,
+            "username": "biantaishabi5"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "kb.nssurge.com/surge-knowledg…",
+            "end": 61,
+            "expanded_url": "https://kb.nssurge.com/surge-knowledge-base/guidelines/tailscale",
+            "images": [
+              {
+                "height": 630,
+                "url": "https://pbs.twimg.com/news_img/2075067556483018752/0IHiINQE?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2075067556483018752/0IHiINQE?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 38,
+            "status": 200,
+            "title": "Tailscale | Surge Knowledge Base",
+            "unwound_url": "https://kb.nssurge.com/surge-knowledge-base/guidelines/tailscale",
+            "url": "https://t.co/bDmqm5xHu4"
+          },
+          {
+            "description": "Apple - @JiPengLin - iOS 只能开一个代理，要开 tailscale 就不能开小火箭代理 MITM 去广告，今天看到小火箭支持 Tailscale 了，除了 Wireguard 以外多了一种不切 VPN 软件回家的方法。",
+            "display_url": "v2ex.com/t/1225970",
+            "end": 86,
+            "expanded_url": "https://www.v2ex.com/t/1225970",
+            "images": [
+              {
+                "height": 73,
+                "url": "https://pbs.twimg.com/news_img/2075067512656674816/dQN2K1so?format=png&name=orig",
+                "width": 73
+              },
+              {
+                "height": 73,
+                "url": "https://pbs.twimg.com/news_img/2075067512656674816/dQN2K1so?format=png&name=150x150",
+                "width": 73
+              }
+            ],
+            "start": 63,
+            "status": 200,
+            "title": "Shadowrocket 支持 Tailscale 了，那支持 split dns 吗？ - V2EX",
+            "unwound_url": "https://www.v2ex.com/t/1225970",
+            "url": "https://t.co/BlCQrMgvsU"
+          }
+        ]
+      },
+      "id": "2075067511469695221",
+      "in_reply_to_user_id": "1963434136145989634",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 4,
+        "impression_count": 2143,
+        "like_count": 10,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2075065834767266204",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@biantaishabi5 这两个翻墙客户端都支持 tailscale\n\nhttps://t.co/bDmqm5xHu4\n\nhttps://t.co/BlCQrMgvsU",
+      "url": "https://x.com/taresky/status/2075067511469695221"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2075017473460748788",
+      "created_at": "2026-07-09T03:52:16.000Z",
+      "edit_history_tweet_ids": [
+        "2075065472492646509"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 14,
+            "id": "1963434136145989634",
+            "start": 0,
+            "username": "biantaishabi5"
+          }
+        ]
+      },
+      "id": "2075065472492646509",
+      "in_reply_to_user_id": "1963434136145989634",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2398,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2075058430713475410",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@biantaishabi5 不用新建任何东西。\n\n你家里 Mac 能翻墙，就说明你有翻墙节点。\n\n你能 tailscale 连回家，就说明你有回家节点。\n\n能在手机完全无缝、无感、无性能损失做完的事情。为啥要先回家再翻墙，只有坏处没有任何好处。",
+      "url": "https://x.com/taresky/status/2075065472492646509"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2075017473460748788",
+      "created_at": "2026-07-09T02:49:37.000Z",
+      "edit_history_tweet_ids": [
+        "2075049708754755647"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 14,
+            "id": "1963434136145989634",
+            "start": 0,
+            "username": "biantaishabi5"
+          }
+        ]
+      },
+      "id": "2075049708754755647",
+      "in_reply_to_user_id": "1963434136145989634",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 12,
+        "impression_count": 10393,
+        "like_count": 19,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "2075046707721871655",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@biantaishabi5 tailscale 本身就可以作为一个节点。\n\n直接用手机的翻墙工具客户端，这一层就可以做好分流。多么干净利索，体验是无缝的，而且没有任何性能损失。\n\n另一方面，回家也不一定要用 tailscale，家里起个 shadowsocks Server 也是一样的效果，性能还更好。",
+      "url": "https://x.com/taresky/status/2075049708754755647"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2075044276929691961",
+      "created_at": "2026-07-09T02:28:02.000Z",
+      "edit_history_tweet_ids": [
+        "2075044276929691961"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/dorsar/status/…",
+            "end": 41,
+            "expanded_url": "https://twitter.com/dorsar/status/2074963064231952832",
+            "start": 18,
+            "url": "https://t.co/S7duV8Lxmy"
+          }
+        ]
+      },
+      "id": "2075044276929691961",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 17,
+        "impression_count": 13335,
+        "like_count": 24,
+        "quote_count": 0,
+        "reply_count": 11,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2074963064231952832",
+          "type": "quoted"
+        }
+      ],
+      "text": "？？？产品经理和开发可以结对编程了 https://t.co/S7duV8Lxmy",
+      "url": "https://x.com/taresky/status/2075044276929691961"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2075043243855872418",
+      "created_at": "2026-07-09T02:23:56.000Z",
+      "edit_history_tweet_ids": [
+        "2075043243855872418"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 3,
+            "start": 0,
+            "tag": "AI"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "x.com/JinjingLiang/s…",
+            "end": 51,
+            "expanded_url": "https://twitter.com/JinjingLiang/status/2075018548259541180",
+            "start": 28,
+            "url": "https://t.co/PEqNMJJu9h"
+          }
+        ]
+      },
+      "id": "2075043243855872418",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 5,
+        "impression_count": 7072,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 10,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2075018548259541180",
+          "type": "quoted"
+        }
+      ],
+      "text": "#AI \n\n试了下确实超快。能力我测不出来，看你们了。 https://t.co/PEqNMJJu9h",
+      "url": "https://x.com/taresky/status/2075043243855872418"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2075041205352861759",
+      "created_at": "2026-07-09T02:15:50.000Z",
+      "edit_history_tweet_ids": [
+        "2075041205352861759"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/affe_is_me/sta…",
+            "end": 165,
+            "expanded_url": "https://twitter.com/affe_is_me/status/2074964542678000028",
+            "start": 142,
+            "url": "https://t.co/Sbl3MgKECE"
+          }
+        ]
+      },
+      "id": "2075041205352861759",
+      "lang": "zh",
+      "note_tweet": {
+        "text": "不同观点：\n\n一个后端程序员去做卖 10000 美元的应用才是浪费时间。\n\n因为这件事半吊子产品经理都能做，现阶段太容易了，没门槛，也会越来越卷。\n\n要么就直接放弃后端程序员这个方向，转做产品，或 to C 的独立开发。\n\n回报更高的方向，应该是继续垂直提高自己的领域技能，让 AI 和其他后端程序员赶不上。顺带做点个人社交网络、开源、技术分享，提高知名度。\n\n然后通过打高级工，或者技术合伙人的身份创业，来实现财富积累。\n\n当然方向是方向，能做到什么程度还看个人。"
+      },
+      "public_metrics": {
+        "bookmark_count": 74,
+        "impression_count": 29771,
+        "like_count": 107,
+        "quote_count": 2,
+        "reply_count": 10,
+        "retweet_count": 2
+      },
+      "referenced_tweets": [
+        {
+          "id": "2074964542678000028",
+          "type": "quoted"
+        }
+      ],
+      "text": "不同观点：\n\n一个后端程序员去做卖 10000 美元的应用才是浪费时间。\n\n因为这件事半吊子产品经理都能做，现阶段太容易了，没门槛，也会越来越卷。\n\n要么就直接放弃后端程序员这个方向，转做产品，或 to C 的独立开发。\n\n回报更高的方向，应该是继续垂直提高自己的领域技能，让 AI https://t.co/Sbl3MgKECE",
+      "url": "https://x.com/taresky/status/2075041205352861759"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2075017468184260608"
+        ]
+      },
+      "author_id": "368245720",
+      "conversation_id": "2075017473460748788",
+      "created_at": "2026-07-09T00:41:32.000Z",
+      "edit_history_tweet_ids": [
+        "2075017473460748788"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 3,
+            "start": 0,
+            "tag": "翻墙"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/qk2iJE6l4t",
+            "end": 49,
+            "expanded_url": "https://x.com/taresky/status/2075017473460748788/photo/1",
+            "media_key": "3_2075017468184260608",
+            "start": 26,
+            "url": "https://t.co/qk2iJE6l4t"
+          }
+        ]
+      },
+      "id": "2075017473460748788",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 123,
+        "impression_count": 91927,
+        "like_count": 167,
+        "quote_count": 1,
+        "reply_count": 49,
+        "retweet_count": 3
+      },
+      "text": "#翻墙 \n\n不是，给这个推文点赞收藏的都是弱智吗？ https://t.co/qk2iJE6l4t",
+      "url": "https://x.com/taresky/status/2075017473460748788"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2074897249918910933",
+      "created_at": "2026-07-08T16:43:48.000Z",
+      "edit_history_tweet_ids": [
+        "2074897249918910933"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 7,
+            "start": 0,
+            "tag": "Crypto"
+          }
+        ]
+      },
+      "id": "2074897249918910933",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 4,
+        "impression_count": 15175,
+        "like_count": 29,
+        "quote_count": 0,
+        "reply_count": 6,
+        "retweet_count": 1
+      },
+      "text": "#Crypto \n\n不觉得这种缓慢执行的漏洞能被偷多少钱，肯定赔得起。\n\n应该担心的是集体提现爆了其他没发现的雷。\n\n所以，跑，肯定没错。",
+      "url": "https://x.com/taresky/status/2074897249918910933"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2074819312947429784",
+      "created_at": "2026-07-08T16:16:04.000Z",
+      "edit_history_tweet_ids": [
+        "2074890268285993328"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 7,
+            "id": "1471310582070464512",
+            "start": 0,
+            "username": "L_eacc"
+          }
+        ]
+      },
+      "id": "2074890268285993328",
+      "in_reply_to_user_id": "1471310582070464512",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2141,
+        "like_count": 5,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2074819312947429784",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@L_eacc 男主人格和心理问题很大，确实没必要拯救世界了。",
+      "url": "https://x.com/taresky/status/2074890268285993328"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2074731491993780675",
+      "created_at": "2026-07-08T16:14:02.000Z",
+      "edit_history_tweet_ids": [
+        "2074889755918270685"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1940941765944778752",
+            "start": 0,
+            "username": "NataliyaRo4040"
+          }
+        ]
+      },
+      "id": "2074889755918270685",
+      "in_reply_to_user_id": "1940941765944778752",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 562,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2074731491993780675",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@NataliyaRo4040 看到拖把照片了。\n\n不要回头快逃。",
+      "url": "https://x.com/taresky/status/2074889755918270685"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2074869055429968117",
+      "created_at": "2026-07-08T15:30:44.000Z",
+      "edit_history_tweet_ids": [
+        "2074878859804348505"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "121908437",
+            "start": 0,
+            "username": "tualatrix"
+          }
+        ]
+      },
+      "id": "2074878859804348505",
+      "in_reply_to_user_id": "121908437",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 10065,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2074869055429968117",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@tualatrix 观察看看个人使用多久封号",
+      "url": "https://x.com/taresky/status/2074878859804348505"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2074806981647568964",
+      "created_at": "2026-07-08T10:55:55.000Z",
+      "edit_history_tweet_ids": [
+        "2074809701498593759"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 14,
+            "id": "1963434136145989634",
+            "start": 0,
+            "username": "biantaishabi5"
+          }
+        ]
+      },
+      "id": "2074809701498593759",
+      "in_reply_to_user_id": "1963434136145989634",
+      "lang": "ja",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2414,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2074806981647568964",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@biantaishabi5 啊",
+      "url": "https://x.com/taresky/status/2074809701498593759"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2074793063118180643",
+      "created_at": "2026-07-08T09:49:48.000Z",
+      "edit_history_tweet_ids": [
+        "2074793063118180643"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 3,
+            "start": 0,
+            "tag": "AI"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "x.com/taresky/status…",
+            "end": 103,
+            "expanded_url": "https://twitter.com/taresky/status/2061375928765391185",
+            "start": 80,
+            "url": "https://t.co/o6jza7HccL"
+          }
+        ]
+      },
+      "id": "2074793063118180643",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 9,
+        "impression_count": 13980,
+        "like_count": 34,
+        "quote_count": 2,
+        "reply_count": 12,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2061375928765391185",
+          "type": "quoted"
+        }
+      ],
+      "text": "#AI \n\n观察一些互联网群，装逼的产品经理也锐减。\n\n哈哈哈，现在他们不敢出来装逼了，这会被说菜已经没有任何借口了。\n\nAI 让世界变得更谦逊，真是好东西。 https://t.co/o6jza7HccL",
+      "url": "https://x.com/taresky/status/2074793063118180643"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2074745824123478436",
+      "created_at": "2026-07-08T06:44:23.000Z",
+      "edit_history_tweet_ids": [
+        "2074746402073383091"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 8,
+            "id": "1453296162128150551",
+            "start": 0,
+            "username": "seaify1"
+          }
+        ]
+      },
+      "id": "2074746402073383091",
+      "in_reply_to_user_id": "1453296162128150551",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1698,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2074745824123478436",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@seaify1 两个号 三个号 四个号",
+      "url": "https://x.com/taresky/status/2074746402073383091"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2074714484057489683",
+      "created_at": "2026-07-08T05:21:52.000Z",
+      "edit_history_tweet_ids": [
+        "2074725634191102460"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "2658444312",
+            "start": 0,
+            "username": "otterpal24"
+          }
+        ]
+      },
+      "id": "2074725634191102460",
+      "in_reply_to_user_id": "2658444312",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 240,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2074725036150427779",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@otterpal24 不过和用什么客户端没关系哈哈",
+      "url": "https://x.com/taresky/status/2074725634191102460"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2074714484057489683",
+      "created_at": "2026-07-08T05:21:35.000Z",
+      "edit_history_tweet_ids": [
+        "2074725562585866570"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "2658444312",
+            "start": 0,
+            "username": "otterpal24"
+          }
+        ]
+      },
+      "id": "2074725562585866570",
+      "in_reply_to_user_id": "2658444312",
+      "lang": "ja",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1204,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2074725036150427779",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@otterpal24 用的 Claude macOS app",
+      "url": "https://x.com/taresky/status/2074725562585866570"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2074708378325315584"
+        ]
+      },
+      "author_id": "368245720",
+      "conversation_id": "2074714484057489683",
+      "created_at": "2026-07-08T04:37:33.000Z",
+      "edit_history_tweet_ids": [
+        "2074714484057489683"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 3,
+            "start": 0,
+            "tag": "AI"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/SWwwfEq3QC",
+            "end": 138,
+            "expanded_url": "https://x.com/taresky/status/2074714484057489683/photo/1",
+            "media_key": "3_2074708378325315584",
+            "start": 115,
+            "url": "https://t.co/SWwwfEq3QC"
+          },
+          {
+            "display_url": "x.com/taresky/status…",
+            "end": 162,
+            "expanded_url": "https://twitter.com/taresky/status/2073218631857754562",
+            "start": 139,
+            "url": "https://t.co/8yL8Y97tWg"
+          }
+        ]
+      },
+      "id": "2074714484057489683",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 243,
+        "impression_count": 52712,
+        "like_count": 170,
+        "quote_count": 3,
+        "reply_count": 25,
+        "retweet_count": 21
+      },
+      "referenced_tweets": [
+        {
+          "id": "2073218631857754562",
+          "type": "quoted"
+        }
+      ],
+      "text": "#AI \n\n基于 mattpocock/skills 和今天 Claude 官方的 Fable token 节约文章。\n\n让 AI 把 /implement 改造成了 /implement-codex。\n\n现在完整的工作流如图。 https://t.co/SWwwfEq3QC https://t.co/8yL8Y97tWg",
+      "url": "https://x.com/taresky/status/2074714484057489683"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2074682777044439433",
+      "created_at": "2026-07-08T02:52:26.000Z",
+      "edit_history_tweet_ids": [
+        "2074688030284403035"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1296830027506388992",
+            "start": 0,
+            "username": "shrimpwen"
+          }
+        ]
+      },
+      "id": "2074688030284403035",
+      "in_reply_to_user_id": "1296830027506388992",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 822,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2074687012708446338",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@shrimpwen 让 AI 把 /implement 改造成了 /implement-codex，感觉后面一两个号就够了",
+      "url": "https://x.com/taresky/status/2074688030284403035"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2074686801386881024"
+        ]
+      },
+      "author_id": "368245720",
+      "conversation_id": "2074682777044439433",
+      "created_at": "2026-07-08T02:48:09.000Z",
+      "edit_history_tweet_ids": [
+        "2074686949915578714"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 3,
+            "start": 0,
+            "tag": "AI"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/EFgRur2w1y",
+            "end": 74,
+            "expanded_url": "https://x.com/taresky/status/2074686949915578714/photo/1",
+            "media_key": "3_2074686801386881024",
+            "start": 51,
+            "url": "https://t.co/EFgRur2w1y"
+          }
+        ]
+      },
+      "id": "2074686949915578714",
+      "in_reply_to_user_id": "368245720",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 2557,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2074682777044439433",
+          "type": "replied_to"
+        }
+      ],
+      "text": "#AI\n\n它这个 reset 时间到底怎么算的？\n\n我今天注册，今天付费，结果明天就会 reset。 https://t.co/EFgRur2w1y",
+      "url": "https://x.com/taresky/status/2074686949915578714"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2074683368890097869",
+      "created_at": "2026-07-08T02:46:33.000Z",
+      "edit_history_tweet_ids": [
+        "2074686547027435889"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "1344259202240237569",
+            "start": 0,
+            "username": "Hixlan1996"
+          }
+        ]
+      },
+      "id": "2074686547027435889",
+      "in_reply_to_user_id": "1344259202240237569",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3175,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2074683368890097869",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Hixlan1996 啥意思？典型的 AI 场景",
+      "url": "https://x.com/taresky/status/2074686547027435889"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2074682771583463424"
+        ]
+      },
+      "author_id": "368245720",
+      "conversation_id": "2074682777044439433",
+      "created_at": "2026-07-08T02:31:34.000Z",
+      "edit_history_tweet_ids": [
+        "2074682777044439433"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 3,
+            "start": 0,
+            "tag": "AI"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/A3wZJ3cgm2",
+            "end": 65,
+            "expanded_url": "https://x.com/taresky/status/2074682777044439433/photo/1",
+            "media_key": "3_2074682771583463424",
+            "start": 42,
+            "url": "https://t.co/A3wZJ3cgm2"
+          }
+        ]
+      },
+      "id": "2074682777044439433",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 10003,
+        "like_count": 9,
+        "quote_count": 0,
+        "reply_count": 4,
+        "retweet_count": 0
+      },
+      "text": "#AI \n\n开了第三个 Claude 账号 🌚\n\n前两个没死，只是没有高级额度了… https://t.co/A3wZJ3cgm2",
+      "url": "https://x.com/taresky/status/2074682777044439433"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2074664148760494317",
+      "created_at": "2026-07-08T01:23:55.000Z",
+      "edit_history_tweet_ids": [
+        "2074665751966032220"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 8,
+            "id": "282522910",
+            "start": 0,
+            "username": "passluo"
+          }
+        ]
+      },
+      "id": "2074665751966032220",
+      "in_reply_to_user_id": "282522910",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1370,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2074664148760494317",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@passluo 这狗运营是逼我再开一个号",
+      "url": "https://x.com/taresky/status/2074665751966032220"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2074665349811998747",
+      "created_at": "2026-07-08T01:22:19.000Z",
+      "edit_history_tweet_ids": [
+        "2074665349811998747"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "zhihu.com/question/20556…",
+            "end": 127,
+            "expanded_url": "https://www.zhihu.com/question/2055605976686751890/answer/2055953696723317716",
+            "start": 104,
+            "unwound_url": "https://www.zhihu.com/question/2055605976686751890/answer/2055953696723317716",
+            "url": "https://t.co/n1Ut089kW9"
+          },
+          {
+            "display_url": "x.com/taresky/status…",
+            "end": 151,
+            "expanded_url": "https://twitter.com/taresky/status/2074355472447271131",
+            "start": 128,
+            "url": "https://t.co/cIFIn8XJ9Y"
+          }
+        ]
+      },
+      "id": "2074665349811998747",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 8,
+        "impression_count": 30641,
+        "like_count": 26,
+        "quote_count": 2,
+        "reply_count": 8,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "2074355472447271131",
+          "type": "quoted"
+        }
+      ],
+      "text": "应该是真的，本人知乎回复👇\n\n👍👍👍👍👍 小红书活该哈哈哈哈哈哈哈哈哈\n\n小红书遭前员工举报，被指存在 VIE 信披矛盾和用工漏洞等问题，会对其 IPO 产生哪些影响？ - 跑者Hunter的回答 - 知乎\nhttps://t.co/n1Ut089kW9 https://t.co/cIFIn8XJ9Y",
+      "url": "https://x.com/taresky/status/2074665349811998747"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2074548075805462964",
+      "created_at": "2026-07-07T23:22:50.000Z",
+      "edit_history_tweet_ids": [
+        "2074635282775949512"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "52468378",
+            "start": 0,
+            "username": "luoleiorg"
+          }
+        ]
+      },
+      "id": "2074635282775949512",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3076,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "text": "@luoleiorg 这个显示器有点意思",
+      "url": "https://x.com/taresky/status/2074635282775949512"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "author_id": "1963434136145989634",
+        "conversation_id": "2075017473460748788",
+        "created_at": "2026-07-09T04:01:37.000Z",
+        "edit_history_tweet_ids": [
+          "2075067826885496994"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "2075067826885496994",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1726,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2075067511469695221",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 我现在这个还用不了，我那个机场弄了个app我还只能用他的app来连。。。。还隔三差五换app"
+      },
+      {
+        "author_id": "1963434136145989634",
+        "conversation_id": "2075017473460748788",
+        "created_at": "2026-07-09T03:53:42.000Z",
+        "edit_history_tweet_ids": [
+          "2075065834767266204"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "2075065834767266204",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2210,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2075065472492646509",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 你没明白我的困境啊，我手机上有一个翻墙的vpn，但是我在手机上开了tailscale之后那个vpn就自动关掉了，我的问题在这里"
+      },
+      {
+        "author_id": "1963434136145989634",
+        "conversation_id": "2075017473460748788",
+        "created_at": "2026-07-09T03:24:17.000Z",
+        "edit_history_tweet_ids": [
+          "2075058430713475410"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "2075058430713475410",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2622,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2075049708754755647",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 你这个肯定可以，那不是还要建吗，我这个遇到的问题是我在手机上开tailscale另外那个vpn就自动关了，这个时候如果正好有一个tailscale连内网，在想要连内网的时候同时还能翻墙，就点一下开exit node就好了，还是方便啊"
+      },
+      {
+        "author_id": "1963434136145989634",
+        "conversation_id": "2075017473460748788",
+        "created_at": "2026-07-09T02:37:42.000Z",
+        "edit_history_tweet_ids": [
+          "2075046707721871655"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "2075046707721871655",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 10389,
+          "like_count": 14,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2075017473460748788",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 这个感觉还是有用的呀，因为我手机去访问我内网的时候，去把这个Tailscale打开，我之前就翻不了墙了，因为同时开不了VPN。但是我现在去访问内网的时候，把这个Tailscale打开，然后如果把那个exit node打开的话，我这个手机也能同时翻墙了。"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2074962967289012224"
+          ]
+        },
+        "author_id": "1644186457286889472",
+        "conversation_id": "2074963064231952832",
+        "created_at": "2026-07-08T21:05:20.000Z",
+        "edit_history_tweet_ids": [
+          "2074963064231952832"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Pc7Ytag86z",
+              "end": 167,
+              "expanded_url": "https://x.com/dorsa_rohani/status/2074963064231952832/video/1",
+              "media_key": "13_2074962967289012224",
+              "start": 144,
+              "url": "https://t.co/Pc7Ytag86z"
+            }
+          ]
+        },
+        "id": "2074963064231952832",
+        "lang": "en",
+        "public_metrics": {
+          "bookmark_count": 3113,
+          "impression_count": 832038,
+          "like_count": 5216,
+          "quote_count": 106,
+          "reply_count": 247,
+          "retweet_count": 339
+        },
+        "text": "We made Claude Code multiplayer!  \n\nUse it with other people in the same terminal, and connect your Claudes so they can all talk to each other. https://t.co/Pc7Ytag86z"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2075018149708394497"
+          ]
+        },
+        "author_id": "1397978229541986304",
+        "conversation_id": "2075018548259541180",
+        "created_at": "2026-07-09T00:45:48.000Z",
+        "edit_history_tweet_ids": [
+          "2075017632856805786",
+          "2075018159221014943",
+          "2075018548259541180"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 78,
+              "id": "1661523610111193088",
+              "start": 69,
+              "username": "spacexai"
+            },
+            {
+              "end": 258,
+              "id": "44196397",
+              "start": 249,
+              "username": "elonmusk"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/HWrFESOLbX",
+              "end": 300,
+              "expanded_url": "https://x.com/JinjingLiang/status/2075018548259541180/photo/1",
+              "media_key": "3_2075018149708394497",
+              "start": 277,
+              "url": "https://t.co/HWrFESOLbX"
+            }
+          ]
+        },
+        "id": "2075018548259541180",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 78,
+                "id": "1661523610111193088",
+                "start": 69,
+                "username": "spacexai"
+              },
+              {
+                "end": 258,
+                "id": "44196397",
+                "start": 249,
+                "username": "elonmusk"
+              }
+            ]
+          },
+          "text": "I didn't expect to say this...\n\nBut after one day with Grok 4.5 from @spacexai, I've already started moving some of my Claude Code and Codex workflows over.\n\nIt's ridiculously fast, and the intelligence is way better than I expected.\n\nHuge props to @elonmusk and the team.\n\nIf you're paying $8/month for X Premium, you've already got plenty of Grok usage included. It's worth trying."
+        },
+        "public_metrics": {
+          "bookmark_count": 140,
+          "impression_count": 182712,
+          "like_count": 1207,
+          "quote_count": 31,
+          "reply_count": 115,
+          "retweet_count": 60
+        },
+        "text": "I didn't expect to say this...\n\nBut after one day with Grok 4.5 from @spacexai, I've already started moving some of my Claude Code and Codex workflows over.\n\nIt's ridiculously fast, and the intelligence is way better than I expected.\n\nHuge props to @elonmusk and the team.\n\nIf https://t.co/HWrFESOLbX"
+      },
+      {
+        "author_id": "1443799778467344384",
+        "conversation_id": "2074964542678000028",
+        "created_at": "2026-07-08T21:11:12.000Z",
+        "edit_history_tweet_ids": [
+          "2074964542678000028"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/brucexu_eth/st…",
+              "end": 122,
+              "expanded_url": "https://twitter.com/brucexu_eth/status/2074758877229523232",
+              "start": 99,
+              "url": "https://t.co/OCBjlXE0zr"
+            }
+          ]
+        },
+        "id": "2074964542678000028",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 24,
+          "impression_count": 50993,
+          "like_count": 88,
+          "quote_count": 3,
+          "reply_count": 23,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2074758877229523232",
+            "type": "quoted"
+          }
+        ],
+        "text": "问题是我真的认识产品经理一个人做出生产可用的应用且赚到了不少钱。\n\n作为搞云计算出生的程序员，我可以负责任的说：  \n\n一个应用赚到10000美金之前，任何考虑后端技术架构的行为都等同于浪费时间。 https://t.co/OCBjlXE0zr"
+      },
+      {
+        "author_id": "1471310582070464512",
+        "conversation_id": "2074819312947429784",
+        "created_at": "2026-07-08T11:34:07.000Z",
+        "edit_history_tweet_ids": [
+          "2074819312947429784"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/L_eacc/status/…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/L_eacc/status/2074736956647550996",
+              "start": 5,
+              "url": "https://t.co/fudoWHamUC"
+            }
+          ]
+        },
+        "id": "2074819312947429784",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6570,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 11,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2074736956647550996",
+            "type": "quoted"
+          }
+        ],
+        "text": "吃瓜结束 https://t.co/fudoWHamUC"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2074868921761722368"
+          ]
+        },
+        "author_id": "121908437",
+        "conversation_id": "2074869055429968117",
+        "created_at": "2026-07-08T14:51:46.000Z",
+        "edit_history_tweet_ids": [
+          "2074869055429968117"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/NKCm7mUDwb",
+              "end": 53,
+              "expanded_url": "https://x.com/tualatrix/status/2074869055429968117/photo/1",
+              "media_key": "3_2074868921761722368",
+              "start": 30,
+              "url": "https://t.co/NKCm7mUDwb"
+            }
+          ]
+        },
+        "id": "2074869055429968117",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 396,
+          "impression_count": 98532,
+          "like_count": 315,
+          "quote_count": 0,
+          "reply_count": 72,
+          "retweet_count": 22
+        },
+        "text": "给自己搭了一个中转站，Sub2API 这系统做的真完善啊。 https://t.co/NKCm7mUDwb"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2074806951800864768",
+            "3_2074806951817732096",
+            "3_2074806952388165632",
+            "3_2074806951775698944"
+          ]
+        },
+        "author_id": "1963434136145989634",
+        "conversation_id": "2074806981647568964",
+        "created_at": "2026-07-08T10:45:07.000Z",
+        "edit_history_tweet_ids": [
+          "2074806981647568964"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/62dj1IlsO6",
+              "end": 47,
+              "expanded_url": "https://x.com/biantaishabi5/status/2074806981647568964/photo/1",
+              "media_key": "3_2074806951800864768",
+              "start": 24,
+              "url": "https://t.co/62dj1IlsO6"
+            },
+            {
+              "display_url": "pic.x.com/62dj1IlsO6",
+              "end": 47,
+              "expanded_url": "https://x.com/biantaishabi5/status/2074806981647568964/photo/2",
+              "media_key": "3_2074806951817732096",
+              "start": 24,
+              "url": "https://t.co/62dj1IlsO6"
+            },
+            {
+              "display_url": "pic.x.com/62dj1IlsO6",
+              "end": 47,
+              "expanded_url": "https://x.com/biantaishabi5/status/2074806981647568964/photo/3",
+              "media_key": "3_2074806952388165632",
+              "start": 24,
+              "url": "https://t.co/62dj1IlsO6"
+            },
+            {
+              "display_url": "pic.x.com/62dj1IlsO6",
+              "end": 47,
+              "expanded_url": "https://x.com/biantaishabi5/status/2074806981647568964/photo/4",
+              "media_key": "3_2074806951775698944",
+              "start": 24,
+              "url": "https://t.co/62dj1IlsO6"
+            }
+          ]
+        },
+        "id": "2074806981647568964",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 6014,
+          "like_count": 71,
+          "quote_count": 0,
+          "reply_count": 20,
+          "retweet_count": 5
+        },
+        "text": "吃晚饭了，吃了野菌焖猪肉，干煸猪脚，青蛙，肺肠 https://t.co/62dj1IlsO6"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "2061375928765391185",
+        "created_at": "2026-06-01T09:14:54.000Z",
+        "edit_history_tweet_ids": [
+          "2061375928765391185"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/dingyi/status/…",
+              "end": 114,
+              "expanded_url": "https://twitter.com/dingyi/status/2061370189925822947",
+              "start": 91,
+              "url": "https://t.co/sXHqW9821u"
+            }
+          ]
+        },
+        "id": "2061375928765391185",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 20,
+          "impression_count": 31166,
+          "like_count": 58,
+          "quote_count": 2,
+          "reply_count": 41,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2061370189925822947",
+            "type": "quoted"
+          }
+        ],
+        "text": "最近两年，那种在大厂搬砖，在网上嚣张跋扈，把平台当个人能力，然后出来创业失败的案例，已经越来越少看到了。\n\n因为现在根本不用出来创业，只要周末用一用 AI 就知道自己肯定会失败了。 https://t.co/sXHqW9821u"
+      },
+      {
+        "author_id": "1453296162128150551",
+        "conversation_id": "2074745824123478436",
+        "created_at": "2026-07-08T06:42:06.000Z",
+        "edit_history_tweet_ids": [
+          "2074745824123478436"
+        ],
+        "id": "2074745824123478436",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5047,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "text": "希望fable出个400刀包月的吧，200刀根本不够用，extra usage又太贵"
+      },
+      {
+        "author_id": "2658444312",
+        "conversation_id": "2074714484057489683",
+        "created_at": "2026-07-08T05:19:29.000Z",
+        "edit_history_tweet_ids": [
+          "2074725036150427779"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "2074725036150427779",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1471,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2074714484057489683",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 应该不是用在官方的codex desktop app吧？用orca?"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2073217784264486914",
+            "3_2073218286884720640"
+          ]
+        },
+        "author_id": "368245720",
+        "conversation_id": "2073218631857754562",
+        "created_at": "2026-07-04T01:33:35.000Z",
+        "edit_history_tweet_ids": [
+          "2073218631857754562"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 3,
+              "start": 0,
+              "tag": "AI"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/DTFZkBcHic",
+              "end": 210,
+              "expanded_url": "https://x.com/taresky/status/2073218631857754562/photo/1",
+              "media_key": "3_2073217784264486914",
+              "start": 187,
+              "url": "https://t.co/DTFZkBcHic"
+            },
+            {
+              "display_url": "pic.x.com/DTFZkBcHic",
+              "end": 210,
+              "expanded_url": "https://x.com/taresky/status/2073218631857754562/photo/2",
+              "media_key": "3_2073218286884720640",
+              "start": 187,
+              "url": "https://t.co/DTFZkBcHic"
+            }
+          ]
+        },
+        "id": "2073218631857754562",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 389,
+          "impression_count": 60577,
+          "like_count": 248,
+          "quote_count": 4,
+          "reply_count": 35,
+          "retweet_count": 20
+        },
+        "text": "#AI \n\n今天搞个新工具，尝试用 Fable5 来梳理需求，然后让 gpt5.5 完成开发。\n\n需求用 mattpocock/skills 的 grill → PRD → issues。只花了 12M token，30 usd左右。\n\n开发用 mattpocock/skills 的 /implement。\n\n附上 mattpocock/skills 作者的推荐用法⬇️ https://t.co/DTFZkBcHic"
+      },
+      {
+        "author_id": "1296830027506388992",
+        "conversation_id": "2074682777044439433",
+        "created_at": "2026-07-08T02:48:24.000Z",
+        "edit_history_tweet_ids": [
+          "2074687012708446338"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "2074687012708446338",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 818,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2074682777044439433",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 我也是，感觉还是要学会省着用"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2074682771583463424"
+          ]
+        },
+        "author_id": "368245720",
+        "conversation_id": "2074682777044439433",
+        "created_at": "2026-07-08T02:31:34.000Z",
+        "edit_history_tweet_ids": [
+          "2074682777044439433"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 3,
+              "start": 0,
+              "tag": "AI"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/A3wZJ3cgm2",
+              "end": 65,
+              "expanded_url": "https://x.com/taresky/status/2074682777044439433/photo/1",
+              "media_key": "3_2074682771583463424",
+              "start": 42,
+              "url": "https://t.co/A3wZJ3cgm2"
+            }
+          ]
+        },
+        "id": "2074682777044439433",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10003,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "text": "#AI \n\n开了第三个 Claude 账号 🌚\n\n前两个没死，只是没有高级额度了… https://t.co/A3wZJ3cgm2"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2074664140061409280"
+          ]
+        },
+        "author_id": "282522910",
+        "conversation_id": "2074664148760494317",
+        "created_at": "2026-07-08T01:17:33.000Z",
+        "edit_history_tweet_ids": [
+          "2074664148760494317"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7cRriwnWXO",
+              "end": 62,
+              "expanded_url": "https://x.com/passluo/status/2074664148760494317/photo/1",
+              "media_key": "3_2074664140061409280",
+              "start": 39,
+              "url": "https://t.co/7cRriwnWXO"
+            },
+            {
+              "display_url": "x.com/claudeai/statu…",
+              "end": 86,
+              "expanded_url": "https://twitter.com/claudeai/status/2074548242386178258",
+              "start": 63,
+              "url": "https://t.co/Z4wgFis80s"
+            }
+          ]
+        },
+        "id": "2074664148760494317",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 8749,
+          "like_count": 34,
+          "quote_count": 1,
+          "reply_count": 23,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2074548242386178258",
+            "type": "quoted"
+          }
+        ],
+        "text": "我们甚至还准备了一个今天装逼整活儿的海报\n\n结果 A\\ 延期了\n\n好气好气😠 https://t.co/7cRriwnWXO https://t.co/Z4wgFis80s"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "2074355472447271131",
+        "created_at": "2026-07-07T04:50:58.000Z",
+        "edit_history_tweet_ids": [
+          "2074355472447271131"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/RebelliousCloc…",
+              "end": 40,
+              "expanded_url": "https://twitter.com/RebelliousClock/status/2074329591880274156",
+              "start": 17,
+              "url": "https://t.co/GcfaQEZJEC"
+            }
+          ]
+        },
+        "id": "2074355472447271131",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 10,
+          "impression_count": 49396,
+          "like_count": 21,
+          "quote_count": 1,
+          "reply_count": 8,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2074329591880274156",
+            "type": "quoted"
+          }
+        ],
+        "text": "这个真的假的？如果是真的也太爽了 https://t.co/GcfaQEZJEC"
+      }
+    ],
+    "users": [
+      {
+        "id": "368245720",
+        "name": "𝘁𝗮𝗿𝗲𝘀𝗸𝘆",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1218904499315564544/hdVJuLX-_normal.jpg",
+        "username": "taresky",
+        "verified": false
+      },
+      {
+        "id": "1963434136145989634",
+        "name": "biantaishabi5",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1963473697949597696/QBk7CJiv_normal.jpg",
+        "username": "biantaishabi5",
+        "verified": false
+      },
+      {
+        "id": "1471310582070464512",
+        "name": "ℓ",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059122365511184384/t9t2gBS7_normal.jpg",
+        "username": "L_eacc",
+        "verified": false
+      },
+      {
+        "id": "1940941765944778752",
+        "name": "NataliyaRose",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1940942201175134211/WIddXCOy_normal.jpg",
+        "username": "NataliyaRo4040",
+        "verified": false
+      },
+      {
+        "id": "121908437",
+        "name": "图拉鼎",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/675270246509350912/lV9-F5ey_normal.jpg",
+        "username": "tualatrix",
+        "verified": false
+      },
+      {
+        "id": "1453296162128150551",
+        "name": "seaify",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1803365565777715202/HL2p4pyC_normal.jpg",
+        "username": "seaify1",
+        "verified": false
+      },
+      {
+        "id": "2658444312",
+        "name": "Otter",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1755100649514270720/k9xgw58y_normal.jpg",
+        "username": "otterpal24",
+        "verified": false
+      },
+      {
+        "id": "1296830027506388992",
+        "name": "Shrimp🐶🐶",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102269688290091008/aUWCqlv3_normal.jpg",
+        "username": "shrimpwen",
+        "verified": false
+      },
+      {
+        "id": "282522910",
+        "name": "𝙋𝙖𝙨𝙨𝙡𝙪𝙤 𝘼𝙄",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2048333252612775936/831h3JzT_normal.jpg",
+        "username": "passluo",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2075068401035391200",
+    "next_token": "7140dibdnow9c7btwoxiy7mkul0n00xv9ns4t4293soc2",
+    "oldest_id": "2074635282775949512",
+    "previous_token": "77qpymm88g5h9vqkmfmuep7v4xdlmb79r0wlrawn9a8ts",
+    "result_count": 25
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the user with in_reply_to_user_id: [1344259202240237569].",
+      "parameter": "in_reply_to_user_id",
+      "resource_id": "1344259202240237569",
+      "resource_type": "user",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "1344259202240237569"
+    },
+    {
+      "detail": "Could not find tweet with referenced_tweets.id: [2074731491993780675].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2074731491993780675",
+      "resource_type": "tweet",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "2074731491993780675"
+    },
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2074683368890097869].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2074683368890097869",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2074683368890097869"
+    }
+  ]
+}
