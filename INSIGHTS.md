@@ -107,3 +107,16 @@ No day-10 post changes SEPA vs @iiiinvest averaging conflict. No new risk percen
 ### silverfang88 2026-11 parent
 Optional hole-check from stored posts: **every calendar day 2026-11-01 through 2026-11-30** has ≥1 post. Exhausted splits `2026-11-01to08` and `2026-11-08to25` already cover the pending parent window. **Do not open** the `2026-11` parent. No hole opened.
 
+## Day-11 addendum (8 Dec 2026, Asia/Shanghai)
+
+Day-11 forward increment `day11-inc-2026-12-07T1306-to-2026-12-08T0415` (2026-12-07T13:06:00Z → 2026-12-08T04:15:00Z) added **19** unique posts (silverfang88 +4, iiiinvest +1, alexandr_wang +4, taresky +7, thankUcrypto +3). Archive total **70,267**. Explicitly partial. Day-3 through day-10 findings retained.
+
+### Explicit advice vs commentary vs unverified P&L (day-11 only)
+
+- **@iiiinvest (advice / behavioral):** `2130137564514603120` (2026-12-08T03:09:06Z) — profitability is the *result*; the *process* (psychological changes ↔ corresponding actions) matters so the next hard stretch is less scary. Process/behavioral advice, not a new averaging or risk-percent rule.
+- **@taresky (commentary / process):** `2129984296094142792` — investment interview reaction; “懂就是懂 / FOMO·猜·被影响·恐惧·怀疑·变来变去 = 不懂.” Philosophy/process commentary, not a trading rule. Also AI-subscription stack note (`2130130000724869257`) and X read-only + Grok Bot list workflow (`2130120211399594464`) — tooling, not markets.
+- **@thankUcrypto (commentary):** `2129942188314571036` — US equities weak; crypto + macro risk-off; hopes for chop not new lows; if US tech also collapses this week, will revise views. Macro commentary, not a new iron rule. Earlier “鹰子这周要解套” / “平了一半” are situational position notes (**unverified**).
+- **@silverfang88 (commentary):** US equity divergence; A-share “价值投资” quip; gold move ahead of Fed decision day. No new iron trading rule.
+- **@alexandr_wang:** Muse EU/Switzerland/CarPlay launch alerts — **operator/product posts only**, not trader advice.
+
+No day-11 post changes the SEPA “never average down” vs @iiiinvest “越跌越买/越跌越补” conflict. Self-reported P&L remains unverified. No risk percents invented. Meta leadership HTML vs packaging-note discrepancy stays unmerged.

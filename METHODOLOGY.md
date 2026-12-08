@@ -108,3 +108,7 @@ Collected forward increment `day9-inc-2026-12-06T1325-to-2026-12-07T1306` (start
 ## Day-10 note (7 Dec 2026, Asia/Shanghai)
 
 Deferred `7140…` tokens are **`get_users_posts` pagination_tokens** (user id + pagination_token). `search_posts_all` rejects them as Invalid next_token (two probes burned daily reads before the switch). Walked both deferred timeline-recent cursors to true terminals with public shared `x` only; `write_to_file` + `checkpoint_batch.py` ingest. Stopped because both cursors exhausted (last live footer daily 830 / usable 755), not the 75-read reserve. Day-9 finals left immutable.
+
+## Day-11 note (8 Dec 2026, Asia/Shanghai)
+
+Five-handle forward search_posts_all window `day11-inc-2026-12-07T1306-to-2026-12-08T0415` (start 2026-12-07T13:06:00Z, end 2026-12-08T04:15:00Z / 12:15 Asia/Shanghai). One-second inclusive overlap with exhausted day9-inc end; dedup drops repeats. Day-10 was deferred-cursor only (no forward window). Short pages with next_token were followed to true empty terminals. Stopped because the planned increment finished (last live footer daily 990 / usable 915), not the 75-read reserve. Prior day-10/day-9 finals left immutable.

@@ -1,10 +1,10 @@
-# @iiiinvest coverage — day10 deferred-cursor close
+# @iiiinvest coverage — day11 forward-increment close
 
-Written 2026-12-07T21:55:14.047484+08:00 (Asia/Shanghai). **Explicitly partial.** 4,916 unique posts. Profile lookup lifetime count 4,858 is not a missing-count proof. Profile not refreshed on day3–day10.
+Written 2026-12-08T12:17:04.422990+08:00 (Asia/Shanghai). **Explicitly partial.** 4,917 unique posts. Profile lookup lifetime count 4,858 is not a missing-count proof. Profile not refreshed on day3–day11.
 
-Stored span: 2022-11-22 16:48:28 GMT+8 → 2026-12-07 16:55:55 GMT+8.
+Stored span: 2022-11-22 16:48:28 GMT+8 → 2026-12-08 11:09:06 GMT+8.
 
-Types: {'original': 1645, 'quote': 663, 'reply': 2564, 'repost': 44}.
+Types: {'original': 1646, 'quote': 663, 'reply': 2564, 'repost': 44}.
 
 ## UTC year indexes
 
@@ -14,7 +14,7 @@ Types: {'original': 1645, 'quote': 663, 'reply': 2564, 'repost': 44}.
 | 2023 | 37 | [full text](archives/2023.md) |
 | 2024 | 21 | [full text](archives/2024.md) |
 | 2025 | 207 | [full text](archives/2025.md) |
-| 2026 | 4243 | [full text](archives/2026.md) |
+| 2026 | 4244 | [full text](archives/2026.md) |
 
 ## Exact open / blocked / deferred / stalled windows
 
@@ -24,10 +24,10 @@ Types: {'original': 1645, 'quote': 663, 'reply': 2564, 'repost': 44}.
 
 ## Notes
 
-- Explicitly partial. Day10 exhausted both deferred timeline-recent cursors (taresky p128 + thankUcrypto p31) on 2026-12-07 evening Asia/Shanghai (not a 75-read reserve stop; last footer daily 830 / usable 755).
+- Explicitly partial. Day11 finished five-handle forward increment day11-inc-2026-12-07T1306-to-2026-12-08T0415 on 2026-12-08 midday Asia/Shanghai (not a 75-read reserve stop; last footer daily 990 / usable 915).
 - Profile lookup lifetime counts are not missing-count proofs. Profiles were not refreshed on day3 or day4.
-- Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day10 packaging. Day-3 through day-9 findings in analysis.md are retained; day-10 addenda cover only newly collected material.
+- Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day11 packaging. Day-3 through day-10 findings in analysis.md are retained; day-11 addenda cover only newly collected material.
 - Never reuse stalled 2026-08 parent tokens. Incremental day4-inc-2026-11-25T0035to2359 was exhausted (+3 posts). Previously walked monthly jobs remain exhausted.
 
-Machine-readable companion: `coverage_manifest.json`. Remaining-job authority: `../logs/remaining_jobs_day10.json`.
+Machine-readable companion: `coverage_manifest.json`. Remaining-job authority: `../logs/remaining_jobs_day11.json`.
 

@@ -1,7 +1,10 @@
 # @thankUcrypto chronological index
 
-8237 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+8240 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2129942188314571036` | 2026-12-07 22:12:44 GMT+8 | original | https://x.com/thankUcrypto/status/2129942188314571036 | 美股今天有点儿太弱了，加密叠加宏观风险下做出避险走势也正常，希望是震荡一段时间而不是直接给新低。  如果美股科技也在这周开始崩，就要持续调整看法了。 世界主流资产是相互关联影响的在 23年以前加密市场去看 CPI ppi 数据的都特别少，到了现在美联储什么叼会都要去看看去蹲蹲数据。所以持续更新自己认知跟上版本是非常有必
+- `2129928544721801646` | 2026-12-07 21:18:31 GMT+8 | reply | https://x.com/thankUcrypto/status/2129928544721801646 | @fn0397966693225 平了一半
+- `2129928049802236307` | 2026-12-07 21:16:33 GMT+8 | original | https://x.com/thankUcrypto/status/2129928049802236307 | 这下糟糕了，鹰子这周要解套了。 https://t.co/O5DJLVt70Y
 - `2129907021541749215` | 2026-12-07 19:53:00 GMT+8 | original | https://x.com/thankUcrypto/status/2129907021541749215 | 我搞不懂，怎么我拉个屎还要有人来闻闻香的臭的？ 我就在自己粉丝群里说一句话，外面就能传的天花乱坠。 没事自己多交易交易吧，我的群最近带单关了也会锁群，想要财富密码没有，想每天聊屎尿屁都行。  追逐财富的过程很重要，结局也很重要。 守财，消费是余生最重要的事，财富增长次之。
 - `2129889537241514426` | 2026-12-07 18:43:31 GMT+8 | reply | https://x.com/thankUcrypto/status/2129889537241514426 | @WilliamLu126 你一跑带了一大堆量跑
 - `2129889346723754459` | 2026-12-07 18:42:46 GMT+8 | reply | https://x.com/thankUcrypto/status/2129889346723754459 | @anju4o 找个好位置平呗 均线 压力位 趋势线 或者走法 一根大阳线

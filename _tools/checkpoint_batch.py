@@ -18,8 +18,8 @@ STALL_FIXED = [
     {"handle":"iiiinvest","label":"2026-08","token":"b26v89c19zqg8o3juezgp0sqjwdnag097te7ltdd0hzlp"},
     {"handle":"iiiinvest","label":"2026-08","token":"b26v89c19zqg8o3juezgoudctnrq3quemi6wf56f1d5dp"},
 ]
-PACKAGED = 70233  # immutable day9-final unique total
-BASE_CALLS_BEFORE_DATA_CHUNK = 3720  # expand_jobs calls_this_pass at day9 close; day10 chunk starts at 0
+PACKAGED = 70248  # immutable day10-final unique total
+BASE_CALLS_BEFORE_DATA_CHUNK = 3877  # expand_jobs calls_this_pass at day10 close; day11 chunk starts at 0
 
 def main():
     ap = argparse.ArgumentParser()
@@ -121,12 +121,12 @@ def main():
     ckpt = {
         "written_at_shanghai": now_sh,
         "written_at_utc": datetime.now(timezone.utc).isoformat(),
-        "pass": "data-collection-day10-2026-12-07",
+        "pass": "data-collection-day11-2026-12-08",
         "stop_reason": "in_progress",
         "authoritative_footer": last,
         "daily_remaining": daily,
         "daily_reset_utc": reset,
-        "daily_reset_shanghai": "2026-12-08 08:00:00 GMT+8",
+        "daily_reset_shanghai": "2026-12-09 08:00:00 GMT+8",
         "reserve": 75,
         "usable": usable,
         "budget_malfunction": False,
@@ -145,7 +145,7 @@ def main():
         "pending_by_handle": pending,
         "notes": [
             "Do not open silverfang88 pending 2026-11 (overlaps exhausted 2026-11-01to08 and 2026-11-08to25).",
-            "Never reuse stalled parent tokens or reopen exhausted child windows. Read current expand_jobs.json and remaining_jobs_day10.json (or remaining_jobs_day9.json until a day10 remaining-jobs file is written) for exact job/token status. Do not treat remaining_jobs_day3.json, remaining_jobs_day2.json, or stale budget numbers as live.",
+            "Never reuse stalled parent tokens or reopen exhausted child windows. Read current expand_jobs.json and remaining_jobs_day11.json (or remaining_jobs_day10.json until a day11 remaining-jobs file is written) for exact job/token status. Do not treat remaining_jobs_day3.json, remaining_jobs_day2.json, or stale budget numbers as live.",
             "Data-collection only; no analysis/archive rebuild, no new zip, no Meta refetch, no GitHub writes.",
             "latest.zip left immutable. SHA256 1ab3fc4aaee8667c42d833543a85f86f54ff9dabe165f6305d56769aed4d8e58",
         ],

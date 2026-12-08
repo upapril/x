@@ -1,9 +1,9 @@
 {
   "handle": "iiiinvest",
   "user_id": "1589763597705437184",
-  "packaged_at_shanghai": "2026-12-07T21:55:14.047484+08:00",
+  "packaged_at_shanghai": "2026-12-08T12:17:04.422990+08:00",
   "claim_all_tweets": false,
-  "unique_posts_stored": 4916,
+  "unique_posts_stored": 4917,
   "profile_post_count_at_first_lookup": 4858,
   "profile_not_refetched_day2": true,
   "profile_not_refetched_day3": true,
@@ -12,25 +12,25 @@
   "profile_not_refetched_day6": true,
   "profile_not_refetched_day7": true,
   "profile_not_refetched_day8": true,
-  "profile_not_refetched_day10": true,
+  "profile_not_refetched_day11": true,
   "post_count_is_not_a_missing_count_proof": true,
   "span_utc": [
     "2022-11-22T08:48:28.000Z",
-    "2026-12-07T08:55:55.000Z"
+    "2026-12-08T03:09:06.000Z"
   ],
   "span_shanghai": [
     "2022-11-22 16:48:28 GMT+8",
-    "2026-12-07 16:55:55 GMT+8"
+    "2026-12-08 11:09:06 GMT+8"
   ],
   "years_utc": {
     "2022": 408,
     "2023": 37,
     "2024": 21,
     "2025": 207,
-    "2026": 4243
+    "2026": 4244
   },
   "types": {
-    "original": 1645,
+    "original": 1646,
     "quote": 663,
     "reply": 2564,
     "repost": 44
@@ -41,12 +41,12 @@
     "created_at_shanghai": "2022-11-22 16:48:28 GMT+8"
   },
   "latest": {
-    "id": "2129862455933435994",
-    "created_at_utc": "2026-12-07T08:55:55.000Z",
-    "created_at_shanghai": "2026-12-07 16:55:55 GMT+8"
+    "id": "2130137564514603120",
+    "created_at_utc": "2026-12-08T03:09:06.000Z",
+    "created_at_shanghai": "2026-12-08 11:09:06 GMT+8"
   },
   "expand_job_status_counts": {
-    "exhausted": 55,
+    "exhausted": 56,
     "pagination_stalled": 1
   },
   "windows": [
@@ -1113,6 +1113,25 @@
       ],
       "last_input_token": "b26v89c19zqg8o3juzoz4tegfazbyzn90qyiko4wictq5",
       "note": "Day-9 forward increment; 1-second inclusive overlap with exhausted day8-inc ending 2026-12-06T13:25:00Z; dedup drops repeats. Do not reopen day8-inc or walk deferred timeline-recent."
+    },
+    {
+      "handle": "iiiinvest",
+      "user_id": "1589763597705437184",
+      "label": "day11-inc-2026-12-07T1306-to-2026-12-08T0415",
+      "query": "from:iiiinvest",
+      "start_time": "2026-12-07T13:06:00Z",
+      "end_time": "2026-12-08T04:15:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 1,
+      "posts_added": 1,
+      "last_span": [
+        null,
+        null
+      ],
+      "last_input_token": "b26v89c19zqg8o3juzrv3w0710aoxqqluz606fy6p6pvh",
+      "note": "Day-11 forward increment; 1-second inclusive overlap with exhausted day9-inc ending 2026-12-07T13:06:00Z; dedup drops repeats. Day-10 was deferred-cursor only. Do not reopen day9-inc, day10 cursors, SF 2026-11 parent, or stalled parents."
     }
   ],
   "open_or_blocked_windows": [
@@ -1139,19 +1158,20 @@
   "pending_window_labels": [],
   "calendar_windows_with_no_job_yet": [],
   "coverage_notes": [
-    "Explicitly partial. Day10 exhausted both deferred timeline-recent cursors (taresky p128 + thankUcrypto p31) on 2026-12-07 evening Asia/Shanghai (not a 75-read reserve stop; last footer daily 830 / usable 755).",
+    "Explicitly partial. Day11 finished five-handle forward increment day11-inc-2026-12-07T1306-to-2026-12-08T0415 on 2026-12-08 midday Asia/Shanghai (not a 75-read reserve stop; last footer daily 990 / usable 915).",
     "Profile lookup lifetime counts are not missing-count proofs. Profiles were not refreshed on day3 or day4.",
-    "Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day10 packaging. Day-3 through day-9 findings in analysis.md are retained; day-10 addenda cover only newly collected material.",
+    "Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day11 packaging. Day-3 through day-10 findings in analysis.md are retained; day-11 addenda cover only newly collected material.",
     "Never reuse stalled 2026-08 parent tokens. Incremental day4-inc-2026-11-25T0035to2359 was exhausted (+3 posts). Previously walked monthly jobs remain exhausted."
   ],
-  "stopping_reason": "both_deferred_timeline_cursors_exhausted",
-  "last_collection_footer": "X reads left for this user: 25 of 30 this minute (resets at 2026-12-07T13:53:00.000Z), 830 of 1000 today (resets at 2026-12-08T00:00:00.000Z).",
+  "stopping_reason": "day11_increment_finished",
+  "last_collection_footer": "X reads left for this user: 22 of 30 this minute (resets at 2026-12-08T04:17:00.000Z), 990 of 1000 today (resets at 2026-12-09T00:00:00.000Z).",
   "day3_added_vs_day2": 138,
   "day4_added_vs_day3": 3,
   "day5_added_vs_day4": 0,
   "day6_added_vs_day5": 47,
   "day7_added_vs_day6": 15,
   "day8_added_vs_day7": 0,
+  "day11_added_vs_day10": 1,
   "day10_added_vs_day9": 0,
   "day9_added_vs_day8": 1
 }

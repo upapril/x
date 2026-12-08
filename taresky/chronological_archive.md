@@ -1,7 +1,14 @@
 # @taresky chronological index
 
-33359 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+33366 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2130153171708465629` | 2026-12-08 12:11:07 GMT+8 | reply | https://x.com/taresky/status/2130153171708465629 | @zk7hao 默认都是多方 review 了，我觉得差异不大。
+- `2130137090528870735` | 2026-12-08 11:07:13 GMT+8 | reply | https://x.com/taresky/status/2130137090528870735 | @yanngxi cli
+- `2130130000724869257` | 2026-12-08 10:39:02 GMT+8 | original | https://x.com/taresky/status/2130130000724869257 | #AI   202612 目前的 AI 订阅：  1. agy 100u，主力编程。 2. claude 20u *3，通过 rex 给 agy 协作 review。 3. chatgpt 20u *1，日常杂项，操作电脑、浏览器。 4. grok，X+ 附赠，邮件、日历、购物、X API、记账。  费用越来越少了 🤗
+- `2130128279697080471` | 2026-12-08 10:32:12 GMT+8 | reply | https://x.com/taresky/status/2130128279697080471 | @Limichange2 follow 行为频繁，感觉也会被封号了
+- `2130120211399594464` | 2026-12-08 10:00:08 GMT+8 | quote | https://x.com/taresky/status/2130120211399594464 | #Twitter  为了保护账号，我启用了只读模式。  1. 通过 grok bot 定时更新一个 list，叫做 following，同步我的关注列表。  2. 在自己的客户端上登录另一个账号，查看这个列表。  回到复古推特的 timeline 感觉真好。 https://t.co/obhDce43gG
+- `2130115612198515150` | 2026-12-08 09:41:52 GMT+8 | reply | https://x.com/taresky/status/2130115612198515150 | @liuxiao63287062 法家。还可以。
+- `2129984296094142792` | 2026-12-08 01:00:04 GMT+8 | quote | https://x.com/taresky/status/2129984296094142792 | 遛狗散步刷到这篇采访，又听了一遍。老段还是牛逼。  虽然投资的方式完全不同吧，但是理念非常认可。  懂就是懂。  FOMO 就是不懂。猜就是不懂。被影响就是不懂。恐惧就是不懂。怀疑就是不懂。变来变去就是不懂。  懂就是懂。 https://t.co/FMrBquOMPr https://t.co/KCYmlfY0Mf
 - `2129869033029914879` | 2026-12-07 17:22:03 GMT+8 | reply | https://x.com/taresky/status/2129869033029914879 | @DIGITALYCHEE @LightCavalryCZ 下单了这个 https://t.co/hRaRGQSAO9
 - `2129864549641982119` | 2026-12-07 17:04:14 GMT+8 | reply | https://x.com/taresky/status/2129864549641982119 | @DIGITALYCHEE @LightCavalryCZ 只有瑞士军刀，感觉这个多功能战术钳实用很多！
 - `2129825414201934068` | 2026-12-07 14:28:43 GMT+8 | reply | https://x.com/taresky/status/2129825414201934068 | @ecrivaine_k 其实没想。不过我觉得... 以这辈子在国内练就的战斗力，在哪里应该都还好。

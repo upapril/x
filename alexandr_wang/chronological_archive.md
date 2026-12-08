@@ -1,7 +1,11 @@
 # @alexandr_wang chronological index
 
-3776 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+3780 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2129997830320509378` | 2026-12-08 01:53:50 GMT+8 | original | https://x.com/alexandr_wang/status/2129997830320509378 | 🚨 MUSE FEATURE ALERT!!! 🚨  muse in carplay is live now. chat with muse voice on the go, just drive safe!!! https://t.co/jBNDSlutAK
+- `2129997501201879448` | 2026-12-08 01:52:32 GMT+8 | quote | https://x.com/alexandr_wang/status/2129997501201879448 | 🚨 MUSE CHARM ALERT 🚨   now available on https://t.co/Jd9GfKyehL! check out the little sensation taking over people's palms! https://t.co/FbzNkNXGte
+- `2129997283093798983` | 2026-12-08 01:51:40 GMT+8 | quote | https://x.com/alexandr_wang/status/2129997283093798983 | 🚨 MUSE LAUNCH ALERT 🚨  switzerland is a go! maybe just don’t use muse WHILE you’re skiing… 🇨🇭 https://t.co/UvxYsIRQI2
+- `2129997081553371267` | 2026-12-08 01:50:52 GMT+8 | quote | https://x.com/alexandr_wang/status/2129997081553371267 | 🚨 MUSE LAUNCH ALERT 🚨  eu friends, your muse is officially here!! go say hi 🇪🇺 https://t.co/WzW6xPpqai https://t.co/weKKzfUBqj
 - `2129863766187930091` | 2026-12-07 17:01:07 GMT+8 | original | https://x.com/alexandr_wang/status/2129863766187930091 | EU 👀
 - `2129313212281839701` | 2026-12-06 04:33:25 GMT+8 | quote | https://x.com/alexandr_wang/status/2129313212281839701 | the reception to the muse charm has been spectacular!!  obviously this is a first device and there’s a lot to improve, but really excited to see everyone liking
 - `2128899141518623106` | 2026-12-05 01:08:03 GMT+8 | quote | https://x.com/alexandr_wang/status/2128899141518623106 | you have got to be kidding me… https://t.co/k3kmVaYryk https://t.co/zZHVKTNQYw

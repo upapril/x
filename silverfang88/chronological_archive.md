@@ -1,7 +1,11 @@
 # @silverfang88 chronological index
 
-19960 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+19964 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2130120493969940664` | 2026-12-08 10:01:16 GMT+8 | reply | https://x.com/silverfang88/status/2130120493969940664 | @GL4EDpMVeOACpR0 体量不大 可能是以此逻辑做个交易
+- `2130118150276661495` | 2026-12-08 09:51:57 GMT+8 | original | https://x.com/silverfang88/status/2130118150276661495 | 黄金这几天 是在今天美联储决议之前开始涨的 提前交易加息暂缓？  今天真是大日子了 多少的波动都是为了今天….
+- `2130114124273377502` | 2026-12-08 09:35:57 GMT+8 | quote | https://x.com/silverfang88/status/2130114124273377502 | 价值投资😂 A股只适合价值投资？ https://t.co/otWicjye1L https://t.co/A1zbBtyIiv
+- `2129946859498242197` | 2026-12-07 22:31:18 GMT+8 | original | https://x.com/silverfang88/status/2129946859498242197 | 我去 这美股分化这么严重… 走的怎么…乱七八糟的
 - `2129912190845309239` | 2026-12-07 20:13:32 GMT+8 | original | https://x.com/silverfang88/status/2129912190845309239 | 美股盘前观察  spaceX和特斯拉合并失败  最终利好的是spaceX 以后spaceX涨到200-300甚至更高 再考虑吧，短期也是好事  仓促并购了众口难调 之前觉得是个好事 但是特斯拉董事会狮子大开口+20% 感觉就很内耗了  Nvda又来传言黄仁勋要被辞 真成了另一个霍尔木兹海峡了… 美股最大的薛定谔的猫
 - `2129805443451265095` | 2026-12-07 13:09:22 GMT+8 | reply | https://x.com/silverfang88/status/2129805443451265095 | @hunwei_ 那可不是gay 睡了好几个妹子呢 无敌了
 - `2129804460805517325` | 2026-12-07 13:05:27 GMT+8 | quote | https://x.com/silverfang88/status/2129804460805517325 | 我觉得最大的风险就是 AI是一场飞升骗局 谷歌砸了几千几万亿之后 Capex赌输了  和之前石油巨头没落掉一样  目前投谷歌很像是 AI大而不能倒 所以谷歌是最后赢家的概率很高  但是如果整个都输了 那就彻底gg了 https://t.co/UoU3uZWKrJ

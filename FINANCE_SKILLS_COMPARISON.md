@@ -77,18 +77,10 @@ Use the two sources as a **journal and a checklist**, not as signals.
 
 Vendor/finance-skills documents were **not executed or installed** on day4, same boundary as day3. This note is not a run log. The SEPA “never average down” versus “越跌越买/越跌越补” contrast in the captured posts is unchanged. No fabricated backtests or invented risk percents were added.
 
-## Day-6 addendum (2 Dec 2026, Asia/Shanghai)
-
-Vendor/finance-skills documents were **not executed or installed** on day6. The stored corpus was then **70,033** unique posts. The SEPA “never average down” versus “越跌越买/越跌越补” contrast was unchanged.
-
-## Day-7 addendum (6 Dec 2026, Asia/Shanghai)
-
-Vendor/finance-skills documents were **not executed or installed** on day7. The stored corpus was then **70,176** unique posts. The SEPA “never average down” versus “越跌越买/越跌越补” contrast was unchanged.
-
-## Day-8 addendum (6 Dec 2026, Asia/Shanghai)
-
-Vendor/finance-skills documents were **not executed or installed** on day8. The stored corpus was then **70,177** unique posts. The SEPA “never average down” versus “越跌越买/越跌越补” contrast was unchanged.
-
 ## Day-10 addendum (7 Dec 2026, Asia/Shanghai)
 
-Vendor/finance-skills documents were **not executed or installed** on day9 or day10. The day-9 packaged total was **70,233**. The stored corpus is now **70,248** unique posts. The SEPA “never average down” versus “越跌越买/越跌越补” contrast is unchanged. No fabricated backtests or invented risk percents were added.
+Vendor/finance-skills documents were **not executed or installed** on day10. The stored corpus was then **70,248** unique posts. The SEPA “never average down” versus “越跌越买/越跌越补” contrast was unchanged.
+
+## Day-11 addendum (8 Dec 2026, Asia/Shanghai)
+
+Vendor/finance-skills documents were **not executed or installed** on day11. The stored corpus is now **70,267** unique posts. The SEPA “never average down” versus “越跌越买/越跌越补” contrast is unchanged. No fabricated backtests or invented risk percents were added.
