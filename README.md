@@ -21,7 +21,7 @@ Exact state: `logs/remaining_jobs_day12.json`.
 - [FINANCE_COMPARISON.md](FINANCE_COMPARISON.md) — stated methods, including SEPA “never average down” vs “越跌越买/越跌越补”
 - [FINANCE_SKILLS_COMPARISON.md](FINANCE_SKILLS_COMPARISON.md) — skill docs, not executed
 - Each `analysis.md`
-- [logs/skill_distillations.md](logs/skill_distillations.md) — day-12 skill notes, not executed; per-account bodies in `logs/skill_bodies/`
+- [logs/skill_distillations.md](logs/skill_distillations.md) and [logs/doing_things_insights.md](logs/doing_things_insights.md) — day-12 skill notes, not executed; per-account bodies in `logs/skill_bodies/`
 
 Day12 full zip (not stored in git): 62,533,791 bytes, SHA-256 `6ba6340a478f03033d3742efc7766bf9238b1673fe0090c04f5c9cb4d721468c`. Parts: part01 24,998,491 `a845a2297fd6c627e0e8086a32d429e987d0c1745d81be0a61890b74fee9ba64`; part02 24,998,699 `76d5ec5bc1afe271f562c5e1332d0f9ade9d6a7f3f1c7e87e92406459837ae3c`; part03 12,536,645 `61464f3089c3468d79fa5ca6bf75345825c0a14be62d5a6f7a0b164901515f1e`.
 
