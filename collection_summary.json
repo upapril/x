@@ -1,8 +1,8 @@
 {
-  "packaged_at_shanghai": "2026-12-08T12:17:04.422990+08:00",
-  "pass": "day11-final-five-handles",
+  "packaged_at_shanghai": "2026-12-08T18:10:36.279626+08:00",
+  "pass": "day12-final-five-handles",
   "claim_complete_retrieval": false,
-  "unique_total": 70267,
+  "unique_total": 70273,
   "added_day3": 18793,
   "added_day4": 16060,
   "added_day5": 32,
@@ -12,7 +12,8 @@
   "added_day9": 56,
   "added_day10": 15,
   "added_day11": 19,
-  "added_since_day1": 54897,
+  "added_day12": 6,
+  "added_since_day1": 54903,
   "day3_calls_ingested": 925,
   "day4_calls_ingested": 923,
   "day5_calls_ingested": 7,
@@ -22,6 +23,8 @@
   "day9_calls_ingested": 11,
   "day10_calls_ingested": 157,
   "day11_calls_ingested": 10,
+  "day12_calls_ingested": 8,
+  "day12_unique_total": 70273,
   "day11_unique_total": 70267,
   "day10_unique_total": 70248,
   "day9_unique_total": 70233,
@@ -32,13 +35,14 @@
   "day4_unique_total": 69766,
   "day2_unique_total": 34913,
   "day1_unique_total": 15370,
-  "last_collection_footer": "X reads left for this user: 22 of 30 this minute (resets at 2026-12-08T04:17:00.000Z), 990 of 1000 today (resets at 2026-12-09T00:00:00.000Z).",
-  "daily_remaining": 989,
+  "last_collection_footer": "X reads left for this user: 27 of 30 this minute (resets at 2026-12-08T10:10:00.000Z), 982 of 1000 today (resets at 2026-12-09T00:00:00.000Z).",
+  "daily_remaining": 982,
   "reserve": 75,
-  "usable_to_reserve": 914,
-  "stopping_reason": "Day-11 finished five-handle forward increment day11-inc-2026-12-07T1306-to-2026-12-08T0415 on 2026-12-08 midday Asia/Shanghai; not a 75-read reserve stop. Last footer daily 990 / usable 915. Explicitly partial: blocked SF 2026-11 parent (coverage verified, do not reopen) and stalled parents remain. Wang 2012-2014 stays exhausted. Deferred timeline-recent cursors remain exhausted.",
-  "daily_reset_shanghai": "2026-12-08 08:00 Asia/Shanghai",
-  "remaining_jobs": "logs/remaining_jobs_day11.json",
+  "usable_to_reserve": 907,
+  "stopping_reason": "Day-12 finished five-handle forward increment day12-inc-2026-12-08T0415-to-2026-12-08T1008 on 2026-12-08 evening Asia/Shanghai; not a 75-read reserve stop. Last footer daily 982 / usable 907. Explicitly partial: blocked SF 2026-11 parent (coverage verified, do not reopen) and stalled parents remain. Wang 2012-2014 stays exhausted. Deferred timeline-recent cursors remain exhausted.",
+  "daily_reset_shanghai": "2026-12-09 08:00 Asia/Shanghai",
+  "remaining_jobs": "logs/remaining_jobs_day12.json",
+  "day12_footer": "X reads left for this user: 27 of 30 this minute (resets at 2026-12-08T10:10:00.000Z), 982 of 1000 today (resets at 2026-12-09T00:00:00.000Z).",
   "day11_footer": "X reads left for this user: 22 of 30 this minute (resets at 2026-12-08T04:17:00.000Z), 990 of 1000 today (resets at 2026-12-09T00:00:00.000Z).",
   "day10_footer": "X reads left for this user: 25 of 30 this minute (resets at 2026-12-07T13:53:00.000Z), 830 of 1000 today (resets at 2026-12-08T00:00:00.000Z).",
   "day9_footer": "X reads left for this user: 26 of 30 this minute (resets at 2026-12-07T13:10:00.000Z), 989 of 1000 today (resets at 2026-12-08T00:00:00.000Z).",
@@ -102,29 +106,29 @@
       "profile_post_count_at_first_lookup": 4858
     },
     "silverfang88": {
-      "unique_posts": 19964,
+      "unique_posts": 19967,
       "years_utc": {
         "2021": 137,
         "2022": 1914,
         "2023": 3057,
         "2024": 5475,
         "2025": 6045,
-        "2026": 3336
+        "2026": 3339
       },
       "types": {
-        "reply": 9014,
-        "original": 8488,
-        "quote": 1605,
+        "reply": 9015,
+        "quote": 1606,
+        "original": 8489,
         "repost": 857
       },
       "span_shanghai": [
         "2021-09-13 14:35:07 GMT+8",
-        "2026-12-08 10:01:16 GMT+8"
+        "2026-12-08 17:55:52 GMT+8"
       ],
       "profile_post_count_at_first_lookup": 19982
     },
     "taresky": {
-      "unique_posts": 33366,
+      "unique_posts": 33367,
       "years_utc": {
         "2012": 570,
         "2013": 310,
@@ -140,22 +144,22 @@
         "2023": 5117,
         "2024": 5168,
         "2025": 3794,
-        "2026": 3212
+        "2026": 3213
       },
       "types": {
-        "reply": 18197,
+        "reply": 18198,
         "original": 11447,
         "quote": 2790,
         "repost": 932
       },
       "span_shanghai": [
         "2012-01-31 15:10:24 GMT+8",
-        "2026-12-08 12:11:07 GMT+8"
+        "2026-12-08 12:50:10 GMT+8"
       ],
       "profile_post_count_at_first_lookup": 34003
     },
     "thankUcrypto": {
-      "unique_posts": 8240,
+      "unique_posts": 8242,
       "years_utc": {
         "2016": 1,
         "2021": 9,
@@ -163,26 +167,26 @@
         "2023": 584,
         "2024": 877,
         "2025": 4779,
-        "2026": 1819
+        "2026": 1821
       },
       "types": {
-        "original": 3430,
-        "reply": 3994,
+        "reply": 3995,
+        "original": 3431,
         "quote": 747,
         "repost": 69
       },
       "span_shanghai": [
         "2016-03-05 16:51:53 GMT+8",
-        "2026-12-07 22:12:44 GMT+8"
+        "2026-12-08 16:11:59 GMT+8"
       ],
       "profile_post_count_at_first_lookup": 8097
     }
   },
   "types": {
-    "original": 26012,
-    "quote": 6699,
+    "original": 26014,
+    "quote": 6700,
     "repost": 2470,
-    "reply": 35086
+    "reply": 35089
   },
   "open_work_after_reset": {
     "open_dated": [],
@@ -272,7 +276,7 @@
       "deferred_timeline_recent": 0,
       "actionable_pending": 0,
       "blocked_sf_2026_11": 1,
-      "exhausted": 600,
+      "exhausted": 610,
       "pagination_stalled": 3,
       "not_proven_exhausted": 0,
       "no_job_calendar_windows": 0,

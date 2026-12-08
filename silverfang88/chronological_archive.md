@@ -1,7 +1,10 @@
 # @silverfang88 chronological index
 
-19964 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+19967 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2130239934007304294` | 2026-12-08 17:55:52 GMT+8 | reply | https://x.com/silverfang88/status/2130239934007304294 | @alpacacheeze 这种只能本地买
+- `2130232514853953611` | 2026-12-08 17:26:24 GMT+8 | quote | https://x.com/silverfang88/status/2130232514853953611 | 已经开始用OKX新功能 定投xQQQ 在交易-策略&跟单里面 还能定投黄金和ETF 还有很多人AI捏的策略 我看其实比很多基金还有意思了😂  个人判断美股不会走2022年的剧本 黄金已经开始抢跑了  最晚就是明年Q1财报季 盈利下修的鬼故事应验后见底 最快其实已经二次探底结束了 明天凌晨是个大日子 又是一个不眠夜  交
+- `2130227306153341101` | 2026-12-08 17:05:42 GMT+8 | original | https://x.com/silverfang88/status/2130227306153341101 | 在海外旅行生活 我的后备箱或者包里 永远要么放着高尔夫7号铁杆 要么就是当地买把水果刀带着 人若犯我 我必犯人 绝对重拳出击👊
 - `2130120493969940664` | 2026-12-08 10:01:16 GMT+8 | reply | https://x.com/silverfang88/status/2130120493969940664 | @GL4EDpMVeOACpR0 体量不大 可能是以此逻辑做个交易
 - `2130118150276661495` | 2026-12-08 09:51:57 GMT+8 | original | https://x.com/silverfang88/status/2130118150276661495 | 黄金这几天 是在今天美联储决议之前开始涨的 提前交易加息暂缓？  今天真是大日子了 多少的波动都是为了今天….
 - `2130114124273377502` | 2026-12-08 09:35:57 GMT+8 | quote | https://x.com/silverfang88/status/2130114124273377502 | 价值投资😂 A股只适合价值投资？ https://t.co/otWicjye1L https://t.co/A1zbBtyIiv

@@ -1,6 +1,6 @@
-# Package readme — x-research-day11-final
+# Package readme — x-research-day12-final
 
-**8 Dec 2026, Asia/Shanghai (GMT+8).** Day11 snapshot on the open pull request. 70,267 unique posts. Still explicitly partial. The increment `day11-inc-2026-12-07T1306-to-2026-12-08T0415` is exhausted. Deferred timeline-recent cursors stay exhausted. The silverfang88 `2026-11` parent was not opened. Remaining jobs: `logs/remaining_jobs_day11.json`.
+**8 Dec 2026, Asia/Shanghai (GMT+8).** Day12 snapshot on the open pull request. 70,273 unique posts. Still explicitly partial. The increment `day12-inc-2026-12-08T0415-to-2026-12-08T1008` is exhausted. Deferred timeline-recent cursors stay exhausted. The silverfang88 `2026-11` parent was not opened. Remaining jobs: `logs/remaining_jobs_day12.json`.
 
 The original day8 package note follows.
 

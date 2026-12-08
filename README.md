@@ -1,19 +1,19 @@
-# Five-account public X archive — day11 package, explicitly partial
+# Five-account public X archive — day12 package, explicitly partial
 
-**8 Dec 2026, Asia/Shanghai (GMT+8).** 70,267 unique posts after 10 ingested day-11 collection calls, stopped because the day-11 forward increment finished (not a 75-read reserve; last footer 990 of 1000 daily reads remaining, usable 915). Reset: 2026-12-09 08:00 Asia/Shanghai. Day10 had 70,248 posts; day11 adds 19 (silverfang88 +4, iiiinvest +1, alexandr_wang +4, taresky +7, thankUcrypto +3). All 19 came from the exhausted increment `day11-inc-2026-12-07T1306-to-2026-12-08T0415` (`2026-12-07T13:06:00Z` through `2026-12-08T04:15:00Z`).
+**8 Dec 2026, Asia/Shanghai (GMT+8).** 70,273 unique posts after 8 ingested day-12 collection calls, stopped because the day-12 forward increment finished (not a 75-read reserve; last footer 982 of 1000 daily reads remaining, usable 907). Reset: 2026-12-09 08:00 Asia/Shanghai. Day11 had 70,267 posts; day12 adds 6 (silverfang88 +3, iiiinvest +0, alexandr_wang +0, taresky +1, thankUcrypto +2). All 6 came from the exhausted increment `day12-inc-2026-12-08T0415-to-2026-12-08T1008` (`2026-12-08T04:15:00Z` through `2026-12-08T10:08:00Z`).
 
-Stored now: silverfang88 19,964; iiiinvest 4,917; alexandr_wang 3,780; taresky 33,366; thankUcrypto 8,240. Profile `post_count` is not a missing-post census.
+Stored now: silverfang88 19,967; iiiinvest 4,917; alexandr_wang 3,780; taresky 33,367; thankUcrypto 8,242. Profile `post_count` is not a missing-post census.
 
 This is still explicitly partial. No complete-history claim. @alexandr_wang is an operator, not a presumed trader.
 
 ## Still not walked
 
-- No deferred timeline-recent cursors remain. Both were exhausted on day 10.
+- No deferred timeline-recent cursors remain. Both stay exhausted.
 - Silverfang88 parent `2026-11` was not opened. Exhausted splits `2026-11-01to08` and `2026-11-08to25` already cover it. No proven hole.
 - Stalled parent tokens must not be reused.
 - Wang `2012-2014` stays exhausted. 17 pre-creation Wang month labels stay excluded and are not missing posts.
 
-Exact state: `logs/remaining_jobs_day11.json`.
+Exact state: `logs/remaining_jobs_day12.json`.
 
 - [PACKAGE_README.md](PACKAGE_README.md) — how to extract the ZIP / split parts
 - [METHODOLOGY.md](METHODOLOGY.md)
@@ -22,7 +22,7 @@ Exact state: `logs/remaining_jobs_day11.json`.
 - [FINANCE_SKILLS_COMPARISON.md](FINANCE_SKILLS_COMPARISON.md) — skill docs, not executed
 - Each `analysis.md`
 
-Day11 full zip (not stored in git): 62,466,084 bytes, SHA-256 `1e0b2c5de9bca37768abc78a3fc3dac3766a26f27307f3523c7d6c5ccbbab6e4`. Parts: part01 24,999,750 `62806c29e5598cd693a87cc88b2777bc869ac7732d17e08a664053242dae4ccf`; part02 24,999,300 `fe37d7ce90e0e53143895bc4d1cb85eff8bf8f191998d8dadcd0cfb0b4db3aa1`; part03 12,467,078 `a5d129123e603c063ffd3e2f6c4ea4d011057ebca8fe046d2ddb3d4a5a7ca935`.
+Day12 full zip (not stored in git): 62,533,791 bytes, SHA-256 `6ba6340a478f03033d3742efc7766bf9238b1673fe0090c04f5c9cb4d721468c`. Parts: part01 24,998,491 `a845a2297fd6c627e0e8086a32d429e987d0c1745d81be0a61890b74fee9ba64`; part02 24,998,699 `76d5ec5bc1afe271f562c5e1332d0f9ade9d6a7f3f1c7e87e92406459837ae3c`; part03 12,536,645 `61464f3089c3468d79fa5ca6bf75345825c0a14be62d5a6f7a0b164901515f1e`.
 
 The original day8 README text follows as a historical snapshot.
 

@@ -112,3 +112,7 @@ Deferred `7140…` tokens are **`get_users_posts` pagination_tokens** (user id +
 ## Day-11 note (8 Dec 2026, Asia/Shanghai)
 
 Five-handle forward search_posts_all window `day11-inc-2026-12-07T1306-to-2026-12-08T0415` (start 2026-12-07T13:06:00Z, end 2026-12-08T04:15:00Z / 12:15 Asia/Shanghai). One-second inclusive overlap with exhausted day9-inc end; dedup drops repeats. Day-10 was deferred-cursor only (no forward window). Short pages with next_token were followed to true empty terminals. Stopped because the planned increment finished (last live footer daily 990 / usable 915), not the 75-read reserve. Prior day-10/day-9 finals left immutable.
+
+## Day-12 note (8 Dec 2026, Asia/Shanghai)
+
+Five-handle forward search_posts_all window `day12-inc-2026-12-08T0415-to-2026-12-08T1008` (start 2026-12-08T04:15:00Z / 12:15 Asia/Shanghai, end 2026-12-08T10:08:00Z / 18:08 Asia/Shanghai). One-second inclusive overlap with exhausted day11-inc end; dedup drops repeats. 8 public shared `x` calls: iiiinvest and alexandr_wang returned an empty first page with no next_token (exhausted, +0); silverfang88, taresky and thankUcrypto returned short first pages with a next_token, and each second page was empty with no next_token (exhausted). Added 6 unique posts (silverfang88 +3, taresky +1, thankUcrypto +2); archive total 70,273. Stopped because the planned increment finished (last live footer daily 982 / usable 907), not the 75-read reserve. SF 2026-11 parent not opened; stalled parent tokens not reused. Prior day-11 and earlier finals left immutable.

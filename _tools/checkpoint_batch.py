@@ -18,8 +18,8 @@ STALL_FIXED = [
     {"handle":"iiiinvest","label":"2026-08","token":"b26v89c19zqg8o3juezgp0sqjwdnag097te7ltdd0hzlp"},
     {"handle":"iiiinvest","label":"2026-08","token":"b26v89c19zqg8o3juezgoudctnrq3quemi6wf56f1d5dp"},
 ]
-PACKAGED = 70248  # immutable day10-final unique total
-BASE_CALLS_BEFORE_DATA_CHUNK = 3877  # expand_jobs calls_this_pass at day10 close; day11 chunk starts at 0
+PACKAGED = 70267  # immutable day11-final unique total
+BASE_CALLS_BEFORE_DATA_CHUNK = 3887  # expand_jobs calls_this_pass at day11 close; day12 chunk starts at 0
 
 def main():
     ap = argparse.ArgumentParser()
@@ -121,7 +121,7 @@ def main():
     ckpt = {
         "written_at_shanghai": now_sh,
         "written_at_utc": datetime.now(timezone.utc).isoformat(),
-        "pass": "data-collection-day11-2026-12-08",
+        "pass": "data-collection-day12-2026-12-08",
         "stop_reason": "in_progress",
         "authoritative_footer": last,
         "daily_remaining": daily,

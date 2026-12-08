@@ -2,7 +2,7 @@
   "started_at_utc": "2026-11-24T11:15:10Z",
   "strategy": "Fresh monthly search_posts_all windows, paginate each until no next_token. Dedup into existing JSONL. Do not modify firstpass.zip. Leave ~75 daily-read reserve.",
   "max_results": 25,
-  "calls_this_pass": 3887,
+  "calls_this_pass": 3895,
   "jobs": [
     {
       "handle": "silverfang88",
@@ -16590,6 +16590,146 @@
         null,
         null
       ]
+    },
+    {
+      "handle": "silverfang88",
+      "user_id": "1435990322702520320",
+      "label": "day12-inc-2026-12-08T0415-to-2026-12-08T1008",
+      "query": "from:silverfang88",
+      "start_time": "2026-12-08T04:15:00Z",
+      "end_time": "2026-12-08T10:08:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 3,
+      "posts_added": 3,
+      "note": "Day-12 forward increment; 1-second inclusive overlap with exhausted day11-inc ending 2026-12-08T04:15:00Z; dedup drops repeats. Do not reopen day11-inc, day9-inc, day10 cursors, SF 2026-11 parent, or stalled parents.",
+      "last_input_token": "b26v89c19zqg8o3juzrv3y4mdwg8zaxkxtxd18xerlbi5",
+      "last_request": {
+        "query": "from:silverfang88",
+        "start_time": "2026-12-08T04:15:00Z",
+        "end_time": "2026-12-08T10:08:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juzrv3y4mdwg8zaxkxtxd18xerlbi5",
+        "window_label": "day12-inc-2026-12-08T0415-to-2026-12-08T1008"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "iiiinvest",
+      "user_id": "1589763597705437184",
+      "label": "day12-inc-2026-12-08T0415-to-2026-12-08T1008",
+      "query": "from:iiiinvest",
+      "start_time": "2026-12-08T04:15:00Z",
+      "end_time": "2026-12-08T10:08:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 1,
+      "posts_returned": 0,
+      "posts_added": 0,
+      "note": "Day-12 forward increment; 1-second inclusive overlap with exhausted day11-inc ending 2026-12-08T04:15:00Z; dedup drops repeats. Do not reopen day11-inc, day9-inc, day10 cursors, SF 2026-11 parent, or stalled parents.",
+      "last_input_token": null,
+      "last_request": {
+        "query": "from:iiiinvest",
+        "start_time": "2026-12-08T04:15:00Z",
+        "end_time": "2026-12-08T10:08:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": null,
+        "window_label": "day12-inc-2026-12-08T0415-to-2026-12-08T1008"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "alexandr_wang",
+      "user_id": "615818451",
+      "label": "day12-inc-2026-12-08T0415-to-2026-12-08T1008",
+      "query": "from:alexandr_wang",
+      "start_time": "2026-12-08T04:15:00Z",
+      "end_time": "2026-12-08T10:08:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 1,
+      "posts_returned": 0,
+      "posts_added": 0,
+      "note": "Day-12 forward increment; 1-second inclusive overlap with exhausted day11-inc ending 2026-12-08T04:15:00Z; dedup drops repeats. Do not reopen day11-inc, day9-inc, day10 cursors, SF 2026-11 parent, or stalled parents.",
+      "last_input_token": null,
+      "last_request": {
+        "query": "from:alexandr_wang",
+        "start_time": "2026-12-08T04:15:00Z",
+        "end_time": "2026-12-08T10:08:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": null,
+        "window_label": "day12-inc-2026-12-08T0415-to-2026-12-08T1008"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "day12-inc-2026-12-08T0415-to-2026-12-08T1008",
+      "query": "from:taresky",
+      "start_time": "2026-12-08T04:15:00Z",
+      "end_time": "2026-12-08T10:08:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 1,
+      "posts_added": 1,
+      "note": "Day-12 forward increment; 1-second inclusive overlap with exhausted day11-inc ending 2026-12-08T04:15:00Z; dedup drops repeats. Do not reopen day11-inc, day9-inc, day10 cursors, SF 2026-11 parent, or stalled parents.",
+      "last_input_token": "b26v89c19zqg8o3juzrv3w1386uxvou07e5htwwat7tz1",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2026-12-08T04:15:00Z",
+        "end_time": "2026-12-08T10:08:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juzrv3w1386uxvou07e5htwwat7tz1",
+        "window_label": "day12-inc-2026-12-08T0415-to-2026-12-08T1008"
+      },
+      "last_span": [
+        null,
+        null
+      ]
+    },
+    {
+      "handle": "thankUcrypto",
+      "user_id": "705564530936418304",
+      "label": "day12-inc-2026-12-08T0415-to-2026-12-08T1008",
+      "query": "from:thankUcrypto",
+      "start_time": "2026-12-08T04:15:00Z",
+      "end_time": "2026-12-08T10:08:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 2,
+      "posts_added": 2,
+      "note": "Day-12 forward increment; 1-second inclusive overlap with exhausted day11-inc ending 2026-12-08T04:15:00Z; dedup drops repeats. Do not reopen day11-inc, day9-inc, day10 cursors, SF 2026-11 parent, or stalled parents.",
+      "last_input_token": "b26v89c19zqg8o3juzrv3w13hbvoj0se2dpl7whn34xa5",
+      "last_request": {
+        "query": "from:thankUcrypto",
+        "start_time": "2026-12-08T04:15:00Z",
+        "end_time": "2026-12-08T10:08:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juzrv3w13hbvoj0se2dpl7whn34xa5",
+        "window_label": "day12-inc-2026-12-08T0415-to-2026-12-08T1008"
+      },
+      "last_span": [
+        null,
+        null
+      ]
     }
   ],
   "note": "Probe with max_results=100 still returned 23 of a window that had a next_token, consistent with a ~25/page cap. Using 25.",
@@ -16602,6 +16742,7 @@
     "2026-11-24 continuation: added silverfang88 2026-11-08to25 so the pending full 2026-11 window is not opened (would overlap 2026-11-01to08).",
     "2026-11-24 continuation: silverfang88 2026-07 and iiiinvest 2026-08 pagination_stalled (output token = input token on a duplicate page). Tokens not reused; earlier subwindows added.",
     "2026-12-07 day10: exhausted deferred timeline-recent via get_users_posts — taresky 128 pages (+15 unique vs day9), thankUcrypto 31 pages (+0). SF 2026-11 parent still not opened (Nov1–30 daily coverage verified).",
-    "2026-12-08 day11: exhausted forward increment day11-inc-2026-12-07T1306-to-2026-12-08T0415 for all five handles (+19 unique). SF 2026-11 parent still not opened."
+    "2026-12-08 day11: exhausted forward increment day11-inc-2026-12-07T1306-to-2026-12-08T0415 for all five handles (+19 unique). SF 2026-11 parent still not opened.",
+    "2026-12-08 day12: exhausted forward increment day12-inc-2026-12-08T0415-to-2026-12-08T1008 for all five handles (+6 unique: SF +3, III +0, Wang +0, tar +1, tha +2). 8 calls. SF 2026-11 parent still not opened."
   ]
 }

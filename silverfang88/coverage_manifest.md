@@ -1,10 +1,10 @@
-# @silverfang88 coverage — day11 forward-increment close
+# @silverfang88 coverage — day12 forward-increment close
 
-Written 2026-12-08T12:17:04.422990+08:00 (Asia/Shanghai). **Explicitly partial.** 19,964 unique posts. Profile lookup lifetime count 19,982 is not a missing-count proof. Profile not refreshed on day3–day11.
+Written 2026-12-08T18:10:36.279626+08:00 (Asia/Shanghai). **Explicitly partial.** 19,967 unique posts. Profile lookup lifetime count 19,982 is not a missing-count proof. Profile not refreshed on day3–day12.
 
-Stored span: 2021-09-13 14:35:07 GMT+8 → 2026-12-08 10:01:16 GMT+8.
+Stored span: 2021-09-13 14:35:07 GMT+8 → 2026-12-08 17:55:52 GMT+8.
 
-Types: {'reply': 9014, 'original': 8488, 'quote': 1605, 'repost': 857}.
+Types: {'reply': 9015, 'quote': 1606, 'original': 8489, 'repost': 857}.
 
 ## UTC year indexes
 
@@ -15,7 +15,7 @@ Types: {'reply': 9014, 'original': 8488, 'quote': 1605, 'repost': 857}.
 | 2023 | 3057 | [full text](archives/2023.md) |
 | 2024 | 5475 | [full text](archives/2024.md) |
 | 2025 | 6045 | [full text](archives/2025.md) |
-| 2026 | 3336 | [full text](archives/2026.md) |
+| 2026 | 3339 | [full text](archives/2026.md) |
 
 ## Exact open / blocked / deferred / stalled windows
 
@@ -29,10 +29,10 @@ Pending labels: 2026-11.
 
 ## Notes
 
-- Explicitly partial. Day11 finished five-handle forward increment day11-inc-2026-12-07T1306-to-2026-12-08T0415 on 2026-12-08 midday Asia/Shanghai (not a 75-read reserve stop; last footer daily 990 / usable 915).
+- Explicitly partial. Day12 finished five-handle forward increment day12-inc-2026-12-08T0415-to-2026-12-08T1008 on 2026-12-08 evening Asia/Shanghai (not a 75-read reserve stop; last footer daily 982 / usable 907).
 - Profile lookup lifetime counts are not missing-count proofs. Profiles were not refreshed on day3 or day4.
-- Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day11 packaging. Day-3 through day-10 findings in analysis.md are retained; day-11 addenda cover only newly collected material.
+- Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day12 packaging. Day-3 through day-11 findings in analysis.md are retained; day-12 addenda cover only newly collected material.
 - Never reuse stalled parents 2023-09 or 2026-07. Never open the blocked pending 2026-11 window. Incremental day4-inc-2026-11-25T0035to2359 was exhausted (+9 posts). Other previously walked monthly jobs remain exhausted.
 
-Machine-readable companion: `coverage_manifest.json`. Remaining-job authority: `../logs/remaining_jobs_day11.json`.
+Machine-readable companion: `coverage_manifest.json`. Remaining-job authority: `../logs/remaining_jobs_day12.json`.
 

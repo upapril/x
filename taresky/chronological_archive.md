@@ -1,7 +1,8 @@
 # @taresky chronological index
 
-33366 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+33367 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2130163002301383029` | 2026-12-08 12:50:10 GMT+8 | reply | https://x.com/taresky/status/2130163002301383029 | @riverleaf88 自建节点加速作用如何呢？（虽然都是国外在用，没有连国内设备）
 - `2130153171708465629` | 2026-12-08 12:11:07 GMT+8 | reply | https://x.com/taresky/status/2130153171708465629 | @zk7hao 默认都是多方 review 了，我觉得差异不大。
 - `2130137090528870735` | 2026-12-08 11:07:13 GMT+8 | reply | https://x.com/taresky/status/2130137090528870735 | @yanngxi cli
 - `2130130000724869257` | 2026-12-08 10:39:02 GMT+8 | original | https://x.com/taresky/status/2130130000724869257 | #AI   202612 目前的 AI 订阅：  1. agy 100u，主力编程。 2. claude 20u *3，通过 rex 给 agy 协作 review。 3. chatgpt 20u *1，日常杂项，操作电脑、浏览器。 4. grok，X+ 附赠，邮件、日历、购物、X API、记账。  费用越来越少了 🤗

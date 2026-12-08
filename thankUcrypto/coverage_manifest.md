@@ -1,10 +1,10 @@
-# @thankUcrypto coverage — day11 forward-increment close
+# @thankUcrypto coverage — day12 forward-increment close
 
-Written 2026-12-08T12:17:04.422990+08:00 (Asia/Shanghai). **Explicitly partial.** 8,240 unique posts. Profile lookup lifetime count 8,097 is not a missing-count proof. Profile not refreshed on day3–day11.
+Written 2026-12-08T18:10:36.279626+08:00 (Asia/Shanghai). **Explicitly partial.** 8,242 unique posts. Profile lookup lifetime count 8,097 is not a missing-count proof. Profile not refreshed on day3–day12.
 
-Stored span: 2016-03-05 16:51:53 GMT+8 → 2026-12-07 22:12:44 GMT+8.
+Stored span: 2016-03-05 16:51:53 GMT+8 → 2026-12-08 16:11:59 GMT+8.
 
-Types: {'original': 3430, 'reply': 3994, 'quote': 747, 'repost': 69}.
+Types: {'reply': 3995, 'original': 3431, 'quote': 747, 'repost': 69}.
 
 ## UTC year indexes
 
@@ -16,7 +16,7 @@ Types: {'original': 3430, 'reply': 3994, 'quote': 747, 'repost': 69}.
 | 2023 | 584 | [full text](archives/2023.md) |
 | 2024 | 877 | [full text](archives/2024.md) |
 | 2025 | 4779 | [full text](archives/2025.md) |
-| 2026 | 1819 | [full text](archives/2026.md) |
+| 2026 | 1821 | [full text](archives/2026.md) |
 
 ## Exact open / blocked / deferred / stalled windows
 
@@ -26,10 +26,10 @@ Types: {'original': 3430, 'reply': 3994, 'quote': 747, 'repost': 69}.
 
 ## Notes
 
-- Explicitly partial. Day11 finished five-handle forward increment day11-inc-2026-12-07T1306-to-2026-12-08T0415 on 2026-12-08 midday Asia/Shanghai (not a 75-read reserve stop; last footer daily 990 / usable 915).
+- Explicitly partial. Day12 finished five-handle forward increment day12-inc-2026-12-08T0415-to-2026-12-08T1008 on 2026-12-08 evening Asia/Shanghai (not a 75-read reserve stop; last footer daily 982 / usable 907).
 - Profile lookup lifetime counts are not missing-count proofs. Profiles were not refreshed on day3 or day4.
-- Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day11 packaging. Day-3 through day-10 findings in analysis.md are retained; day-11 addenda cover only newly collected material.
+- Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day12 packaging. Day-3 through day-11 findings in analysis.md are retained; day-12 addenda cover only newly collected material.
 - thankUcrypto has 0 remaining unattempted calendar windows. Walked 2016-03 through 2022-11 (and already-exhausted 2018-12, 2022-12, 2016-12, 2016-11) are closed. Do not invent 2016-02, 2016-01, 2015 months, or 2019-01. The timeline-recent cursor is exhausted (31 pages, true terminal empty page / no next_token; +0 new uniques beyond day1 page1). Incremental day4-inc-2026-11-25T0035to2359 was exhausted (+31 posts).
 
-Machine-readable companion: `coverage_manifest.json`. Remaining-job authority: `../logs/remaining_jobs_day11.json`.
+Machine-readable companion: `coverage_manifest.json`. Remaining-job authority: `../logs/remaining_jobs_day12.json`.
 

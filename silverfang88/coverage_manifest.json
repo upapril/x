@@ -1,9 +1,9 @@
 {
   "handle": "silverfang88",
   "user_id": "1435990322702520320",
-  "packaged_at_shanghai": "2026-12-08T12:17:04.422990+08:00",
+  "packaged_at_shanghai": "2026-12-08T18:10:36.279626+08:00",
   "claim_all_tweets": false,
-  "unique_posts_stored": 19964,
+  "unique_posts_stored": 19967,
   "profile_post_count_at_first_lookup": 19982,
   "profile_not_refetched_day2": true,
   "profile_not_refetched_day3": true,
@@ -13,14 +13,15 @@
   "profile_not_refetched_day7": true,
   "profile_not_refetched_day8": true,
   "profile_not_refetched_day11": true,
+  "profile_not_refetched_day12": true,
   "post_count_is_not_a_missing_count_proof": true,
   "span_utc": [
     "2021-09-13T06:35:07.000Z",
-    "2026-12-08T02:01:16.000Z"
+    "2026-12-08T09:55:52.000Z"
   ],
   "span_shanghai": [
     "2021-09-13 14:35:07 GMT+8",
-    "2026-12-08 10:01:16 GMT+8"
+    "2026-12-08 17:55:52 GMT+8"
   ],
   "years_utc": {
     "2021": 137,
@@ -28,12 +29,12 @@
     "2023": 3057,
     "2024": 5475,
     "2025": 6045,
-    "2026": 3336
+    "2026": 3339
   },
   "types": {
-    "reply": 9014,
-    "original": 8488,
-    "quote": 1605,
+    "reply": 9015,
+    "quote": 1606,
+    "original": 8489,
     "repost": 857
   },
   "earliest": {
@@ -42,12 +43,12 @@
     "created_at_shanghai": "2021-09-13 14:35:07 GMT+8"
   },
   "latest": {
-    "id": "2130120493969940664",
-    "created_at_utc": "2026-12-08T02:01:16.000Z",
-    "created_at_shanghai": "2026-12-08 10:01:16 GMT+8"
+    "id": "2130239934007304294",
+    "created_at_utc": "2026-12-08T09:55:52.000Z",
+    "created_at_shanghai": "2026-12-08 17:55:52 GMT+8"
   },
   "expand_job_status_counts": {
-    "exhausted": 71,
+    "exhausted": 72,
     "pagination_stalled": 2,
     "pending": 1
   },
@@ -1263,9 +1264,7 @@
       "posts_added": 0,
       "last_span": null,
       "last_input_token": null,
-      "note": null,
-      "do_not_open": true,
-      "coverage_conclusion": "Stored posts cover every calendar day 2026-11-01 through 2026-11-30. Exhausted splits cover the parent window. No proven hole. Do not open parent."
+      "note": null
     },
     {
       "handle": "silverfang88",
@@ -1456,6 +1455,25 @@
       ],
       "last_input_token": "b26v89c19zqg8o3juzoz4vil5vjb7bo7yfja4xs84uav1",
       "note": "Day-11 forward increment; 1-second inclusive overlap with exhausted day9-inc ending 2026-12-07T13:06:00Z; dedup drops repeats. Day-10 was deferred-cursor only. Do not reopen day9-inc, day10 cursors, SF 2026-11 parent, or stalled parents."
+    },
+    {
+      "handle": "silverfang88",
+      "user_id": "1435990322702520320",
+      "label": "day12-inc-2026-12-08T0415-to-2026-12-08T1008",
+      "query": "from:silverfang88",
+      "start_time": "2026-12-08T04:15:00Z",
+      "end_time": "2026-12-08T10:08:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 3,
+      "posts_added": 3,
+      "last_span": [
+        null,
+        null
+      ],
+      "last_input_token": "b26v89c19zqg8o3juzrv3y4mdwg8zaxkxtxd18xerlbi5",
+      "note": "Day-12 forward increment; 1-second inclusive overlap with exhausted day11-inc ending 2026-12-08T04:15:00Z; dedup drops repeats. Do not reopen day11-inc, day9-inc, day10 cursors, SF 2026-11 parent, or stalled parents."
     }
   ],
   "open_or_blocked_windows": [
@@ -1521,19 +1539,20 @@
   ],
   "calendar_windows_with_no_job_yet": [],
   "coverage_notes": [
-    "Explicitly partial. Day11 finished five-handle forward increment day11-inc-2026-12-07T1306-to-2026-12-08T0415 on 2026-12-08 midday Asia/Shanghai (not a 75-read reserve stop; last footer daily 990 / usable 915).",
+    "Explicitly partial. Day12 finished five-handle forward increment day12-inc-2026-12-08T0415-to-2026-12-08T1008 on 2026-12-08 evening Asia/Shanghai (not a 75-read reserve stop; last footer daily 982 / usable 907).",
     "Profile lookup lifetime counts are not missing-count proofs. Profiles were not refreshed on day3 or day4.",
-    "Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day11 packaging. Day-3 through day-10 findings in analysis.md are retained; day-11 addenda cover only newly collected material.",
+    "Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day12 packaging. Day-3 through day-11 findings in analysis.md are retained; day-12 addenda cover only newly collected material.",
     "Never reuse stalled parents 2023-09 or 2026-07. Never open the blocked pending 2026-11 window. Incremental day4-inc-2026-11-25T0035to2359 was exhausted (+9 posts). Other previously walked monthly jobs remain exhausted."
   ],
-  "stopping_reason": "day11_increment_finished",
-  "last_collection_footer": "X reads left for this user: 22 of 30 this minute (resets at 2026-12-08T04:17:00.000Z), 990 of 1000 today (resets at 2026-12-09T00:00:00.000Z).",
+  "stopping_reason": "day12_increment_finished",
+  "last_collection_footer": "X reads left for this user: 27 of 30 this minute (resets at 2026-12-08T10:10:00.000Z), 982 of 1000 today (resets at 2026-12-09T00:00:00.000Z).",
   "day3_added_vs_day2": 6986,
   "day4_added_vs_day3": 9,
   "day5_added_vs_day4": 0,
   "day6_added_vs_day5": 36,
   "day7_added_vs_day6": 52,
   "day8_added_vs_day7": 1,
+  "day12_added_vs_day11": 3,
   "day11_added_vs_day10": 4,
   "day10_added_vs_day9": 0,
   "day9_added_vs_day8": 14
