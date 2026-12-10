@@ -1,0 +1,1911 @@
+{
+  "collected_at_utc": "2026-12-10T23:53:35Z",
+  "collected_at_shanghai": "2026-12-11T07:53:35+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "/workspace/x-research/logs/day13_raw_taresky_p1.json",
+  "request": {
+    "query": "from:taresky",
+    "start_time": "2026-12-08T10:08:00Z",
+    "end_time": "2026-12-10T23:52:00Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": null,
+    "window_label": "day13-inc-2026-12-08T1008-to-2026-12-10T2352"
+  },
+  "data": [
+    {
+      "author_id": "368245720",
+      "conversation_id": "2131169084058583244",
+      "created_at": "2026-12-10T23:27:59.000Z",
+      "edit_history_tweet_ids": [
+        "2131169084058583244"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/haiou1850962/s…",
+            "end": 39,
+            "expanded_url": "https://twitter.com/haiou1850962/status/2130674376765018356",
+            "start": 16,
+            "url": "https://t.co/z8I3slMhAb"
+          }
+        ]
+      },
+      "id": "2131169084058583244",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 955,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2130674376765018356",
+          "type": "quoted"
+        }
+      ],
+      "text": "好像只有德国人享受全球美誉了。 https://t.co/z8I3slMhAb",
+      "url": "https://x.com/taresky/status/2131169084058583244"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2130968729404219879",
+      "created_at": "2026-12-10T15:19:02.000Z",
+      "edit_history_tweet_ids": [
+        "2131046036668125453"
+      ],
+      "id": "2131046036668125453",
+      "in_reply_to_user_id": "368245720",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1132,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2130968729404219879",
+          "type": "replied_to"
+        }
+      ],
+      "text": "感受到为什么说 iCloud 就是一坨屎了。",
+      "url": "https://x.com/taresky/status/2131046036668125453"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2130971121965060536",
+      "created_at": "2026-12-10T10:34:35.000Z",
+      "edit_history_tweet_ids": [
+        "2130974449977716864"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "22938360",
+            "start": 0,
+            "username": "kevinzhow"
+          }
+        ]
+      },
+      "id": "2130974449977716864",
+      "in_reply_to_user_id": "22938360",
+      "lang": "ja",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 1015,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2130971121965060536",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@kevinzhow 男人故事😁",
+      "url": "https://x.com/taresky/status/2130974449977716864"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2130938175279493215",
+      "created_at": "2026-12-10T10:23:09.000Z",
+      "edit_history_tweet_ids": [
+        "2130971574107082803"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "1614648754996670464",
+            "start": 0,
+            "username": "GoldenSoil88"
+          }
+        ]
+      },
+      "id": "2130971574107082803",
+      "in_reply_to_user_id": "1614648754996670464",
+      "lang": "ja",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 202,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2130952654620881247",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@GoldenSoil88 外地人的意思，WD。",
+      "url": "https://x.com/taresky/status/2130971574107082803"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2130968729404219879",
+      "created_at": "2026-12-10T10:11:51.000Z",
+      "edit_history_tweet_ids": [
+        "2130968729404219879"
+      ],
+      "id": "2130968729404219879",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4105,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 0
+      },
+      "text": "macOS 最近浏览 iCloud 里的文件巨慢巨卡（比如 iCloud 桌面和文稿），你们有遇到类似问题吗？",
+      "url": "https://x.com/taresky/status/2130968729404219879"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2130962336647455172",
+      "created_at": "2026-12-10T09:46:27.000Z",
+      "edit_history_tweet_ids": [
+        "2130962336647455172"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "779201879913803776",
+            "start": 3,
+            "username": "0xTodd"
+          }
+        ]
+      },
+      "id": "2130962336647455172",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 202,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 4
+      },
+      "referenced_tweets": [
+        {
+          "id": "2130651762520740284",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @0xTodd: 尽管我心里早有准备，但今天得知麻枝准去世，依然感到难受。\n\n他企划的《Clannad》堪称改变我一生的二次元作品。\n\n说起来有些矫情，它改变了我对“幸福”这件事的定义。\n\n当然，除了三部曲，AB! 和 SP 也都很不错。\n\n很长时间里，我最大的梦想就是成…",
+      "url": "https://x.com/taresky/status/2130962336647455172"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2130938439097086322",
+      "created_at": "2026-12-10T08:11:29.000Z",
+      "edit_history_tweet_ids": [
+        "2130938439097086322"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/missuo/status/…",
+            "end": 26,
+            "expanded_url": "https://twitter.com/missuo/status/2130928032210886917",
+            "start": 3,
+            "url": "https://t.co/vv4pTcu0sJ"
+          }
+        ]
+      },
+      "id": "2130938439097086322",
+      "lang": "ja",
+      "public_metrics": {
+        "bookmark_count": 6,
+        "impression_count": 3560,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2130928032210886917",
+          "type": "quoted"
+        }
+      ],
+      "text": "好耶 https://t.co/vv4pTcu0sJ",
+      "url": "https://x.com/taresky/status/2130938439097086322"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2130938175279493215",
+      "created_at": "2026-12-10T08:10:26.000Z",
+      "edit_history_tweet_ids": [
+        "2130938175279493215"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 3,
+            "start": 0,
+            "tag": "移民"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "x.com/taresky/status…",
+            "end": 163,
+            "expanded_url": "https://twitter.com/taresky/status/2129785462994935810",
+            "start": 140,
+            "url": "https://t.co/ToCR8olffj"
+          }
+        ]
+      },
+      "id": "2130938175279493215",
+      "lang": "zh",
+      "note_tweet": {
+        "entities": {
+          "hashtags": [
+            {
+              "end": 3,
+              "start": 0,
+              "tag": "移民"
+            }
+          ]
+        },
+        "text": "#移民 \n\n某种程度上，我赞同中国和日本对待穆斯林跟黑人的方式。\n\n所以，我这个做了一辈子硬盘的人，如果遭受到什么本地人歧视，也属正常。正常说的是，我预测可能出现，并且理解这种现状的原因。\n\n理解，不代表接受，我会以暴制暴对待所有对我不友好的个体。\n\n英文里面 personal 这个词很精准，我想一下中文叫私人恩怨比较合适。\n\n一切针对群体性的标签，我完全不在意。比如说中国人没素质，或者说江西人骗子很多，那关我屁事。\n\n但如果由于谁的偏见，冒犯到了我本人，这件事就是私人恩怨，那我会按私人恩怨的方式去处理。\n\n我看过在上海很多外地人被歧视，但这些事情没有落到我头上。有一些原因是，我也不怕落在我头上，以前我是光脚的不怕穿鞋的。\n\n后来穿了鞋，那我就会自己走了。\n\n比如我理解整个中国社会对狗的不友好，这里面，懒政、立法、狗主人的素质、心理变态的数量都有关系。\n\n我能做的，最省力的事情，就是离开那个社会，选一个对我和对我的狗都舒服的社会。\n\n上次推文里面，有人 diss 觉得我一个移民日本的有什么资格说美国不好。那会顺手拉黑了，找不到原文，中国人都懂这种比族的感觉。\n\n且不说你是去打工的，我是来养老的咱们需求不一样。就是说，全世界各个适合老中移民的地方，其实都站满了老中。老中是很聪明的，知道用脚投票。\n\n和这位喜欢玩鄙视链的推友不一样，我觉得哪都不行，表面上是地球不行，实际上是人类不行。\n\n等日本的秩序美、素质高被经济拖垮了之后，我就再回中国养老，那个时候估计人均素质也提高了一点。或者多赚点钱去法家新加坡试试。\n\n一点硬盘经验就是：不要怕、可以躲、边走边看。"
+      },
+      "public_metrics": {
+        "bookmark_count": 21,
+        "impression_count": 9445,
+        "like_count": 58,
+        "quote_count": 1,
+        "reply_count": 4,
+        "retweet_count": 3
+      },
+      "referenced_tweets": [
+        {
+          "id": "2129785462994935810",
+          "type": "quoted"
+        }
+      ],
+      "text": "#移民 \n\n某种程度上，我赞同中国和日本对待穆斯林跟黑人的方式。\n\n所以，我这个做了一辈子硬盘的人，如果遭受到什么本地人歧视，也属正常。正常说的是，我预测可能出现，并且理解这种现状的原因。\n\n理解，不代表接受，我会以暴制暴对待所有对我不友好的个体。\n\n英文里面 personal https://t.co/ToCR8olffj",
+      "url": "https://x.com/taresky/status/2130938175279493215"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2130488580187496610",
+      "created_at": "2026-12-10T07:23:17.000Z",
+      "edit_history_tweet_ids": [
+        "2130926309413159201"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "863393726718033922",
+            "start": 0,
+            "username": "JenniferLi2017"
+          }
+        ]
+      },
+      "id": "2130926309413159201",
+      "in_reply_to_user_id": "863393726718033922",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 105,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2130922223401918578",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@JenniferLi2017 现在主要靠要饭。",
+      "url": "https://x.com/taresky/status/2130926309413159201"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2130922150391681284",
+      "created_at": "2026-12-10T07:06:45.000Z",
+      "edit_history_tweet_ids": [
+        "2130922150391681284"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/taresky/status…",
+            "end": 46,
+            "expanded_url": "https://twitter.com/taresky/status/2123876685443670265",
+            "start": 23,
+            "url": "https://t.co/3ZNNhnHhht"
+          }
+        ]
+      },
+      "id": "2130922150391681284",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 4,
+        "impression_count": 4491,
+        "like_count": 5,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2123876685443670265",
+          "type": "quoted"
+        }
+      ],
+      "text": "你看看犹太人的好莱坞，会讨论梁杰财的死亡吗？ https://t.co/3ZNNhnHhht",
+      "url": "https://x.com/taresky/status/2130922150391681284"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2130888984171803071",
+      "created_at": "2026-12-10T04:58:41.000Z",
+      "edit_history_tweet_ids": [
+        "2130889918230724919"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "1390560341227020291",
+            "start": 0,
+            "username": "hongkongdoll"
+          },
+          {
+            "end": 27,
+            "id": "1390560341227020291",
+            "start": 14,
+            "username": "hongkongdoll"
+          }
+        ]
+      },
+      "id": "2130889918230724919",
+      "in_reply_to_user_id": "1390560341227020291",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 7388,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2130888984171803071",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@hongkongdoll @hongkongdoll 这个长尾太长了…",
+      "url": "https://x.com/taresky/status/2130889918230724919"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2130876306825084980",
+      "created_at": "2026-12-10T04:04:35.000Z",
+      "edit_history_tweet_ids": [
+        "2130876306825084980"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/lucksuga/statu…",
+            "end": 34,
+            "expanded_url": "https://twitter.com/lucksuga/status/2130814096065118643",
+            "start": 11,
+            "url": "https://t.co/Y4pZhoxY8e"
+          }
+        ]
+      },
+      "id": "2130876306825084980",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4143,
+        "like_count": 9,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2130814096065118643",
+          "type": "quoted"
+        }
+      ],
+      "text": "没有这种受虐倾向哈。 https://t.co/Y4pZhoxY8e",
+      "url": "https://x.com/taresky/status/2130876306825084980"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2130856489791418714",
+      "created_at": "2026-12-10T03:36:18.000Z",
+      "edit_history_tweet_ids": [
+        "2130869186583003504"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 14,
+            "id": "1283999330295144449",
+            "start": 0,
+            "username": "PermaBondBull"
+          }
+        ]
+      },
+      "id": "2130869186583003504",
+      "in_reply_to_user_id": "1283999330295144449",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1499,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2130868381767356638",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@PermaBondBull 没法推荐，我最后都弃用了。",
+      "url": "https://x.com/taresky/status/2130869186583003504"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2130685906424328427",
+      "created_at": "2026-12-10T03:33:15.000Z",
+      "edit_history_tweet_ids": [
+        "2130868418199081401"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 6,
+            "id": "54083844",
+            "start": 0,
+            "username": "G_Z_Y"
+          }
+        ]
+      },
+      "id": "2130868418199081401",
+      "in_reply_to_user_id": "54083844",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 213,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2130858970990755866",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@G_Z_Y 对我来说是 iOS4 Tweetbot2 这个版本哈哈",
+      "url": "https://x.com/taresky/status/2130868418199081401"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2130868301731631148",
+      "created_at": "2026-12-10T03:32:47.000Z",
+      "edit_history_tweet_ids": [
+        "2130868301731631148"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 3,
+            "start": 0,
+            "tag": "投资"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "x.com/taresky/status…",
+            "end": 126,
+            "expanded_url": "https://twitter.com/taresky/status/1947894971039957488",
+            "start": 103,
+            "url": "https://t.co/nkhCeIL4DW"
+          }
+        ]
+      },
+      "id": "2130868301731631148",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 26,
+        "impression_count": 5850,
+        "like_count": 37,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 2
+      },
+      "referenced_tweets": [
+        {
+          "id": "1947894971039957488",
+          "type": "quoted"
+        }
+      ],
+      "text": "#投资 \n\n为了避免直接谈论智力差距时产生挫败感，我们还会发明很多分支词汇：比如情商、执行力、勤奋、认知等等。\n\n涨脑子最好的方法是去研究那些聪明人到底做了什么，从看不懂到看到鸿沟般的智力差距，悲叹向前。 https://t.co/nkhCeIL4DW",
+      "url": "https://x.com/taresky/status/2130868301731631148"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2130856489791418714",
+      "created_at": "2026-12-10T02:55:08.000Z",
+      "edit_history_tweet_ids": [
+        "2130858828275257795"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 7,
+            "id": "47585796",
+            "start": 0,
+            "username": "jyrnan"
+          }
+        ]
+      },
+      "id": "2130858828275257795",
+      "in_reply_to_user_id": "47585796",
+      "lang": "ja",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1850,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2130858328662421962",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@jyrnan 是的",
+      "url": "https://x.com/taresky/status/2130858828275257795"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2130857322880827495",
+      "created_at": "2026-12-10T02:54:57.000Z",
+      "edit_history_tweet_ids": [
+        "2130858781982724213"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "256559269",
+            "start": 0,
+            "username": "ixiaowenz"
+          }
+        ]
+      },
+      "id": "2130858781982724213",
+      "in_reply_to_user_id": "256559269",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 591,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2130857322880827495",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@ixiaowenz 哈哈哈，尚未变现",
+      "url": "https://x.com/taresky/status/2130858781982724213"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2130856489791418714",
+      "created_at": "2026-12-10T02:45:51.000Z",
+      "edit_history_tweet_ids": [
+        "2130856489791418714"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 3,
+            "start": 0,
+            "tag": "AI"
+          }
+        ]
+      },
+      "id": "2130856489791418714",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 83,
+        "impression_count": 20581,
+        "like_count": 127,
+        "quote_count": 3,
+        "reply_count": 36,
+        "retweet_count": 6
+      },
+      "text": "#AI\n\n在尝试了主流所有 Harness、模型直接互相协作的产品之后。\n\n我认为 REX（或者Herdr） + 官方 CLI 才是最好的。\n\n轻薄、无损、安全、高效、兼容性最强。",
+      "url": "https://x.com/taresky/status/2130856489791418714"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2130805049400139812",
+      "created_at": "2026-12-10T01:48:43.000Z",
+      "edit_history_tweet_ids": [
+        "2130842114770813399"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 7,
+            "id": "50683",
+            "start": 0,
+            "username": "dingyi"
+          },
+          {
+            "end": 17,
+            "id": "1332704456446676993",
+            "start": 8,
+            "username": "lu_works"
+          }
+        ]
+      },
+      "id": "2130842114770813399",
+      "in_reply_to_user_id": "50683",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 152,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2130833194702524537",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@dingyi @lu_works 让 AI 配好了，我试试 🙏",
+      "url": "https://x.com/taresky/status/2130842114770813399"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2130805049400139812",
+      "created_at": "2026-12-10T01:04:34.000Z",
+      "edit_history_tweet_ids": [
+        "2130831003631616100"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 7,
+            "id": "50683",
+            "start": 0,
+            "username": "dingyi"
+          },
+          {
+            "end": 17,
+            "id": "1332704456446676993",
+            "start": 8,
+            "username": "lu_works"
+          }
+        ]
+      },
+      "id": "2130831003631616100",
+      "in_reply_to_user_id": "50683",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 246,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2130808630891188327",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@dingyi @lu_works 你的几家模型分别干什么，需要额外指定吗。",
+      "url": "https://x.com/taresky/status/2130831003631616100"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2130685906424328427",
+      "created_at": "2026-12-09T16:16:25.000Z",
+      "edit_history_tweet_ids": [
+        "2130698088784478249"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "1590927428",
+            "start": 0,
+            "username": "hwwaanng"
+          }
+        ]
+      },
+      "id": "2130698088784478249",
+      "in_reply_to_user_id": "1590927428",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 901,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2130697903849013373",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@hwwaanng 避免版权问题，就自己玩了😆",
+      "url": "https://x.com/taresky/status/2130698088784478249"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2130685898262245376",
+          "3_2130685898237063169",
+          "3_2130685898262278145",
+          "3_2130685898245455872",
+          "3_2130685898274873345"
+        ]
+      },
+      "author_id": "368245720",
+      "conversation_id": "2130685906424328427",
+      "created_at": "2026-12-09T15:28:00.000Z",
+      "edit_history_tweet_ids": [
+        "2130685906424328427"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/BMKLI39BmJ",
+            "end": 58,
+            "expanded_url": "https://x.com/taresky/status/2130685906424328427/photo/1",
+            "media_key": "3_2130685898262245376",
+            "start": 35,
+            "url": "https://t.co/BMKLI39BmJ"
+          },
+          {
+            "display_url": "pic.x.com/BMKLI39BmJ",
+            "end": 58,
+            "expanded_url": "https://x.com/taresky/status/2130685906424328427/photo/2",
+            "media_key": "3_2130685898237063169",
+            "start": 35,
+            "url": "https://t.co/BMKLI39BmJ"
+          },
+          {
+            "display_url": "pic.x.com/BMKLI39BmJ",
+            "end": 58,
+            "expanded_url": "https://x.com/taresky/status/2130685906424328427/photo/3",
+            "media_key": "3_2130685898262278145",
+            "start": 35,
+            "url": "https://t.co/BMKLI39BmJ"
+          },
+          {
+            "display_url": "pic.x.com/BMKLI39BmJ",
+            "end": 58,
+            "expanded_url": "https://x.com/taresky/status/2130685906424328427/photo/4",
+            "media_key": "3_2130685898245455872",
+            "start": 35,
+            "url": "https://t.co/BMKLI39BmJ"
+          },
+          {
+            "display_url": "pic.x.com/BMKLI39BmJ",
+            "end": 58,
+            "expanded_url": "https://x.com/taresky/status/2130685906424328427/photo/5",
+            "media_key": "3_2130685898274873345",
+            "start": 35,
+            "url": "https://t.co/BMKLI39BmJ"
+          },
+          {
+            "display_url": "x.com/taresky/status…",
+            "end": 82,
+            "expanded_url": "https://twitter.com/taresky/status/2130448646294630743",
+            "start": 59,
+            "url": "https://t.co/U9lbWoigI9"
+          }
+        ]
+      },
+      "id": "2130685906424328427",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 12,
+        "impression_count": 10782,
+        "like_count": 42,
+        "quote_count": 2,
+        "reply_count": 7,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2130448646294630743",
+          "type": "quoted"
+        }
+      ],
+      "text": "自己复刻喜欢的 App，然后加喜欢的功能，好爽\n\n~\\(≥▽≤)/~ https://t.co/BMKLI39BmJ https://t.co/U9lbWoigI9",
+      "url": "https://x.com/taresky/status/2130685906424328427"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2130509263118442880",
+      "created_at": "2026-12-09T03:52:15.000Z",
+      "edit_history_tweet_ids": [
+        "2130510813169692820"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "1724994222128771072",
+            "start": 0,
+            "username": "web3bithou"
+          }
+        ]
+      },
+      "id": "2130510813169692820",
+      "in_reply_to_user_id": "1724994222128771072",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 437,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2130510506914197774",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@web3bithou 是，就是段永平说的 懂",
+      "url": "https://x.com/taresky/status/2130510813169692820"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2130509263118442880",
+      "created_at": "2026-12-09T03:51:42.000Z",
+      "edit_history_tweet_ids": [
+        "2130510675986559043"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 16,
+            "id": "609103732",
+            "start": 0,
+            "username": "liuxiao63287062"
+          }
+        ]
+      },
+      "id": "2130510675986559043",
+      "in_reply_to_user_id": "609103732",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 408,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2130510295508598816",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@liuxiao63287062 是靠研究、学习的，不是靠悟的",
+      "url": "https://x.com/taresky/status/2130510675986559043"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2130509263118442880",
+      "created_at": "2026-12-09T03:46:05.000Z",
+      "edit_history_tweet_ids": [
+        "2130509263118442880"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 3,
+            "start": 0,
+            "tag": "投资"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "x.com/geekplux/statu…",
+            "end": 170,
+            "expanded_url": "https://twitter.com/geekplux/status/2130503107394089151",
+            "start": 147,
+            "url": "https://t.co/on8bMNWyOD"
+          }
+        ]
+      },
+      "id": "2130509263118442880",
+      "lang": "zh",
+      "note_tweet": {
+        "entities": {
+          "hashtags": [
+            {
+              "end": 3,
+              "start": 0,
+              "tag": "投资"
+            }
+          ]
+        },
+        "text": "#投资\n\n我对投资的理解，和这条内容基本完全相反...\n\n1. “最好的投资方式，每个人都已经知道” —— 不是的，大部分人这辈子都没机会知道，终其一生未曾入门。\n\n2. “知行合一，难的是付诸行动。” —— 我认为难的是“知”，而不是“行”。\n\n行，只是最后一步，一定会顺其自然，非常轻松。\n\n如果认为“行”很难，恰是因为还没有“知”。\n\n我觉得自己入门了之后，再也没有体验过什么“别人恐惧我贪婪”、更没有什么“相信自己的判断，坚持到底”。\n\n如果有上面的，也是还没有“知”。\n\n投资的过程就是去“认” - “知”，当你挖掘到一定深度，发现竟然是市场错了，而自己是对的，做决策就会非常轻松。\n\n只要发生过一次，你就入门了，知就是行。\n\n没有什么需要被克服。"
+      },
+      "public_metrics": {
+        "bookmark_count": 44,
+        "impression_count": 8683,
+        "like_count": 72,
+        "quote_count": 3,
+        "reply_count": 8,
+        "retweet_count": 5
+      },
+      "referenced_tweets": [
+        {
+          "id": "2130503107394089151",
+          "type": "quoted"
+        }
+      ],
+      "text": "#投资\n\n我对投资的理解，和这条内容基本完全相反...\n\n1. “最好的投资方式，每个人都已经知道” —— 不是的，大部分人这辈子都没机会知道，终其一生未曾入门。\n\n2. “知行合一，难的是付诸行动。” —— 我认为难的是“知”，而不是“行”。\n\n行，只是最后一步，一定会顺其自然，非常轻松。 https://t.co/on8bMNWyOD",
+      "url": "https://x.com/taresky/status/2130509263118442880"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "author_id": "1753813812355137536",
+        "conversation_id": "2130674376765018356",
+        "created_at": "2026-12-09T14:42:12.000Z",
+        "edit_history_tweet_ids": [
+          "2130674376765018356"
+        ],
+        "id": "2130674376765018356",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "10.台湾",
+                "end": 472,
+                "expanded_url": "http://10.xn--kprw13d",
+                "start": 449,
+                "url": "https://t.co/4cJIyJ87JC"
+              }
+            ]
+          },
+          "text": "我交流过N多老外，各国都有。\n\n我谈谈我作为中国人，对这些老外在做生意过程中的感受。\n \n1.德国人，没有想象中那么呆板，一旦他认可你的公司和产品了，那么合作就是山无棱，天地合。\n \n2.日本人，这个才是真正的呆板。日本人当然对品质很在意，但是多年下来，我感觉他们更在意的是流程、规则、审核，就是那种条条框框。很多公司都是在这个过程中被干掉了，因为中小公司实在没有这个人力和时间成本，来跟你耗。反过来说，如果你能搞定，生意也是山无棱，天地合。\n \n3.英国人，沙比。\n \n4.印度人，大沙比。\n \n5.巴西人，莫名其妙生意就成了，我也不知道为啥。不过一般都是3杆子买卖，就是从认识到彻底分手，一般就做3单以内，我也不知道为啥不长久。也没价格分歧，也没质量投诉，总之就是分手了。\n \n6.中东人，敞亮。\n \n7.俄罗斯人，冷淡，难谈，什么都难谈。\n \n8.东南亚，沙比。\n \n9.韩国人，表面和气，内心看不起你。容易变通，不讲那些有的没的的规则，只要划算就可以做。只要你一直划算，就可以山无棱。\n \nhttps://t.co/4cJIyJ87JC省人，同韩国人。\n \n最后说美国人：\n \n我讲真，我一直都觉得——虽然他们是移民国家，但是相近的气候养出相近的人。我觉得美国人，真的就是传统文化与我们不同，其他方面的思维，做事，完全就是“中国人”。\n \n老美也很卷的！！！那些什么老外养尊处优的，是欧洲人。老美做生意也是各种变通的，什么都来，咱中国人能想到的那些小技巧，人家也都略会一两手！\n \n老美那人情世故，那商务尊卑，我都怀疑他皮下就是个中国人！\n \n最搞笑的，就是莫名其妙的爱国。我不是贬低爱国，我是表达老美那种没必要的爱国表现，比如有一次商务聚餐，是在中国的。一般圆桌餐，人没完全到齐，不太会上桌，服务员会挨个泡茶嘛。我这个老外客人很喜欢绿茶的，可那天偏不喝，他一定要可口可乐，他都48岁了。\n \n事后很久跟我说，因为那天可能会谈价格方面的事，他觉得身在异国他乡，可口可乐这种有指向性的饮料可以给他带来心里上的鼓励。。。\n \n我去。。。反正我觉得，老美，你真的很“中国”。。因为我在国外，也会千方百计的找祖国元素，从而让自己不会那么不安。。。"
+        },
+        "public_metrics": {
+          "bookmark_count": 2783,
+          "impression_count": 1153955,
+          "like_count": 7981,
+          "quote_count": 79,
+          "reply_count": 431,
+          "retweet_count": 395
+        },
+        "text": "我交流过N多老外，各国都有。\n\n我谈谈我作为中国人，对这些老外在做生意过程中的感受。\n \n1.德国人，没有想象中那么呆板，一旦他认可你的公司和产品了，那么合作就是山无棱，天地合。"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "2130968729404219879",
+        "created_at": "2026-12-10T10:11:51.000Z",
+        "edit_history_tweet_ids": [
+          "2130968729404219879"
+        ],
+        "id": "2130968729404219879",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4105,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "text": "macOS 最近浏览 iCloud 里的文件巨慢巨卡（比如 iCloud 桌面和文稿），你们有遇到类似问题吗？"
+      },
+      {
+        "author_id": "22938360",
+        "conversation_id": "2130971121965060536",
+        "created_at": "2026-12-10T10:21:21.000Z",
+        "edit_history_tweet_ids": [
+          "2130971121965060536"
+        ],
+        "id": "2130971121965060536",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4354,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "text": "看了会教父的解说，这故事真窒息"
+      },
+      {
+        "author_id": "1614648754996670464",
+        "conversation_id": "2130938175279493215",
+        "created_at": "2026-12-10T09:07:58.000Z",
+        "edit_history_tweet_ids": [
+          "2130952654620881247"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "2130952654620881247",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 260,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130938175279493215",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 硬盘是啥意思"
+      },
+      {
+        "author_id": "779201879913803776",
+        "conversation_id": "2130651762520740284",
+        "created_at": "2026-12-09T13:12:20.000Z",
+        "edit_history_tweet_ids": [
+          "2130651348186337660",
+          "2130651762520740284"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/key_official/s…",
+              "end": 162,
+              "expanded_url": "https://twitter.com/key_official/status/2130210788732481989",
+              "start": 139,
+              "url": "https://t.co/PKVXIalLdI"
+            }
+          ]
+        },
+        "id": "2130651762520740284",
+        "lang": "zh",
+        "note_tweet": {
+          "text": "尽管我心里早有准备，但今天得知麻枝准去世，依然感到难受。\n\n他企划的《Clannad》堪称改变我一生的二次元作品。\n\n说起来有些矫情，它改变了我对“幸福”这件事的定义。\n\n当然，除了三部曲，AB! 和 SP 也都很不错。\n\n很长时间里，我最大的梦想就是成为一个 Galgame 的企划，尤其希望负责剧本（其次是成为一个加密货币研究员）。\n\n对于麻枝准这样的人，剧本+音乐全能，甚至病重后，强行决定保守治疗，以全力完成最后的作品，我真的只有由衷地敬佩。"
+        },
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 6646,
+          "like_count": 50,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130210788732481989",
+            "type": "quoted"
+          }
+        ],
+        "text": "尽管我心里早有准备，但今天得知麻枝准去世，依然感到难受。\n\n他企划的《Clannad》堪称改变我一生的二次元作品。\n\n说起来有些矫情，它改变了我对“幸福”这件事的定义。\n\n当然，除了三部曲，AB! 和 SP 也都很不错。\n\n很长时间里，我最大的梦想就是成为一个 Galgame https://t.co/PKVXIalLdI"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2130928016666816512"
+          ]
+        },
+        "author_id": "1206800829950259202",
+        "conversation_id": "2130928032210886917",
+        "created_at": "2026-12-10T07:30:08.000Z",
+        "edit_history_tweet_ids": [
+          "2130928032210886917"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3sGiXPanqH",
+              "end": 304,
+              "expanded_url": "https://x.com/missuo/status/2130928032210886917/photo/1",
+              "media_key": "3_2130928016666816512",
+              "start": 281,
+              "url": "https://t.co/3sGiXPanqH"
+            }
+          ]
+        },
+        "id": "2130928032210886917",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "github.com/missuo/agyx",
+                "end": 313,
+                "expanded_url": "http://github.com/missuo/agyx",
+                "start": 290,
+                "url": "https://t.co/jrY7nPRMXr"
+              }
+            ]
+          },
+          "text": "One Google account's agy (Antigravity CLI) quota not enough? Agyx keeps several and switches between them:\n\n- every account's Gemini/Claude quota in the menu bar\n- one-click switching\n- tell agy \"switch account\": it restarts on the same conversation, or asks which one if you have several\n\nhttps://t.co/jrY7nPRMXr"
+        },
+        "public_metrics": {
+          "bookmark_count": 34,
+          "impression_count": 7355,
+          "like_count": 25,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 1
+        },
+        "text": "One Google account's agy (Antigravity CLI) quota not enough? Agyx keeps several and switches between them:\n\n- every account's Gemini/Claude quota in the menu bar\n- one-click switching\n- tell agy \"switch account\": it restarts on the same conversation, or asks which one if you have https://t.co/3sGiXPanqH"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "2129785462994935810",
+        "created_at": "2026-12-07T03:49:58.000Z",
+        "edit_history_tweet_ids": [
+          "2129785462994935810"
+        ],
+        "id": "2129785462994935810",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 39,
+          "impression_count": 52026,
+          "like_count": 165,
+          "quote_count": 4,
+          "reply_count": 19,
+          "retweet_count": 3
+        },
+        "text": "当时移民考虑去哪里的时候，就没考虑过欧美。\n\n我移民是为了过更好的日子，不是为了跟着一起维权，改善别人的国家和社会。"
+      },
+      {
+        "author_id": "863393726718033922",
+        "conversation_id": "2130488580187496610",
+        "created_at": "2026-12-10T07:07:03.000Z",
+        "edit_history_tweet_ids": [
+          "2130922223401918578"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "2130922223401918578",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 59,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130488580187496610",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 老师现在哪个赛道的印钞机多"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "2123876685443670265",
+        "created_at": "2026-11-20T20:30:36.000Z",
+        "edit_history_tweet_ids": [
+          "2123876685443670265"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/guilleflorvs/s…",
+              "end": 106,
+              "expanded_url": "https://twitter.com/guilleflorvs/status/2123339803190030364",
+              "start": 83,
+              "url": "https://t.co/Nnzt2r0T95"
+            }
+          ]
+        },
+        "id": "2123876685443670265",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 16,
+          "impression_count": 15905,
+          "like_count": 41,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123339803190030364",
+            "type": "quoted"
+          }
+        ],
+        "text": "犹太人的谎言如出一辙啊，《利他主义》、《公共利益》。\n\n感谢马斯克和张一鸣吧，媒体说 X 和 TikTok 是信息茧房。\n\n有没有可能，外面才是被规划的信息茧房呢？ https://t.co/Nnzt2r0T95"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2130886526091313152"
+          ]
+        },
+        "author_id": "1390560341227020291",
+        "conversation_id": "2130888984171803071",
+        "created_at": "2026-12-10T04:54:58.000Z",
+        "edit_history_tweet_ids": [
+          "2130888984171803071"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/GiwMLYAklK",
+              "end": 90,
+              "expanded_url": "https://x.com/hongkongdoll/status/2130888984171803071/photo/1",
+              "media_key": "3_2130886526091313152",
+              "start": 67,
+              "url": "https://t.co/GiwMLYAklK"
+            }
+          ]
+        },
+        "id": "2130888984171803071",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 144344,
+          "like_count": 131,
+          "quote_count": 2,
+          "reply_count": 35,
+          "retweet_count": 0
+        },
+        "text": "熊市再不过去我真快没梗了\n10月份其实没发多少实质性的内容\n但是莫名其妙开始每天涨2000粉\n照个速度下去 明年3月应该能过两百万😅 https://t.co/GiwMLYAklK"
+      },
+      {
+        "author_id": "1686364324162633728",
+        "conversation_id": "2130685906424328427",
+        "created_at": "2026-12-09T23:57:23.000Z",
+        "edit_history_tweet_ids": [
+          "2130814096065118643"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            },
+            {
+              "end": 18,
+              "id": "1590927428",
+              "start": 9,
+              "username": "hwwaanng"
+            }
+          ]
+        },
+        "id": "2130814096065118643",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4320,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130698088784478249",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky @hwwaanng 开源吗"
+      },
+      {
+        "author_id": "1283999330295144449",
+        "conversation_id": "2130856489791418714",
+        "created_at": "2026-12-10T03:33:06.000Z",
+        "edit_history_tweet_ids": [
+          "2130868381767356638"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "2130868381767356638",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1528,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130856489791418714",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky UI的话推荐哪个呢"
+      },
+      {
+        "author_id": "54083844",
+        "conversation_id": "2130685906424328427",
+        "created_at": "2026-12-10T02:55:42.000Z",
+        "edit_history_tweet_ids": [
+          "2130858970990755866"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "2130858970990755866",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 223,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130685906424328427",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 有点好奇，为什么是复刻 iOS 4阶段的，我感觉 Tweetbot 的巅峰设计好像在 iOS 10 之后，但是具体阶段有点记不住了"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "1947894971039957488",
+        "created_at": "2025-07-23T05:42:05.000Z",
+        "edit_history_tweet_ids": [
+          "1947894971039957488"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 7,
+              "start": 0,
+              "tag": "Crypto"
+            }
+          ]
+        },
+        "id": "1947894971039957488",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 17,
+          "impression_count": 25086,
+          "like_count": 109,
+          "quote_count": 2,
+          "reply_count": 14,
+          "retweet_count": 3
+        },
+        "text": "#Crypto \n\n这个人很聪明，但是接触了币圈之后一直玩合约，亏得一塌糊涂。\n\n听起来就像是：\n这个孩子很聪明，就是没有把聪明用在学习上，成绩一塌糊涂。\n\n从古至今，大家安慰笨蛋的方法很类似 —— 先说他其实很聪明。"
+      },
+      {
+        "author_id": "47585796",
+        "conversation_id": "2130856489791418714",
+        "created_at": "2026-12-10T02:53:09.000Z",
+        "edit_history_tweet_ids": [
+          "2130858328662421962"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "2130858328662421962",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2041,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130856489791418714",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 我现在觉得rex是更纯粹的"
+      },
+      {
+        "author_id": "256559269",
+        "conversation_id": "2130857322880827495",
+        "created_at": "2026-12-10T02:49:09.000Z",
+        "edit_history_tweet_ids": [
+          "2130857322880827495"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ixiaowenz/stat…",
+              "end": 168,
+              "expanded_url": "https://twitter.com/ixiaowenz/status/2112128603748184456",
+              "start": 145,
+              "url": "https://t.co/eOtbpfDE0c"
+            }
+          ]
+        },
+        "id": "2130857322880827495",
+        "lang": "zh",
+        "note_tweet": {
+          "text": "昨天她说自己有一种焦虑，感觉虽然做了很多事，但不确定自己积累了什么。\n\n我跟她说：你的焦虑来自你积累的这些能力，见识，经验，无法还给你一个确定性，也很难让你去 BOSS 直聘上匹配到一个看起来下一等级的 JD。对吧？\n\n她说：哇靠太准确了。\n\n我最后和她拆解的终极答案是：持续积累能力 + 持续被看见 + 拥抱不确定性。\n\n未来机会出现的时候，她也许就能一波回收所有的自信。\n\n我极其的确定，她能走的很高很远的，远比我同龄的时候厉害多了。"
+        },
+        "public_metrics": {
+          "bookmark_count": 15,
+          "impression_count": 3716,
+          "like_count": 23,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112128603748184456",
+            "type": "quoted"
+          }
+        ],
+        "text": "昨天她说自己有一种焦虑，感觉虽然做了很多事，但不确定自己积累了什么。\n\n我跟她说：你的焦虑来自你积累的这些能力，见识，经验，无法还给你一个确定性，也很难让你去 BOSS 直聘上匹配到一个看起来下一等级的 JD。对吧？\n\n她说：哇靠太准确了。\n\n我最后和她拆解的终极答案是：持续积累能力 + https://t.co/eOtbpfDE0c"
+      },
+      {
+        "author_id": "50683",
+        "conversation_id": "2130805049400139812",
+        "created_at": "2026-12-10T01:13:17.000Z",
+        "edit_history_tweet_ids": [
+          "2130833194702524537"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            },
+            {
+              "end": 18,
+              "id": "1332704456446676993",
+              "start": 9,
+              "username": "lu_works"
+            }
+          ]
+        },
+        "id": "2130833194702524537",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 282,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130831003631616100",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky @lu_works 设置里随意指定，puck 和 spaces 就是编排，用强模型，threads 用便宜模型"
+      },
+      {
+        "author_id": "50683",
+        "conversation_id": "2130805049400139812",
+        "created_at": "2026-12-09T23:35:40.000Z",
+        "edit_history_tweet_ids": [
+          "2130808630891188327"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1332704456446676993",
+              "start": 0,
+              "username": "lu_works"
+            }
+          ]
+        },
+        "id": "2130808630891188327",
+        "in_reply_to_user_id": "1332704456446676993",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 515,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130806796717810023",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@lu_works 把 spaces 当成项目管理，一个 repo 就是一个 space"
+      },
+      {
+        "author_id": "1590927428",
+        "conversation_id": "2130685906424328427",
+        "created_at": "2026-12-09T16:15:41.000Z",
+        "edit_history_tweet_ids": [
+          "2130697903849013373"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "2130697903849013373",
+        "in_reply_to_user_id": "368245720",
+        "lang": "ja",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 972,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130685906424328427",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 想用"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2130448608243929088"
+          ]
+        },
+        "author_id": "368245720",
+        "conversation_id": "2130448646294630743",
+        "created_at": "2026-12-08T23:45:13.000Z",
+        "edit_history_tweet_ids": [
+          "2130448646294630743"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 5,
+              "start": 0,
+              "tag": "iOS4"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/P4cUQ8CXkJ",
+              "end": 88,
+              "expanded_url": "https://x.com/taresky/status/2130448646294630743/video/1",
+              "media_key": "13_2130448608243929088",
+              "start": 65,
+              "url": "https://t.co/P4cUQ8CXkJ"
+            }
+          ]
+        },
+        "id": "2130448646294630743",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 16322,
+          "like_count": 23,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "text": "#iOS4 \n\n如果没有右上角的前置摄像头，iPhone Duo 会是 iPhone 4 的比例，也用不着右侧浪费空间的动作栏。 https://t.co/P4cUQ8CXkJ"
+      },
+      {
+        "author_id": "1724994222128771072",
+        "conversation_id": "2130509263118442880",
+        "created_at": "2026-12-09T03:51:02.000Z",
+        "edit_history_tweet_ids": [
+          "2130510506914197774"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "2130510506914197774",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 417,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130509263118442880",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 所以说，真知行不难。一般都是假知"
+      },
+      {
+        "author_id": "609103732",
+        "conversation_id": "2130509263118442880",
+        "created_at": "2026-12-09T03:50:12.000Z",
+        "edit_history_tweet_ids": [
+          "2130510295508598816"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "2130510295508598816",
+        "in_reply_to_user_id": "368245720",
+        "lang": "ja",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 366,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130509263118442880",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 怎么悟到“知”的？"
+      },
+      {
+        "author_id": "561612944",
+        "conversation_id": "2130503107394089151",
+        "created_at": "2026-12-09T03:21:38.000Z",
+        "edit_history_tweet_ids": [
+          "2130503107394089151"
+        ],
+        "id": "2130503107394089151",
+        "lang": "en",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8813,
+          "like_count": 5,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "text": "The best way to invest,\nor the best wisdom,\nis something everyone already knows.\n\nThe hard part is doing it.\n\nThere's a Chinese saying: 知行合一.\nKnowing and doing as one.\n\nA philosophy that's very hard to do."
+      }
+    ],
+    "users": [
+      {
+        "id": "368245720",
+        "name": "𝘁𝗮𝗿𝗲𝘀𝗸𝘆",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1218904499315564544/hdVJuLX-_normal.jpg",
+        "username": "taresky",
+        "verified": false
+      },
+      {
+        "id": "22938360",
+        "name": "kevinzhow",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1808138216585023490/xQ3u-b4x_normal.jpg",
+        "username": "kevinzhow",
+        "verified": false
+      },
+      {
+        "id": "1614648754996670464",
+        "name": "GoldenSoil88🔮💰",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1905446969599737857/vCscv3Lf_normal.jpg",
+        "username": "GoldenSoil88",
+        "verified": false
+      },
+      {
+        "id": "863393726718033922",
+        "name": "Jennifer Li",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106976441976184832/Dca9Dq7u_normal.jpg",
+        "username": "JenniferLi2017",
+        "verified": false
+      },
+      {
+        "id": "1390560341227020291",
+        "name": "HongKongDoll",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129415123122913280/03kPyjBW_normal.jpg",
+        "username": "hongkongdoll",
+        "verified": false
+      },
+      {
+        "id": "1283999330295144449",
+        "name": "PermaBondBull",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1552029854488375296/KAblutMM_normal.jpg",
+        "username": "PermaBondBull",
+        "verified": false
+      },
+      {
+        "id": "54083844",
+        "name": "Shawn_0",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2048297928461262850/LCIdIHc6_normal.jpg",
+        "username": "G_Z_Y",
+        "verified": false
+      },
+      {
+        "id": "47585796",
+        "name": " jyrnn 胖帅博",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102517272862674944/xEVtZFYT_normal.jpg",
+        "username": "jyrnan",
+        "verified": false
+      },
+      {
+        "id": "256559269",
+        "name": "Xiaowen",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1182459197788545024/Z8Nb4YiI_normal.jpg",
+        "username": "ixiaowenz",
+        "verified": false
+      },
+      {
+        "id": "50683",
+        "name": "Ding",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2000755831135191040/s6Pf_wjc_normal.jpg",
+        "username": "dingyi",
+        "verified": false
+      },
+      {
+        "id": "1590927428",
+        "name": "Hwang",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1361512556930600969/LBwP2_YZ_normal.jpg",
+        "username": "hwwaanng",
+        "verified": false
+      },
+      {
+        "id": "1724994222128771072",
+        "name": "盛京侯Bithou 🕊️",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1928663739966042116/R1RCGG4r_normal.jpg",
+        "username": "web3bithou",
+        "verified": false
+      },
+      {
+        "id": "609103732",
+        "name": "Sean Liu",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117501187192934400/3qXLK7V__normal.jpg",
+        "username": "liuxiao63287062",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2131169084058583244",
+    "next_token": "b26v89c19zqg8o3juzrv44i7c2md3q05jcyl2t0xf66il",
+    "oldest_id": "2130509263118442880",
+    "result_count": 25
+  },
+  "errors": []
+}

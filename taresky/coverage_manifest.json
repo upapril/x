@@ -3,7 +3,7 @@
   "user_id": "368245720",
   "packaged_at_shanghai": "2026-12-08T18:10:36.279626+08:00",
   "claim_all_tweets": false,
-  "unique_posts_stored": 33367,
+  "unique_posts_stored": 33399,
   "profile_post_count_at_first_lookup": 34003,
   "profile_not_refetched_day2": true,
   "profile_not_refetched_day3": true,
@@ -17,11 +17,11 @@
   "post_count_is_not_a_missing_count_proof": true,
   "span_utc": [
     "2012-01-31T07:10:24.000Z",
-    "2026-12-08T04:50:10.000Z"
+    "2026-12-10T23:27:59.000Z"
   ],
   "span_shanghai": [
     "2012-01-31 15:10:24 GMT+8",
-    "2026-12-08 12:50:10 GMT+8"
+    "2026-12-11 07:27:59 GMT+8"
   ],
   "years_utc": {
     "2012": 570,
@@ -38,13 +38,13 @@
     "2023": 5117,
     "2024": 5168,
     "2025": 3794,
-    "2026": 3213
+    "2026": 3245
   },
   "types": {
-    "reply": 18198,
-    "original": 11447,
-    "quote": 2790,
-    "repost": 932
+    "quote": 2799,
+    "reply": 18214,
+    "original": 11453,
+    "repost": 933
   },
   "earliest": {
     "id": "164244118246137856",
@@ -52,12 +52,12 @@
     "created_at_shanghai": "2012-01-31 15:10:24 GMT+8"
   },
   "latest": {
-    "id": "2130163002301383029",
-    "created_at_utc": "2026-12-08T04:50:10.000Z",
-    "created_at_shanghai": "2026-12-08 12:50:10 GMT+8"
+    "id": "2131169084058583244",
+    "created_at_utc": "2026-12-10T23:27:59.000Z",
+    "created_at_shanghai": "2026-12-11 07:27:59 GMT+8"
   },
   "expand_job_status_counts": {
-    "exhausted": 191
+    "exhausted": 192
   },
   "windows": [
     {
@@ -3688,6 +3688,34 @@
       ],
       "last_input_token": "b26v89c19zqg8o3juzrv3w1386uxvou07e5htwwat7tz1",
       "note": "Day-12 forward increment; 1-second inclusive overlap with exhausted day11-inc ending 2026-12-08T04:15:00Z; dedup drops repeats. Do not reopen day11-inc, day9-inc, day10 cursors, SF 2026-11 parent, or stalled parents."
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "day13-inc-2026-12-08T1008-to-2026-12-10T2352",
+      "query": "from:taresky",
+      "start_time": "2026-12-08T10:08:00Z",
+      "end_time": "2026-12-10T23:52:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 3,
+      "posts_returned": 32,
+      "posts_added": 32,
+      "last_span": [
+        null,
+        null
+      ],
+      "last_input_token": "b26v89c19zqg8o3juzrv3y5tgl4y239h4zmadpfqhnfy5",
+      "note": "Day-13 forward increment; inclusive overlap at 2026-12-08T10:08:00Z with exhausted day12-inc ending 2026-12-08T10:08:00Z; dedup drops repeats. Do not reopen exhausted day12-inc or earlier increments, SF 2026-11 parent, or stalled parents.",
+      "last_request": {
+        "query": "from:taresky",
+        "start_time": "2026-12-08T10:08:00Z",
+        "end_time": "2026-12-10T23:52:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juzrv3y5tgl4y239h4zmadpfqhnfy5",
+        "window_label": "day13-inc-2026-12-08T1008-to-2026-12-10T2352"
+      }
     }
   ],
   "open_or_blocked_windows": [],
@@ -3697,10 +3725,11 @@
     "Explicitly partial. Day12 finished five-handle forward increment day12-inc-2026-12-08T0415-to-2026-12-08T1008 on 2026-12-08 evening Asia/Shanghai (not a 75-read reserve stop; last footer daily 982 / usable 907).",
     "Profile lookup lifetime counts are not missing-count proofs. Profiles were not refreshed on day3 or day4.",
     "Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day12 packaging. Day-3 through day-11 findings in analysis.md are retained; day-12 addenda cover only newly collected material.",
-    "All walked 2011-09 through 2015 windows and 2016-01 through 2022-11 (plus already-exhausted 2022-12, 2021-01, 2016-12) remain exhausted. Day6–day12 increments are exhausted (day12 p2 +1). No remaining unattempted calendar windows. The earliest stored post is 2012-01-31. The timeline-recent cursor is exhausted (128 pages, API recent-window terminal at ~2025-12-20)."
+    "All walked 2011-09 through 2015 windows and 2016-01 through 2022-11 (plus already-exhausted 2022-12, 2021-01, 2016-12) remain exhausted. Day6–day12 increments are exhausted (day12 p2 +1). No remaining unattempted calendar windows. The earliest stored post is 2012-01-31. The timeline-recent cursor is exhausted (128 pages, API recent-window terminal at ~2025-12-20).",
+    "Day13 forward increment day13-inc-2026-12-08T1008-to-2026-12-10T2352 is exhausted (terminal page result_count 0, no next_token). Explicitly partial. Do not reopen exhausted windows, stalled parents, or the silverfang88 2026-11 parent."
   ],
-  "stopping_reason": "day12_increment_finished",
-  "last_collection_footer": "X reads left for this user: 27 of 30 this minute (resets at 2026-12-08T10:10:00.000Z), 982 of 1000 today (resets at 2026-12-09T00:00:00.000Z).",
+  "stopping_reason": "day13_increment_finished",
+  "last_collection_footer": "X reads left for this user: 28 of 30 this minute (resets at 2026-12-10T23:55:00.000Z), 987 of 1000 today (resets at 2026-12-11T00:00:00.000Z).",
   "day3_added_vs_day2": 8981,
   "day4_added_vs_day3": 15712,
   "day5_added_vs_day4": 32,
@@ -3710,5 +3739,7 @@
   "day12_added_vs_day11": 1,
   "day11_added_vs_day10": 7,
   "day10_added_vs_day9": 15,
-  "day9_added_vs_day8": 8
+  "day9_added_vs_day8": 8,
+  "day13_added_vs_day12": 32,
+  "profile_not_refetched_day13": true
 }
