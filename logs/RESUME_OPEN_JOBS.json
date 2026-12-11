@@ -1,27 +1,27 @@
 {
-  "written_at_shanghai": "2026-12-08 18:09:26 GMT+8",
-  "written_at_utc": "2026-12-08T10:09:26.312278+00:00",
-  "pass": "data-collection-day12-2026-12-08",
-  "stop_reason": "day12_increment_finished",
-  "authoritative_footer": "X reads left for this user: 27 of 30 this minute (resets at 2026-12-08T10:10:00.000Z), 982 of 1000 today (resets at 2026-12-09T00:00:00.000Z).",
+  "written_at_shanghai": "2026-12-12 07:49:44 GMT+8",
+  "written_at_utc": "2026-12-11T23:49:44.478043+00:00",
+  "pass": "data-collection-day15-2026-12-12",
+  "stop_reason": "day15_increment_finished",
+  "authoritative_footer": "X reads left for this user: 26 of 30 this minute (resets at 2026-12-11T23:50:00.000Z), 982 of 1000 today (resets at 2026-12-12T00:00:00.000Z).",
   "daily_remaining": 982,
-  "daily_reset_utc": "2026-12-09T00:00:00.000Z",
-  "daily_reset_shanghai": "2026-12-09 08:00:00 GMT+8",
+  "daily_reset_utc": "2026-12-12T00:00:00.000Z",
+  "daily_reset_shanghai": "2026-12-12 08:00:00 GMT+8",
   "reserve": 75,
   "usable": 907,
   "budget_malfunction": false,
-  "expand_jobs_calls_this_pass": 3895,
-  "calls_this_chunk": 8,
+  "expand_jobs_calls_this_pass": 3925,
+  "calls_this_chunk": 9,
   "unique_posts": {
-    "silverfang88": 19967,
-    "iiiinvest": 4917,
-    "alexandr_wang": 3780,
-    "taresky": 33367,
-    "thankUcrypto": 8242
+    "silverfang88": 19994,
+    "iiiinvest": 4925,
+    "alexandr_wang": 3825,
+    "taresky": 33413,
+    "thankUcrypto": 8260
   },
-  "unique_total": 70273,
+  "unique_total": 70417,
   "packaged_in_latest_zip": 70267,
-  "added_on_disk_vs_latest_zip": 6,
+  "added_on_disk_vs_latest_zip": 130,
   "do_not_reuse_stalled_tokens": [
     {
       "handle": "silverfang88",
@@ -94,8 +94,26 @@
   },
   "notes": [
     "Do not open silverfang88 pending 2026-11 (overlaps exhausted 2026-11-01to08 and 2026-11-08to25).",
-    "Never reuse stalled parent tokens or reopen exhausted child windows. Read current expand_jobs.json and remaining_jobs_day12.json for exact job/token status. Do not treat remaining_jobs_day3.json, remaining_jobs_day2.json, or stale budget numbers as live.",
+    "Never reuse stalled parent tokens or reopen exhausted windows, including day15-inc, day14-inc and day13-inc. Read current expand_jobs.json and remaining_jobs_day15.json for exact job/token status.",
     "Data-collection only; no analysis/archive rebuild, no new zip, no Meta refetch, no GitHub writes.",
     "latest.zip left immutable. SHA256 1ab3fc4aaee8667c42d833543a85f86f54ff9dabe165f6305d56769aed4d8e58"
-  ]
+  ],
+  "added_this_day14": 12,
+  "added_this_day14_by_handle": {
+    "silverfang88": 1,
+    "iiiinvest": 1,
+    "alexandr_wang": 0,
+    "taresky": 8,
+    "thankUcrypto": 2
+  },
+  "next_forward_start": "2026-12-11T23:48:00Z",
+  "next_forward_label_hint": "day16-inc starting at 2026-12-11T23:48:00Z",
+  "added_this_day15": 20,
+  "added_this_day15_by_handle": {
+    "silverfang88": 9,
+    "iiiinvest": 2,
+    "alexandr_wang": 3,
+    "taresky": 6,
+    "thankUcrypto": 0
+  }
 }

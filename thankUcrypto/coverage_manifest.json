@@ -3,7 +3,7 @@
   "user_id": "705564530936418304",
   "packaged_at_shanghai": "2026-12-08T18:10:36.279626+08:00",
   "claim_all_tweets": false,
-  "unique_posts_stored": 8242,
+  "unique_posts_stored": 8260,
   "profile_post_count_at_first_lookup": 8097,
   "profile_not_refetched_day2": true,
   "profile_not_refetched_day3": true,
@@ -17,11 +17,11 @@
   "post_count_is_not_a_missing_count_proof": true,
   "span_utc": [
     "2016-03-05T08:51:53.000Z",
-    "2026-12-08T08:11:59.000Z"
+    "2026-12-11T02:09:55.000Z"
   ],
   "span_shanghai": [
     "2016-03-05 16:51:53 GMT+8",
-    "2026-12-08 16:11:59 GMT+8"
+    "2026-12-11 10:09:55 GMT+8"
   ],
   "years_utc": {
     "2016": 1,
@@ -30,12 +30,12 @@
     "2023": 584,
     "2024": 877,
     "2025": 4779,
-    "2026": 1821
+    "2026": 1839
   },
   "types": {
-    "reply": 3995,
-    "original": 3431,
-    "quote": 747,
+    "original": 3439,
+    "quote": 748,
+    "reply": 4004,
     "repost": 69
   },
   "earliest": {
@@ -44,12 +44,12 @@
     "created_at_shanghai": "2016-03-05 16:51:53 GMT+8"
   },
   "latest": {
-    "id": "2130213788167409916",
-    "created_at_utc": "2026-12-08T08:11:59.000Z",
-    "created_at_shanghai": "2026-12-08 16:11:59 GMT+8"
+    "id": "2131209836625039560",
+    "created_at_utc": "2026-12-11T02:09:55.000Z",
+    "created_at_shanghai": "2026-12-11 10:09:55 GMT+8"
   },
   "expand_job_status_counts": {
-    "exhausted": 138
+    "exhausted": 141
   },
   "windows": [
     {
@@ -2673,6 +2673,80 @@
       ],
       "last_input_token": "b26v89c19zqg8o3juzrv3w13hbvoj0se2dpl7whn34xa5",
       "note": "Day-12 forward increment; 1-second inclusive overlap with exhausted day11-inc ending 2026-12-08T04:15:00Z; dedup drops repeats. Do not reopen day11-inc, day9-inc, day10 cursors, SF 2026-11 parent, or stalled parents."
+    },
+    {
+      "handle": "thankUcrypto",
+      "user_id": "705564530936418304",
+      "label": "day13-inc-2026-12-08T1008-to-2026-12-10T2352",
+      "query": "from:thankUcrypto",
+      "start_time": "2026-12-08T10:08:00Z",
+      "end_time": "2026-12-10T23:52:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 16,
+      "posts_added": 16,
+      "last_span": [
+        null,
+        null
+      ],
+      "last_input_token": "b26v89c19zqg8o3juzrv40a8oypkanyn21a137ps7rg59",
+      "note": "Day-13 forward increment; inclusive overlap at 2026-12-08T10:08:00Z with exhausted day12-inc ending 2026-12-08T10:08:00Z; dedup drops repeats. Do not reopen exhausted day12-inc or earlier increments, SF 2026-11 parent, or stalled parents.",
+      "last_request": {
+        "query": "from:thankUcrypto",
+        "start_time": "2026-12-08T10:08:00Z",
+        "end_time": "2026-12-10T23:52:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juzrv40a8oypkanyn21a137ps7rg59",
+        "window_label": "day13-inc-2026-12-08T1008-to-2026-12-10T2352"
+      }
+    },
+    {
+      "handle": "thankUcrypto",
+      "user_id": "705564530936418304",
+      "label": "day14-inc",
+      "query": "from:thankUcrypto",
+      "start_time": "2026-12-10T23:52:00Z",
+      "end_time": "2026-12-11T02:33:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 2,
+      "posts_added": 2,
+      "last_span": [
+        null,
+        null
+      ],
+      "last_input_token": "b26v89c19zqg8o3juzrvj3pyrmbsrgb1en5zfb93xbkhp",
+      "note": "Day-14 forward increment; inclusive overlap at 2026-12-10T23:52:00Z with exhausted day13-inc ending 2026-12-10T23:52:00Z; dedup drops repeats. Do not reopen exhausted day13-inc or earlier increments, SF 2026-11 parent, or stalled parents.",
+      "last_request": {
+        "query": "from:thankUcrypto",
+        "start_time": "2026-12-10T23:52:00Z",
+        "end_time": "2026-12-11T02:33:00Z",
+        "sort_order": "recency",
+        "max_results": 25,
+        "input_token": "b26v89c19zqg8o3juzrvj3pyrmbsrgb1en5zfb93xbkhp",
+        "window_label": "day14-inc"
+      }
+    },
+    {
+      "handle": "thankUcrypto",
+      "user_id": "705564530936418304",
+      "label": "day15-inc",
+      "query": "from:thankUcrypto",
+      "start_time": "2026-12-11T02:33:00Z",
+      "end_time": "2026-12-11T23:48:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 1,
+      "posts_returned": 0,
+      "posts_added": 0,
+      "last_span": [
+        null,
+        null
+      ],
+      "last_input_token": null
     }
   ],
   "open_or_blocked_windows": [],
@@ -2682,10 +2756,13 @@
     "Explicitly partial. Day12 finished five-handle forward increment day12-inc-2026-12-08T0415-to-2026-12-08T1008 on 2026-12-08 evening Asia/Shanghai (not a 75-read reserve stop; last footer daily 982 / usable 907).",
     "Profile lookup lifetime counts are not missing-count proofs. Profiles were not refreshed on day3 or day4.",
     "Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day12 packaging. Day-3 through day-11 findings in analysis.md are retained; day-12 addenda cover only newly collected material.",
-    "thankUcrypto has 0 remaining unattempted calendar windows. Walked 2016-03 through 2022-11 (and already-exhausted 2018-12, 2022-12, 2016-12, 2016-11) are closed. Do not invent 2016-02, 2016-01, 2015 months, or 2019-01. The timeline-recent cursor is exhausted (31 pages, true terminal empty page / no next_token; +0 new uniques beyond day1 page1). Incremental day4-inc-2026-11-25T0035to2359 was exhausted (+31 posts)."
+    "thankUcrypto has 0 remaining unattempted calendar windows. Walked 2016-03 through 2022-11 (and already-exhausted 2018-12, 2022-12, 2016-12, 2016-11) are closed. Do not invent 2016-02, 2016-01, 2015 months, or 2019-01. The timeline-recent cursor is exhausted (31 pages, true terminal empty page / no next_token; +0 new uniques beyond day1 page1). Incremental day4-inc-2026-11-25T0035to2359 was exhausted (+31 posts).",
+    "Day13 forward increment day13-inc-2026-12-08T1008-to-2026-12-10T2352 is exhausted (terminal page result_count 0, no next_token). Explicitly partial. Do not reopen exhausted windows, stalled parents, or the silverfang88 2026-11 parent.",
+    "Day14 forward increment day14-inc (2026-12-10T23:52:00Z through 2026-12-11T02:33:00Z) is exhausted. Explicitly partial. Do not reopen exhausted windows, stalled parents, or the silverfang88 2026-11 parent.",
+    "Day15 forward increment day15-inc (2026-12-11T02:33:00Z through 2026-12-11T23:48:00Z) is exhausted. Explicitly partial. Do not reopen exhausted windows, stalled parents, or the silverfang88 2026-11 parent."
   ],
-  "stopping_reason": "day12_increment_finished",
-  "last_collection_footer": "X reads left for this user: 27 of 30 this minute (resets at 2026-12-08T10:10:00.000Z), 982 of 1000 today (resets at 2026-12-09T00:00:00.000Z).",
+  "stopping_reason": "day15_increment_finished",
+  "last_collection_footer": "X reads left for this user: 26 of 30 this minute (resets at 2026-12-11T23:50:00.000Z), 982 of 1000 today (resets at 2026-12-12T00:00:00.000Z).",
   "day3_added_vs_day2": 984,
   "day4_added_vs_day3": 210,
   "day5_added_vs_day4": 0,
@@ -2695,5 +2772,11 @@
   "day12_added_vs_day11": 2,
   "day11_added_vs_day10": 3,
   "day10_added_vs_day9": 0,
-  "day9_added_vs_day8": 32
+  "day9_added_vs_day8": 32,
+  "day13_added_vs_day12": 16,
+  "profile_not_refetched_day13": true,
+  "day14_added_vs_day13": 2,
+  "profile_not_refetched_day14": true,
+  "day15_added_vs_day14": 0,
+  "profile_not_refetched_day15": true
 }
