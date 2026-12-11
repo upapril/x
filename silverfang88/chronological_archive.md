@@ -1,7 +1,16 @@
 # @silverfang88 chronological index
 
-19985 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+19994 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2131407493368783105` | 2026-12-11 23:15:20 GMT+8 | original | https://x.com/silverfang88/status/2131407493368783105 | 美股观察  在以色列换政府之后  另一个邪恶的犹太人下台了 比达里奥更邪恶的大概就是这位了  油价也随之暴跌  谷歌垂直向下 meta 美光 博通向上  现在美股在奖励立刻能赚钱的公司 在惩罚投资了很多钱  但是短期没回报的公司  哎，华尔街投资风格切换速度太快啦  他们对这些标的太熟悉了
+- `2131361365545890055` | 2026-12-11 20:12:02 GMT+8 | reply | https://x.com/silverfang88/status/2131361365545890055 | @polymaster 学习
+- `2131327623108407477` | 2026-12-11 17:57:58 GMT+8 | quote | https://x.com/silverfang88/status/2131327623108407477 | 看今天大家讨论的种种迹象表明 Anthropic已经实现了RSI 至少是监督下的RSI 很有可能更进了一步…  如果是这种情况  所有人必须尽快弄到新模型消息 否则在RSI的能力之下 覆巢之下 复有完卵 https://t.co/doLwGrZrIB
+- `2131321650402717878` | 2026-12-11 17:34:14 GMT+8 | quote | https://x.com/silverfang88/status/2131321650402717878 | 妈的…这几周唯一赚钱的仓位 真的很难绷 https://t.co/144n6J5RZ4
+- `2131272457101451651` | 2026-12-11 14:18:45 GMT+8 | original | https://x.com/silverfang88/status/2131272457101451651 | 哎，如果又是2022年的剧本 对所有人都是残酷的 又是五年  青春能有几次？ 勇气是消耗品 少年心气儿就算大胜了补回来 那五年十年后还是少年吗？  这五年发生了多少事情？ 是非成败转头空 一眼望不到头
+- `2131247707339804776` | 2026-12-11 12:40:24 GMT+8 | original | https://x.com/silverfang88/status/2131247707339804776 | Dario上时代杂志封面  拿Gemini跑了一遍数据 确实是史诗级见顶信号… 绝对的泡沫破裂信号  不得不说确实足够玄学 这次又是一样的？ https://t.co/iiTYP6ExcQ
+- `2131247601593057444` | 2026-12-11 12:39:59 GMT+8 | original | https://x.com/silverfang88/status/2131247601593057444 | Dario上时代封面 确实是史诗级见顶信号… 绝对的泡沫破裂信号  不得不说确实足够玄学 这次又是一样的？ https://t.co/bQP6KnHfvb
+- `2131245247820894697` | 2026-12-11 12:30:38 GMT+8 | reply | https://x.com/silverfang88/status/2131245247820894697 | @momochenming …
+- `2131245025782870432` | 2026-12-11 12:29:45 GMT+8 | reply | https://x.com/silverfang88/status/2131245025782870432 | @thankUcrypto 说实话这么跌是真的恶心
 - `2131211142236348738` | 2026-12-11 10:15:06 GMT+8 | original | https://x.com/silverfang88/status/2131211142236348738 | 美股又又又在测试这个位置了…. 跌破就是深熊剧本 张回来就是修复剧本  去他妈的吧…
 - `2131061828969279539` | 2026-12-11 00:21:47 GMT+8 | quote | https://x.com/silverfang88/status/2131061828969279539 | 至今依旧在反思这件事… 还是太相信美股长期一直涨这个叙事了  但是跌的时候也难熬的 https://t.co/1HM1mJdDtG
 - `2131013770940158393` | 2026-12-10 21:10:49 GMT+8 | original | https://x.com/silverfang88/status/2131013770940158393 | 美股盘前观察  20分钟后定大方向 基本雷都要拆完了 就是加息周期的问题了 如果一直定调就是明年也扛着不降 那就是拖到28-29年才有大牛市了  SpaceX走势足够硬.. 我可能150-160区间要卸点仓位 买太多了 买了快5m了  谷歌走的很弱 M7分化严重  存储看线是见底了 主力估计都在等财报说服他们  圣诞节

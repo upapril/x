@@ -1,7 +1,10 @@
 # @alexandr_wang chronological index
 
-3822 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+3825 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2131449589182140924` | 2026-12-12 02:02:37 GMT+8 | quote | https://x.com/alexandr_wang/status/2131449589182140924 | denmark finally got onboard https://t.co/mRfnMnMenT https://t.co/wzOqg602mx
+- `2131448636068557121` | 2026-12-12 01:58:49 GMT+8 | reply | https://x.com/alexandr_wang/status/2131448636068557121 | 2/ PSIVal is part of how we're building personal superintelligence for everyone. read more here https://t.co/VueE2JpR4R https://t.co/fu83ouxl7j
+- `2131448634575376877` | 2026-12-12 01:58:49 GMT+8 | original | https://x.com/alexandr_wang/status/2131448634575376877 | 1/ we're sharing PSIVal, a new benchmark for personal AI agents.  we want people to be able to hand off work and get time back. to make that possible, an agent 
 - `2131119251033657528` | 2026-12-11 04:09:58 GMT+8 | quote | https://x.com/alexandr_wang/status/2131119251033657528 | thoughtful review of muse ember 1.1 🔥 https://t.co/nYxEg3HZwC
 - `2131119132095693298` | 2026-12-11 04:09:30 GMT+8 | quote | https://x.com/alexandr_wang/status/2131119132095693298 | true cinema, made with muse ember 1.1 🔥 https://t.co/jj4gyzkRrw
 - `2131118916181340647` | 2026-12-11 04:08:38 GMT+8 | quote | https://x.com/alexandr_wang/status/2131118916181340647 | muse ember 1.1 is a new frontier for Browser Use https://t.co/isKJGLpugc

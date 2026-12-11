@@ -3,7 +3,7 @@
   "user_id": "368245720",
   "packaged_at_shanghai": "2026-12-08T18:10:36.279626+08:00",
   "claim_all_tweets": false,
-  "unique_posts_stored": 33407,
+  "unique_posts_stored": 33413,
   "profile_post_count_at_first_lookup": 34003,
   "profile_not_refetched_day2": true,
   "profile_not_refetched_day3": true,
@@ -17,11 +17,11 @@
   "post_count_is_not_a_missing_count_proof": true,
   "span_utc": [
     "2012-01-31T07:10:24.000Z",
-    "2026-12-11T01:46:39.000Z"
+    "2026-12-11T15:16:10.000Z"
   ],
   "span_shanghai": [
     "2012-01-31 15:10:24 GMT+8",
-    "2026-12-11 09:46:39 GMT+8"
+    "2026-12-11 23:16:10 GMT+8"
   ],
   "years_utc": {
     "2012": 570,
@@ -38,12 +38,12 @@
     "2023": 5117,
     "2024": 5168,
     "2025": 3794,
-    "2026": 3253
+    "2026": 3259
   },
   "types": {
-    "reply": 18220,
-    "original": 11455,
-    "quote": 2799,
+    "reply": 18223,
+    "quote": 2801,
+    "original": 11456,
     "repost": 933
   },
   "earliest": {
@@ -52,12 +52,12 @@
     "created_at_shanghai": "2012-01-31 15:10:24 GMT+8"
   },
   "latest": {
-    "id": "2131203980223225906",
-    "created_at_utc": "2026-12-11T01:46:39.000Z",
-    "created_at_shanghai": "2026-12-11 09:46:39 GMT+8"
+    "id": "2131407702593253536",
+    "created_at_utc": "2026-12-11T15:16:10.000Z",
+    "created_at_shanghai": "2026-12-11 23:16:10 GMT+8"
   },
   "expand_job_status_counts": {
-    "exhausted": 193
+    "exhausted": 194
   },
   "windows": [
     {
@@ -3744,6 +3744,24 @@
         "input_token": "b26v89c19zqg8o3juzrvj1nmz87a8knfjwyz6jxdqkol9",
         "window_label": "day14-inc"
       }
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "day15-inc",
+      "query": "from:taresky",
+      "start_time": "2026-12-11T02:33:00Z",
+      "end_time": "2026-12-11T23:48:00Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 6,
+      "posts_added": 6,
+      "last_span": [
+        null,
+        null
+      ],
+      "last_input_token": "b26v89c19zqg8o3juzrvj3s294lvkawd7aosds0jbo29p"
     }
   ],
   "open_or_blocked_windows": [],
@@ -3755,10 +3773,11 @@
     "Archives and this manifest were rebuilt from canonical normalized/posts.jsonl at day12 packaging. Day-3 through day-11 findings in analysis.md are retained; day-12 addenda cover only newly collected material.",
     "All walked 2011-09 through 2015 windows and 2016-01 through 2022-11 (plus already-exhausted 2022-12, 2021-01, 2016-12) remain exhausted. Day6–day12 increments are exhausted (day12 p2 +1). No remaining unattempted calendar windows. The earliest stored post is 2012-01-31. The timeline-recent cursor is exhausted (128 pages, API recent-window terminal at ~2025-12-20).",
     "Day13 forward increment day13-inc-2026-12-08T1008-to-2026-12-10T2352 is exhausted (terminal page result_count 0, no next_token). Explicitly partial. Do not reopen exhausted windows, stalled parents, or the silverfang88 2026-11 parent.",
-    "Day14 forward increment day14-inc (2026-12-10T23:52:00Z through 2026-12-11T02:33:00Z) is exhausted. Explicitly partial. Do not reopen exhausted windows, stalled parents, or the silverfang88 2026-11 parent."
+    "Day14 forward increment day14-inc (2026-12-10T23:52:00Z through 2026-12-11T02:33:00Z) is exhausted. Explicitly partial. Do not reopen exhausted windows, stalled parents, or the silverfang88 2026-11 parent.",
+    "Day15 forward increment day15-inc (2026-12-11T02:33:00Z through 2026-12-11T23:48:00Z) is exhausted. Explicitly partial. Do not reopen exhausted windows, stalled parents, or the silverfang88 2026-11 parent."
   ],
-  "stopping_reason": "day14_increment_finished",
-  "last_collection_footer": "X reads left for this user: 22 of 30 this minute (resets at 2026-12-11T02:35:00.000Z), 991 of 1000 today (resets at 2026-12-12T00:00:00.000Z).",
+  "stopping_reason": "day15_increment_finished",
+  "last_collection_footer": "X reads left for this user: 26 of 30 this minute (resets at 2026-12-11T23:50:00.000Z), 982 of 1000 today (resets at 2026-12-12T00:00:00.000Z).",
   "day3_added_vs_day2": 8981,
   "day4_added_vs_day3": 15712,
   "day5_added_vs_day4": 32,
@@ -3772,5 +3791,7 @@
   "day13_added_vs_day12": 32,
   "profile_not_refetched_day13": true,
   "day14_added_vs_day13": 8,
-  "profile_not_refetched_day14": true
+  "profile_not_refetched_day14": true,
+  "day15_added_vs_day14": 6,
+  "profile_not_refetched_day15": true
 }

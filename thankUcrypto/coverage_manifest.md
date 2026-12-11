@@ -26,6 +26,8 @@ Types: {'original': 3439, 'quote': 748, 'reply': 4004, 'repost': 69}.
 
 ## Notes
 
+- Day15 forward increment is exhausted. The archive stays explicitly partial.
+
 - Day14 forward increment is exhausted. The archive stays explicitly partial.
 
 - Day13 forward increment is exhausted. The archive stays explicitly partial.

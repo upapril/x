@@ -1,7 +1,13 @@
 # @taresky chronological index
 
-33407 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+33413 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2131407702593253536` | 2026-12-11 23:16:10 GMT+8 | reply | https://x.com/taresky/status/2131407702593253536 | @RealAkemiHomura 用的 U 卡 Apple Pay。
+- `2131365483958112377` | 2026-12-11 20:28:24 GMT+8 | quote | https://x.com/taresky/status/2131365483958112377 | #AI   我的 REX + agy cli + claude cli 用法：  /swarm 进入持续迭代模式：我作为 PM 会不断向你补充新需求和 Bug 反馈，你作为 Tech Lead 负责接单、排优先级和调度，不要打断正在执行中的 worker。 规则： 1. 复杂需求通过 Rex 让 Claude 介入讨论
+- `2131346789991383465` | 2026-12-11 19:14:07 GMT+8 | quote | https://x.com/taresky/status/2131346789991383465 | 哈哈哈哈哈哈哈哈 #创业者私信现状 https://t.co/7g3I5NAtys
+- `2131338544136507804` | 2026-12-11 18:41:21 GMT+8 | reply | https://x.com/taresky/status/2131338544136507804 | @shengxj1 这个真的不错，解决了污染问题。
+- `2131333845530431599` | 2026-12-11 18:22:41 GMT+8 | original | https://x.com/taresky/status/2131333845530431599 | #Apple   Gift Card 很多人付款被风控吗？  我测了一下很好买啊 🤔 谁知道啥情况？ https://t.co/gmRkO5tbJA
+- `2131277939455209719` | 2026-12-11 14:40:32 GMT+8 | reply | https://x.com/taresky/status/2131277939455209719 | @kevinzhow 非常好玩
 - `2131203980223225906` | 2026-12-11 09:46:39 GMT+8 | reply | https://x.com/taresky/status/2131203980223225906 | @ecrivaine_k @aezaumi 私信了，看看🙏
 - `2131202141574594736` | 2026-12-11 09:39:21 GMT+8 | reply | https://x.com/taresky/status/2131202141574594736 | @ecrivaine_k @aezaumi 继续精简 following 😆
 - `2131201292404228553` | 2026-12-11 09:35:58 GMT+8 | reply | https://x.com/taresky/status/2131201292404228553 | @aezaumi @ecrivaine_k 哎恶心，我删了减少流量

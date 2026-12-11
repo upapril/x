@@ -1,10 +1,10 @@
 # @silverfang88 coverage — day12 forward-increment close
 
-Written 2026-12-08T18:10:36.279626+08:00 (Asia/Shanghai). **Explicitly partial.** 19,985 unique posts. Profile lookup lifetime count 19,982 is not a missing-count proof. Profile not refreshed on day3–day12.
+Written 2026-12-08T18:10:36.279626+08:00 (Asia/Shanghai). **Explicitly partial.** 19,994 unique posts. Profile lookup lifetime count 19,982 is not a missing-count proof. Profile not refreshed on day3–day12.
 
-Stored span: 2021-09-13 14:35:07 GMT+8 → 2026-12-11 10:15:06 GMT+8.
+Stored span: 2021-09-13 14:35:07 GMT+8 → 2026-12-11 23:15:20 GMT+8.
 
-Types: {'original': 8501, 'quote': 1609, 'reply': 9018, 'repost': 857}.
+Types: {'original': 8505, 'reply': 9021, 'quote': 1611, 'repost': 857}.
 
 ## UTC year indexes
 
@@ -15,7 +15,7 @@ Types: {'original': 8501, 'quote': 1609, 'reply': 9018, 'repost': 857}.
 | 2023 | 3057 | [full text](archives/2023.md) |
 | 2024 | 5475 | [full text](archives/2024.md) |
 | 2025 | 6045 | [full text](archives/2025.md) |
-| 2026 | 3357 | [full text](archives/2026.md) |
+| 2026 | 3366 | [full text](archives/2026.md) |
 
 ## Exact open / blocked / deferred / stalled windows
 
@@ -28,6 +28,8 @@ Types: {'original': 8501, 'quote': 1609, 'reply': 9018, 'repost': 857}.
 Pending labels: 2026-11.
 
 ## Notes
+
+- Day15 forward increment is exhausted. The archive stays explicitly partial.
 
 - Day14 forward increment is exhausted. The archive stays explicitly partial.
 

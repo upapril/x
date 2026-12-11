@@ -1,7 +1,9 @@
 # @iiiinvest chronological index
 
-4923 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+4925 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2131332754784882925` | 2026-12-11 18:18:21 GMT+8 | original | https://x.com/iiiinvest/status/2131332754784882925 | 亏钱谁不难受啊，我真心诚意分享，但打开X还是会推给我一些关于我的恶评，真心恶心啊。  欢迎分享你的认知和判断，但如果阴阳怪调，人身攻击，之前没拉黑过现在我就拉黑算球。  现在我都不愿意打开X，环境真恶劣，亏出失心疯了吧，乱咬。。。
+- `2131245308214665336` | 2026-12-11 12:30:52 GMT+8 | quote | https://x.com/iiiinvest/status/2131245308214665336 | 市场的意外、判断和计划  之前我们几个判断，包括美联储加息、CPI、博通财报和英伟达等。其中大部分落地后推动行情上涨，但CPI出现后，市场选择了向下。  ！梳理下市场关注点  1、美联储加息，其实有好有坏，明年还得更多加息是坏，事件落地本身是好，当天市场上涨定价的是落地本身。 2、CPI，和昨天的美联储会议组合出现，加
 - `2131182814372692459` | 2026-12-11 08:22:33 GMT+8 | original | https://x.com/iiiinvest/status/2131182814372692459 | 一觉醒来，没想到盘面这么差，我梳理下一会发。
 - `2130879276627222843` | 2026-12-10 12:16:24 GMT+8 | quote | https://x.com/iiiinvest/status/2130879276627222843 | 之前说过了，最近一定要忽略夜盘。  全是情绪，没有逻辑，如果被夜盘的一点涨跌牵着走，这种行情别指望赚钱了。  另外还有很多兄弟怕的要命，这利空，那不确定，我就问一句：都是利好了，都确定了，价格应该到哪去了？  正是因为利空，不确定。价格才低啊！！！ https://t.co/jnT21Gs6v3
 - `2130822703724769512` | 2026-12-10 08:31:35 GMT+8 | reply | https://x.com/iiiinvest/status/2130822703724769512 | @musheng1212 在涨几天你就知道啥叫加成了
