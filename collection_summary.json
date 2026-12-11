@@ -1,8 +1,8 @@
 {
   "packaged_at_shanghai": "2026-12-08T18:10:36.279626+08:00",
-  "pass": "day13-forward-increment",
+  "pass": "day14-forward-increment",
   "claim_complete_retrieval": false,
-  "unique_total": 70385,
+  "unique_total": 70397,
   "added_day3": 18793,
   "added_day4": 16060,
   "added_day5": 32,
@@ -13,7 +13,7 @@
   "added_day10": 15,
   "added_day11": 19,
   "added_day12": 6,
-  "added_since_day1": 55015,
+  "added_since_day1": 55027,
   "day3_calls_ingested": 925,
   "day4_calls_ingested": 923,
   "day5_calls_ingested": 7,
@@ -35,13 +35,13 @@
   "day4_unique_total": 69766,
   "day2_unique_total": 34913,
   "day1_unique_total": 15370,
-  "last_collection_footer": "X reads left for this user: 28 of 30 this minute (resets at 2026-12-10T23:55:00.000Z), 987 of 1000 today (resets at 2026-12-11T00:00:00.000Z).",
-  "daily_remaining": 987,
+  "last_collection_footer": "X reads left for this user: 22 of 30 this minute (resets at 2026-12-11T02:35:00.000Z), 991 of 1000 today (resets at 2026-12-12T00:00:00.000Z).",
+  "daily_remaining": 991,
   "reserve": 75,
-  "usable_to_reserve": 912,
-  "stopping_reason": "Day-13 finished five-handle forward increment day13-inc-2026-12-08T1008-to-2026-12-10T2352; not a 75-read reserve stop. Last footer daily 987 / usable 912. Explicitly partial.",
-  "daily_reset_shanghai": "2026-12-11 08:00 Asia/Shanghai",
-  "remaining_jobs": "logs/remaining_jobs_day13.json",
+  "usable_to_reserve": 916,
+  "stopping_reason": "Day-14 finished five-handle forward increment day14-inc (2026-12-10T23:52:00Z through 2026-12-11T02:33:00Z); not a 75-read reserve stop. Last footer daily 991. Explicitly partial.",
+  "daily_reset_shanghai": "2026-12-12 08:00 Asia/Shanghai",
+  "remaining_jobs": "logs/remaining_jobs_day14.json",
   "day12_footer": "X reads left for this user: 27 of 30 this minute (resets at 2026-12-08T10:10:00.000Z), 982 of 1000 today (resets at 2026-12-09T00:00:00.000Z).",
   "day11_footer": "X reads left for this user: 22 of 30 this minute (resets at 2026-12-08T04:17:00.000Z), 990 of 1000 today (resets at 2026-12-09T00:00:00.000Z).",
   "day10_footer": "X reads left for this user: 25 of 30 this minute (resets at 2026-12-07T13:53:00.000Z), 830 of 1000 today (resets at 2026-12-08T00:00:00.000Z).",
@@ -85,50 +85,50 @@
       "profile_post_count_at_first_lookup": 3762
     },
     "iiiinvest": {
-      "unique_posts": 4922,
+      "unique_posts": 4923,
       "years_utc": {
         "2022": 408,
         "2023": 37,
         "2024": 21,
         "2025": 207,
-        "2026": 4249
+        "2026": 4250
       },
       "types": {
+        "original": 1649,
         "quote": 665,
         "reply": 2565,
-        "original": 1648,
         "repost": 44
       },
       "span_shanghai": [
         "2022-11-22 16:48:28 GMT+8",
-        "2026-12-10 12:16:24 GMT+8"
+        "2026-12-11 08:22:33 GMT+8"
       ],
       "profile_post_count_at_first_lookup": 4858
     },
     "silverfang88": {
-      "unique_posts": 19984,
+      "unique_posts": 19985,
       "years_utc": {
         "2021": 137,
         "2022": 1914,
         "2023": 3057,
         "2024": 5475,
         "2025": 6045,
-        "2026": 3356
+        "2026": 3357
       },
       "types": {
+        "original": 8501,
         "quote": 1609,
-        "original": 8500,
         "reply": 9018,
         "repost": 857
       },
       "span_shanghai": [
         "2021-09-13 14:35:07 GMT+8",
-        "2026-12-11 00:21:47 GMT+8"
+        "2026-12-11 10:15:06 GMT+8"
       ],
       "profile_post_count_at_first_lookup": 19982
     },
     "taresky": {
-      "unique_posts": 33399,
+      "unique_posts": 33407,
       "years_utc": {
         "2012": 570,
         "2013": 310,
@@ -144,22 +144,22 @@
         "2023": 5117,
         "2024": 5168,
         "2025": 3794,
-        "2026": 3245
+        "2026": 3253
       },
       "types": {
+        "reply": 18220,
+        "original": 11455,
         "quote": 2799,
-        "reply": 18214,
-        "original": 11453,
         "repost": 933
       },
       "span_shanghai": [
         "2012-01-31 15:10:24 GMT+8",
-        "2026-12-11 07:27:59 GMT+8"
+        "2026-12-11 09:46:39 GMT+8"
       ],
       "profile_post_count_at_first_lookup": 34003
     },
     "thankUcrypto": {
-      "unique_posts": 8258,
+      "unique_posts": 8260,
       "years_utc": {
         "2016": 1,
         "2021": 9,
@@ -167,17 +167,17 @@
         "2023": 584,
         "2024": 877,
         "2025": 4779,
-        "2026": 1837
+        "2026": 1839
       },
       "types": {
+        "original": 3439,
         "quote": 748,
         "reply": 4004,
-        "original": 3437,
         "repost": 69
       },
       "span_shanghai": [
         "2016-03-05 16:51:53 GMT+8",
-        "2026-12-10 21:02:21 GMT+8"
+        "2026-12-11 10:09:55 GMT+8"
       ],
       "profile_post_count_at_first_lookup": 8097
     }
@@ -286,5 +286,9 @@
   "added_day13": 112,
   "day13_calls_ingested": 12,
   "day13_unique_total": 70385,
-  "day13_footer": "X reads left for this user: 28 of 30 this minute (resets at 2026-12-10T23:55:00.000Z), 987 of 1000 today (resets at 2026-12-11T00:00:00.000Z)."
+  "day13_footer": "X reads left for this user: 28 of 30 this minute (resets at 2026-12-10T23:55:00.000Z), 987 of 1000 today (resets at 2026-12-11T00:00:00.000Z).",
+  "added_day14": 12,
+  "day14_calls_ingested": 9,
+  "day14_unique_total": 70397,
+  "day14_footer": "X reads left for this user: 22 of 30 this minute (resets at 2026-12-11T02:35:00.000Z), 991 of 1000 today (resets at 2026-12-12T00:00:00.000Z)."
 }

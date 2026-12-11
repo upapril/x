@@ -1,7 +1,8 @@
 # @iiiinvest chronological index
 
-4922 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+4923 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2131182814372692459` | 2026-12-11 08:22:33 GMT+8 | original | https://x.com/iiiinvest/status/2131182814372692459 | 一觉醒来，没想到盘面这么差，我梳理下一会发。
 - `2130879276627222843` | 2026-12-10 12:16:24 GMT+8 | quote | https://x.com/iiiinvest/status/2130879276627222843 | 之前说过了，最近一定要忽略夜盘。  全是情绪，没有逻辑，如果被夜盘的一点涨跌牵着走，这种行情别指望赚钱了。  另外还有很多兄弟怕的要命，这利空，那不确定，我就问一句：都是利好了，都确定了，价格应该到哪去了？  正是因为利空，不确定。价格才低啊！！！ https://t.co/jnT21Gs6v3
 - `2130822703724769512` | 2026-12-10 08:31:35 GMT+8 | reply | https://x.com/iiiinvest/status/2130822703724769512 | @musheng1212 在涨几天你就知道啥叫加成了
 - `2130819970888311110` | 2026-12-10 08:20:44 GMT+8 | quote | https://x.com/iiiinvest/status/2130819970888311110 | 一觉醒来，2.3.5系数落地并推动上涨，特别是2加息落地但偏鹰发言，市场依旧经住考验，不错了。  在昨晚盘前半导体SOXL 30的时候，我站出来让兄弟们稳住阵脚，其心可鉴。大爱❤️ https://t.co/MLN6iEizsA

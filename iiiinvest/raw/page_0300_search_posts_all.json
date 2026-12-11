@@ -1,0 +1,64 @@
+{
+  "collected_at_utc": "2026-12-11T02:34:23Z",
+  "collected_at_shanghai": "2026-12-11T10:34:23+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "/workspace/x-research/logs/day14_raw_iiiinvest_p1.json",
+  "request": {
+    "query": "from:iiiinvest",
+    "start_time": "2026-12-10T23:52:00Z",
+    "end_time": "2026-12-11T02:33:00Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": null,
+    "window_label": "day14-inc"
+  },
+  "data": [
+    {
+      "author_id": "1589763597705437184",
+      "conversation_id": "2131182814372692459",
+      "created_at": "2026-12-11T00:22:33.000Z",
+      "edit_history_tweet_ids": [
+        "2131182814372692459"
+      ],
+      "id": "2131182814372692459",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 40722,
+        "like_count": 226,
+        "quote_count": 0,
+        "reply_count": 74,
+        "retweet_count": 0
+      },
+      "text": "一觉醒来，没想到盘面这么差，我梳理下一会发。",
+      "url": "https://x.com/iiiinvest/status/2131182814372692459"
+    }
+  ],
+  "includes": {
+    "users": [
+      {
+        "created_at": "2022-11-07T23:36:06.000Z",
+        "description": "10万到6000万，实盘冲亿！质疑我相信我成为我！\n币安实盘排名第二，注册后搜“电鱼哥实盘” → https://t.co/geSlYrKGuF",
+        "id": "1589763597705437184",
+        "name": "电鱼哥",
+        "public_metrics": {
+          "followers_count": 58144,
+          "following_count": 38,
+          "like_count": 4044,
+          "listed_count": 548,
+          "media_count": 439,
+          "tweet_count": 4931
+        },
+        "username": "iiiinvest",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2131182814372692459",
+    "next_token": "b26v89c19zqg8o3juzrvj1nmomoz3z6mvtk0ydv5qai65",
+    "oldest_id": "2131182814372692459",
+    "result_count": 1
+  },
+  "errors": []
+}

@@ -32,6 +32,8 @@ Types: {'quote': 914, 'original': 1014, 'reply': 1324, 'repost': 570}.
 
 ## Notes
 
+- Day14 forward increment is exhausted. The archive stays explicitly partial.
+
 - Day13 forward increment is exhausted. The archive stays explicitly partial.
 
 - Explicitly partial. Day12 finished five-handle forward increment day12-inc-2026-12-08T0415-to-2026-12-08T1008 on 2026-12-08 evening Asia/Shanghai (not a 75-read reserve stop; last footer daily 982 / usable 907).

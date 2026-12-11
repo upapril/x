@@ -1,7 +1,15 @@
 # @taresky chronological index
 
-33399 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+33407 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2131203980223225906` | 2026-12-11 09:46:39 GMT+8 | reply | https://x.com/taresky/status/2131203980223225906 | @ecrivaine_k @aezaumi 私信了，看看🙏
+- `2131202141574594736` | 2026-12-11 09:39:21 GMT+8 | reply | https://x.com/taresky/status/2131202141574594736 | @ecrivaine_k @aezaumi 继续精简 following 😆
+- `2131201292404228553` | 2026-12-11 09:35:58 GMT+8 | reply | https://x.com/taresky/status/2131201292404228553 | @aezaumi @ecrivaine_k 哎恶心，我删了减少流量
+- `2131197662049546465` | 2026-12-11 09:21:33 GMT+8 | reply | https://x.com/taresky/status/2131197662049546465 | @gangg2021 好事啊，恭喜啊。
+- `2131196581324193837` | 2026-12-11 09:17:15 GMT+8 | reply | https://x.com/taresky/status/2131196581324193837 | @zaotang18 @ryolu_ 有人的地方就有恶臭。
+- `2131191475367272841` | 2026-12-11 08:56:58 GMT+8 | original | https://x.com/taresky/status/2131191475367272841 | #AI   agy 的 Swarm 非常好用啊，直接让它作为需求和反馈池，有什么任务一股脑丢过去，它自己会统筹安排、分批处理和发版。
+- `2131190661533864119` | 2026-12-11 08:53:43 GMT+8 | reply | https://x.com/taresky/status/2131190661533864119 | @zk7hao 喜欢什么功能都可以自己实现啊。 https://t.co/e273kavFpa
+- `2131189461748986058` | 2026-12-11 08:48:57 GMT+8 | original | https://x.com/taresky/status/2131189461748986058 | 只看正经的 Timeline，不看算法推送。通知页只看 At，信息量明显骤减。 https://t.co/O2lodpSakc
 - `2131169084058583244` | 2026-12-11 07:27:59 GMT+8 | quote | https://x.com/taresky/status/2131169084058583244 | 好像只有德国人享受全球美誉了。 https://t.co/z8I3slMhAb
 - `2131046036668125453` | 2026-12-10 23:19:02 GMT+8 | reply | https://x.com/taresky/status/2131046036668125453 | 感受到为什么说 iCloud 就是一坨屎了。
 - `2130974449977716864` | 2026-12-10 18:34:35 GMT+8 | reply | https://x.com/taresky/status/2130974449977716864 | @kevinzhow 男人故事😁

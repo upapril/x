@@ -1,7 +1,8 @@
 # @silverfang88 chronological index
 
-19984 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+19985 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2131211142236348738` | 2026-12-11 10:15:06 GMT+8 | original | https://x.com/silverfang88/status/2131211142236348738 | 美股又又又在测试这个位置了…. 跌破就是深熊剧本 张回来就是修复剧本  去他妈的吧…
 - `2131061828969279539` | 2026-12-11 00:21:47 GMT+8 | quote | https://x.com/silverfang88/status/2131061828969279539 | 至今依旧在反思这件事… 还是太相信美股长期一直涨这个叙事了  但是跌的时候也难熬的 https://t.co/1HM1mJdDtG
 - `2131013770940158393` | 2026-12-10 21:10:49 GMT+8 | original | https://x.com/silverfang88/status/2131013770940158393 | 美股盘前观察  20分钟后定大方向 基本雷都要拆完了 就是加息周期的问题了 如果一直定调就是明年也扛着不降 那就是拖到28-29年才有大牛市了  SpaceX走势足够硬.. 我可能150-160区间要卸点仓位 买太多了 买了快5m了  谷歌走的很弱 M7分化严重  存储看线是见底了 主力估计都在等财报说服他们  圣诞节
 - `2130976403218944488` | 2026-12-10 18:42:20 GMT+8 | original | https://x.com/silverfang88/status/2130976403218944488 | 想想也非常恐怖了… 核武器研制出来的时候是世界大战 直接就往日本扔了  AGI基本堪比核武器  甚至比核武器更具威胁 又要进入极端的 地缘政治和民粹时代了吗

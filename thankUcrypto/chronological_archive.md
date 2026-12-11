@@ -1,7 +1,9 @@
 # @thankUcrypto chronological index
 
-8258 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+8260 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2131209836625039560` | 2026-12-11 10:09:55 GMT+8 | original | https://x.com/thankUcrypto/status/2131209836625039560 | 我觉得英伟达是政治斗争博弈品而不是牺牲品，毕竟ai仍然是世界前沿科技发展主线，只是看价格是否足够便宜。该有的利空出也出完了，美股也是关键位置，这里再跌经受不了资产大额回撤了，真在这东西上亏1000万我可接受不了。 最高137没跑，124损了。再观察一段时间。
+- `2131208354546815160` | 2026-12-11 10:04:02 GMT+8 | original | https://x.com/thankUcrypto/status/2131208354546815160 | 一觉醒来亏一千万。 天塌了。
 - `2131011640258908532` | 2026-12-10 21:02:21 GMT+8 | quote | https://x.com/thankUcrypto/status/2131011640258908532 | 其实那时候为了装逼也撒谎了，实际19年也就9000工资，但是成都破万工资感觉很牛逼，又是知乎，加1000块应该也没啥。 https://t.co/behbHKK3Dz
 - `2130984663900623156` | 2026-12-10 19:15:10 GMT+8 | reply | https://x.com/thankUcrypto/status/2130984663900623156 | @jcw_xm 千 u 是可观测晒单，低于千 u 我一般不晒。。。
 - `2130984448665813106` | 2026-12-10 19:14:18 GMT+8 | reply | https://x.com/thankUcrypto/status/2130984448665813106 | @coolish 体检没啥问题 每天复健撸铁
