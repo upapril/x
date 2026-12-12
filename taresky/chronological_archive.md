@@ -1,7 +1,16 @@
 # @taresky chronological index
 
-33413 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+33422 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2131724970065797410` | 2026-12-12 20:16:53 GMT+8 | reply | https://x.com/taresky/status/2131724970065797410 | @passluo 耍起
+- `2131723333226189241` | 2026-12-12 20:10:22 GMT+8 | quote | https://x.com/taresky/status/2131723333226189241 | 太神了神鱼。 https://t.co/zMW9ihpvDR
+- `2131721344958316652` | 2026-12-12 20:02:28 GMT+8 | quote | https://x.com/taresky/status/2131721344958316652 | #iOS   测了一下，还真是这样，各处细节都更顺滑了... https://t.co/07lOPxb2bx
+- `2131700171855777871` | 2026-12-12 18:38:20 GMT+8 | reply | https://x.com/taresky/status/2131700171855777871 | @BitDanceUp @LumaoDoggie 得知机会还在，我就放心多了
+- `2131700095292973487` | 2026-12-12 18:38:02 GMT+8 | reply | https://x.com/taresky/status/2131700095292973487 | @choicky 你老号被封了吗？
+- `2131664361957842949` | 2026-12-12 16:16:02 GMT+8 | repost | https://x.com/taresky/status/2131664361957842949 | RT @miantiao_me: 我使用 GPT 6.3 Astra 基于 https://t.co/xVlDbml0PU 给 Bark 做了一个桌面客户端，可以 macOS 和 Windows 使用。   使用的是 https://t.co/xVlDbml0PU  的 Inb…
+- `2131645884878438869` | 2026-12-12 15:02:37 GMT+8 | quote | https://x.com/taresky/status/2131645884878438869 | #AI   直接关联的，大概只有十几万美金吧。  间接关联的，应该至少省了大几十万美金。帮我踩坑或者快速验证（证明我是错的），而不是雇佣几个顶级工程师才能证明。  这些都只是经济角度，如果是时间角度，可以说节约了几个月寿命。 https://t.co/wMv26v5WbT
+- `2131645111838859692` | 2026-12-12 14:59:33 GMT+8 | reply | https://x.com/taresky/status/2131645111838859692 | @MapleShadow 我记得谷歌应该是允许同一个人拥有多个账号的。
+- `2131629847181135992` | 2026-12-12 13:58:53 GMT+8 | quote | https://x.com/taresky/status/2131629847181135992 | #AI   切换非常丝滑。  而且是完全无缝的，上一个账号的会话记录、Swarm 消息板和 Live Board 都保存在本地。  甚至 agy cli 自己也推荐用 agyx 来切号，而不是 /logout 😆 https://t.co/SLS93xGc8S https://t.co/vv4pTcu0sJ
 - `2131407702593253536` | 2026-12-11 23:16:10 GMT+8 | reply | https://x.com/taresky/status/2131407702593253536 | @RealAkemiHomura 用的 U 卡 Apple Pay。
 - `2131365483958112377` | 2026-12-11 20:28:24 GMT+8 | quote | https://x.com/taresky/status/2131365483958112377 | #AI   我的 REX + agy cli + claude cli 用法：  /swarm 进入持续迭代模式：我作为 PM 会不断向你补充新需求和 Bug 反馈，你作为 Tech Lead 负责接单、排优先级和调度，不要打断正在执行中的 worker。 规则： 1. 复杂需求通过 Rex 让 Claude 介入讨论
 - `2131346789991383465` | 2026-12-11 19:14:07 GMT+8 | quote | https://x.com/taresky/status/2131346789991383465 | 哈哈哈哈哈哈哈哈 #创业者私信现状 https://t.co/7g3I5NAtys

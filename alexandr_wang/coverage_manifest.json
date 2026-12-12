@@ -3,7 +3,7 @@
   "user_id": "615818451",
   "packaged_at_shanghai": "2026-12-08T18:10:36.279626+08:00",
   "claim_all_tweets": false,
-  "unique_posts_stored": 3825,
+  "unique_posts_stored": 3829,
   "profile_post_count_at_first_lookup": 3762,
   "profile_not_refetched_day2": true,
   "profile_not_refetched_day3": true,
@@ -17,11 +17,11 @@
   "post_count_is_not_a_missing_count_proof": true,
   "span_utc": [
     "2012-06-23T02:48:05.000Z",
-    "2026-12-11T18:02:37.000Z"
+    "2026-12-12T18:11:32.000Z"
   ],
   "span_shanghai": [
     "2012-06-23 10:48:05 GMT+8",
-    "2026-12-12 02:02:37 GMT+8"
+    "2026-12-13 02:11:32 GMT+8"
   ],
   "years_utc": {
     "2012": 1,
@@ -36,13 +36,13 @@
     "2023": 352,
     "2024": 345,
     "2025": 152,
-    "2026": 1693
+    "2026": 1697
   },
   "types": {
-    "quote": 915,
-    "reply": 1325,
-    "original": 1015,
-    "repost": 570
+    "repost": 571,
+    "reply": 1326,
+    "quote": 917,
+    "original": 1015
   },
   "earliest": {
     "id": "216361960667754498",
@@ -50,12 +50,12 @@
     "created_at_shanghai": "2012-06-23 10:48:05 GMT+8"
   },
   "latest": {
-    "id": "2131449589182140924",
-    "created_at_utc": "2026-12-11T18:02:37.000Z",
-    "created_at_shanghai": "2026-12-12 02:02:37 GMT+8"
+    "id": "2131814224443937227",
+    "created_at_utc": "2026-12-12T18:11:32.000Z",
+    "created_at_shanghai": "2026-12-13 02:11:32 GMT+8"
   },
   "expand_job_status_counts": {
-    "exhausted": 155
+    "exhausted": 156
   },
   "windows": [
     {
@@ -3019,6 +3019,25 @@
         null
       ],
       "last_input_token": "b26v89c19zqg8o3juzrvj80m80dy4ujigt363crkf7eyl"
+    },
+    {
+      "handle": "alexandr_wang",
+      "user_id": "615818451",
+      "label": "day16-inc",
+      "query": "from:alexandr_wang",
+      "start_time": "2026-12-11T23:48:00Z",
+      "end_time": "2026-12-12T23:48:31Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 4,
+      "posts_added": 4,
+      "last_span": [
+        null,
+        null
+      ],
+      "last_input_token": "b26v89c19zqg8o3juzrvja68g0bsibuykuhea2sm26gzh",
+      "note": "Day-16 forward increment; inclusive overlap at 2026-12-11T23:48:00Z with exhausted day15-inc ending 2026-12-11T23:48:00Z; dedup drops repeats. Do not reopen exhausted day15-inc or earlier increments, SF 2026-11 parent, or stalled parents."
     }
   ],
   "open_or_blocked_windows": [],
@@ -3031,10 +3050,11 @@
     "2026-09 was exhausted on day4 (p30 +662, of which 126 were new). Incremental day4-inc-2026-11-25T0035to2359 was exhausted with 0 new Wang posts. 2012-2014 remains not_proven_exhausted. 17 pre-creation placeholders are excluded, not missing posts. No Meta or Scale leadership page was fetched on day4.",
     "Day13 forward increment day13-inc-2026-12-08T1008-to-2026-12-10T2352 is exhausted (terminal page result_count 0, no next_token). Explicitly partial. Do not reopen exhausted windows, stalled parents, or the silverfang88 2026-11 parent.",
     "Day14 forward increment day14-inc (2026-12-10T23:52:00Z through 2026-12-11T02:33:00Z) is exhausted. Explicitly partial. Do not reopen exhausted windows, stalled parents, or the silverfang88 2026-11 parent.",
-    "Day15 forward increment day15-inc (2026-12-11T02:33:00Z through 2026-12-11T23:48:00Z) is exhausted. Explicitly partial. Do not reopen exhausted windows, stalled parents, or the silverfang88 2026-11 parent."
+    "Day15 forward increment day15-inc (2026-12-11T02:33:00Z through 2026-12-11T23:48:00Z) is exhausted. Explicitly partial. Do not reopen exhausted windows, stalled parents, or the silverfang88 2026-11 parent.",
+    "Day16 forward increment day16-inc (2026-12-11T23:48:00Z through 2026-12-12T23:48:31Z) is exhausted. Explicitly partial. Do not reopen exhausted windows, stalled parents, or the silverfang88 2026-11 parent."
   ],
-  "stopping_reason": "day15_increment_finished",
-  "last_collection_footer": "X reads left for this user: 26 of 30 this minute (resets at 2026-12-11T23:50:00.000Z), 982 of 1000 today (resets at 2026-12-12T00:00:00.000Z).",
+  "stopping_reason": "day16_increment_finished",
+  "last_collection_footer": "X reads left for this user: 25 of 30 this minute (resets at 2026-12-12T23:51:00.000Z), 990 of 1000 today (resets at 2026-12-13T00:00:00.000Z).",
   "day3_added_vs_day2": 1704,
   "day4_added_vs_day3": 126,
   "day5_added_vs_day4": 0,
@@ -3050,5 +3070,7 @@
   "day14_added_vs_day13": 0,
   "profile_not_refetched_day14": true,
   "day15_added_vs_day14": 3,
-  "profile_not_refetched_day15": true
+  "profile_not_refetched_day15": true,
+  "day16_added_vs_day15": 4,
+  "profile_not_refetched_day16": true
 }

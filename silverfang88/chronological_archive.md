@@ -1,7 +1,11 @@
 # @silverfang88 chronological index
 
-19994 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+19998 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2131736472235679917` | 2026-12-12 21:02:35 GMT+8 | original | https://x.com/silverfang88/status/2131736472235679917 | 我chovy 美联储这是打开了潘多拉魔盒？
+- `2131585098684473585` | 2026-12-12 11:01:05 GMT+8 | original | https://x.com/silverfang88/status/2131585098684473585 | 在春秋战国时期 谷爱凌这样的人被称为谷子 站中间 串两边 纵横捭阖
+- `2131578177357250636` | 2026-12-12 10:33:34 GMT+8 | original | https://x.com/silverfang88/status/2131578177357250636 | 纳兰嫣然是个好女孩  去萧家退婚的时候 萧炎的老爹都没认出来她 本来就定的娃娃亲 还带了价值1000万的礼品 并且许诺萧炎直通人大附中  换现在得是萧家倒赔3000万彩礼
+- `2131568726701199652` | 2026-12-12 09:56:01 GMT+8 | original | https://x.com/silverfang88/status/2131568726701199652 | 新模型能不能让大盘也赢麻一下 打消对AI交易的疑虑 https://t.co/PCNUHyA0BZ
 - `2131407493368783105` | 2026-12-11 23:15:20 GMT+8 | original | https://x.com/silverfang88/status/2131407493368783105 | 美股观察  在以色列换政府之后  另一个邪恶的犹太人下台了 比达里奥更邪恶的大概就是这位了  油价也随之暴跌  谷歌垂直向下 meta 美光 博通向上  现在美股在奖励立刻能赚钱的公司 在惩罚投资了很多钱  但是短期没回报的公司  哎，华尔街投资风格切换速度太快啦  他们对这些标的太熟悉了
 - `2131361365545890055` | 2026-12-11 20:12:02 GMT+8 | reply | https://x.com/silverfang88/status/2131361365545890055 | @polymaster 学习
 - `2131327623108407477` | 2026-12-11 17:57:58 GMT+8 | quote | https://x.com/silverfang88/status/2131327623108407477 | 看今天大家讨论的种种迹象表明 Anthropic已经实现了RSI 至少是监督下的RSI 很有可能更进了一步…  如果是这种情况  所有人必须尽快弄到新模型消息 否则在RSI的能力之下 覆巢之下 复有完卵 https://t.co/doLwGrZrIB

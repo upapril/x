@@ -1,0 +1,253 @@
+{
+  "collected_at_utc": "2026-12-12T23:49:58Z",
+  "collected_at_shanghai": "2026-12-13T07:49:58+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "logs/day16_raw_silverfang88_p1.json",
+  "request": {
+    "query": "from:silverfang88",
+    "start_time": "2026-12-11T23:48:00Z",
+    "end_time": "2026-12-12T23:48:31Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": null,
+    "window_label": "day16-inc"
+  },
+  "data": [
+    {
+      "author_id": "1435990322702520320",
+      "conversation_id": "2131736472235679917",
+      "created_at": "2026-12-12T13:02:35.000Z",
+      "edit_history_tweet_ids": [
+        "2131736472235679917"
+      ],
+      "id": "2131736472235679917",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 9,
+        "impression_count": 57853,
+        "like_count": 79,
+        "quote_count": 0,
+        "reply_count": 10,
+        "retweet_count": 0
+      },
+      "reply_settings": "everyone",
+      "text": "我chovy\n美联储这是打开了潘多拉魔盒？",
+      "url": "https://x.com/silverfang88/status/2131736472235679917"
+    },
+    {
+      "author_id": "1435990322702520320",
+      "conversation_id": "2131585098684473585",
+      "created_at": "2026-12-12T03:01:05.000Z",
+      "edit_history_tweet_ids": [
+        "2131585098684473585"
+      ],
+      "id": "2131585098684473585",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 11688,
+        "like_count": 73,
+        "quote_count": 3,
+        "reply_count": 9,
+        "retweet_count": 1
+      },
+      "reply_settings": "everyone",
+      "text": "在春秋战国时期\n谷爱凌这样的人被称为谷子\n站中间 串两边 纵横捭阖",
+      "url": "https://x.com/silverfang88/status/2131585098684473585"
+    },
+    {
+      "author_id": "1435990322702520320",
+      "conversation_id": "2131578177357250636",
+      "created_at": "2026-12-12T02:33:34.000Z",
+      "edit_history_tweet_ids": [
+        "2131578177357250636"
+      ],
+      "id": "2131578177357250636",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 8061,
+        "like_count": 33,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "reply_settings": "everyone",
+      "text": "纳兰嫣然是个好女孩\n\n去萧家退婚的时候\n萧炎的老爹都没认出来她\n本来就定的娃娃亲\n还带了价值1000万的礼品\n并且许诺萧炎直通人大附中\n\n换现在得是萧家倒赔3000万彩礼",
+      "url": "https://x.com/silverfang88/status/2131578177357250636"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2131568712767647744"
+        ]
+      },
+      "author_id": "1435990322702520320",
+      "conversation_id": "2131568726701199652",
+      "created_at": "2026-12-12T01:56:01.000Z",
+      "edit_history_tweet_ids": [
+        "2131568726701199652"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/PCNUHyA0BZ",
+            "end": 49,
+            "expanded_url": "https://x.com/silverfang88/status/2131568726701199652/photo/1",
+            "media_key": "3_2131568712767647744",
+            "start": 26,
+            "url": "https://t.co/PCNUHyA0BZ"
+          }
+        ]
+      },
+      "id": "2131568726701199652",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3642,
+        "like_count": 9,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "reply_settings": "everyone",
+      "text": "新模型能不能让大盘也赢麻一下\n打消对AI交易的疑虑 https://t.co/PCNUHyA0BZ",
+      "url": "https://x.com/silverfang88/status/2131568726701199652"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "author_id": "1435990322702520320",
+        "conversation_id": "2131736472235679917",
+        "created_at": "2026-12-12T13:02:35.000Z",
+        "edit_history_tweet_ids": [
+          "2131736472235679917"
+        ],
+        "id": "2131736472235679917",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 57853,
+          "like_count": 79,
+          "quote_count": 0,
+          "reply_count": 10,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我chovy\n美联储这是打开了潘多拉魔盒？"
+      },
+      {
+        "author_id": "1435990322702520320",
+        "conversation_id": "2131585098684473585",
+        "created_at": "2026-12-12T03:01:05.000Z",
+        "edit_history_tweet_ids": [
+          "2131585098684473585"
+        ],
+        "id": "2131585098684473585",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 11688,
+          "like_count": 73,
+          "quote_count": 3,
+          "reply_count": 9,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "在春秋战国时期\n谷爱凌这样的人被称为谷子\n站中间 串两边 纵横捭阖"
+      },
+      {
+        "author_id": "1435990322702520320",
+        "conversation_id": "2131578177357250636",
+        "created_at": "2026-12-12T02:33:34.000Z",
+        "edit_history_tweet_ids": [
+          "2131578177357250636"
+        ],
+        "id": "2131578177357250636",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8061,
+          "like_count": 33,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "纳兰嫣然是个好女孩\n\n去萧家退婚的时候\n萧炎的老爹都没认出来她\n本来就定的娃娃亲\n还带了价值1000万的礼品\n并且许诺萧炎直通人大附中\n\n换现在得是萧家倒赔3000万彩礼"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2131568712767647744"
+          ]
+        },
+        "author_id": "1435990322702520320",
+        "conversation_id": "2131568726701199652",
+        "created_at": "2026-12-12T01:56:01.000Z",
+        "edit_history_tweet_ids": [
+          "2131568726701199652"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PCNUHyA0BZ",
+              "end": 49,
+              "expanded_url": "https://x.com/silverfang88/status/2131568726701199652/photo/1",
+              "media_key": "3_2131568712767647744",
+              "start": 26,
+              "url": "https://t.co/PCNUHyA0BZ"
+            }
+          ]
+        },
+        "id": "2131568726701199652",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3642,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "新模型能不能让大盘也赢麻一下\n打消对AI交易的疑虑 https://t.co/PCNUHyA0BZ"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2021-09-09T15:36:07.000Z",
+        "description": "说人话的美股分析｜时代交易入口,OKX就够,最全交易工具,畅游全类型资产,极速交易美股 🔗https://t.co/2xvR6AW4jb",
+        "id": "1435990322702520320",
+        "location": "2 steps ahead",
+        "name": "子时",
+        "public_metrics": {
+          "followers_count": 96834,
+          "following_count": 2409,
+          "like_count": 22157,
+          "listed_count": 1582,
+          "media_count": 3690,
+          "tweet_count": 20109
+        },
+        "username": "silverfang88",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2131736472235679917",
+    "next_token": "b26v89c19zqg8o3juzrvja5xy7b6kdc4u7hcyohya4arh",
+    "oldest_id": "2131568726701199652",
+    "result_count": 4
+  },
+  "errors": []
+}

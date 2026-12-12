@@ -1,7 +1,11 @@
 # @thankUcrypto chronological index
 
-8260 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+8264 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2131779099664458034` | 2026-12-12 23:51:58 GMT+8 | quote | https://x.com/thankUcrypto/status/2131779099664458034 | 声明，我没说 OKX 是二线交易所，内容审核名称审核非常合理。 https://t.co/hRKYAnQIG8
+- `2131776673926582450` | 2026-12-12 23:42:20 GMT+8 | original | https://x.com/thankUcrypto/status/2131776673926582450 | 我都觉得不用回应什么伪君子的内容，这些岳不群都是为了蹭流量来的。  如果带单有问题，那带人亏的不讲，跑来看我带人赚一个亿了就心理不舒服了拿着我就开始普法了，普你妈呢，我要是能进去七天以上出来第一个刀的就是你们这些小人。  几把山东欠钱老赖带人带单爆几百次，带去 weex
+- `2131774098875527247` | 2026-12-12 23:32:06 GMT+8 | reply | https://x.com/thankUcrypto/status/2131774098875527247 | @Chen5562Qing 能被骗的也是傻逼
+- `2131773013431312684` | 2026-12-12 23:27:47 GMT+8 | original | https://x.com/thankUcrypto/status/2131773013431312684 | 别几把蹭流量了，我这带单 1000 人就没几个是亏钱的。 你跟了一群熬猫熬狗想赚钱就去找你的熬猫熬狗。当然目前币安是没这个问题了，已经打击很多了。 二线所完全没任何打击，那就别信二线所的这些人就行了。 https://t.co/HmvN1bLH9E
 - `2131209836625039560` | 2026-12-11 10:09:55 GMT+8 | original | https://x.com/thankUcrypto/status/2131209836625039560 | 我觉得英伟达是政治斗争博弈品而不是牺牲品，毕竟ai仍然是世界前沿科技发展主线，只是看价格是否足够便宜。该有的利空出也出完了，美股也是关键位置，这里再跌经受不了资产大额回撤了，真在这东西上亏1000万我可接受不了。 最高137没跑，124损了。再观察一段时间。
 - `2131208354546815160` | 2026-12-11 10:04:02 GMT+8 | original | https://x.com/thankUcrypto/status/2131208354546815160 | 一觉醒来亏一千万。 天塌了。
 - `2131011640258908532` | 2026-12-10 21:02:21 GMT+8 | quote | https://x.com/thankUcrypto/status/2131011640258908532 | 其实那时候为了装逼也撒谎了，实际19年也就9000工资，但是成都破万工资感觉很牛逼，又是知乎，加1000块应该也没啥。 https://t.co/behbHKK3Dz

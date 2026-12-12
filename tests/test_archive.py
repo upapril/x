@@ -30,6 +30,7 @@ PRIOR_FIVE = (
     "03c717775e375494f23c08e1360149213615056b",
     "71cdf62c45f0fe212f7fc2978ef04173d6bb3c5d",
     "232f05b4d9d39a6745cc9c07389bbd9a42d7f090",
+    "943b60259bdea417b588d9b2217448bac09bae48",
 )
 
 
@@ -43,12 +44,12 @@ class ArchiveValidationTest(unittest.TestCase):
 
     def test_counts(self):
         summary = self.report["summary"]
-        self.assertEqual(summary["total_posts"], 70417)
-        self.assertEqual(summary["handles"]["alexandr_wang"]["posts"], 3825)
-        self.assertEqual(summary["handles"]["iiiinvest"]["posts"], 4925)
-        self.assertEqual(summary["handles"]["silverfang88"]["posts"], 19994)
-        self.assertEqual(summary["handles"]["taresky"]["posts"], 33413)
-        self.assertEqual(summary["handles"]["thankUcrypto"]["posts"], 8260)
+        self.assertEqual(summary["total_posts"], 70440)
+        self.assertEqual(summary["handles"]["alexandr_wang"]["posts"], 3829)
+        self.assertEqual(summary["handles"]["iiiinvest"]["posts"], 4927)
+        self.assertEqual(summary["handles"]["silverfang88"]["posts"], 19998)
+        self.assertEqual(summary["handles"]["taresky"]["posts"], 33422)
+        self.assertEqual(summary["handles"]["thankUcrypto"]["posts"], 8264)
         self.assertLess(
             summary["handles"]["taresky"]["posts"],
             summary["handles"]["taresky"]["profile_post_count"],
@@ -83,13 +84,13 @@ class ArchiveValidationTest(unittest.TestCase):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         lowered = readme.lower()
         self.assertIn("partial", lowered)
-        self.assertIn("19,994", readme)
-        self.assertIn("3,825", readme)
-        self.assertIn("4,925", readme)
-        self.assertIn("33,413", readme)
-        self.assertIn("8,260", readme)
+        self.assertIn("19,998", readme)
+        self.assertIn("3,829", readme)
+        self.assertIn("4,927", readme)
+        self.assertIn("33,422", readme)
+        self.assertIn("8,264", readme)
+        self.assertIn("70,440", readme)
         self.assertIn("70,417", readme)
-        self.assertIn("70,397", readme)
         self.assertIn("partial", lowered)
         self.assertIn("INSIGHTS.md", readme)
         self.assertIn("FINANCE_SKILLS_COMPARISON.md", readme)

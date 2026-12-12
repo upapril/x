@@ -1,7 +1,11 @@
 # @alexandr_wang chronological index
 
-3825 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+3829 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2131814224443937227` | 2026-12-13 02:11:32 GMT+8 | repost | https://x.com/alexandr_wang/status/2131814224443937227 | RT @theonejvo: Back in March, Mercor got breached through a poisoned LiteLLM package, one of those open-source dependencies that sits quiet…
+- `2131814208048410730` | 2026-12-13 02:11:29 GMT+8 | reply | https://x.com/alexandr_wang/status/2131814208048410730 | @theonejvo very good questions…
+- `2131616741126193171` | 2026-12-12 13:06:49 GMT+8 | quote | https://x.com/alexandr_wang/status/2131616741126193171 | fuck around find out https://t.co/tlC85rLuO5
+- `2131571723019735066` | 2026-12-12 10:07:56 GMT+8 | quote | https://x.com/alexandr_wang/status/2131571723019735066 | ICYMI:  the GPT moment for brain modeling: universal brain model  from the formidable MSL FAIR Brain &amp; AI team https://t.co/DLsHlieDup
 - `2131449589182140924` | 2026-12-12 02:02:37 GMT+8 | quote | https://x.com/alexandr_wang/status/2131449589182140924 | denmark finally got onboard https://t.co/mRfnMnMenT https://t.co/wzOqg602mx
 - `2131448636068557121` | 2026-12-12 01:58:49 GMT+8 | reply | https://x.com/alexandr_wang/status/2131448636068557121 | 2/ PSIVal is part of how we're building personal superintelligence for everyone. read more here https://t.co/VueE2JpR4R https://t.co/fu83ouxl7j
 - `2131448634575376877` | 2026-12-12 01:58:49 GMT+8 | original | https://x.com/alexandr_wang/status/2131448634575376877 | 1/ we're sharing PSIVal, a new benchmark for personal AI agents.  we want people to be able to hand off work and get time back. to make that possible, an agent 
