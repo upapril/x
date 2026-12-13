@@ -47,7 +47,7 @@
     "created_at_shanghai": "2026-12-12 15:06:16 GMT+8"
   },
   "expand_job_status_counts": {
-    "exhausted": 61,
+    "exhausted": 62,
     "pagination_stalled": 1
   },
   "windows": [
@@ -1245,6 +1245,25 @@
       ],
       "last_input_token": "b26v89c19zqg8o3juzrvjc8v8exzbywyotpxmis2y7fct",
       "note": "Day-16 forward increment; inclusive overlap at 2026-12-11T23:48:00Z with exhausted day15-inc ending 2026-12-11T23:48:00Z; dedup drops repeats. Do not reopen exhausted day15-inc or earlier increments, SF 2026-11 parent, or stalled parents."
+    },
+    {
+      "handle": "iiiinvest",
+      "user_id": "1589763597705437184",
+      "label": "day17-inc",
+      "query": "from:iiiinvest",
+      "start_time": "2026-12-12T23:48:31Z",
+      "end_time": "2026-12-13T23:52:47Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 1,
+      "posts_returned": 0,
+      "posts_added": 0,
+      "last_span": [
+        null,
+        null
+      ],
+      "last_input_token": null,
+      "note": "Day-17 forward increment; inclusive overlap at 2026-12-12T23:48:31Z with exhausted day16-inc ending 2026-12-12T23:48:31Z; dedup drops repeats. Do not reopen exhausted day16-inc or earlier increments, SF 2026-11 parent, or stalled parents."
     }
   ],
   "open_or_blocked_windows": [
@@ -1278,10 +1297,11 @@
     "Day13 forward increment day13-inc-2026-12-08T1008-to-2026-12-10T2352 is exhausted (terminal page result_count 0, no next_token). Explicitly partial. Do not reopen exhausted windows, stalled parents, or the silverfang88 2026-11 parent.",
     "Day14 forward increment day14-inc (2026-12-10T23:52:00Z through 2026-12-11T02:33:00Z) is exhausted. Explicitly partial. Do not reopen exhausted windows, stalled parents, or the silverfang88 2026-11 parent.",
     "Day15 forward increment day15-inc (2026-12-11T02:33:00Z through 2026-12-11T23:48:00Z) is exhausted. Explicitly partial. Do not reopen exhausted windows, stalled parents, or the silverfang88 2026-11 parent.",
-    "Day16 forward increment day16-inc (2026-12-11T23:48:00Z through 2026-12-12T23:48:31Z) is exhausted. Explicitly partial. Do not reopen exhausted windows, stalled parents, or the silverfang88 2026-11 parent."
+    "Day16 forward increment day16-inc (2026-12-11T23:48:00Z through 2026-12-12T23:48:31Z) is exhausted. Explicitly partial. Do not reopen exhausted windows, stalled parents, or the silverfang88 2026-11 parent.",
+    "Day17 forward increment day17-inc (2026-12-12T23:48:31Z through 2026-12-13T23:52:47Z) is exhausted. Explicitly partial. Do not reopen exhausted windows, stalled parents, or the silverfang88 2026-11 parent."
   ],
-  "stopping_reason": "day16_increment_finished",
-  "last_collection_footer": "X reads left for this user: 25 of 30 this minute (resets at 2026-12-12T23:51:00.000Z), 990 of 1000 today (resets at 2026-12-13T00:00:00.000Z).",
+  "stopping_reason": "day17_increment_finished",
+  "last_collection_footer": "X reads left for this user: 22 of 30 this minute (resets at 2026-12-13T23:54:00.000Z), 992 of 1000 today (resets at 2026-12-14T00:00:00.000Z).",
   "day3_added_vs_day2": 138,
   "day4_added_vs_day3": 3,
   "day5_added_vs_day4": 0,
@@ -1299,5 +1319,7 @@
   "day15_added_vs_day14": 2,
   "profile_not_refetched_day15": true,
   "day16_added_vs_day15": 2,
-  "profile_not_refetched_day16": true
+  "profile_not_refetched_day16": true,
+  "day17_added_vs_day16": 0,
+  "profile_not_refetched_day17": true
 }

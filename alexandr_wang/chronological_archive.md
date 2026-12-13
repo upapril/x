@@ -1,7 +1,10 @@
 # @alexandr_wang chronological index
 
-3829 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+3832 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2132192443718398375` | 2026-12-14 03:14:27 GMT+8 | repost | https://x.com/alexandr_wang/status/2132192443718398375 | RT @langersword: Thanks to @shenbokui for listening and fixing muse ember 1.1 I used it in Hermes with extreme delegation and it has been w…
+- `2132162563165343992` | 2026-12-14 01:15:43 GMT+8 | quote | https://x.com/alexandr_wang/status/2132162563165343992 | muse ember 1.1 built a ray-tracing C compiler for $0.32 (but free until 12/15!)  give it a shot, it’s a powerful little model 🔥 https://t.co/AKYHDdcoLj
+- `2132157242015400331` | 2026-12-14 00:54:34 GMT+8 | quote | https://x.com/alexandr_wang/status/2132157242015400331 | 🔥 MUSE EMBER UPDATE 🔥  we listened to feedback from developers, and have now fixed muse ember 1.1’s early stopping and cache hit rate issues.  please give it a 
 - `2131814224443937227` | 2026-12-13 02:11:32 GMT+8 | repost | https://x.com/alexandr_wang/status/2131814224443937227 | RT @theonejvo: Back in March, Mercor got breached through a poisoned LiteLLM package, one of those open-source dependencies that sits quiet…
 - `2131814208048410730` | 2026-12-13 02:11:29 GMT+8 | reply | https://x.com/alexandr_wang/status/2131814208048410730 | @theonejvo very good questions…
 - `2131616741126193171` | 2026-12-12 13:06:49 GMT+8 | quote | https://x.com/alexandr_wang/status/2131616741126193171 | fuck around find out https://t.co/tlC85rLuO5

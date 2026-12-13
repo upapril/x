@@ -1,0 +1,91 @@
+{
+  "collected_at_utc": "2026-12-13T23:53:27Z",
+  "collected_at_shanghai": "2026-12-14T07:53:27+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "/workspace/x-research/logs/day17_raw_silverfang88_p1.json",
+  "request": {
+    "query": "from:silverfang88",
+    "start_time": "2026-12-12T23:48:31Z",
+    "end_time": "2026-12-13T23:52:47Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": null,
+    "window_label": "day17-inc"
+  },
+  "data": [
+    {
+      "author_id": "1435990322702520320",
+      "conversation_id": "2132069287418568884",
+      "created_at": "2026-12-13T11:05:04.000Z",
+      "edit_history_tweet_ids": [
+        "2132069287418568884"
+      ],
+      "id": "2132069287418568884",
+      "lang": "zh",
+      "note_tweet": {
+        "text": "人类最强大脑们对抗AI了半年\n从AI过度宣传到人类一败涂地\n\n2026年6月2日包括菲尔兹奖得主彼得·舒尔茨在内的16位顶尖数学家起草并发布了《关于人工智能与数学的莱顿宣言》，这份声明重点警示AI可能冲击同行评审体系、破坏学术署名权并威胁数学研究的自主性，呼吁科研机构和政策制定者警惕AI公司的过度宣传。\n\n2026年9月11日25位菲尔兹奖得主联名信，包括陶哲轩、邓煜在内的25位菲尔兹奖得主联合发表公开信，信中直指AI公司将“攻克数学难题”作为性能基准和营销噱头，与数学界追求“理解本质、发展理论”的核心目标严重错位。\n\n2026年11月20日Anthropic 公司的数学家 Levent Alpöge 在个人网站宣布，他与内部版本的 Claude 合作，研发周期为10月6日至11月16日，完成了黎曼猜想及广义黎曼猜想的证明"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 3,
+        "impression_count": 5079,
+        "like_count": 13,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 0
+      },
+      "reply_settings": "everyone",
+      "text": "人类最强大脑们对抗AI了半年\n从AI过度宣传到人类一败涂地",
+      "url": "https://x.com/silverfang88/status/2132069287418568884"
+    },
+    {
+      "author_id": "1435990322702520320",
+      "conversation_id": "2131946969128218693",
+      "created_at": "2026-12-13T02:59:01.000Z",
+      "edit_history_tweet_ids": [
+        "2131946969128218693"
+      ],
+      "id": "2131946969128218693",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 8110,
+        "like_count": 37,
+        "quote_count": 1,
+        "reply_count": 15,
+        "retweet_count": 1
+      },
+      "reply_settings": "everyone",
+      "text": "Openai新模型牛逼吧？\n我敢说Anthtopic和谷歌\n藏的模型更牛逼..\n可能是代际差距的牛逼\n以至于不敢直接放给大众\n\nAI需求见顶了吗？\n中转站和蒸馏生意还是火热\n数据中心建设也没放缓啊\n\n下周给我狠狠反弹一波\n再杀一波空头",
+      "url": "https://x.com/silverfang88/status/2131946969128218693"
+    }
+  ],
+  "includes": {
+    "users": [
+      {
+        "created_at": "2021-09-09T15:36:07.000Z",
+        "description": "说人话的美股分析｜时代交易入口,OKX就够,最全交易工具,畅游全类型资产,极速交易美股 🔗https://t.co/2xvR6AW4jb",
+        "id": "1435990322702520320",
+        "name": "子时",
+        "public_metrics": {
+          "followers_count": 96810,
+          "following_count": 2405,
+          "like_count": 22158,
+          "listed_count": 1585,
+          "media_count": 3690,
+          "tweet_count": 20111
+        },
+        "username": "silverfang88",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2132069287418568884",
+    "next_token": "b26v89c19zqg8o3juzrvjio8vnl85xb9z3zk1uv3m8fi5",
+    "oldest_id": "2131946969128218693",
+    "result_count": 2
+  },
+  "errors": []
+}

@@ -1,7 +1,10 @@
 # @taresky chronological index
 
-33422 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+33425 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2132152129888592371` | 2026-12-14 00:34:15 GMT+8 | quote | https://x.com/taresky/status/2132152129888592371 | 这篇文章勾起了我一些回忆。  大概是 2015 年。我和同届的一些老乡初到上海，住在偏远郊区的公寓。  其中有一个非常优秀的老乡，各种意义上，从小到大，无限光环。  聊起希拉里和川普的竞选。当时斯诺登事件已经曝光。我说希拉里是伪君子，川普是真小人，伪君子比真小人坏多了。  她是希拉里的粉丝，强烈不同意我的说法。  到今
+- `2132132348456321150` | 2026-12-13 23:15:39 GMT+8 | reply | https://x.com/taresky/status/2132132348456321150 | @lyricwai 反正用小号做测试呗。
+- `2131958743898415190` | 2026-12-13 11:45:49 GMT+8 | reply | https://x.com/taresky/status/2131958743898415190 | @perryyeh 为啥便宜，不都是原价 100 刀吗
 - `2131724970065797410` | 2026-12-12 20:16:53 GMT+8 | reply | https://x.com/taresky/status/2131724970065797410 | @passluo 耍起
 - `2131723333226189241` | 2026-12-12 20:10:22 GMT+8 | quote | https://x.com/taresky/status/2131723333226189241 | 太神了神鱼。 https://t.co/zMW9ihpvDR
 - `2131721344958316652` | 2026-12-12 20:02:28 GMT+8 | quote | https://x.com/taresky/status/2131721344958316652 | #iOS   测了一下，还真是这样，各处细节都更顺滑了... https://t.co/07lOPxb2bx

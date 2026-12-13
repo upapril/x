@@ -1,0 +1,286 @@
+{
+  "collected_at_utc": "2026-12-13T23:53:27Z",
+  "collected_at_shanghai": "2026-12-14T07:53:27+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "/workspace/x-research/logs/day17_raw_taresky_p1.json",
+  "request": {
+    "query": "from:taresky",
+    "start_time": "2026-12-12T23:48:31Z",
+    "end_time": "2026-12-13T23:52:47Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": null,
+    "window_label": "day17-inc"
+  },
+  "data": [
+    {
+      "author_id": "368245720",
+      "conversation_id": "2132152129888592371",
+      "created_at": "2026-12-13T16:34:15.000Z",
+      "edit_history_tweet_ids": [
+        "2132152129888592371"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/anqirocks27/st…",
+            "end": 159,
+            "expanded_url": "https://twitter.com/anqirocks27/status/2132137211172941958",
+            "start": 136,
+            "url": "https://t.co/sRurRNEUmj"
+          }
+        ]
+      },
+      "id": "2132152129888592371",
+      "lang": "zh",
+      "note_tweet": {
+        "text": "这篇文章勾起了我一些回忆。\n\n大概是 2015 年。我和同届的一些老乡初到上海，住在偏远郊区的公寓。\n\n其中有一个非常优秀的老乡，各种意义上，从小到大，无限光环。\n\n聊起希拉里和川普的竞选。当时斯诺登事件已经曝光。我说希拉里是伪君子，川普是真小人，伪君子比真小人坏多了。\n\n她是希拉里的粉丝，强烈不同意我的说法。\n\n到今天，我已经完全不记得当时具体说了什么。只是很自私地记得我的惊讶。\n\n“哇哇哇，太有意思了，竟然会是这样。那些简单的虚伪，她真的完全相信了。”"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 7,
+        "impression_count": 3075,
+        "like_count": 9,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2132137211172941958",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "这篇文章勾起了我一些回忆。\n\n大概是 2015 年。我和同届的一些老乡初到上海，住在偏远郊区的公寓。\n\n其中有一个非常优秀的老乡，各种意义上，从小到大，无限光环。\n\n聊起希拉里和川普的竞选。当时斯诺登事件已经曝光。我说希拉里是伪君子，川普是真小人，伪君子比真小人坏多了。 https://t.co/sRurRNEUmj",
+      "url": "https://x.com/taresky/status/2132152129888592371"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2132106359021998169",
+      "created_at": "2026-12-13T15:15:39.000Z",
+      "edit_history_tweet_ids": [
+        "2132132348456321150"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "17481583",
+            "start": 0,
+            "username": "lyricwai"
+          }
+        ]
+      },
+      "id": "2132132348456321150",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 518,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2132106359021998169",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@lyricwai 反正用小号做测试呗。",
+      "url": "https://x.com/taresky/status/2132132348456321150"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2131950495514378548",
+      "created_at": "2026-12-13T03:45:49.000Z",
+      "edit_history_tweet_ids": [
+        "2131958743898415190"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "89125864",
+            "start": 0,
+            "username": "perryyeh"
+          }
+        ]
+      },
+      "id": "2131958743898415190",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2129,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "2131950495514378548",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@perryyeh 为啥便宜，不都是原价 100 刀吗",
+      "url": "https://x.com/taresky/status/2131958743898415190"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2132137200410374144",
+            "3_2132137200431292416",
+            "3_2132137200431325184"
+          ]
+        },
+        "author_id": "1701842230007492608",
+        "conversation_id": "2132137211172941958",
+        "created_at": "2026-12-13T15:34:58.000Z",
+        "edit_history_tweet_ids": [
+          "2132137211172941958"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 10,
+              "start": 0,
+              "tag": "anqirocks"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/BQjT4tjySL",
+              "end": 42,
+              "expanded_url": "https://x.com/anqirocks27/status/2132137211172941958/photo/1",
+              "media_key": "3_2132137200410374144",
+              "start": 19,
+              "url": "https://t.co/BQjT4tjySL"
+            },
+            {
+              "display_url": "pic.x.com/BQjT4tjySL",
+              "end": 42,
+              "expanded_url": "https://x.com/anqirocks27/status/2132137211172941958/photo/2",
+              "media_key": "3_2132137200431292416",
+              "start": 19,
+              "url": "https://t.co/BQjT4tjySL"
+            },
+            {
+              "display_url": "pic.x.com/BQjT4tjySL",
+              "end": 42,
+              "expanded_url": "https://x.com/anqirocks27/status/2132137211172941958/photo/3",
+              "media_key": "3_2132137200431325184",
+              "start": 19,
+              "url": "https://t.co/BQjT4tjySL"
+            }
+          ]
+        },
+        "id": "2132137211172941958",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 3465,
+          "like_count": 12,
+          "quote_count": 2,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "#anqirocks\n\n《河的那头》 https://t.co/BQjT4tjySL"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2132106330924367872"
+          ]
+        },
+        "author_id": "17481583",
+        "conversation_id": "2132106359021998169",
+        "created_at": "2026-12-13T13:32:23.000Z",
+        "edit_history_tweet_ids": [
+          "2132106359021998169"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/R6uVxXuGMA",
+              "end": 49,
+              "expanded_url": "https://x.com/lyricwai/status/2132106359021998169/photo/1",
+              "media_key": "3_2132106330924367872",
+              "start": 26,
+              "url": "https://t.co/R6uVxXuGMA"
+            }
+          ]
+        },
+        "id": "2132106359021998169",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 3368,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 13,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "有没有朋友以 acp 的方式使用 agy，会被封吗 https://t.co/R6uVxXuGMA"
+      },
+      {
+        "author_id": "89125864",
+        "conversation_id": "2131950495514378548",
+        "created_at": "2026-12-13T03:13:02.000Z",
+        "edit_history_tweet_ids": [
+          "2131950495514378548"
+        ],
+        "id": "2131950495514378548",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2313,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "之前ai相关的都路由到🇺🇸us去了。\n\n现在可以把gemini相关的拆出来，走🇯🇵jp线路了。\n\n延时从150ms降到50ms。\n\nbut 体验也没啥提升，安慰作用大一些。\n\n🇯🇵日本 ultra 5x 比 🇹🇷土耳其还便宜。"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2011-09-05T09:55:55.000Z",
+        "description": "💰 套利 1~100x | 2021~2025.6\n\n📨 频道 https://t.co/lfDM0SWzw7\n\n🔗 推荐 https://t.co/wd52lPtl1T\n\n🌽 出售 https://t.co/OGndi1dRKb",
+        "id": "368245720",
+        "name": "𝘁𝗮𝗿𝗲𝘀𝗸𝘆",
+        "public_metrics": {
+          "followers_count": 55307,
+          "following_count": 392,
+          "like_count": 33540,
+          "listed_count": 883,
+          "media_count": 3193,
+          "tweet_count": 34133
+        },
+        "username": "taresky",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2132152129888592371",
+    "next_token": "b26v89c19zqg8o3juzrvjiojr3s4ec20dw04nxmd8y1rx",
+    "oldest_id": "2131958743898415190",
+    "result_count": 3
+  },
+  "errors": []
+}

@@ -1,7 +1,9 @@
 # @silverfang88 chronological index
 
-19998 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+20000 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2132069287418568884` | 2026-12-13 19:05:04 GMT+8 | original | https://x.com/silverfang88/status/2132069287418568884 | 人类最强大脑们对抗AI了半年 从AI过度宣传到人类一败涂地  2026年6月2日包括菲尔兹奖得主彼得·舒尔茨在内的16位顶尖数学家起草并发布了《关于人工智能与数学的莱顿宣言》，这份声明重点警示AI可能冲击同行评审体系、破坏学术署名权并威胁数学研究的自主性，呼吁科研机构和政策制定者警惕AI公司的过度宣传。  2026年9
+- `2131946969128218693` | 2026-12-13 10:59:01 GMT+8 | original | https://x.com/silverfang88/status/2131946969128218693 | Openai新模型牛逼吧？ 我敢说Anthtopic和谷歌 藏的模型更牛逼.. 可能是代际差距的牛逼 以至于不敢直接放给大众  AI需求见顶了吗？ 中转站和蒸馏生意还是火热 数据中心建设也没放缓啊  下周给我狠狠反弹一波 再杀一波空头
 - `2131736472235679917` | 2026-12-12 21:02:35 GMT+8 | original | https://x.com/silverfang88/status/2131736472235679917 | 我chovy 美联储这是打开了潘多拉魔盒？
 - `2131585098684473585` | 2026-12-12 11:01:05 GMT+8 | original | https://x.com/silverfang88/status/2131585098684473585 | 在春秋战国时期 谷爱凌这样的人被称为谷子 站中间 串两边 纵横捭阖
 - `2131578177357250636` | 2026-12-12 10:33:34 GMT+8 | original | https://x.com/silverfang88/status/2131578177357250636 | 纳兰嫣然是个好女孩  去萧家退婚的时候 萧炎的老爹都没认出来她 本来就定的娃娃亲 还带了价值1000万的礼品 并且许诺萧炎直通人大附中  换现在得是萧家倒赔3000万彩礼
