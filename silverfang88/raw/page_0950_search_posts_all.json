@@ -1,0 +1,672 @@
+{
+  "collected_at_utc": "2026-12-14T23:52:42Z",
+  "collected_at_shanghai": "2026-12-15T07:52:42+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "logs/day18_raw_silverfang88_p1.json",
+  "request": {
+    "query": "from:silverfang88",
+    "start_time": "2026-12-13T23:52:47Z",
+    "end_time": "2026-12-14T23:51:44Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": null,
+    "window_label": "day18-inc"
+  },
+  "data": [
+    {
+      "author_id": "1435990322702520320",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "description": "Aerospace",
+            "id": "872801340224806912",
+            "name": "Aerospace"
+          }
+        },
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to automobile, spacecraft, aircraft and boat manufacturing",
+            "id": "1557696420500541440",
+            "name": "Automotive, Aircraft & Boat Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "description": "SpaceX",
+            "id": "872801738394279936",
+            "name": "SpaceX"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "description": "Science",
+            "id": "854692455005921281",
+            "name": "Science"
+          }
+        },
+        {
+          "domain": {
+            "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+            "id": "66",
+            "name": "Interests and Hobbies Category"
+          },
+          "entity": {
+            "description": "Space and astronomy",
+            "id": "847899255880564736",
+            "name": "Space"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Space and astronomy",
+            "id": "847899255880564736",
+            "name": "Space"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "SpaceX",
+            "id": "872801738394279936",
+            "name": "SpaceX"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1352681651516567553",
+            "name": "Space agencies & companies"
+          }
+        },
+        {
+          "domain": {
+            "description": "for all fields of study, e.g., futurology, microbiology ",
+            "id": "164",
+            "name": "Fields of study"
+          },
+          "entity": {
+            "description": "Science",
+            "id": "854692455005921281",
+            "name": "Science"
+          }
+        }
+      ],
+      "conversation_id": "2132499431555748206",
+      "created_at": "2026-12-14T15:34:19.000Z",
+      "display_text_range": [
+        0,
+        24
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-14T16:34:19.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2132499431555748206"
+      ],
+      "id": "2132499431555748206",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 10830,
+        "like_count": 20,
+        "quote_count": 0,
+        "reply_count": 10,
+        "retweet_count": 0
+      },
+      "reply_settings": "everyone",
+      "text": "ANT和spaceX马上都是2万亿了\n这合理吗？",
+      "url": "https://x.com/silverfang88/status/2132499431555748206"
+    },
+    {
+      "author_id": "1435990322702520320",
+      "conversation_id": "2132466025887404080",
+      "created_at": "2026-12-14T13:21:34.000Z",
+      "display_text_range": [
+        0,
+        47
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-14T14:21:34.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2132466025887404080"
+      ],
+      "id": "2132466025887404080",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3927,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "reply_settings": "everyone",
+      "text": "我堪比费米悖论的一个观察就是\n我们找不到外星人\n就像我们现在在上海\n找不到一家机器人手摇咖啡店",
+      "url": "https://x.com/silverfang88/status/2132466025887404080"
+    },
+    {
+      "author_id": "1435990322702520320",
+      "conversation_id": "2132456896296882214",
+      "created_at": "2026-12-14T12:45:17.000Z",
+      "display_text_range": [
+        0,
+        145
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-14T13:45:17.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2132456896296882214"
+      ],
+      "id": "2132456896296882214",
+      "lang": "zh",
+      "note_tweet": {
+        "text": "美股盘前观察\n\n短期还是得顺势而为\n看网络安全和游戏生成\n\n但是问题还是一样的\n现在大模型进入了核动力牛阶段\n核动力牛很快把地耕了\n牛死了 人也没事儿干了\n但是地本身就这么大\n\n光看到很多人要死了\n没看到产生了什么新饭碗\n科技股的疲软到了\n一个累了要等新东西的阶段\n\n如果现在是AI初始阶段\n那我也算是充分理解了\n三体降临派的心态\n看到学术界、白领、游戏、加密\n很多人都要没了 死了\n心中反而有了莫名的释然和快感\n这群老登终于要死于自己的自大无知了\n但是智子最终会杀死所有的人\n所以长期投资AI安全也是没有意义的\n\n市场交易的叙事转变为其他方向后\n大概率情绪不会如此悲观疲软\n\n圣诞快乐\n但是希望大家投资的都不要走成圣诞树"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4441,
+        "like_count": 7,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 1
+      },
+      "reply_settings": "everyone",
+      "text": "美股盘前观察\n\n短期还是得顺势而为\n看网络安全和游戏生成\n\n但是问题还是一样的\n现在大模型进入了核动力牛阶段\n核动力牛很快把地耕了\n牛死了 人也没事儿干了\n但是地本身就这么大\n\n光看到很多人要死了\n没看到产生了什么新饭碗\n科技股的疲软到了\n一个累了要等新东西的阶段\n\n如果现在是AI初始阶段",
+      "url": "https://x.com/silverfang88/status/2132456896296882214"
+    },
+    {
+      "author_id": "1435990322702520320",
+      "conversation_id": "2132435634266526110",
+      "created_at": "2026-12-14T11:20:48.000Z",
+      "display_text_range": [
+        0,
+        155
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-14T12:20:48.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2132435634266526110"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/yokacoinw/stat…",
+            "end": 179,
+            "expanded_url": "https://twitter.com/yokacoinw/status/2131759939047899167",
+            "start": 156,
+            "url": "https://t.co/9zdRFEKu1S"
+          }
+        ]
+      },
+      "id": "2132435634266526110",
+      "lang": "zh",
+      "note_tweet": {
+        "text": "这一幕让人想起来每一轮熊市\n都跑出来不少平台币\n基本都是越骂越拉盘\n不知道这次有没有说法\n\n其实每一轮平台币的逻辑都差不多\n吃的从熊市到牛市的流动性溢价\n之前熊市的那几个平台币\n到了牛市也都涨了挺多\n\n简单看了下CWC经济模型\n总量2亿枚\n团队占10% 锁仓6个月48个月释放\n核心贡献者占25% 锁仓12个月\n还有交易手续费收入回购和销毁\n其实都是平台币老生常谈的东西了\n关键还是看平台这次有多大的决心做\n舍不舍得拿真金白银给用户\n后续能兑现多少\n\n这轮熊市也没啥新东西了\n先观察观察"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 3,
+        "impression_count": 18927,
+        "like_count": 59,
+        "quote_count": 0,
+        "reply_count": 4,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "2131759939047899167",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "这一幕让人想起来每一轮熊市\n都跑出来不少平台币\n基本都是越骂越拉盘\n不知道这次有没有说法\n\n其实每一轮平台币的逻辑都差不多\n吃的从熊市到牛市的流动性溢价\n之前熊市的那几个平台币\n到了牛市也都涨了挺多\n\n简单看了下CWC经济模型\n总量2亿枚\n团队占10% 锁仓6个月48个月释放\n核心贡献者占25% 锁仓12个月 https://t.co/9zdRFEKu1S",
+      "url": "https://x.com/silverfang88/status/2132435634266526110"
+    },
+    {
+      "author_id": "1435990322702520320",
+      "conversation_id": "2132421998542536900",
+      "created_at": "2026-12-14T10:26:37.000Z",
+      "display_text_range": [
+        0,
+        58
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-14T11:26:37.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2132421998542536900"
+      ],
+      "id": "2132421998542536900",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 8,
+        "impression_count": 11504,
+        "like_count": 62,
+        "quote_count": 0,
+        "reply_count": 12,
+        "retweet_count": 3
+      },
+      "reply_settings": "everyone",
+      "text": "我对中医大大改观的核心原因\n是刷推特看到有个大哥说\n中医的本质是临终关怀…\n让人走得舒坦一些\n中国人自己的安乐死..",
+      "url": "https://x.com/silverfang88/status/2132421998542536900"
+    },
+    {
+      "author_id": "1435990322702520320",
+      "conversation_id": "2132346560419860776",
+      "created_at": "2026-12-14T07:44:13.000Z",
+      "display_text_range": [
+        11,
+        47
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-14T08:44:13.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2132381127419760961"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1584722994328268801",
+            "start": 0,
+            "username": "qhx050721"
+          }
+        ]
+      },
+      "id": "2132381127419760961",
+      "in_reply_to_user_id": "1584722994328268801",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 242,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2132371133819478079",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@qhx050721 估计不行\n短剧可以把所有小说和故事改一遍\n游戏只能把现在的火的玩法抄一遍",
+      "url": "https://x.com/silverfang88/status/2132381127419760961"
+    },
+    {
+      "author_id": "1435990322702520320",
+      "conversation_id": "2132351943020540027",
+      "created_at": "2026-12-14T05:48:15.000Z",
+      "display_text_range": [
+        0,
+        57
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-14T06:48:15.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2132351943020540027"
+      ],
+      "id": "2132351943020540027",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 12173,
+        "like_count": 46,
+        "quote_count": 1,
+        "reply_count": 24,
+        "retweet_count": 0
+      },
+      "reply_settings": "everyone",
+      "text": "贾跃亭就是失败叙事版本的马斯克\n\n马斯克如果在第一次暴富后\n梭哈全部的财富再来一次然后败了\n那就是现在贾跃亭的样子",
+      "url": "https://x.com/silverfang88/status/2132351943020540027"
+    },
+    {
+      "author_id": "1435990322702520320",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+            "id": "1557696940178935808",
+            "name": "Gaming Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "A video game like Overwatch",
+            "id": "71",
+            "name": "Video Game"
+          },
+          "entity": {
+            "id": "1070028159964262400",
+            "name": "Video games"
+          }
+        },
+        {
+          "domain": {
+            "description": "A video game like Overwatch",
+            "id": "71",
+            "name": "Video Game"
+          },
+          "entity": {
+            "description": "Roblox",
+            "id": "1088118927580774400",
+            "name": "Roblox"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Gaming",
+            "id": "847527650667094017",
+            "name": "Gaming"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1070028159964262400",
+            "name": "Video games"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Roblox",
+            "id": "1088118927580774400",
+            "name": "Roblox"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1491898017464549376",
+            "name": "Multiplayer games"
+          }
+        }
+      ],
+      "conversation_id": "2132346560419860776",
+      "created_at": "2026-12-14T05:26:51.000Z",
+      "display_text_range": [
+        0,
+        81
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-14T06:26:51.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2132346560419860776"
+      ],
+      "id": "2132346560419860776",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 3,
+        "impression_count": 5941,
+        "like_count": 21,
+        "quote_count": 0,
+        "reply_count": 8,
+        "retweet_count": 0
+      },
+      "reply_settings": "everyone",
+      "text": "准备再杀回Roblox\nAI游戏叙事第一股\n\n但是真说普通人拿AI做的东西\n能直接可玩性很强\n那倒是实际上没这个逻辑\n但是快速做一万个里面出一个爆款\n就是平台机会",
+      "url": "https://x.com/silverfang88/status/2132346560419860776"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2131759882546348032"
+          ]
+        },
+        "author_id": "1121240027986579462",
+        "conversation_id": "2131759939047899167",
+        "created_at": "2026-12-12T14:35:50.000Z",
+        "display_text_range": [
+          0,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T15:35:39.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131759891710902422",
+          "2131759939047899167"
+        ],
+        "entities": {
+          "cashtags": [
+            {
+              "end": 61,
+              "start": 57,
+              "tag": "CWC"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/4lGXLWCDtB",
+              "end": 124,
+              "expanded_url": "https://x.com/yokacoinw/status/2131759939047899167/photo/1",
+              "media_key": "3_2131759882546348032",
+              "start": 101,
+              "url": "https://t.co/4lGXLWCDtB"
+            }
+          ]
+        },
+        "id": "2131759939047899167",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "cashtags": [
+              {
+                "end": 61,
+                "start": 57,
+                "tag": "CWC"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 592,
+                "id": "1090078751646375936",
+                "start": 578,
+                "username": "CoinWOfficial"
+              },
+              {
+                "end": 601,
+                "id": "1465633874210279425",
+                "start": 593,
+                "username": "CoinWZH"
+              }
+            ]
+          },
+          "text": "📣关于这两天 CoinW 的刷屏，以及一些质疑，我想聊几句。\n\n这两天大家应该没少在时间线上刷到 CoinW 和 $CWC 的相关内容。\n\n作为 CoinW 的 CCO，我和团队一直在关注大家的反馈。\n\n有认可的，有好奇的，也有不少质疑的。甚至有人因为我们过去在华语区的品牌宣传相对较少，或是我们的体量尚不及行业头部，就以此来否定我们。\n\nCrypto 作为一个正在逐渐走向主流的行业，也需要一个更加多元、开放且具有竞争力的生态。\n\n头部平台有头部平台的优势，成长中的平台也有自己的价值和发展空间。今天的每一家头部机构，也都曾经历过从不被熟知到逐渐被市场认可的过程。\n\n但说实话，看到这些评论，我倒也没有觉得特别意外。\n\n过去两年，CoinW 的品牌建设和市场布局更多是以迪拜为中心，逐步向全球市场拓展。相较之下，我们在华语市场的品牌发声和用户沟通上，确实还有很大的提升空间。\n\n很多人对 CoinW 的了解，可能还停留在几年前，有些甚至是第一次听说我们。\n\n尤其是在现在这样的市场行情下，经历了这么多行业里的暴雷、跑路和信任危机，大家对于一家自己不够熟悉的 CEX 保持警惕，我完全能够理解。\n\n换作是我，我也会有很多疑问。\n\n关于大家这两天集中提出的几个问题，包括新旧平台币的更替、持币权益以及提币安排等，CoinW 官方账号稍后会在 X 上逐一回应。@CoinWOfficial @CoinWZH \n\n而在这里，我更想以个人的身份，和大家分享一些自己的感受。\n\nCoinW 成立于 2017 年，今年已经迎来了九周年。\n\n九年，在 Crypto 这个行业里，其实是一段很长的时间。我们经历过几轮牛熊，也经历过行业最疯狂和最艰难的时期。\n\n我相信，没有一家交易所的成长过程是完全没有争议的，CoinW 当然也有很多需要改进的地方。\n\n但至少大家这一次能够看到，在这样的市场行情下，我们依然愿意投入这么多资源，重新深耕华语市场，去做产品、做品牌、做用户沟通。这背后是我们对于未来的信心和决心。\n\n我知道，大家不会因为这两天刷到了几百条关于 CoinW 的讨论，就突然开始信任我们。\n\n曝光可以通过预算在几天之内获得，但信任可能需要几年的时间去积累。\n\n从某种程度上来说，我觉得这次引发了这么多讨论，也未尝不是一件好事。\n\n至少，大家开始关注我们了。也让我们听到了很多过去可能没有机会听到的真实声音。\n\n我们接受大家的质疑，也知道自己尚有许多成长空间。\n\n希望大家可以多给我们一些时间，也欢迎大家继续观察、监督，甚至批评我们。\n\n接下来，就让 CoinW 用实际行动和表现，慢慢赢得大家的认可与信任。\n\n毕竟，我们已经走过了九年。\n\n也希望下一个九年，大家依然能看到我们。\n\nEverything is energy.\n\n赞美让人获得力量，质疑让人保持清醒。\n\n两者，我都珍惜。"
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 24,
+          "impression_count": 31633,
+          "like_count": 215,
+          "quote_count": 2,
+          "reply_count": 138,
+          "retweet_count": 19
+        },
+        "reply_settings": "everyone",
+        "text": "📣关于这两天 CoinW 的刷屏，以及一些质疑，我想聊几句。\n\n这两天大家应该没少在时间线上刷到 CoinW 和 $CWC 的相关内容。\n\n作为 CoinW 的 CCO，我和团队一直在关注大家的反馈。 https://t.co/4lGXLWCDtB"
+      },
+      {
+        "author_id": "1584722994328268801",
+        "conversation_id": "2132346560419860776",
+        "created_at": "2026-12-14T07:04:30.000Z",
+        "display_text_range": [
+          14,
+          148
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T08:04:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132371133819478079"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1435990322702520320",
+              "start": 0,
+              "username": "silverfang88"
+            }
+          ]
+        },
+        "id": "2132371133819478079",
+        "in_reply_to_user_id": "1435990322702520320",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 183,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132346560419860776",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@silverfang88 我看到这个东西第一时间其实在想有没有可能达到像红果一样的效果？但是想来还是比较困难的，主要是在1.每一款游戏有不同的玩法和不同的上手门槛，从开始玩到投入，需要比较长的时间。2.红果刷到不喜欢的直接1秒钟往下滑，游戏的话切换和找游戏成本还是比较高的，不能打开什么玩什么。"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2021-09-09T15:36:07.000Z",
+        "description": "说人话的美股分析｜时代交易入口,OKX就够,最全交易工具,畅游全类型资产,极速交易美股 🔗https://t.co/2xvR6AW4jb",
+        "id": "1435990322702520320",
+        "location": "2 steps ahead",
+        "name": "子时",
+        "public_metrics": {
+          "followers_count": 96792,
+          "following_count": 2405,
+          "like_count": 22154,
+          "listed_count": 1585,
+          "media_count": 3691,
+          "tweet_count": 20120
+        },
+        "username": "silverfang88",
+        "verified": false
+      },
+      {
+        "created_at": "2022-10-25T01:46:40.000Z",
+        "description": "05地球人",
+        "id": "1584722994328268801",
+        "location": "Guangdong",
+        "name": "讨厌红楼梦",
+        "public_metrics": {
+          "followers_count": 165,
+          "following_count": 758,
+          "like_count": 14509,
+          "listed_count": 2,
+          "media_count": 130,
+          "tweet_count": 4974
+        },
+        "username": "qhx050721",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2132499431555748206",
+    "next_token": "b26v89c19zqg8o3juzrvybhtwoywy4yn2m7o5v5bxej5p",
+    "oldest_id": "2132346560419860776",
+    "result_count": 8
+  },
+  "errors": []
+}

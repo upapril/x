@@ -1,0 +1,483 @@
+{
+  "collected_at_utc": "2026-12-14T23:52:45Z",
+  "collected_at_shanghai": "2026-12-15T07:52:45+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "logs/day18_raw_taresky_p1.json",
+  "request": {
+    "query": "from:taresky",
+    "start_time": "2026-12-13T23:52:47Z",
+    "end_time": "2026-12-14T23:51:44Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": null,
+    "window_label": "day18-inc"
+  },
+  "data": [
+    {
+      "author_id": "368245720",
+      "conversation_id": "2132602055613415749",
+      "created_at": "2026-12-14T23:41:26.000Z",
+      "display_text_range": [
+        13,
+        22
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-15T00:41:26.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2132622018503962996"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1466675689554202624",
+            "start": 0,
+            "username": "brucexu_eth"
+          }
+        ]
+      },
+      "id": "2132622018503962996",
+      "in_reply_to_user_id": "1466675689554202624",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 59,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2132602055613415749",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@brucexu_eth 其实自己挣就好了…",
+      "url": "https://x.com/taresky/status/2132622018503962996"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2132618500015554881",
+      "created_at": "2026-12-14T23:27:27.000Z",
+      "display_text_range": [
+        0,
+        142
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-15T00:27:27.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2132618500015554881"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/hwwaanng/statu…",
+            "end": 166,
+            "expanded_url": "https://twitter.com/hwwaanng/status/2132518260100792773",
+            "start": 143,
+            "url": "https://t.co/ndjMqBROnK"
+          }
+        ]
+      },
+      "id": "2132618500015554881",
+      "lang": "zh",
+      "note_tweet": {
+        "text": "非常赞同。\n\n你不需要成为创作者。\n\nAI 可以帮你提升生产力，而不是创造能力。\n\n往往 AI 帮你提升生产力的时候，你就离创作者越来越远了。因为你只想偷偷摸摸地提升生产力，不会拿大喇叭说自己创作了啥。\n\n我读到原推也觉得他在居高临下地 diss。后面点开头像，他补充了，说的是自己。\n\n建议下次可以准确地使用代词。\n\n“我真的只适合当消费者，因为我完全没有创造或者创作能力以及天赋。”\n\n这样读起来，就不会误解了。"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 651,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2132518260100792773",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "非常赞同。\n\n你不需要成为创作者。\n\nAI 可以帮你提升生产力，而不是创造能力。\n\n往往 AI 帮你提升生产力的时候，你就离创作者越来越远了。因为你只想偷偷摸摸地提升生产力，不会拿大喇叭说自己创作了啥。\n\n我读到原推也觉得他在居高临下地 diss。后面点开头像，他补充了，说的是自己。 https://t.co/ndjMqBROnK",
+      "url": "https://x.com/taresky/status/2132618500015554881"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2132369056930136203",
+      "created_at": "2026-12-14T06:56:15.000Z",
+      "display_text_range": [
+        0,
+        91
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-14T07:56:15.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2132369056930136203"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/freeliyi/statu…",
+            "end": 115,
+            "expanded_url": "https://twitter.com/freeliyi/status/2132106787977331128",
+            "start": 92,
+            "url": "https://t.co/eDdWkH9pK5"
+          }
+        ]
+      },
+      "id": "2132369056930136203",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 23,
+        "impression_count": 8299,
+        "like_count": 31,
+        "quote_count": 0,
+        "reply_count": 3,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2132106787977331128",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "没那么复杂，也不需要区分，本质上没有区别。\n\n只需要统计结果就可以了，这世界只看结果。\n\n而且样本越多，结论越明确。这就是为什么大家都说要 Fail fast，Fail early。 https://t.co/eDdWkH9pK5",
+      "url": "https://x.com/taresky/status/2132369056930136203"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2132367156113477694",
+      "created_at": "2026-12-14T06:48:42.000Z",
+      "display_text_range": [
+        0,
+        2
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-14T07:48:42.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2132367156113477694"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/watermiz3/stat…",
+            "end": 26,
+            "expanded_url": "https://twitter.com/watermiz3/status/2132340133492121657",
+            "start": 3,
+            "url": "https://t.co/J6qxeD8ri0"
+          }
+        ]
+      },
+      "id": "2132367156113477694",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4119,
+        "like_count": 7,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "2132340133492121657",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "确实 https://t.co/J6qxeD8ri0",
+      "url": "https://x.com/taresky/status/2132367156113477694"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2132337944791032307",
+      "created_at": "2026-12-14T04:52:37.000Z",
+      "display_text_range": [
+        0,
+        65
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-14T05:52:37.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2132337944791032307"
+      ],
+      "id": "2132337944791032307",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 4,
+        "impression_count": 7395,
+        "like_count": 61,
+        "quote_count": 1,
+        "reply_count": 3,
+        "retweet_count": 2
+      },
+      "reply_settings": "everyone",
+      "text": "自己人生的题都解不明白，怎么就那么就想解全人类的题呢？\n\n修身齐家治国平天下，不是叫你月薪几千的时候去思考 AI 对全人类的利弊。",
+      "url": "https://x.com/taresky/status/2132337944791032307"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2132601290446573568"
+          ]
+        },
+        "author_id": "1466675689554202624",
+        "conversation_id": "2132602055613415749",
+        "created_at": "2026-12-14T22:22:06.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T23:22:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132602055613415749"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6Hs8Kb3aRC",
+              "end": 168,
+              "expanded_url": "https://x.com/brucexu_eth/status/2132602055613415749/photo/1",
+              "media_key": "3_2132601290446573568",
+              "start": 145,
+              "url": "https://t.co/6Hs8Kb3aRC"
+            }
+          ]
+        },
+        "id": "2132602055613415749",
+        "lang": "zh",
+        "note_tweet": {
+          "text": "基于 Rust 的重构的套利系统上线了，开始把所有方向系统性的拆分然后加入，未来看到潜在套利机会，可以一键交给 Agent 编排进去拆解、回测、Paper。\n\n太爽了，可以把之前乱七八糟的量化、套利、回测脚本，全部慢慢迁移进去啦。架构清晰解耦，性能从一开始就打好基础。感谢 Fable 和 Astra，现在可以使劲蹬。\n\n话说，要不要开第二期套利残酷共学？现在这个市场还有人对套利感兴趣吗？"
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 794,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "基于 Rust 的重构的套利系统上线了，开始把所有方向系统性的拆分然后加入，未来看到潜在套利机会，可以一键交给 Agent 编排进去拆解、回测、Paper。\n\n太爽了，可以把之前乱七八糟的量化、套利、回测脚本，全部慢慢迁移进去啦。架构清晰解耦，性能从一开始就打好基础。感谢 Fable 和 https://t.co/6Hs8Kb3aRC"
+      },
+      {
+        "author_id": "1590927428",
+        "conversation_id": "2132518260100792773",
+        "created_at": "2026-12-14T16:49:08.000Z",
+        "display_text_range": [
+          0,
+          84
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T17:49:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132518260100792773"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/a1pha1nthefog/…",
+              "end": 108,
+              "expanded_url": "https://twitter.com/a1pha1nthefog/status/2132145163577197029",
+              "start": 85,
+              "url": "https://t.co/k8MYdxqHym"
+            }
+          ]
+        },
+        "id": "2132518260100792773",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 1391,
+          "like_count": 11,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132145163577197029",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "创作成本降低，不代表每个人都要成为创作者。但是那些本来被挡在外面的创作者，可以因为 AI 开始更多地创造。\n\n印刷术的发明，并没有让人人成为作家，但是让文明真正传播了。 https://t.co/k8MYdxqHym"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2132050241843036160"
+          ]
+        },
+        "author_id": "1965832077758095360",
+        "conversation_id": "2132106787977331128",
+        "created_at": "2026-12-13T13:34:05.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T14:34:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132106787977331128"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/wdltosVI0s",
+              "end": 96,
+              "expanded_url": "https://x.com/freeliyi/status/2132106787977331128/photo/1",
+              "media_key": "3_2132050241843036160",
+              "start": 73,
+              "url": "https://t.co/wdltosVI0s"
+            }
+          ]
+        },
+        "id": "2132106787977331128",
+        "lang": "zh",
+        "note_tweet": {
+          "text": "假如你老公在赌场输了100万，回家告诉你，再给他100万，他有信心把之前的钱赢回来。\n\n你大概率已经连夜收拾好行李，顺便在抖音上搜起了离婚律师。\n\n但是假如你老公创业两年亏了100万，回家告诉你，这两年该踩的坑基本上都踩完了，供应链也打通了，产品也逐渐得到了市场的认可，现在需要再投入100万扩大生产。\n\n你可能还真得坐下来和他商量一下。\n\n我最近一直在思考一个问题，究竟应该如何区分创业和赌博？\n\n尤其是当第二个人所说的每一句话都是真的时候。\n\n我们通常会觉得，一个赌徒之所以深陷赌博，是因为他想赚钱。\n\n但其实很多人赌到后面，要求已经非常低了，能把自己的本金拿回来就行。\n\n当然，等到真的回本了，又会觉得自己折腾了这么久，多少还是应该赚一点。\n\n后来我发现，一个人完全可以在从事正常商业活动的过程中，经历几乎一模一样的心理变化。\n\n之前看过一个创业者的采访，叫戚越。\n\n他曾经花了8000块钱开模，给理想L9的车载冰箱做了一个放饮料的杯架，半年赚了130万。\n\n我当时看他复盘整个创业过程的时候，还蛮佩服他的。\n\n后来他陆陆续续开发了近十款产品，加上原本经营的厂房转租业务出了问题，最后负债1200多万。\n\n他在采访中提到，只要再踩中一次风口，找到一个合适的项目，没有犯特别大的操作错误，赚个500万到1000万是很正常的事情。\n\n其实对于一个曾经靠几千块钱的模具赚到130万的人来说，我完全能够理解他为什么会有这样的信心。\n\n至于他具体的经营情况，我了解得非常有限，也没有能力去评价他的商业决策。\n\n但在看完他的采访之后，我尝试把自己代入了一下他的处境，发现了一件蛮有意思的事情。\n\n假如今天有人给我介绍一门生意，每年能够比较稳定地赚30万人民币，我应该会非常感兴趣。\n\n但假如我现在负债1200万，哪怕不吃不喝、不考虑利息，也需要40年才能还清。\n\n那我大概率会看不上这门生意。\n\n甚至一年能够赚100万的生意，我可能都会觉得有点慢。\n\n我会开始寻找那些有可能让我在两三年内赚到1200万的商业机会。\n\n至于这些商业机会本身的成功概率有多大，我可能都没有那么挑剔了。\n\n因为那些成功概率比较高、但只能赚几十万的生意，已经很难解决我目前的问题。\n\n这就产生了一个非常矛盾的现象。\n\n一个人在经济上越没有能力承担风险的时候，在心理上反而越需要冒险。\n\n而且我发现，原本应该由市场需求、生产成本、竞争环境等因素决定的一门生意值不值得做，现在居然还取决于我之前亏了多少钱。\n\n假如我之前亏了100万，我希望找到一门能赚100万的生意。\n\n假如我之前亏了1000万，我又开始嫌弃这门只能赚100万的生意了。\n\n写到这里，我突然觉得，假如我是文章开头那个创业亏了100万，准备回家再要100万的老公，我还真不一定能分得清自己是在创业还是在赌博。\n\n假如这个时候我老婆问我：\n\n“那这100万要是也亏了呢？”\n\n“那就得想办法把这200万赚回来啊。”\n\n于是我俩都掏出了手机。\n\n我在搜什么生意能赚200万，她在搜离婚律师。"
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 143,
+          "impression_count": 54351,
+          "like_count": 191,
+          "quote_count": 5,
+          "reply_count": 18,
+          "retweet_count": 28
+        },
+        "reply_settings": "everyone",
+        "text": "假如你老公在赌场输了100万，回家告诉你，再给他100万，他有信心把之前的钱赢回来。\n\n你大概率已经连夜收拾好行李，顺便在抖音上搜起了离婚律师。 https://t.co/wdltosVI0s"
+      },
+      {
+        "author_id": "1397095465334710272",
+        "conversation_id": "2132340133492121657",
+        "created_at": "2026-12-14T05:01:19.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T06:01:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132340133492121657"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/dyk8a/status/2…",
+              "end": 37,
+              "expanded_url": "https://twitter.com/dyk8a/status/2131811822567129250",
+              "start": 14,
+              "url": "https://t.co/QzYflJjdag"
+            }
+          ]
+        },
+        "id": "2132340133492121657",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5049,
+          "like_count": 11,
+          "quote_count": 2,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131811822567129250",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "找工作只需要推特上吼一嗓子 https://t.co/QzYflJjdag"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2011-09-05T09:55:55.000Z",
+        "description": "💰 套利 1~100x | 2021~2025.6\n\n📨 频道 https://t.co/lfDM0SWzw7\n\n🔗 推荐 https://t.co/wd52lPtl1T\n\n🌽 出售 https://t.co/OGndi1dRKb",
+        "id": "368245720",
+        "name": "𝘁𝗮𝗿𝗲𝘀𝗸𝘆",
+        "public_metrics": {
+          "followers_count": 55308,
+          "following_count": 392,
+          "like_count": 33552,
+          "listed_count": 882,
+          "media_count": 3193,
+          "tweet_count": 34137
+        },
+        "username": "taresky",
+        "verified": false
+      },
+      {
+        "created_at": "2021-12-03T07:48:43.000Z",
+        "description": "Cypherpunk-aligned · AI × Ethereum\nCo-initiator @LXDAO_Official @ETHPanda_Org\nPrev. DevRel @lifiprotocol\nBuilding with Hermes Agent for digital sovereignty",
+        "id": "1466675689554202624",
+        "location": "布想說の秘嘧 👉",
+        "name": "brucexu.eth",
+        "public_metrics": {
+          "followers_count": 13273,
+          "following_count": 1053,
+          "like_count": 14332,
+          "listed_count": 235,
+          "media_count": 663,
+          "tweet_count": 10472
+        },
+        "username": "brucexu_eth",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2132622018503962996",
+    "next_token": "b26v89c19zqg8o3juzrvybhj5t2hy05qnaccpcreir0ql",
+    "oldest_id": "2132337944791032307",
+    "result_count": 5
+  },
+  "errors": []
+}

@@ -1,0 +1,211 @@
+{
+  "collected_at_utc": "2026-12-14T23:52:44Z",
+  "collected_at_shanghai": "2026-12-15T07:52:44+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "logs/day18_raw_alexandr_wang_p1.json",
+  "request": {
+    "query": "from:alexandr_wang",
+    "start_time": "2026-12-13T23:52:47Z",
+    "end_time": "2026-12-14T23:51:44Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": null,
+    "window_label": "day18-inc"
+  },
+  "data": [
+    {
+      "author_id": "615818451",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "id": "781974596752842752",
+            "name": "Services"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1412579054855671809",
+            "name": "Google Innovation"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1838998617064878080",
+            "name": "developers"
+          }
+        }
+      ],
+      "conversation_id": "2132605278243938364",
+      "created_at": "2026-12-14T22:34:54.000Z",
+      "display_text_range": [
+        0,
+        192
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-14T23:34:54.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2132605278243938364"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/AIatMeta/statu…",
+            "end": 216,
+            "expanded_url": "https://twitter.com/AIatMeta/status/2132592826097807736",
+            "start": 193,
+            "url": "https://t.co/D6CVyB4Kfg"
+          }
+        ]
+      },
+      "id": "2132605278243938364",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 86,
+        "impression_count": 39145,
+        "like_count": 539,
+        "quote_count": 2,
+        "reply_count": 47,
+        "retweet_count": 24
+      },
+      "referenced_tweets": [
+        {
+          "id": "2132592826097807736",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "we have been improving our models' ability on formal verification and wanted to publish some of our most recent research on this, including open-sourcing some of our work.\n\nplease take a look! https://t.co/D6CVyB4Kfg",
+      "url": "https://x.com/alexandr_wang/status/2132605278243938364"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "author_id": "1034844617261248512",
+        "card_uri": "https://t.co/ONXTGnTy2H",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10029202045",
+              "name": "Facebook"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1838998617064878080",
+              "name": "developers"
+            }
+          }
+        ],
+        "conversation_id": "2132592826097807736",
+        "created_at": "2026-12-14T21:45:26.000Z",
+        "display_text_range": [
+          0,
+          275
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T22:43:36.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132592368071344388",
+          "2132592826097807736"
+        ],
+        "id": "2132592826097807736",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "research.meta.ai/blog/code-proo…",
+                "end": 1048,
+                "expanded_url": "https://research.meta.ai/blog/code-proof-for-everybody",
+                "start": 1025,
+                "url": "https://t.co/ONXTGnTy2H"
+              }
+            ]
+          },
+          "text": "AI's increasing ability to reason about code offers new ways to strengthen the world's software. One of the most promising is proof: the ability of AI agents to establish that a formalized safety property holds for every input to a piece of code. This helps close the door on attacks that depend on finding specific harmful inputs.\n\nOur latest research shares Leanified Hoare Logic, a minimal embedding of the foundational theory of code proof in the Lean proof assistant. We describe three methods for applying it (Cert, Flight, and Breeze) and how we’ve used them on real code, from open-source CVE patches to internal projects at Meta.\n\nAlong with our research, we’re releasing several artifacts to help more practitioners secure the software we all depend on:\n→ an open source repo for Leanified Hoare Logic\n→ an open source repo for the ProofCert verifier for C\n→ code-proof, an agentic skill with ProofCert plus Flight and Breeze proof modes, and the muta-assist semantics-testing tool\n\nRead more on our research blog: https://t.co/ONXTGnTy2H"
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 142,
+          "impression_count": 49182,
+          "like_count": 251,
+          "quote_count": 17,
+          "reply_count": 28,
+          "retweet_count": 29
+        },
+        "reply_settings": "everyone",
+        "text": "AI's increasing ability to reason about code offers new ways to strengthen the world's software. One of the most promising is proof: the ability of AI agents to establish that a formalized safety property holds for every input to a piece of code. This helps close the door on"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2012-06-23T02:46:22.000Z",
+        "description": "chief ai officer @meta, founder meta superintelligence labs, founder @scale_ai. give everyone the adulthood they dreamed of in childhood",
+        "id": "615818451",
+        "location": "San Francisco, CA",
+        "name": "Alexandr Wang",
+        "public_metrics": {
+          "followers_count": 969049,
+          "following_count": 930,
+          "like_count": 7710,
+          "listed_count": 4626,
+          "media_count": 589,
+          "tweet_count": 3843
+        },
+        "username": "alexandr_wang",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2132605278243938364",
+    "next_token": "b26v89c19zqg8o3juzrvyhut5g3ajwughrtlv3to0sgot",
+    "oldest_id": "2132605278243938364",
+    "result_count": 1
+  },
+  "errors": []
+}

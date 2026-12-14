@@ -1,10 +1,10 @@
 # @alexandr_wang coverage — day12 forward-increment close
 
-Written 2026-12-08T18:10:36.279626+08:00 (Asia/Shanghai). **Explicitly partial.** 3,832 unique posts. Profile lookup lifetime count 3,762 is not a missing-count proof. Profile not refreshed on day3–day12.
+Written 2026-12-08T18:10:36.279626+08:00 (Asia/Shanghai). **Explicitly partial.** 3,833 unique posts. Profile lookup lifetime count 3,762 is not a missing-count proof. Profile not refreshed on day3–day12.
 
-Stored span: 2012-06-23 10:48:05 GMT+8 → 2026-12-14 03:14:27 GMT+8.
+Stored span: 2012-06-23 10:48:05 GMT+8 → 2026-12-15 06:34:54 GMT+8.
 
-Types: {'repost': 572, 'quote': 919, 'reply': 1326, 'original': 1015}.
+Types: {'quote': 920, 'repost': 572, 'reply': 1326, 'original': 1015}.
 
 ## UTC year indexes
 
@@ -22,7 +22,7 @@ Types: {'repost': 572, 'quote': 919, 'reply': 1326, 'original': 1015}.
 | 2023 | 352 | [full text](archives/2023.md) |
 | 2024 | 345 | [full text](archives/2024.md) |
 | 2025 | 152 | [full text](archives/2025.md) |
-| 2026 | 1700 | [full text](archives/2026.md) |
+| 2026 | 1701 | [full text](archives/2026.md) |
 
 ## Exact open / blocked / deferred / stalled windows
 
@@ -31,6 +31,8 @@ Types: {'repost': 572, 'quote': 919, 'reply': 1326, 'original': 1015}.
 | _(none for this handle)_ | | | | |
 
 ## Notes
+
+- Day18 forward increment is exhausted. The archive stays explicitly partial.
 
 - Day17 forward increment is exhausted. The archive stays explicitly partial.
 

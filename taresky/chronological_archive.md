@@ -1,7 +1,12 @@
 # @taresky chronological index
 
-33425 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+33430 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2132622018503962996` | 2026-12-15 07:41:26 GMT+8 | reply | https://x.com/taresky/status/2132622018503962996 | @brucexu_eth 其实自己挣就好了…
+- `2132618500015554881` | 2026-12-15 07:27:27 GMT+8 | quote | https://x.com/taresky/status/2132618500015554881 | 非常赞同。  你不需要成为创作者。  AI 可以帮你提升生产力，而不是创造能力。  往往 AI 帮你提升生产力的时候，你就离创作者越来越远了。因为你只想偷偷摸摸地提升生产力，不会拿大喇叭说自己创作了啥。  我读到原推也觉得他在居高临下地 diss。后面点开头像，他补充了，说的是自己。  建议下次可以准确地使用代词。  
+- `2132369056930136203` | 2026-12-14 14:56:15 GMT+8 | quote | https://x.com/taresky/status/2132369056930136203 | 没那么复杂，也不需要区分，本质上没有区别。  只需要统计结果就可以了，这世界只看结果。  而且样本越多，结论越明确。这就是为什么大家都说要 Fail fast，Fail early。 https://t.co/eDdWkH9pK5
+- `2132367156113477694` | 2026-12-14 14:48:42 GMT+8 | quote | https://x.com/taresky/status/2132367156113477694 | 确实 https://t.co/J6qxeD8ri0
+- `2132337944791032307` | 2026-12-14 12:52:37 GMT+8 | original | https://x.com/taresky/status/2132337944791032307 | 自己人生的题都解不明白，怎么就那么就想解全人类的题呢？  修身齐家治国平天下，不是叫你月薪几千的时候去思考 AI 对全人类的利弊。
 - `2132152129888592371` | 2026-12-14 00:34:15 GMT+8 | quote | https://x.com/taresky/status/2132152129888592371 | 这篇文章勾起了我一些回忆。  大概是 2015 年。我和同届的一些老乡初到上海，住在偏远郊区的公寓。  其中有一个非常优秀的老乡，各种意义上，从小到大，无限光环。  聊起希拉里和川普的竞选。当时斯诺登事件已经曝光。我说希拉里是伪君子，川普是真小人，伪君子比真小人坏多了。  她是希拉里的粉丝，强烈不同意我的说法。  到今
 - `2132132348456321150` | 2026-12-13 23:15:39 GMT+8 | reply | https://x.com/taresky/status/2132132348456321150 | @lyricwai 反正用小号做测试呗。
 - `2131958743898415190` | 2026-12-13 11:45:49 GMT+8 | reply | https://x.com/taresky/status/2131958743898415190 | @perryyeh 为啥便宜，不都是原价 100 刀吗

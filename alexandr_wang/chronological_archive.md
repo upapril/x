@@ -1,7 +1,8 @@
 # @alexandr_wang chronological index
 
-3832 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+3833 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2132605278243938364` | 2026-12-15 06:34:54 GMT+8 | quote | https://x.com/alexandr_wang/status/2132605278243938364 | we have been improving our models' ability on formal verification and wanted to publish some of our most recent research on this, including open-sourcing some o
 - `2132192443718398375` | 2026-12-14 03:14:27 GMT+8 | repost | https://x.com/alexandr_wang/status/2132192443718398375 | RT @langersword: Thanks to @shenbokui for listening and fixing muse ember 1.1 I used it in Hermes with extreme delegation and it has been w…
 - `2132162563165343992` | 2026-12-14 01:15:43 GMT+8 | quote | https://x.com/alexandr_wang/status/2132162563165343992 | muse ember 1.1 built a ray-tracing C compiler for $0.32 (but free until 12/15!)  give it a shot, it’s a powerful little model 🔥 https://t.co/AKYHDdcoLj
 - `2132157242015400331` | 2026-12-14 00:54:34 GMT+8 | quote | https://x.com/alexandr_wang/status/2132157242015400331 | 🔥 MUSE EMBER UPDATE 🔥  we listened to feedback from developers, and have now fixed muse ember 1.1’s early stopping and cache hit rate issues.  please give it a 

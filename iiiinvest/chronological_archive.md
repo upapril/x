@@ -1,7 +1,8 @@
 # @iiiinvest chronological index
 
-4927 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+4928 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2132411728894050518` | 2026-12-14 17:45:49 GMT+8 | original | https://x.com/iiiinvest/status/2132411728894050518 | 这周宏观影响比较小，是观察的主要窗口。  从11月20开始的反弹，半导体SOXL第一波从25涨到12月3日49，然后随着OPENAI和英伟达的利空砸了下来。  期间又经历了加息的利空，现在SOXL 34附近，也就是市场在更多利空的情况下，股价没有再创新低。
 - `2131646803644932383` | 2026-12-12 15:06:16 GMT+8 | original | https://x.com/iiiinvest/status/2131646803644932383 | 周末兄弟们好好休息，不要焦虑。  周五晚上美股很强势，下周无忧。
 - `2131605656616808824` | 2026-12-12 12:22:46 GMT+8 | quote | https://x.com/iiiinvest/status/2131605656616808824 | 关于止损，这个位置我主观认为很难破前低，但为什么设止损点？  因为我经历过很多次黑天鹅。作为交易员，设置止损，有时会让你损失一些，但不会让你死掉。  我懂贴主所说的观点，你太看得起我了，我代表不了主流。你要思考现在买卖双方的心理，这个位置还没走的会什么时候走？欢迎一切有价值的讨论和交流。❤️
 - `2131332754784882925` | 2026-12-11 18:18:21 GMT+8 | original | https://x.com/iiiinvest/status/2131332754784882925 | 亏钱谁不难受啊，我真心诚意分享，但打开X还是会推给我一些关于我的恶评，真心恶心啊。  欢迎分享你的认知和判断，但如果阴阳怪调，人身攻击，之前没拉黑过现在我就拉黑算球。  现在我都不愿意打开X，环境真恶劣，亏出失心疯了吧，乱咬。。。
