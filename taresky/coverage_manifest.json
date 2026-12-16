@@ -3,7 +3,7 @@
   "user_id": "368245720",
   "packaged_at_shanghai": "2026-12-08T18:10:36.279626+08:00",
   "claim_all_tweets": false,
-  "unique_posts_stored": 33430,
+  "unique_posts_stored": 33436,
   "profile_post_count_at_first_lookup": 34003,
   "profile_not_refetched_day2": true,
   "profile_not_refetched_day3": true,
@@ -17,11 +17,11 @@
   "post_count_is_not_a_missing_count_proof": true,
   "span_utc": [
     "2012-01-31T07:10:24.000Z",
-    "2026-12-14T23:41:26.000Z"
+    "2026-12-15T17:02:52.000Z"
   ],
   "span_shanghai": [
     "2012-01-31 15:10:24 GMT+8",
-    "2026-12-15 07:41:26 GMT+8"
+    "2026-12-16 01:02:52 GMT+8"
   ],
   "years_utc": {
     "2012": 570,
@@ -38,12 +38,12 @@
     "2023": 5117,
     "2024": 5168,
     "2025": 3794,
-    "2026": 3276
+    "2026": 3282
   },
   "types": {
-    "reply": 18230,
-    "quote": 2809,
-    "original": 11457,
+    "reply": 18233,
+    "quote": 2810,
+    "original": 11459,
     "repost": 934
   },
   "earliest": {
@@ -52,12 +52,12 @@
     "created_at_shanghai": "2012-01-31 15:10:24 GMT+8"
   },
   "latest": {
-    "id": "2132622018503962996",
-    "created_at_utc": "2026-12-14T23:41:26.000Z",
-    "created_at_shanghai": "2026-12-15 07:41:26 GMT+8"
+    "id": "2132884104148627596",
+    "created_at_utc": "2026-12-15T17:02:52.000Z",
+    "created_at_shanghai": "2026-12-16 01:02:52 GMT+8"
   },
   "expand_job_status_counts": {
-    "exhausted": 197
+    "exhausted": 198
   },
   "windows": [
     {
@@ -3819,6 +3819,25 @@
       ],
       "last_input_token": "b26v89c19zqg8o3juzrvybhj5t2hy05qnaccpcreir0ql",
       "note": "Day-18 forward increment; inclusive overlap at 2026-12-13T23:52:47Z with exhausted day17-inc ending 2026-12-13T23:52:47Z; dedup drops repeats. Do not reopen exhausted day17-inc or earlier increments, SF 2026-11 parent, or stalled parents."
+    },
+    {
+      "handle": "taresky",
+      "user_id": "368245720",
+      "label": "day19-inc",
+      "query": "from:taresky",
+      "start_time": "2026-12-14T23:51:44Z",
+      "end_time": "2026-12-15T23:55:15Z",
+      "next_token": null,
+      "status": "exhausted",
+      "pages_fetched": 2,
+      "posts_returned": 6,
+      "posts_added": 6,
+      "last_span": [
+        null,
+        null
+      ],
+      "last_input_token": "b26v89c19zqg8o3juzrvyhx7dtevrl0g1ioq2xe8l6ovx",
+      "note": "Day-19 forward increment; inclusive overlap at 2026-12-14T23:51:44Z with exhausted day18-inc ending 2026-12-14T23:51:44Z; dedup drops repeats. Do not reopen exhausted day18-inc or earlier increments, SF 2026-11 parent, or stalled parents."
     }
   ],
   "open_or_blocked_windows": [],
@@ -3834,10 +3853,11 @@
     "Day15 forward increment day15-inc (2026-12-11T02:33:00Z through 2026-12-11T23:48:00Z) is exhausted. Explicitly partial. Do not reopen exhausted windows, stalled parents, or the silverfang88 2026-11 parent.",
     "Day16 forward increment day16-inc (2026-12-11T23:48:00Z through 2026-12-12T23:48:31Z) is exhausted. Explicitly partial. Do not reopen exhausted windows, stalled parents, or the silverfang88 2026-11 parent.",
     "Day17 forward increment day17-inc (2026-12-12T23:48:31Z through 2026-12-13T23:52:47Z) is exhausted. Explicitly partial. Do not reopen exhausted windows, stalled parents, or the silverfang88 2026-11 parent.",
-    "Day18 forward increment day18-inc (2026-12-13T23:52:47Z through 2026-12-14T23:51:44Z) is exhausted. Explicitly partial. Do not reopen exhausted windows, stalled parents, or the silverfang88 2026-11 parent."
+    "Day18 forward increment day18-inc (2026-12-13T23:52:47Z through 2026-12-14T23:51:44Z) is exhausted. Explicitly partial. Do not reopen exhausted windows, stalled parents, or the silverfang88 2026-11 parent.",
+    "Day19 forward increment day19-inc (2026-12-14T23:51:44Z through 2026-12-15T23:55:15Z) is exhausted. Explicitly partial. Do not reopen exhausted windows, stalled parents, or the silverfang88 2026-11 parent."
   ],
-  "stopping_reason": "day18_increment_finished",
-  "last_collection_footer": "X reads left for this user: 999 of 1000 today after the first of 9 day-18 calls (resets at 2026-12-15T00:00:00.000Z); inferred remaining after 9 calls: 991. Footer text is not stored in the connector result object.",
+  "stopping_reason": "day19_increment_finished",
+  "last_collection_footer": "X reads left for this user: 999 of 1000 today after the first of 9 day-19 search calls (resets at 2026-12-16T00:00:00.000Z); 11 reads this run in total (9 search pages, 1 repeat silverfang88 search probe, 1 get_posts_by_ids lookup to restore fields the search pages omitted); last footer read 989 of 1000 today. Footer text is not stored in the connector result object.",
   "day3_added_vs_day2": 8981,
   "day4_added_vs_day3": 15712,
   "day5_added_vs_day4": 32,
@@ -3859,5 +3879,7 @@
   "day17_added_vs_day16": 3,
   "profile_not_refetched_day17": true,
   "day18_added_vs_day17": 5,
-  "profile_not_refetched_day18": true
+  "profile_not_refetched_day18": true,
+  "day19_added_vs_day18": 6,
+  "profile_not_refetched_day19": true
 }

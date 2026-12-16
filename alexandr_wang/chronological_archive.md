@@ -1,7 +1,10 @@
 # @alexandr_wang chronological index
 
-3833 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+3836 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2132935945054011595` | 2026-12-16 04:28:51 GMT+8 | quote | https://x.com/alexandr_wang/status/2132935945054011595 | many are saying https://t.co/aneZSrXc6G
+- `2132932679184306486` | 2026-12-16 04:15:53 GMT+8 | quote | https://x.com/alexandr_wang/status/2132932679184306486 | muse ember 1.1 still shows very strong on intelligence and pareto curve vs deepseek-v4.1-flash-1214 💪   give it a shot! https://t.co/dja703gr1J
+- `2132880362108051754` | 2026-12-16 00:47:59 GMT+8 | original | https://x.com/alexandr_wang/status/2132880362108051754 | 🚨 MUSE LAUNCH ALERT 🚨   muse is now live on windows! your pc just got a personal agent  in honor of this day, my muse and i made a classic windows pinball game,
 - `2132605278243938364` | 2026-12-15 06:34:54 GMT+8 | quote | https://x.com/alexandr_wang/status/2132605278243938364 | we have been improving our models' ability on formal verification and wanted to publish some of our most recent research on this, including open-sourcing some o
 - `2132192443718398375` | 2026-12-14 03:14:27 GMT+8 | repost | https://x.com/alexandr_wang/status/2132192443718398375 | RT @langersword: Thanks to @shenbokui for listening and fixing muse ember 1.1 I used it in Hermes with extreme delegation and it has been w…
 - `2132162563165343992` | 2026-12-14 01:15:43 GMT+8 | quote | https://x.com/alexandr_wang/status/2132162563165343992 | muse ember 1.1 built a ray-tracing C compiler for $0.32 (but free until 12/15!)  give it a shot, it’s a powerful little model 🔥 https://t.co/AKYHDdcoLj

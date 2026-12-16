@@ -1,10 +1,10 @@
 # @iiiinvest coverage — day12 forward-increment close
 
-Written 2026-12-08T18:10:36.279626+08:00 (Asia/Shanghai). **Explicitly partial.** 4,928 unique posts. Profile lookup lifetime count 4,858 is not a missing-count proof. Profile not refreshed on day3–day12.
+Written 2026-12-08T18:10:36.279626+08:00 (Asia/Shanghai). **Explicitly partial.** 4,929 unique posts. Profile lookup lifetime count 4,858 is not a missing-count proof. Profile not refreshed on day3–day12.
 
-Stored span: 2022-11-22 16:48:28 GMT+8 → 2026-12-14 17:45:49 GMT+8.
+Stored span: 2022-11-22 16:48:28 GMT+8 → 2026-12-15 09:05:41 GMT+8.
 
-Types: {'original': 1652, 'quote': 667, 'reply': 2565, 'repost': 44}.
+Types: {'quote': 668, 'original': 1652, 'reply': 2565, 'repost': 44}.
 
 ## UTC year indexes
 
@@ -14,7 +14,7 @@ Types: {'original': 1652, 'quote': 667, 'reply': 2565, 'repost': 44}.
 | 2023 | 37 | [full text](archives/2023.md) |
 | 2024 | 21 | [full text](archives/2024.md) |
 | 2025 | 207 | [full text](archives/2025.md) |
-| 2026 | 4255 | [full text](archives/2026.md) |
+| 2026 | 4256 | [full text](archives/2026.md) |
 
 ## Exact open / blocked / deferred / stalled windows
 
@@ -23,6 +23,8 @@ Types: {'original': 1652, 'quote': 667, 'reply': 2565, 'repost': 44}.
 | 2026-08 | pagination_stalled | `2026-08-01T00:00:00Z` | `2026-09-01T00:00:00Z` | `b26v89c19zqg8o3juezgoudctnrq3quemi6wf56f1d5dp` |
 
 ## Notes
+
+- Day19 forward increment is exhausted. The archive stays explicitly partial.
 
 - Day18 forward increment is exhausted. The archive stays explicitly partial.
 

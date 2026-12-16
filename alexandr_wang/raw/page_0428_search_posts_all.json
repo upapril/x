@@ -1,0 +1,770 @@
+{
+  "collected_at_utc": "2026-12-15T23:56:19Z",
+  "collected_at_shanghai": "2026-12-16T07:56:19+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "logs/day19_raw_alexandr_wang_p1.json",
+  "request": {
+    "query": "from:alexandr_wang",
+    "start_time": "2026-12-14T23:51:44Z",
+    "end_time": "2026-12-15T23:55:15Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": null,
+    "window_label": "day19-inc"
+  },
+  "data": [
+    {
+      "author_id": "615818451",
+      "conversation_id": "2132935945054011595",
+      "created_at": "2026-12-15T20:28:51.000Z",
+      "display_text_range": [
+        0,
+        15
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-15T21:28:51.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2132935945054011595"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/aether_oracle/…",
+            "end": 39,
+            "expanded_url": "https://twitter.com/aether_oracle/status/2132931578850423105",
+            "start": 16,
+            "url": "https://t.co/aneZSrXc6G"
+          }
+        ]
+      },
+      "id": "2132935945054011595",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 9,
+        "impression_count": 25973,
+        "like_count": 148,
+        "quote_count": 2,
+        "reply_count": 40,
+        "retweet_count": 10
+      },
+      "referenced_tweets": [
+        {
+          "id": "2132931578850423105",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "many are saying https://t.co/aneZSrXc6G",
+      "url": "https://x.com/alexandr_wang/status/2132935945054011595"
+    },
+    {
+      "author_id": "615818451",
+      "conversation_id": "2132932679184306486",
+      "created_at": "2026-12-15T20:15:53.000Z",
+      "display_text_range": [
+        0,
+        119
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-15T21:15:53.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2132932679184306486"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/shenbokui/stat…",
+            "end": 143,
+            "expanded_url": "https://twitter.com/shenbokui/status/2132911688961946029",
+            "start": 120,
+            "url": "https://t.co/dja703gr1J"
+          }
+        ]
+      },
+      "id": "2132932679184306486",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 41,
+        "impression_count": 35124,
+        "like_count": 506,
+        "quote_count": 4,
+        "reply_count": 96,
+        "retweet_count": 19
+      },
+      "referenced_tweets": [
+        {
+          "id": "2132911688961946029",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "muse ember 1.1 still shows very strong on intelligence and pareto curve vs deepseek-v4.1-flash-1214 💪 \n\ngive it a shot! https://t.co/dja703gr1J",
+      "url": "https://x.com/alexandr_wang/status/2132932679184306486"
+    },
+    {
+      "author_id": "615818451",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "id": "781974596752842752",
+            "name": "Services"
+          }
+        },
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+            "id": "1557696940178935808",
+            "name": "Gaming Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "10027232467",
+            "name": "Microsoft"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "10027604610",
+            "name": "Microsoft Windows"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "Video Game Hardware",
+            "id": "79",
+            "name": "Video Game Hardware"
+          },
+          "entity": {
+            "id": "1174432578503204864",
+            "name": "PC gaming"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "10027604610",
+            "name": "Microsoft Windows"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Gaming",
+            "id": "847527650667094017",
+            "name": "Gaming"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Video Game Hardware",
+            "id": "1070028376662888448",
+            "name": "Console gaming"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1174432578503204864",
+            "name": "PC gaming"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        }
+      ],
+      "conversation_id": "2132880362108051754",
+      "created_at": "2026-12-15T16:47:59.000Z",
+      "display_text_range": [
+        0,
+        200
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-15T17:47:59.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2132880362108051754"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "View this shared creation on Muse",
+            "display_url": "muse.ai/s/jolly-and-al…",
+            "end": 200,
+            "expanded_url": "https://muse.ai/s/jolly-and-alex-pinball-exo6pfxevwrfa/7jEE_asviwrVWiY0bwRG85TYcbAhp0aUS-ykjiH1UH4",
+            "images": [
+              {
+                "height": 630,
+                "url": "https://pbs.twimg.com/news_img/2132880373105508352/5q9nKQHW?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2132880373105508352/5q9nKQHW?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 177,
+            "status": 200,
+            "title": "Jolly and Alex Pinball",
+            "unwound_url": "https://muse.ai/s/jolly-and-alex-pinball-exo6pfxevwrfa/7jEE_asviwrVWiY0bwRG85TYcbAhp0aUS-ykjiH1UH4",
+            "url": "https://t.co/DN3bCyZd2y"
+          }
+        ]
+      },
+      "id": "2132880362108051754",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 64,
+        "impression_count": 46767,
+        "like_count": 751,
+        "quote_count": 17,
+        "reply_count": 91,
+        "retweet_count": 53
+      },
+      "reply_settings": "everyone",
+      "text": "🚨 MUSE LAUNCH ALERT 🚨 \n\nmuse is now live on windows! your pc just got a personal agent\n\nin honor of this day, my muse and i made a classic windows pinball game, with a twist 🔀\n\nhttps://t.co/DN3bCyZd2y",
+      "url": "https://x.com/alexandr_wang/status/2132880362108051754"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "author_id": "615818451",
+        "conversation_id": "2132935945054011595",
+        "created_at": "2026-12-15T20:28:51.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T21:28:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132935945054011595"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/aether_oracle/…",
+              "end": 39,
+              "expanded_url": "https://twitter.com/aether_oracle/status/2132931578850423105",
+              "start": 16,
+              "url": "https://t.co/aneZSrXc6G"
+            }
+          ]
+        },
+        "id": "2132935945054011595",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 25973,
+          "like_count": 148,
+          "quote_count": 2,
+          "reply_count": 40,
+          "retweet_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132931578850423105",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "many are saying https://t.co/aneZSrXc6G"
+      },
+      {
+        "author_id": "2025196045790052353",
+        "conversation_id": "2132911688961946029",
+        "created_at": "2026-12-15T20:11:31.000Z",
+        "display_text_range": [
+          11,
+          209
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T21:11:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132931578850423105"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1248050503063228417",
+              "start": 0,
+              "username": "shenbokui"
+            }
+          ]
+        },
+        "id": "2132931578850423105",
+        "in_reply_to_user_id": "1248050503063228417",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 22673,
+          "like_count": 13,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132911688961946029",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@shenbokui Used Ember a ton, liked it. Tried out DS because I thought it'd be smarter for the same price. Giant token pig that also took forever to do anything because of token pigging. Switched back to Ember."
+      },
+      {
+        "author_id": "615818451",
+        "conversation_id": "2132932679184306486",
+        "created_at": "2026-12-15T20:15:53.000Z",
+        "display_text_range": [
+          0,
+          119
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T21:15:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132932679184306486"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/shenbokui/stat…",
+              "end": 143,
+              "expanded_url": "https://twitter.com/shenbokui/status/2132911688961946029",
+              "start": 120,
+              "url": "https://t.co/dja703gr1J"
+            }
+          ]
+        },
+        "id": "2132932679184306486",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 41,
+          "impression_count": 35124,
+          "like_count": 506,
+          "quote_count": 4,
+          "reply_count": 96,
+          "retweet_count": 19
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132911688961946029",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "muse ember 1.1 still shows very strong on intelligence and pareto curve vs deepseek-v4.1-flash-1214 💪 \n\ngive it a shot! https://t.co/dja703gr1J"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2132911685744930817",
+            "3_2132911685711380480",
+            "3_2132911685732298752"
+          ]
+        },
+        "author_id": "1248050503063228417",
+        "conversation_id": "2132911688961946029",
+        "created_at": "2026-12-15T18:52:28.000Z",
+        "display_text_range": [
+          0,
+          275
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T19:52:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132911688961946029"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/yIcBNT96DZ",
+              "end": 299,
+              "expanded_url": "https://x.com/shenbokui/status/2132911688961946029/photo/1",
+              "media_key": "3_2132911685744930817",
+              "start": 276,
+              "url": "https://t.co/yIcBNT96DZ"
+            },
+            {
+              "display_url": "pic.x.com/yIcBNT96DZ",
+              "end": 299,
+              "expanded_url": "https://x.com/shenbokui/status/2132911688961946029/photo/2",
+              "media_key": "3_2132911685711380480",
+              "start": 276,
+              "url": "https://t.co/yIcBNT96DZ"
+            },
+            {
+              "display_url": "pic.x.com/yIcBNT96DZ",
+              "end": 299,
+              "expanded_url": "https://x.com/shenbokui/status/2132911688961946029/photo/3",
+              "media_key": "3_2132911685732298752",
+              "start": 276,
+              "url": "https://t.co/yIcBNT96DZ"
+            },
+            {
+              "display_url": "x.com/deepseek_ai/st…",
+              "end": 323,
+              "expanded_url": "https://twitter.com/deepseek_ai/status/2132452693746864478",
+              "start": 300,
+              "url": "https://t.co/ihUZIfmrzq"
+            }
+          ]
+        },
+        "id": "2132911688961946029",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 519,
+                "id": "776101768392355840",
+                "start": 507,
+                "username": "ItsmeAjayKV"
+              },
+              {
+                "end": 536,
+                "id": "1672682971856359426",
+                "start": 520,
+                "username": "ChaseBrowe32432"
+              },
+              {
+                "end": 550,
+                "id": "192201556",
+                "start": 537,
+                "username": "teortaxesTex"
+              }
+            ]
+          },
+          "text": "congrats on the awesome release!\nmuse ember 1.1 still packs a punch tho 👀 \nlet’s dive in 👉 \n\n1/ muse ember 1.1 is faster and cheaper while delivering the same level of overall intelligence across verticals.\n\n2/ on private held-out sets like Frontier Code and CritPt, ember is outperforming 1214, while being more efficient. \n\n3/ on public sets like terminal benches, the two are similar, with ember being more efficient. i see quite a few comments pointing out the discrepancy with the release number, e.g. @ItsmeAjayKV @ChaseBrowe32432 @teortaxesTex. testing in different harnesses can lead to huge differences! that's why harness engineering is very important.\n\nplease give both models a try and let us know how ember can improve 🫡"
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 43746,
+          "like_count": 99,
+          "quote_count": 4,
+          "reply_count": 19,
+          "retweet_count": 12
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132452693746864478",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "congrats on the awesome release!\nmuse ember 1.1 still packs a punch tho 👀 \nlet’s dive in 👉 \n\n1/ muse ember 1.1 is faster and cheaper while delivering the same level of overall intelligence across verticals.\n\n2/ on private held-out sets like Frontier Code and CritPt, ember is https://t.co/yIcBNT96DZ https://t.co/ihUZIfmrzq"
+      },
+      {
+        "author_id": "615818451",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10027232467",
+              "name": "Microsoft"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10027604610",
+              "name": "Microsoft Windows"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Video Game Hardware",
+              "id": "79",
+              "name": "Video Game Hardware"
+            },
+            "entity": {
+              "id": "1174432578503204864",
+              "name": "PC gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10027604610",
+              "name": "Microsoft Windows"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Video Game Hardware",
+              "id": "1070028376662888448",
+              "name": "Console gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1174432578503204864",
+              "name": "PC gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2132880362108051754",
+        "created_at": "2026-12-15T16:47:59.000Z",
+        "display_text_range": [
+          0,
+          200
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T17:47:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132880362108051754"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "View this shared creation on Muse",
+              "display_url": "muse.ai/s/jolly-and-al…",
+              "end": 200,
+              "expanded_url": "https://muse.ai/s/jolly-and-alex-pinball-exo6pfxevwrfa/7jEE_asviwrVWiY0bwRG85TYcbAhp0aUS-ykjiH1UH4",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2132880373105508352/5q9nKQHW?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2132880373105508352/5q9nKQHW?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 177,
+              "status": 200,
+              "title": "Jolly and Alex Pinball",
+              "unwound_url": "https://muse.ai/s/jolly-and-alex-pinball-exo6pfxevwrfa/7jEE_asviwrVWiY0bwRG85TYcbAhp0aUS-ykjiH1UH4",
+              "url": "https://t.co/DN3bCyZd2y"
+            }
+          ]
+        },
+        "id": "2132880362108051754",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 64,
+          "impression_count": 46767,
+          "like_count": 751,
+          "quote_count": 17,
+          "reply_count": 91,
+          "retweet_count": 53
+        },
+        "reply_settings": "everyone",
+        "text": "🚨 MUSE LAUNCH ALERT 🚨 \n\nmuse is now live on windows! your pc just got a personal agent\n\nin honor of this day, my muse and i made a classic windows pinball game, with a twist 🔀\n\nhttps://t.co/DN3bCyZd2y"
+      }
+    ],
+    "users": [
+      {
+        "id": "615818451",
+        "name": "Alexandr Wang",
+        "username": "alexandr_wang"
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2132935945054011595",
+    "next_token": "b26v89c19zqg8o3juzrvym6njy40yjv8acoakgcvghlkt",
+    "oldest_id": "2132880362108051754",
+    "result_count": 3
+  },
+  "errors": []
+}

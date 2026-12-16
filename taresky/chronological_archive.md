@@ -1,7 +1,13 @@
 # @taresky chronological index
 
-33430 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+33436 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2132884104148627596` | 2026-12-16 01:02:52 GMT+8 | reply | https://x.com/taresky/status/2132884104148627596 | @keyahayek 你这种需求，赌狗没跟他们提过。
+- `2132878885746548813` | 2026-12-16 00:42:07 GMT+8 | quote | https://x.com/taresky/status/2132878885746548813 | 之前我以为发姐最多 10% 的资产在股市，这么说可能不止？赌的有点大呀… https://t.co/uO3dvrEdRC
+- `2132865868329787887` | 2026-12-15 23:50:24 GMT+8 | reply | https://x.com/taresky/status/2132865868329787887 | @geekdada 能做的有效抵抗就是避税。
+- `2132791890642973022` | 2026-12-15 18:56:26 GMT+8 | original | https://x.com/taresky/status/2132791890642973022 | 这个项目好！  通过 MITM 重定向国行 Siri 的请求，接入自定义大模型。  https://t.co/KEh09OBEMJ
+- `2132716902489460913` | 2026-12-15 13:58:28 GMT+8 | reply | https://x.com/taresky/status/2132716902489460913 | @kevinzhow 除了中国，其他大部分国家都无障碍吧
+- `2132683018540331179` | 2026-12-15 11:43:49 GMT+8 | original | https://x.com/taresky/status/2132683018540331179 | 大厂大头兵，年入40万，想攒钱到 40 岁攒够 500 万退休。  相亲想要鞠婧祎那一挂的美女，还要提供大量情绪价值，并且通过金钱掌控对方（？？？）  😁 杰哥相亲和勇哥餐饮，都是吃饭时候看的好内容。 https://t.co/bQqDhgMwpS
 - `2132622018503962996` | 2026-12-15 07:41:26 GMT+8 | reply | https://x.com/taresky/status/2132622018503962996 | @brucexu_eth 其实自己挣就好了…
 - `2132618500015554881` | 2026-12-15 07:27:27 GMT+8 | quote | https://x.com/taresky/status/2132618500015554881 | 非常赞同。  你不需要成为创作者。  AI 可以帮你提升生产力，而不是创造能力。  往往 AI 帮你提升生产力的时候，你就离创作者越来越远了。因为你只想偷偷摸摸地提升生产力，不会拿大喇叭说自己创作了啥。  我读到原推也觉得他在居高临下地 diss。后面点开头像，他补充了，说的是自己。  建议下次可以准确地使用代词。  
 - `2132369056930136203` | 2026-12-14 14:56:15 GMT+8 | quote | https://x.com/taresky/status/2132369056930136203 | 没那么复杂，也不需要区分，本质上没有区别。  只需要统计结果就可以了，这世界只看结果。  而且样本越多，结论越明确。这就是为什么大家都说要 Fail fast，Fail early。 https://t.co/eDdWkH9pK5
