@@ -1,7 +1,13 @@
 # @taresky chronological index
 
-33436 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+33442 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2133178162028900778` | 2026-12-16 20:31:21 GMT+8 | reply | https://x.com/taresky/status/2133178162028900778 | @1ittlecup 中正评测
+- `2133094535664427194` | 2026-12-16 14:59:02 GMT+8 | reply | https://x.com/taresky/status/2133094535664427194 | @mev15_eth 就那么点第三方模型的额度，随便了。
+- `2133066390873817512` | 2026-12-16 13:07:12 GMT+8 | reply | https://x.com/taresky/status/2133066390873817512 | @missuo 感受如何
+- `2133038318678114460` | 2026-12-16 11:15:39 GMT+8 | reply | https://x.com/taresky/status/2133038318678114460 | @riverleaf88 厉害啊
+- `2133020024688574566` | 2026-12-16 10:02:58 GMT+8 | quote | https://x.com/taresky/status/2133020024688574566 | 有时候觉得 gas war 就是最公平的规则了。 https://t.co/gR402RSiUH
+- `2132996091834667249` | 2026-12-16 08:27:52 GMT+8 | reply | https://x.com/taresky/status/2132996091834667249 | @mattecho233 现在差很多了啊
 - `2132884104148627596` | 2026-12-16 01:02:52 GMT+8 | reply | https://x.com/taresky/status/2132884104148627596 | @keyahayek 你这种需求，赌狗没跟他们提过。
 - `2132878885746548813` | 2026-12-16 00:42:07 GMT+8 | quote | https://x.com/taresky/status/2132878885746548813 | 之前我以为发姐最多 10% 的资产在股市，这么说可能不止？赌的有点大呀… https://t.co/uO3dvrEdRC
 - `2132865868329787887` | 2026-12-15 23:50:24 GMT+8 | reply | https://x.com/taresky/status/2132865868329787887 | @geekdada 能做的有效抵抗就是避税。

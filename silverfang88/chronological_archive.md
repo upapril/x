@@ -1,7 +1,10 @@
 # @silverfang88 chronological index
 
-20014 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+20017 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2133210486879773173` | 2026-12-16 22:39:47 GMT+8 | original | https://x.com/silverfang88/status/2133210486879773173 | 感谢OKX送的年度礼盒和生日礼物 OKX logo配迈凯伦赛车 这可太炫酷了  #OKX潮牌主理人 https://t.co/wY8XQONt1A
+- `2133130129186677022` | 2026-12-16 17:20:29 GMT+8 | original | https://x.com/silverfang88/status/2133130129186677022 | 李林是不是被抓一点都不重要…  重点是他被抓 引出了币圈衰退的一个逻辑 这也是我和几个基金讨论的结果  就是每一个圈子都有 一个美元承载的上限 什么意思呢？ 说人话、微观一些 那就是最有钱的人他每年生息的速率  比如李林是百亿美金级别的 他在香港每年利息就是数亿美金级  这样的人如果不参与任何组织和政治 无论是业务还是
+- `2133128375846019403` | 2026-12-16 17:13:31 GMT+8 | original | https://x.com/silverfang88/status/2133128375846019403 | 早期虎天帝证道痕迹是真的消失殆尽 自从他追随荒天帝成仙路去堵泉水之后 诡异一族一直都在试图消除他的痕迹 直到诸天万界都再也无法觅得他的身影  如今居然发现了他的一角过去 https://t.co/HNsT20GkSE
 - `2132754477623246894` | 2026-12-15 16:27:46 GMT+8 | reply | https://x.com/silverfang88/status/2132754477623246894 | @Ru7Longcrypto 😂
 - `2132743173084705121` | 2026-12-15 15:42:51 GMT+8 | original | https://x.com/silverfang88/status/2132743173084705121 | 有几个朋友问我为什么觉得 这个位置跌破了就是18/22年  是因为谷歌的价格让我很费解  现在269美金，PE是多少？ 如果是按照过去一年 那就是14 去掉spaceX那些股份 pe是22  咱们就不定义远期pe了 我们来算市场给它定的是多少  假如说明年27年他EPS是12美金 也就是和2026今年一样 谷歌一年没有
 - `2132739934901674211` | 2026-12-15 15:29:59 GMT+8 | original | https://x.com/silverfang88/status/2132739934901674211 | 明年最怕的不是mstr要被拖死 其实最怕的还是openai爆了  RSI之后的世界 输赢一念之差…

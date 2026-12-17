@@ -1,7 +1,8 @@
 # @thankUcrypto chronological index
 
-8264 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+8265 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2133034448610636076` | 2026-12-16 11:00:17 GMT+8 | original | https://x.com/thankUcrypto/status/2133034448610636076 | 我他妈的是真不想说话，一单英伟达一单 ant 直接重回 a9。  现在 a9 是他妈的贬义词 https://t.co/Hy0bqvvJh2
 - `2131779099664458034` | 2026-12-12 23:51:58 GMT+8 | quote | https://x.com/thankUcrypto/status/2131779099664458034 | 声明，我没说 OKX 是二线交易所，内容审核名称审核非常合理。 https://t.co/hRKYAnQIG8
 - `2131776673926582450` | 2026-12-12 23:42:20 GMT+8 | original | https://x.com/thankUcrypto/status/2131776673926582450 | 我都觉得不用回应什么伪君子的内容，这些岳不群都是为了蹭流量来的。  如果带单有问题，那带人亏的不讲，跑来看我带人赚一个亿了就心理不舒服了拿着我就开始普法了，普你妈呢，我要是能进去七天以上出来第一个刀的就是你们这些小人。  几把山东欠钱老赖带人带单爆几百次，带去 weex
 - `2131774098875527247` | 2026-12-12 23:32:06 GMT+8 | reply | https://x.com/thankUcrypto/status/2131774098875527247 | @Chen5562Qing 能被骗的也是傻逼

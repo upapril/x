@@ -1,10 +1,10 @@
 # @thankUcrypto coverage — day12 forward-increment close
 
-Written 2026-12-08T18:10:36.279626+08:00 (Asia/Shanghai). **Explicitly partial.** 8,264 unique posts. Profile lookup lifetime count 8,097 is not a missing-count proof. Profile not refreshed on day3–day12.
+Written 2026-12-08T18:10:36.279626+08:00 (Asia/Shanghai). **Explicitly partial.** 8,265 unique posts. Profile lookup lifetime count 8,097 is not a missing-count proof. Profile not refreshed on day3–day12.
 
-Stored span: 2016-03-05 16:51:53 GMT+8 → 2026-12-12 23:51:58 GMT+8.
+Stored span: 2016-03-05 16:51:53 GMT+8 → 2026-12-16 11:00:17 GMT+8.
 
-Types: {'quote': 749, 'original': 3441, 'reply': 4005, 'repost': 69}.
+Types: {'original': 3442, 'quote': 749, 'reply': 4005, 'repost': 69}.
 
 ## UTC year indexes
 
@@ -16,7 +16,7 @@ Types: {'quote': 749, 'original': 3441, 'reply': 4005, 'repost': 69}.
 | 2023 | 584 | [full text](archives/2023.md) |
 | 2024 | 877 | [full text](archives/2024.md) |
 | 2025 | 4779 | [full text](archives/2025.md) |
-| 2026 | 1843 | [full text](archives/2026.md) |
+| 2026 | 1844 | [full text](archives/2026.md) |
 
 ## Exact open / blocked / deferred / stalled windows
 
@@ -25,6 +25,8 @@ Types: {'quote': 749, 'original': 3441, 'reply': 4005, 'repost': 69}.
 | _(none for this handle)_ | | | | |
 
 ## Notes
+
+- Day20 forward increment is exhausted. The archive stays explicitly partial.
 
 - Day19 forward increment is exhausted. The archive stays explicitly partial.
 

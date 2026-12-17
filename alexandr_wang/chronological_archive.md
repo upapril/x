@@ -1,7 +1,31 @@
 # @alexandr_wang chronological index
 
-3836 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+3860 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2133342877711585325` | 2026-12-17 07:25:52 GMT+8 | repost | https://x.com/alexandr_wang/status/2133342877711585325 | RT @tessmoro: I asked Higgsfield Muse Video 2 to generate me a pack of dogs chasing a kid through a school  this is why it's ranked #1 in H…
+- `2133339048181956935` | 2026-12-17 07:10:39 GMT+8 | repost | https://x.com/alexandr_wang/status/2133339048181956935 | RT @andrewbrown: First attempt at generating 30 second video with Muse Video. Worked perfectly. https://t.co/v0p7iPddkZ
+- `2133335823374508057` | 2026-12-17 06:57:50 GMT+8 | quote | https://x.com/alexandr_wang/status/2133335823374508057 | try out muse video 2! https://t.co/RUtNIkCXNh
+- `2133334988234068141` | 2026-12-17 06:54:31 GMT+8 | repost | https://x.com/alexandr_wang/status/2133334988234068141 | RT @Uncanny_Harry: I was given early access to @Meta's muse video and was really impressed with it's features. First thing that struck me w…
+- `2133334926045196632` | 2026-12-17 06:54:16 GMT+8 | quote | https://x.com/alexandr_wang/status/2133334926045196632 | muse video 2 🥇 https://t.co/JahYt1h7Xa
+- `2133330829464236059` | 2026-12-17 06:37:59 GMT+8 | quote | https://x.com/alexandr_wang/status/2133330829464236059 | thoughtful review of muse video 2! https://t.co/i980xr77JE
+- `2133330708781519095` | 2026-12-17 06:37:30 GMT+8 | quote | https://x.com/alexandr_wang/status/2133330708781519095 | try out muse video 2! https://t.co/QJ6qaUmoYM
+- `2133330594574856341` | 2026-12-17 06:37:03 GMT+8 | repost | https://x.com/alexandr_wang/status/2133330594574856341 | RT @TomLikesRobots: Big news! Muse Video 2 and Muse Image 2 launch today.  I was lucky enough to partner with Meta for early access to both…
+- `2133328623226728833` | 2026-12-17 06:29:13 GMT+8 | repost | https://x.com/alexandr_wang/status/2133328623226728833 | RT @ipetr0vski: Muse Video 2 is here! 🧵   Lots of love, care and great team effort went into building this model and I'm truly looking forw…
+- `2133328235463365060` | 2026-12-17 06:27:41 GMT+8 | original | https://x.com/alexandr_wang/status/2133328235463365060 | you wanna know the secret behind my memes?  muse video 2 and muse image 2 💥   try it out yourself on muse: https://t.co/YRWofhUkm9 https://t.co/pF9dwcSb2C
+- `2133327148090085773` | 2026-12-17 06:23:22 GMT+8 | original | https://x.com/alexandr_wang/status/2133327148090085773 | muse video 2 and muse image 2 out now  enjoy this cuteness overload :) https://t.co/MgBnDuwUjC
+- `2133325687926972491` | 2026-12-17 06:17:33 GMT+8 | quote | https://x.com/alexandr_wang/status/2133325687926972491 | muse video 2 evals 🏆 🥇 https://t.co/8cTKOgEGjN
+- `2133325072886898842` | 2026-12-17 06:15:07 GMT+8 | original | https://x.com/alexandr_wang/status/2133325072886898842 | 🚨 MUSE LAUNCH ALERT 🚨  muse video 2 and muse image 2 starting to roll out today in muse!  also powering new features across ig, edits, and whatsapp  muse is now
+- `2133324480139387040` | 2026-12-17 06:12:45 GMT+8 | reply | https://x.com/alexandr_wang/status/2133324480139387040 | @henrydaubrez @voxelplot @Uncanny_Harry 6/ rolling out now in muse and available in the API. huge work from the team, excited to see what y’all make with them! 
+- `2133324285171421384` | 2026-12-17 06:11:59 GMT+8 | reply | https://x.com/alexandr_wang/status/2133324285171421384 | @henrydaubrez @voxelplot @Uncanny_Harry 5/ you can also combine both models, muse image 2 can make rich character sheets or reference frames, and muse video 2 c
+- `2133323626653069321` | 2026-12-17 06:09:22 GMT+8 | reply | https://x.com/alexandr_wang/status/2133323626653069321 | @henrydaubrez @voxelplot 4/ it can also keep a scene going. extension picks up from the last frame of any video and carries the motion, lighting, audio and dial
+- `2133323354702782664` | 2026-12-17 06:08:17 GMT+8 | reply | https://x.com/alexandr_wang/status/2133323354702782664 | 3/ the frames are also now more consistent. you can tag reference images for characters, sets and products, and the model keeps them the same across cuts. you c
+- `2133322031886389634` | 2026-12-17 06:03:02 GMT+8 | reply | https://x.com/alexandr_wang/status/2133322031886389634 | @henrydaubrez 2/ edit videos you already have. describe a change like the character or camera angle or physics and the model will only change that, keeping the 
+- `2133321672648524212` | 2026-12-17 06:01:36 GMT+8 | original | https://x.com/alexandr_wang/status/2133321672648524212 | 🚨 MODEL LAUNCH 🚨   1/ muse video 2 &amp; muse image 2 are here!  the model now generates, extends &amp; edits, with audio made alongside the picture. taking vid
+- `2133235673201262995` | 2026-12-17 00:19:52 GMT+8 | quote | https://x.com/alexandr_wang/status/2133235673201262995 | VulcanBench on Muse Ember 1.1 https://t.co/wKhCYxEsff
+- `2133096988166230311` | 2026-12-16 15:08:47 GMT+8 | original | https://x.com/alexandr_wang/status/2133096988166230311 | unbelievable levels of cooking happening rn at msl hq
+- `2133057299430412637` | 2026-12-16 12:31:05 GMT+8 | quote | https://x.com/alexandr_wang/status/2133057299430412637 | inspired by @yuktasbc   https://t.co/XcxXnL3fV2
+- `2133057298092486758` | 2026-12-16 12:31:04 GMT+8 | original | https://x.com/alexandr_wang/status/2133057298092486758 | 🚨 MUSE LAUNCH ALERT 🚨  muse just touched down in india ✈️🇮🇳  download the muse app or try it via whatsapp  starting to roll out on ios now and available everywh
+- `2133026757544681646` | 2026-12-16 10:29:43 GMT+8 | quote | https://x.com/alexandr_wang/status/2133026757544681646 | woah didn't expect ember 1.1 to be &gt; argon https://t.co/VVfIgHcRrX
 - `2132935945054011595` | 2026-12-16 04:28:51 GMT+8 | quote | https://x.com/alexandr_wang/status/2132935945054011595 | many are saying https://t.co/aneZSrXc6G
 - `2132932679184306486` | 2026-12-16 04:15:53 GMT+8 | quote | https://x.com/alexandr_wang/status/2132932679184306486 | muse ember 1.1 still shows very strong on intelligence and pareto curve vs deepseek-v4.1-flash-1214 💪   give it a shot! https://t.co/dja703gr1J
 - `2132880362108051754` | 2026-12-16 00:47:59 GMT+8 | original | https://x.com/alexandr_wang/status/2132880362108051754 | 🚨 MUSE LAUNCH ALERT 🚨   muse is now live on windows! your pc just got a personal agent  in honor of this day, my muse and i made a classic windows pinball game,
