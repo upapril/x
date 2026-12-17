@@ -1,0 +1,3993 @@
+{
+  "collected_at_utc": "2026-12-17T23:53:45Z",
+  "collected_at_shanghai": "2026-12-18T07:53:45+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "logs/day21_raw_alexandr_wang_p1.json",
+  "request": {
+    "query": "from:alexandr_wang",
+    "start_time": "2026-12-16T23:53:29Z",
+    "end_time": "2026-12-17T23:50:46Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": null,
+    "window_label": "day21-inc"
+  },
+  "data": [
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2133565230253051904"
+        ]
+      },
+      "author_id": "615818451",
+      "created_at": "2026-12-17T23:26:21.000Z",
+      "edit_history_tweet_ids": [
+        "2133705388696756293"
+      ],
+      "id": "2133705388696756293",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2085,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 8
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133566612544671949",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @notmad42: muse 2. in theaters now. @alexandr_wang 😮‍💨 https://t.co/rZnEnQrdX9",
+      "url": "https://x.com/alexandr_wang/status/2133705388696756293",
+      "conversation_id": "2133705388696756293",
+      "display_text_range": [
+        0,
+        81
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-18T00:26:21.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2133705388696756293"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1831298171957350400",
+            "start": 3,
+            "username": "notmad42"
+          },
+          {
+            "end": 53,
+            "id": "615818451",
+            "start": 39,
+            "username": "alexandr_wang"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/rZnEnQrdX9",
+            "end": 81,
+            "expanded_url": "https://x.com/notmad42/status/2133566612544671949/photo/1",
+            "media_key": "3_2133565230253051904",
+            "start": 58,
+            "url": "https://t.co/rZnEnQrdX9"
+          }
+        ]
+      },
+      "lang": "en",
+      "possibly_sensitive": false,
+      "reply_settings": "everyone"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-12-17T18:46:26.000Z",
+      "edit_history_tweet_ids": [
+        "2133634944564125849"
+      ],
+      "id": "2133634944564125849",
+      "public_metrics": {
+        "bookmark_count": 19,
+        "impression_count": 23609,
+        "like_count": 171,
+        "quote_count": 3,
+        "reply_count": 37,
+        "retweet_count": 8
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133333739694604405",
+          "type": "quoted"
+        }
+      ],
+      "text": "you can also use muse video 2 directly in muse code! https://t.co/OFXyhw8Xt1",
+      "url": "https://x.com/alexandr_wang/status/2133634944564125849",
+      "conversation_id": "2133634944564125849",
+      "display_text_range": [
+        0,
+        52
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-17T19:46:26.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_post_ids": [
+        "2133634944564125849"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/i/status/21333…",
+            "end": 76,
+            "expanded_url": "https://twitter.com/i/status/2133333739694604405",
+            "start": 53,
+            "url": "https://t.co/OFXyhw8Xt1"
+          }
+        ]
+      },
+      "lang": "en",
+      "possibly_sensitive": false,
+      "reply_settings": "everyone"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-12-17T18:45:23.000Z",
+      "edit_history_tweet_ids": [
+        "2133634681463791818"
+      ],
+      "id": "2133634681463791818",
+      "public_metrics": {
+        "bookmark_count": 16,
+        "impression_count": 18055,
+        "like_count": 87,
+        "quote_count": 0,
+        "reply_count": 11,
+        "retweet_count": 4
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133582633573478731",
+          "type": "quoted"
+        }
+      ],
+      "text": "beautiful https://t.co/i7zFJaW3NX",
+      "url": "https://x.com/alexandr_wang/status/2133634681463791818",
+      "conversation_id": "2133634681463791818",
+      "display_text_range": [
+        0,
+        9
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-17T19:45:23.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_post_ids": [
+        "2133634681463791818"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/i/status/21335…",
+            "end": 33,
+            "expanded_url": "https://twitter.com/i/status/2133582633573478731",
+            "start": 10,
+            "url": "https://t.co/i7zFJaW3NX"
+          }
+        ]
+      },
+      "lang": "en",
+      "possibly_sensitive": false,
+      "reply_settings": "everyone"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-12-17T18:37:39.000Z",
+      "edit_history_tweet_ids": [
+        "2133632733318680967"
+      ],
+      "id": "2133632733318680967",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3896,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 16
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133626580463505420",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @Yukuwu: Sharing a really exciting launch! Infra stability is critical for a realtime API. A single latency spike or dropped connection…",
+      "url": "https://x.com/alexandr_wang/status/2133632733318680967",
+      "conversation_id": "2133632733318680967",
+      "display_text_range": [
+        0,
+        139
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-17T19:37:39.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2133632733318680967"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "52270982",
+            "start": 3,
+            "username": "Yukuwu"
+          }
+        ]
+      },
+      "lang": "en",
+      "possibly_sensitive": false,
+      "reply_settings": "everyone"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-12-17T18:29:17.000Z",
+      "edit_history_tweet_ids": [
+        "2133630628054827070"
+      ],
+      "id": "2133630628054827070",
+      "public_metrics": {
+        "bookmark_count": 21,
+        "impression_count": 18957,
+        "like_count": 75,
+        "quote_count": 0,
+        "reply_count": 8,
+        "retweet_count": 3
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133569318029767067",
+          "type": "quoted"
+        }
+      ],
+      "text": "pretty darn cool https://t.co/tmV8XM52UF",
+      "url": "https://x.com/alexandr_wang/status/2133630628054827070",
+      "conversation_id": "2133630628054827070",
+      "display_text_range": [
+        0,
+        16
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-17T19:29:17.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_post_ids": [
+        "2133630628054827070"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/i/status/21335…",
+            "end": 40,
+            "expanded_url": "https://twitter.com/i/status/2133569318029767067",
+            "start": 17,
+            "url": "https://t.co/tmV8XM52UF"
+          }
+        ]
+      },
+      "lang": "en",
+      "possibly_sensitive": false,
+      "reply_settings": "everyone"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-12-17T18:06:16.000Z",
+      "edit_history_tweet_ids": [
+        "2133624836899717201"
+      ],
+      "id": "2133624836899717201",
+      "in_reply_to_user_id": "615818451",
+      "public_metrics": {
+        "bookmark_count": 14,
+        "impression_count": 12462,
+        "like_count": 75,
+        "quote_count": 1,
+        "reply_count": 3,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133624834731216907",
+          "type": "replied_to"
+        }
+      ],
+      "text": "4/ this model already powers millions of conversations in muse. huge amount of work from teams across meta on this one.\n\nmore here → https://t.co/9qjR9Tc8Sp",
+      "url": "https://x.com/alexandr_wang/status/2133624836899717201",
+      "card_uri": "https://t.co/9qjR9Tc8Sp",
+      "conversation_id": "2133624759003001014",
+      "display_text_range": [
+        0,
+        156
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-17T19:06:16.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2133624836899717201"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "We're introducing Muse Realtime Voice, a speech-to-speech model that powers fluid and expressive conversations with your AI agent.",
+            "display_url": "research.meta.ai/blog/muse-real…",
+            "end": 156,
+            "expanded_url": "https://research.meta.ai/blog/muse-realtime-voice",
+            "images": [
+              {
+                "height": 630,
+                "url": "https://pbs.twimg.com/news_img/2133623677833121792/LNJs0aU7?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2133623677833121792/LNJs0aU7?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 133,
+            "status": 200,
+            "title": "Introducing Muse Realtime Voice",
+            "unwound_url": "https://research.meta.ai/blog/muse-realtime-voice",
+            "url": "https://t.co/9qjR9Tc8Sp"
+          }
+        ]
+      },
+      "lang": "en",
+      "possibly_sensitive": false,
+      "reply_settings": "everyone"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "13_2133624799184445440"
+        ]
+      },
+      "author_id": "615818451",
+      "created_at": "2026-12-17T18:06:16.000Z",
+      "edit_history_tweet_ids": [
+        "2133624834731216907"
+      ],
+      "id": "2133624834731216907",
+      "in_reply_to_user_id": "615818451",
+      "public_metrics": {
+        "bookmark_count": 9,
+        "impression_count": 12046,
+        "like_count": 69,
+        "quote_count": 0,
+        "reply_count": 4,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133624796722405447",
+          "type": "replied_to"
+        }
+      ],
+      "text": "3/  it’s built for natural conversation so it waits through brief pauses, and if you cut it off, it picks up from what you actually heard. https://t.co/BI7DWgA0ll",
+      "url": "https://x.com/alexandr_wang/status/2133624834731216907",
+      "conversation_id": "2133624759003001014",
+      "display_text_range": [
+        0,
+        138
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-17T19:06:16.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2133624834731216907"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/BI7DWgA0ll",
+            "end": 162,
+            "expanded_url": "https://x.com/alexandr_wang/status/2133624834731216907/video/1",
+            "media_key": "13_2133624799184445440",
+            "start": 139,
+            "url": "https://t.co/BI7DWgA0ll"
+          }
+        ]
+      },
+      "lang": "en",
+      "possibly_sensitive": false,
+      "reply_settings": "everyone"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "13_2133624762622758912"
+        ]
+      },
+      "author_id": "615818451",
+      "created_at": "2026-12-17T18:06:07.000Z",
+      "edit_history_tweet_ids": [
+        "2133624796722405447"
+      ],
+      "id": "2133624796722405447",
+      "in_reply_to_user_id": "615818451",
+      "public_metrics": {
+        "bookmark_count": 21,
+        "impression_count": 16274,
+        "like_count": 148,
+        "quote_count": 2,
+        "reply_count": 7,
+        "retweet_count": 6
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133624759003001014",
+          "type": "replied_to"
+        }
+      ],
+      "text": "2/ the model can talk while it thinks. when a request needs tools or deeper reasoning, it delegates to a muse model or your own agent, all while keeping the conversation with you going. results come in between turns, so it doesn’t talk over you https://t.co/YOxQc5q6PU",
+      "url": "https://x.com/alexandr_wang/status/2133624796722405447",
+      "conversation_id": "2133624759003001014",
+      "display_text_range": [
+        0,
+        244
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-17T19:06:07.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2133624796722405447"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/YOxQc5q6PU",
+            "end": 268,
+            "expanded_url": "https://x.com/alexandr_wang/status/2133624796722405447/video/1",
+            "media_key": "13_2133624762622758912",
+            "start": 245,
+            "url": "https://t.co/YOxQc5q6PU"
+          }
+        ]
+      },
+      "lang": "en",
+      "possibly_sensitive": false,
+      "reply_settings": "everyone"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2133624756369076224"
+        ]
+      },
+      "author_id": "615818451",
+      "created_at": "2026-12-17T18:05:58.000Z",
+      "edit_history_tweet_ids": [
+        "2133624759003001014"
+      ],
+      "id": "2133624759003001014",
+      "public_metrics": {
+        "bookmark_count": 337,
+        "impression_count": 134206,
+        "like_count": 1507,
+        "quote_count": 55,
+        "reply_count": 79,
+        "retweet_count": 119
+      },
+      "text": "🚨 MODEL LAUNCH ALERT🚨 \n\n1/ we’re bringing muse realtime voice, the model powering voice in muse, to the api! it’s a conversational speech model on the pareto frontier that delegates to reasoning and agentic text backends, to deliver top-tier performance https://t.co/uZiun4GwNn",
+      "url": "https://x.com/alexandr_wang/status/2133624759003001014",
+      "conversation_id": "2133624759003001014",
+      "display_text_range": [
+        0,
+        253
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-17T19:05:58.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2133624759003001014"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/uZiun4GwNn",
+            "end": 277,
+            "expanded_url": "https://x.com/alexandr_wang/status/2133624759003001014/photo/1",
+            "media_key": "3_2133624756369076224",
+            "start": 254,
+            "url": "https://t.co/uZiun4GwNn"
+          }
+        ]
+      },
+      "lang": "en",
+      "possibly_sensitive": false,
+      "reply_settings": "everyone"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-12-17T16:04:19.000Z",
+      "edit_history_tweet_ids": [
+        "2133594146409775551"
+      ],
+      "id": "2133594146409775551",
+      "public_metrics": {
+        "bookmark_count": 16,
+        "impression_count": 40670,
+        "like_count": 438,
+        "quote_count": 4,
+        "reply_count": 78,
+        "retweet_count": 13
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133260934999318640",
+          "type": "quoted"
+        }
+      ],
+      "text": "we’re rolling out muse to the glasses! just ask your muse to try it! https://t.co/rE3mCz4mt7",
+      "url": "https://x.com/alexandr_wang/status/2133594146409775551",
+      "conversation_id": "2133594146409775551",
+      "display_text_range": [
+        0,
+        68
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-17T17:04:19.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_post_ids": [
+        "2133594146409775551"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/muse/status/21…",
+            "end": 92,
+            "expanded_url": "https://twitter.com/muse/status/2133260934999318640",
+            "start": 69,
+            "url": "https://t.co/rE3mCz4mt7"
+          }
+        ]
+      },
+      "lang": "en",
+      "possibly_sensitive": false,
+      "reply_settings": "everyone"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "13_2133593725364506625"
+        ]
+      },
+      "author_id": "615818451",
+      "created_at": "2026-12-17T16:02:43.000Z",
+      "edit_history_tweet_ids": [
+        "2133593743634870667"
+      ],
+      "id": "2133593743634870667",
+      "public_metrics": {
+        "bookmark_count": 133,
+        "impression_count": 212726,
+        "like_count": 1376,
+        "quote_count": 37,
+        "reply_count": 75,
+        "retweet_count": 57
+      },
+      "text": "🚨 MUSE LAUNCH ALERT🚨\n\nyou can now use uber eats in muse. order all the food you want, muse won’t judge\n\n[video by muse video 2] https://t.co/1wh7mYHOcn",
+      "url": "https://x.com/alexandr_wang/status/2133593743634870667",
+      "conversation_id": "2133593743634870667",
+      "display_text_range": [
+        0,
+        127
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-17T17:02:43.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_post_ids": [
+        "2133593743634870667"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/1wh7mYHOcn",
+            "end": 151,
+            "expanded_url": "https://x.com/alexandr_wang/status/2133593743634870667/video/1",
+            "media_key": "13_2133593725364506625",
+            "start": 128,
+            "url": "https://t.co/1wh7mYHOcn"
+          }
+        ]
+      },
+      "lang": "en",
+      "possibly_sensitive": false,
+      "reply_settings": "everyone"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-12-17T15:56:43.000Z",
+      "edit_history_tweet_ids": [
+        "2133592232959885341"
+      ],
+      "id": "2133592232959885341",
+      "public_metrics": {
+        "bookmark_count": 6,
+        "impression_count": 21648,
+        "like_count": 164,
+        "quote_count": 3,
+        "reply_count": 40,
+        "retweet_count": 12
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133532763026554928",
+          "type": "quoted"
+        }
+      ],
+      "text": "try muse video 2 in muse! https://t.co/Wm5XpwsyYD",
+      "url": "https://x.com/alexandr_wang/status/2133592232959885341",
+      "conversation_id": "2133592232959885341",
+      "display_text_range": [
+        0,
+        25
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-17T16:56:43.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_post_ids": [
+        "2133592232959885341"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/myukun_hime/st…",
+            "end": 49,
+            "expanded_url": "https://twitter.com/myukun_hime/status/2133532763026554928",
+            "start": 26,
+            "url": "https://t.co/Wm5XpwsyYD"
+          }
+        ]
+      },
+      "lang": "en",
+      "possibly_sensitive": false,
+      "reply_settings": "everyone"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "13_2133483489567858688"
+        ]
+      },
+      "author_id": "615818451",
+      "created_at": "2026-12-17T15:47:12.000Z",
+      "edit_history_tweet_ids": [
+        "2133589838255489420"
+      ],
+      "id": "2133589838255489420",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 69
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133483505292284401",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @AutoProfit_AI: #MUSEと遊ぼ〜 \n生肉たべた！\n相変わらずめちゃくちゃだ https://t.co/7uTLGAESeK",
+      "url": "https://x.com/alexandr_wang/status/2133589838255489420",
+      "conversation_id": "2133589838255489420",
+      "display_text_range": [
+        0,
+        73
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-17T16:47:12.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2133589838255489420"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 28,
+            "start": 19,
+            "tag": "MUSEと遊ぼ〜"
+          }
+        ],
+        "mentions": [
+          {
+            "end": 17,
+            "id": "2084136427076677632",
+            "start": 3,
+            "username": "AutoProfit_AI"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/7uTLGAESeK",
+            "end": 73,
+            "expanded_url": "https://x.com/AutoProfit_AI/status/2133483505292284401/video/1",
+            "media_key": "13_2133483489567858688",
+            "start": 50,
+            "url": "https://t.co/7uTLGAESeK"
+          }
+        ]
+      },
+      "lang": "ja",
+      "possibly_sensitive": false,
+      "reply_settings": "everyone"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "13_2133455352335364096"
+        ]
+      },
+      "author_id": "615818451",
+      "created_at": "2026-12-17T15:46:26.000Z",
+      "edit_history_tweet_ids": [
+        "2133589646294790587"
+      ],
+      "id": "2133589646294790587",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4443,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 6
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133455664546795916",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @Bnvt5OdGoe59193: 動画作成のクオリティがあがったようなので、昨日大失敗した「カレーを食べる動画」に再チャレンジしてもらいました。\n鼻も眉毛もないぞ～！！🤣🤣🤣 https://t.co/Go7Cz0sSGa",
+      "url": "https://x.com/alexandr_wang/status/2133589646294790587",
+      "conversation_id": "2133589646294790587",
+      "display_text_range": [
+        0,
+        115
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-17T16:46:26.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2133589646294790587"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 19,
+            "id": "1950048536764305410",
+            "start": 3,
+            "username": "Bnvt5OdGoe59193"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/Go7Cz0sSGa",
+            "end": 115,
+            "expanded_url": "https://x.com/Bnvt5OdGoe59193/status/2133455664546795916/video/1",
+            "media_key": "13_2133455352335364096",
+            "start": 92,
+            "url": "https://t.co/Go7Cz0sSGa"
+          }
+        ]
+      },
+      "lang": "ja",
+      "possibly_sensitive": false,
+      "reply_settings": "everyone"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-12-17T15:43:32.000Z",
+      "edit_history_tweet_ids": [
+        "2133588914929864768"
+      ],
+      "id": "2133588914929864768",
+      "public_metrics": {
+        "bookmark_count": 22,
+        "impression_count": 24224,
+        "like_count": 242,
+        "quote_count": 3,
+        "reply_count": 23,
+        "retweet_count": 20
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133504579136528818",
+          "type": "quoted"
+        }
+      ],
+      "text": "our japanese musers are loving muse video 2! https://t.co/K9dekBlkQu",
+      "url": "https://x.com/alexandr_wang/status/2133588914929864768",
+      "conversation_id": "2133588914929864768",
+      "display_text_range": [
+        0,
+        44
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-17T16:43:32.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_post_ids": [
+        "2133588914929864768"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/jun_a_sakamoto…",
+            "end": 68,
+            "expanded_url": "https://twitter.com/jun_a_sakamoto/status/2133504579136528818",
+            "start": 45,
+            "url": "https://t.co/K9dekBlkQu"
+          }
+        ]
+      },
+      "lang": "en",
+      "possibly_sensitive": false,
+      "reply_settings": "everyone"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2133428975435202560"
+        ]
+      },
+      "author_id": "615818451",
+      "created_at": "2026-12-17T15:41:47.000Z",
+      "edit_history_tweet_ids": [
+        "2133588476910309851"
+      ],
+      "id": "2133588476910309851",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4290,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 4
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133428987523154370",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @baaadas: Muse Image is also very good at character sheets now https://t.co/t6HhJXZzTd",
+      "url": "https://x.com/alexandr_wang/status/2133588476910309851",
+      "conversation_id": "2133588476910309851",
+      "display_text_range": [
+        0,
+        89
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-17T16:41:47.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2133588476910309851"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "2885934216",
+            "start": 3,
+            "username": "baaadas"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/t6HhJXZzTd",
+            "end": 89,
+            "expanded_url": "https://x.com/baaadas/status/2133428987523154370/photo/1",
+            "media_key": "3_2133428975435202560",
+            "start": 66,
+            "url": "https://t.co/t6HhJXZzTd"
+          }
+        ]
+      },
+      "lang": "en",
+      "possibly_sensitive": false,
+      "reply_settings": "everyone"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-12-17T15:41:40.000Z",
+      "edit_history_tweet_ids": [
+        "2133588445293678835"
+      ],
+      "id": "2133588445293678835",
+      "public_metrics": {
+        "bookmark_count": 18,
+        "impression_count": 33920,
+        "like_count": 361,
+        "quote_count": 2,
+        "reply_count": 20,
+        "retweet_count": 5
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133468843234283961",
+          "type": "quoted"
+        }
+      ],
+      "text": "yes https://t.co/h3lgWxFRW1",
+      "url": "https://x.com/alexandr_wang/status/2133588445293678835",
+      "conversation_id": "2133588445293678835",
+      "display_text_range": [
+        0,
+        3
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-17T16:41:40.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_post_ids": [
+        "2133588445293678835"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/tomw852/status…",
+            "end": 27,
+            "expanded_url": "https://twitter.com/tomw852/status/2133468843234283961",
+            "start": 4,
+            "url": "https://t.co/h3lgWxFRW1"
+          }
+        ]
+      },
+      "lang": "qst",
+      "possibly_sensitive": false,
+      "reply_settings": "everyone"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-12-17T15:41:30.000Z",
+      "edit_history_tweet_ids": [
+        "2133588403233145030"
+      ],
+      "id": "2133588403233145030",
+      "public_metrics": {
+        "bookmark_count": 7,
+        "impression_count": 23375,
+        "like_count": 134,
+        "quote_count": 1,
+        "reply_count": 10,
+        "retweet_count": 3
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133372969779134661",
+          "type": "quoted"
+        }
+      ],
+      "text": "ok great minds https://t.co/h6eQSNp7Gu",
+      "url": "https://x.com/alexandr_wang/status/2133588403233145030",
+      "conversation_id": "2133588403233145030",
+      "display_text_range": [
+        0,
+        14
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-17T16:41:30.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_post_ids": [
+        "2133588403233145030"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/maxxmalist/sta…",
+            "end": 38,
+            "expanded_url": "https://twitter.com/maxxmalist/status/2133372969779134661",
+            "start": 15,
+            "url": "https://t.co/h6eQSNp7Gu"
+          }
+        ]
+      },
+      "lang": "en",
+      "possibly_sensitive": false,
+      "reply_settings": "everyone"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-12-17T15:40:03.000Z",
+      "edit_history_tweet_ids": [
+        "2133588039377261012"
+      ],
+      "id": "2133588039377261012",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4254,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 4
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133485913196085458",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @lijie_fan: Go give our new model a try! So much fun being part of such an incredible team!",
+      "url": "https://x.com/alexandr_wang/status/2133588039377261012",
+      "conversation_id": "2133588039377261012",
+      "display_text_range": [
+        0,
+        94
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-17T16:40:03.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2133588039377261012"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "1664080243374821387",
+            "start": 3,
+            "username": "lijie_fan"
+          }
+        ]
+      },
+      "lang": "en",
+      "possibly_sensitive": false,
+      "reply_settings": "everyone"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-12-17T15:38:44.000Z",
+      "edit_history_tweet_ids": [
+        "2133587706911576480"
+      ],
+      "id": "2133587706911576480",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4250,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 5
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133432821146599689",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @baaadas: \"Jolly scrolling through Reels of itself, then looking at the camera.\"\n\nThat's the whole prompt. Muse Video 2 handled the scen…",
+      "url": "https://x.com/alexandr_wang/status/2133587706911576480",
+      "conversation_id": "2133587706911576480",
+      "display_text_range": [
+        0,
+        140
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-17T16:38:44.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2133587706911576480"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "2885934216",
+            "start": 3,
+            "username": "baaadas"
+          }
+        ]
+      },
+      "lang": "en",
+      "possibly_sensitive": false,
+      "reply_settings": "everyone"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "13_2133522351903961088"
+        ]
+      },
+      "author_id": "615818451",
+      "created_at": "2026-12-17T15:35:19.000Z",
+      "edit_history_tweet_ids": [
+        "2133586848303964544"
+      ],
+      "id": "2133586848303964544",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4302,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 4
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133524998665224526",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @lukecarry_: Muse video 2 looks really promising for UGC\n\nthe realism feels a lot like Sora https://t.co/i61AN885sc",
+      "url": "https://x.com/alexandr_wang/status/2133586848303964544",
+      "conversation_id": "2133586848303964544",
+      "display_text_range": [
+        0,
+        118
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-17T16:35:19.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2133586848303964544"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 14,
+            "id": "1909092636474089472",
+            "start": 3,
+            "username": "lukecarry_"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/i61AN885sc",
+            "end": 118,
+            "expanded_url": "https://x.com/lukecarry_/status/2133524998665224526/video/1",
+            "media_key": "13_2133522351903961088",
+            "start": 95,
+            "url": "https://t.co/i61AN885sc"
+          }
+        ]
+      },
+      "lang": "en",
+      "possibly_sensitive": false,
+      "reply_settings": "everyone"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-12-17T15:34:42.000Z",
+      "edit_history_tweet_ids": [
+        "2133586694352085214"
+      ],
+      "id": "2133586694352085214",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4141,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 10
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133565945088000021",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @AlbertPumarola: 🚀 After many months of sleepless nights with a small but incredible team, Muse Image 2 &amp; Muse Video 2 are finally here!…",
+      "url": "https://x.com/alexandr_wang/status/2133586694352085214",
+      "card_uri": "https://t.co/Lr83Ex7ocA",
+      "conversation_id": "2133586694352085214",
+      "display_text_range": [
+        0,
+        144
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-17T16:34:42.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2133586694352085214"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 18,
+            "id": "2389965337",
+            "start": 3,
+            "username": "AlbertPumarola"
+          }
+        ]
+      },
+      "lang": "en",
+      "possibly_sensitive": false,
+      "reply_settings": "everyone"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-12-17T15:34:30.000Z",
+      "edit_history_tweet_ids": [
+        "2133586644838371629"
+      ],
+      "id": "2133586644838371629",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4176,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 16
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133327370157531216",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @imisra_: Meet Muse Video 2 and Image 2 models! Made with a lot of attention to detail and a lot of love :) Hope you all enjoy working w…",
+      "url": "https://x.com/alexandr_wang/status/2133586644838371629",
+      "conversation_id": "2133586644838371629",
+      "display_text_range": [
+        0,
+        140
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-17T16:34:30.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2133586644838371629"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "1273019309040648193",
+            "start": 3,
+            "username": "imisra_"
+          }
+        ]
+      },
+      "lang": "en",
+      "possibly_sensitive": false,
+      "reply_settings": "everyone"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "13_2133384237642383360"
+        ]
+      },
+      "author_id": "615818451",
+      "created_at": "2026-12-17T08:57:15.000Z",
+      "edit_history_tweet_ids": [
+        "2133486671194927205"
+      ],
+      "id": "2133486671194927205",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 5185,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133384298048741800",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @eIycamara: muse video 2 is INSANE for UGC\n\nthis trip never happened https://t.co/uRB6gIoAeb",
+      "url": "https://x.com/alexandr_wang/status/2133486671194927205",
+      "conversation_id": "2133486671194927205",
+      "display_text_range": [
+        0,
+        95
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-17T09:57:15.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2133486671194927205"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "1016912360873824256",
+            "start": 3,
+            "username": "eIycamara"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/uRB6gIoAeb",
+            "end": 95,
+            "expanded_url": "https://x.com/eIycamara/status/2133384298048741800/video/1",
+            "media_key": "13_2133384237642383360",
+            "start": 72,
+            "url": "https://t.co/uRB6gIoAeb"
+          }
+        ]
+      },
+      "lang": "en",
+      "possibly_sensitive": false,
+      "reply_settings": "everyone"
+    },
+    {
+      "author_id": "615818451",
+      "created_at": "2026-12-17T08:57:06.000Z",
+      "edit_history_tweet_ids": [
+        "2133486635719516186"
+      ],
+      "id": "2133486635719516186",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4688,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 4
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133361378908164408",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @naomigleit: Excited for the team launching Muse Video 2 and Muse Image 2! It’s our most capable video and image generation models yet.…",
+      "url": "https://x.com/alexandr_wang/status/2133486635719516186",
+      "conversation_id": "2133486635719516186",
+      "display_text_range": [
+        0,
+        139
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-17T09:57:06.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2133486635719516186"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 14,
+            "id": "326994350",
+            "start": 3,
+            "username": "naomigleit"
+          }
+        ]
+      },
+      "lang": "en",
+      "possibly_sensitive": false,
+      "reply_settings": "everyone"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "height": 2688,
+        "media_key": "3_2133565230253051904",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZvyRdZbkAAh7i8.jpg",
+        "width": 1792
+      },
+      {
+        "duration_ms": 75566,
+        "height": 720,
+        "media_key": "13_2133624799184445440",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133624799184445440/img/RmxlHCB-K2ewhZin.jpg",
+        "public_metrics": {
+          "view_count": 2875
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133624799184445440/vid/avc1/480x270/ZAmOSSnZFjGDb2Vp.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133624799184445440/vid/avc1/640x360/avUhj2qMYG4UBXZg.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133624799184445440/vid/avc1/1280x720/e6RP9oxD16p8WOyI.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2133624799184445440/pl/SY7iMAIQl64CeE3R.m3u8?v=706"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "duration_ms": 68033,
+        "height": 720,
+        "media_key": "13_2133624762622758912",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133624762622758912/img/ia7UKGwBjRX7zv74.jpg",
+        "public_metrics": {
+          "view_count": 6252
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133624762622758912/vid/avc1/480x270/DbbXnsyQD8-qdkPZ.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133624762622758912/vid/avc1/640x360/X5fMWedoLtkyuH_a.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133624762622758912/vid/avc1/1280x720/5Amen9GzHY1Rv_UN.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2133624762622758912/pl/jWlu72Kkxc-v_GML.m3u8?v=7c9"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "height": 1158,
+        "media_key": "3_2133624756369076224",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZwoaVdbsAA-tEx.jpg",
+        "width": 1802
+      },
+      {
+        "duration_ms": 30000,
+        "height": 720,
+        "media_key": "13_2133593725364506625",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133593725364506625/img/NYgMI0iQsuFcpSOi.jpg",
+        "public_metrics": {
+          "view_count": 67420
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133593725364506625/vid/avc1/360x270/LD48pUuQIbFn6Si7.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133593725364506625/vid/avc1/480x360/KCI8jMIrOuUJYv1Y.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133593725364506625/vid/avc1/960x720/Mm-4x3TF7Ny99jp1.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2133593725364506625/pl/BYfxGJmh0eY29b3r.m3u8?v=a72"
+          }
+        ],
+        "width": 960
+      },
+      {
+        "duration_ms": 10000,
+        "height": 720,
+        "media_key": "13_2133483489567858688",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133483489567858688/img/AywFErwxh147B20Z.jpg",
+        "public_metrics": {
+          "view_count": 10871
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133483489567858688/vid/avc1/320x320/ebXYr4GIDUgvyXR0.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133483489567858688/vid/avc1/540x540/nNfAUDQkombgow4D.mp4"
+          },
+          {
+            "bit_rate": 1280000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133483489567858688/vid/avc1/720x720/CJxeGmEGWDHM5ZyR.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2133483489567858688/pl/CmjHeLKVJy1WwGeF.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "duration_ms": 10000,
+        "height": 720,
+        "media_key": "13_2133455352335364096",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133455352335364096/img/mitzQAM-qfK5FpMW.jpg",
+        "public_metrics": {
+          "view_count": 6463
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133455352335364096/vid/avc1/480x270/KeVnFI_ZWCXyQzIX.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133455352335364096/vid/avc1/640x360/9NU96XTOXh5__o4K.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133455352335364096/vid/avc1/1280x720/6x0ayZRQVgkoCRyP.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2133455352335364096/pl/AzosUuyRM7BZGFvA.m3u8?tag=14&v=cfc"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "height": 1760,
+        "media_key": "3_2133428975435202560",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZt2WYpXQAASo4H.jpg",
+        "width": 1408
+      },
+      {
+        "duration_ms": 15000,
+        "height": 1280,
+        "media_key": "13_2133522351903961088",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133522351903961088/img/rY-HMhIyrGsa-_s5.jpg",
+        "public_metrics": {
+          "view_count": 4926
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133522351903961088/vid/avc1/320x568/aTSJBx0_YVOo8RzL.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133522351903961088/vid/avc1/480x852/qR-XGVmbF3bzt6gN.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133522351903961088/vid/avc1/720x1280/CkYqGXCjIq3g-BUT.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2133522351903961088/pl/IOUqHxZHWRMTUq1b.m3u8?v=e44"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "duration_ms": 30000,
+        "height": 1280,
+        "media_key": "13_2133384237642383360",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133384237642383360/img/VaV-zoZRDTIYqqkY.jpg",
+        "public_metrics": {
+          "view_count": 6019
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133384237642383360/vid/avc1/320x568/BcH8qpZ17gCjvAe_.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133384237642383360/vid/avc1/480x852/w3Ugy27FN1xw_qUj.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133384237642383360/vid/avc1/720x1280/3wimACe7arRp1f4l.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2133384237642383360/pl/bhHaLSGkiXxfs0fB.m3u8"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "height": 2688,
+        "media_key": "3_2133565240952737793",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZvySFQb0AEK4ZB.jpg",
+        "width": 1792
+      },
+      {
+        "height": 2688,
+        "media_key": "3_2133565250977103872",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZvySqmbgAAbFpG.jpg",
+        "width": 1792
+      },
+      {
+        "height": 2688,
+        "media_key": "3_2133565262117117952",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZvyTUGaoAAo3o0.jpg",
+        "width": 1792
+      },
+      {
+        "height": 2688,
+        "media_key": "3_2133565273571831808",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZvyT-xbsAArw__.jpg",
+        "width": 1792
+      },
+      {
+        "height": 2688,
+        "media_key": "3_2133565286188199936",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZvyUtxaMAAISYq.jpg",
+        "width": 1792
+      },
+      {
+        "height": 2688,
+        "media_key": "3_2133565296648884224",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZvyVUvbkAAq_hx.jpg",
+        "width": 1792
+      },
+      {
+        "height": 2688,
+        "media_key": "3_2133565308157964288",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZvyV_naMAAx7si.jpg",
+        "width": 1792
+      },
+      {
+        "height": 2688,
+        "media_key": "3_2133565322712207361",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZvyW11aUAEEodc.jpg",
+        "width": 1792
+      },
+      {
+        "duration_ms": 102353,
+        "height": 1080,
+        "media_key": "13_2133332403573985281",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133332403573985281/img/3QQlcX6UoP4NGwsq.jpg",
+        "public_metrics": {
+          "view_count": 7861
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133332403573985281/vid/avc1/876x720/E4jHRB1lS4aJs-W6.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133332403573985281/vid/avc1/438x360/SrdVljwh0zFIXEPO.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2133332403573985281/pl/ReXrUC4KQY34lRhy.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133332403573985281/vid/avc1/328x270/_XhMfyCTiE5AMvsQ.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133332403573985281/vid/avc1/1316x1080/24zIcitaVB5mHotX.mp4"
+          }
+        ],
+        "width": 1316
+      },
+      {
+        "duration_ms": 30000,
+        "height": 720,
+        "media_key": "13_2133582384201117696",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133582384201117696/img/zuxxjB54ZuwvulCi.jpg",
+        "public_metrics": {
+          "view_count": 4734
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133582384201117696/vid/avc1/480x270/Xe9LMB7QM4nObmmF.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133582384201117696/vid/avc1/640x360/0Ycwu68MaedhR3X3.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133582384201117696/vid/avc1/1280x720/t4BEXxzbwTVB07Lj.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2133582384201117696/pl/_hnN-NILZiOOGir0.m3u8?v=cfc"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "duration_ms": 30100,
+        "height": 1080,
+        "media_key": "13_2133569243450929152",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133569243450929152/img/5GkyQw0LFSLsEz9t.jpg",
+        "public_metrics": {
+          "view_count": 6280
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133569243450929152/vid/avc1/640x360/IgafrTGEWViU0ffR.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133569243450929152/vid/avc1/1280x720/dtx0292sNMvC1eWU.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2133569243450929152/pl/roguC8iq7uRu__lo.m3u8?v=226"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133569243450929152/vid/avc1/480x270/VyQSJv7E34Q5Xg2z.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133569243450929152/vid/avc1/1920x1080/JWXngPOxMmCYcfqf.mp4"
+          }
+        ],
+        "width": 1920
+      },
+      {
+        "duration_ms": 5333,
+        "height": 1280,
+        "media_key": "13_2133260285922213888",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133260285922213888/img/TaUVQNzs44qotXwQ.jpg",
+        "public_metrics": {
+          "view_count": 60028
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133260285922213888/vid/avc1/320x568/D9wWRy-NUAoLMUXx.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133260285922213888/vid/avc1/480x852/uOiXvarfo-36DVU0.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133260285922213888/vid/avc1/720x1280/SWtg_oELVBHFS1os.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2133260285922213888/pl/Y1wUvUucqGaXUbwO.m3u8"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "duration_ms": 30000,
+        "height": 720,
+        "media_key": "13_2133532734274641920",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133532734274641920/img/_YzLYg_Ihh60rHvt.jpg",
+        "public_metrics": {
+          "view_count": 6661
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133532734274641920/vid/avc1/480x270/LpJ8LgnLYNuv0yVY.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133532734274641920/vid/avc1/640x360/uBug_2TZXlhGwbLJ.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133532734274641920/vid/avc1/1280x720/VTF-KXXtQt1zAFwo.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2133532734274641920/pl/G_rpnMKf_kI0ykbo.m3u8"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "duration_ms": 10000,
+        "height": 720,
+        "media_key": "13_2133504559276580864",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133504559276580864/img/qKygutLgapl0glrq.jpg",
+        "public_metrics": {
+          "view_count": 28992
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133504559276580864/vid/avc1/480x270/Mdx0wuq4RmuEeY8e.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133504559276580864/vid/avc1/640x360/crLW3KqPRQPx2pIX.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133504559276580864/vid/avc1/1280x720/M_KgG4nrsFgprFCs.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2133504559276580864/pl/dQSEgmPWhQ2eqfnL.m3u8?v=157"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "duration_ms": 70600,
+        "height": 1080,
+        "media_key": "13_2133372895057326081",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133372895057326081/img/0-Gm8CA18Y1frysc.jpg",
+        "public_metrics": {
+          "view_count": 41076
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133372895057326081/vid/avc1/1280x720/jDHHy_MElu5rpJy9.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133372895057326081/vid/avc1/640x360/5b_4V3f-899Ll1mJ.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133372895057326081/vid/avc1/480x270/Q0wOJIE27yle9Fuk.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133372895057326081/vid/avc1/1920x1080/ouxbLynxXleXTJOV.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2133372895057326081/pl/bOA_LPSoAqctcLi4.m3u8"
+          }
+        ],
+        "width": 1920
+      },
+      {
+        "duration_ms": 26021,
+        "height": 1280,
+        "media_key": "13_2133432523896283136",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133432523896283136/img/FeF5n92rwhKcZP0N.jpg",
+        "public_metrics": {
+          "view_count": 1779
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133432523896283136/vid/avc1/320x568/cdwhPV5gaHFugaam.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133432523896283136/vid/avc1/480x852/M4SFgHpGzHOCHkyc.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133432523896283136/vid/avc1/720x1280/YfKSO-oadSpkkzss.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2133432523896283136/pl/IzlgOW7iWepKdlPe.m3u8?v=b0c"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "height": 1216,
+        "media_key": "3_2133327192797155328",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZsZx2xbEAA5Jov.jpg",
+        "width": 1216
+      },
+      {
+        "duration_ms": 20000,
+        "height": 1280,
+        "media_key": "13_2133361325627572224",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133361325627572224/img/mVZB62g9vCjd8MJ7.jpg",
+        "public_metrics": {
+          "view_count": 2651
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133361325627572224/vid/avc1/320x568/cbLaFtODP-xkdviW.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133361325627572224/vid/avc1/480x852/AKJw3yO4Wc2wkL8R.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133361325627572224/vid/avc1/720x1280/JAdEnQzs19G3J3vT.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2133361325627572224/pl/3leuM7hsylU1IGBA.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2133565230253051904",
+            "3_2133565240952737793",
+            "3_2133565250977103872",
+            "3_2133565262117117952",
+            "3_2133565273571831808",
+            "3_2133565286188199936",
+            "3_2133565296648884224",
+            "3_2133565308157964288",
+            "3_2133565322712207361"
+          ]
+        },
+        "author_id": "1831298171957350400",
+        "created_at": "2026-12-17T14:14:54.000Z",
+        "edit_history_tweet_ids": [
+          "2133566612544671949"
+        ],
+        "id": "2133566612544671949",
+        "public_metrics": {
+          "bookmark_count": 27,
+          "impression_count": 5501,
+          "like_count": 103,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 8
+        },
+        "text": "muse 2. in theaters now. @alexandr_wang 😮‍💨 https://t.co/rZnEnQrdX9"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2133332403573985281"
+          ]
+        },
+        "author_id": "1244418065854599170",
+        "created_at": "2026-12-16T22:49:33.000Z",
+        "edit_history_tweet_ids": [
+          "2133333739694604405"
+        ],
+        "id": "2133333739694604405",
+        "public_metrics": {
+          "bookmark_count": 20,
+          "impression_count": 25330,
+          "like_count": 98,
+          "quote_count": 5,
+          "reply_count": 8,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133321672648524212",
+            "type": "quoted"
+          }
+        ],
+        "text": "Introducing Muse Video 2\n\nCreate consistent characters, real world physics, and matching audio with a prompt.\n\nAvailable to everyone in Muse Code now https://t.co/c2SxSMXz7U https://t.co/zqq6wltFQX"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2133582384201117696"
+          ]
+        },
+        "author_id": "1931745441348984834",
+        "created_at": "2026-12-17T15:18:34.000Z",
+        "edit_history_tweet_ids": [
+          "2133582633573478731"
+        ],
+        "id": "2133582633573478731",
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 14828,
+          "like_count": 14,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "text": "Muse Video 2 made this in one go for $1.20. Zero edits.\n\nThe music and sound effects feel a bit generic, but 30 seconds is a long time for an AI video, and I’m impressed by how well this one holds up.\n\nThis was my entire brief to Codex.\n\n“A woman and a man race through a black https://t.co/zqmtugYKiW"
+      },
+      {
+        "author_id": "52270982",
+        "created_at": "2026-12-17T18:13:12.000Z",
+        "edit_history_tweet_ids": [
+          "2133626580463505420"
+        ],
+        "id": "2133626580463505420",
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 7592,
+          "like_count": 52,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 16
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133624759003001014",
+            "type": "quoted"
+          }
+        ],
+        "text": "Sharing a really exciting launch! Infra stability is critical for a realtime API. A single latency spike or dropped connection breaks the conversation, so reliability is part of the product. \n\nBig shoutout to @kakemeister  for helping make this happen! https://t.co/p91sTS85ED"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2133569243450929152"
+          ]
+        },
+        "author_id": "1717333497990242304",
+        "created_at": "2026-12-17T14:25:39.000Z",
+        "edit_history_tweet_ids": [
+          "2133569318029767067"
+        ],
+        "id": "2133569318029767067",
+        "public_metrics": {
+          "bookmark_count": 36,
+          "impression_count": 17866,
+          "like_count": 53,
+          "quote_count": 2,
+          "reply_count": 1,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133322476205789280",
+            "type": "quoted"
+          }
+        ],
+        "text": "BE CAREFUL WHAT YOU ASK A GODDESS FOR.\n\n$0.04 per second at 720p, and Muse Video 2 changed angles on its own and turned the whole room icy blue at the end.\n\nMade with Higgsfield Muse Video 2 https://t.co/L3ZnvZtM2F https://t.co/ziFYBJ1XIM"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2133624799184445440"
+          ]
+        },
+        "author_id": "615818451",
+        "created_at": "2026-12-17T18:06:16.000Z",
+        "edit_history_tweet_ids": [
+          "2133624834731216907"
+        ],
+        "id": "2133624834731216907",
+        "in_reply_to_user_id": "615818451",
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 12046,
+          "like_count": 69,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133624796722405447",
+            "type": "replied_to"
+          }
+        ],
+        "text": "3/  it’s built for natural conversation so it waits through brief pauses, and if you cut it off, it picks up from what you actually heard. https://t.co/BI7DWgA0ll"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2133624762622758912"
+          ]
+        },
+        "author_id": "615818451",
+        "created_at": "2026-12-17T18:06:07.000Z",
+        "edit_history_tweet_ids": [
+          "2133624796722405447"
+        ],
+        "id": "2133624796722405447",
+        "in_reply_to_user_id": "615818451",
+        "public_metrics": {
+          "bookmark_count": 21,
+          "impression_count": 16274,
+          "like_count": 148,
+          "quote_count": 2,
+          "reply_count": 7,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133624759003001014",
+            "type": "replied_to"
+          }
+        ],
+        "text": "2/ the model can talk while it thinks. when a request needs tools or deeper reasoning, it delegates to a muse model or your own agent, all while keeping the conversation with you going. results come in between turns, so it doesn’t talk over you https://t.co/YOxQc5q6PU"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2133624756369076224"
+          ]
+        },
+        "author_id": "615818451",
+        "created_at": "2026-12-17T18:05:58.000Z",
+        "edit_history_tweet_ids": [
+          "2133624759003001014"
+        ],
+        "id": "2133624759003001014",
+        "public_metrics": {
+          "bookmark_count": 337,
+          "impression_count": 134206,
+          "like_count": 1507,
+          "quote_count": 55,
+          "reply_count": 79,
+          "retweet_count": 119
+        },
+        "text": "🚨 MODEL LAUNCH ALERT🚨 \n\n1/ we’re bringing muse realtime voice, the model powering voice in muse, to the api! it’s a conversational speech model on the pareto frontier that delegates to reasoning and agentic text backends, to deliver top-tier performance https://t.co/uZiun4GwNn"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2133260285922213888"
+          ]
+        },
+        "author_id": "2052434492263178240",
+        "created_at": "2026-12-16T18:00:15.000Z",
+        "edit_history_tweet_ids": [
+          "2133260934999318640"
+        ],
+        "id": "2133260934999318640",
+        "public_metrics": {
+          "bookmark_count": 204,
+          "impression_count": 209268,
+          "like_count": 1821,
+          "quote_count": 98,
+          "reply_count": 174,
+          "retweet_count": 157
+        },
+        "text": "Same Muse, new frames. Muse on AI glasses is starting to roll out in Beta (US Only). Want in? Just ask your Muse about it 👀 https://t.co/pqeI33tPXm"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2133532734274641920"
+          ]
+        },
+        "author_id": "872592209710768128",
+        "created_at": "2026-12-17T12:00:24.000Z",
+        "edit_history_tweet_ids": [
+          "2133532763026554928"
+        ],
+        "id": "2133532763026554928",
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 20892,
+          "like_count": 67,
+          "quote_count": 3,
+          "reply_count": 8,
+          "retweet_count": 6
+        },
+        "text": "「勇者Jollyの目覚め⚔️」　\nMuse Video 2で生成。\nもうこれ、映画かゲームのオープニングでは！？音楽もいい！\n簡単なプロンプトでここまで作れるなんて…Muse素敵すぎる✨️\n使用量は1週間の無料枠の15%でした。\n#Muse #MuseAI #MuseVideo2 https://t.co/k1kvvgcb7y"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2133483489567858688"
+          ]
+        },
+        "author_id": "2084136427076677632",
+        "created_at": "2026-12-17T08:44:40.000Z",
+        "edit_history_tweet_ids": [
+          "2133483505292284401"
+        ],
+        "id": "2133483505292284401",
+        "public_metrics": {
+          "bookmark_count": 81,
+          "impression_count": 34071,
+          "like_count": 611,
+          "quote_count": 7,
+          "reply_count": 10,
+          "retweet_count": 69
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132757070114169000",
+            "type": "quoted"
+          }
+        ],
+        "text": "#MUSEと遊ぼ〜 \n生肉たべた！\n相変わらずめちゃくちゃだ https://t.co/7uTLGAESeK https://t.co/cS7EoFbvmY"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2133455352335364096"
+          ]
+        },
+        "author_id": "1950048536764305410",
+        "created_at": "2026-12-17T06:54:02.000Z",
+        "edit_history_tweet_ids": [
+          "2133455664546795916"
+        ],
+        "id": "2133455664546795916",
+        "public_metrics": {
+          "bookmark_count": 42,
+          "impression_count": 17080,
+          "like_count": 274,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 6
+        },
+        "text": "動画作成のクオリティがあがったようなので、昨日大失敗した「カレーを食べる動画」に再チャレンジしてもらいました。\n鼻も眉毛もないぞ～！！🤣🤣🤣 https://t.co/Go7Cz0sSGa"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2133504559276580864"
+          ]
+        },
+        "author_id": "16326178",
+        "created_at": "2026-12-17T10:08:24.000Z",
+        "edit_history_tweet_ids": [
+          "2133504579136528818"
+        ],
+        "id": "2133504579136528818",
+        "public_metrics": {
+          "bookmark_count": 390,
+          "impression_count": 75363,
+          "like_count": 1256,
+          "quote_count": 38,
+          "reply_count": 12,
+          "retweet_count": 154
+        },
+        "text": "Museで弾き語りができるらしいから動画を作ってもらったんだけど、めちゃめちゃいいものができてしまった…\n時代が大きく変わる音を聞いた気がする… https://t.co/gQVEj1uvHq"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2133428975435202560"
+          ]
+        },
+        "author_id": "2885934216",
+        "created_at": "2026-12-17T05:08:02.000Z",
+        "edit_history_tweet_ids": [
+          "2133428987523154370"
+        ],
+        "id": "2133428987523154370",
+        "public_metrics": {
+          "bookmark_count": 17,
+          "impression_count": 9803,
+          "like_count": 85,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133399296716480770",
+            "type": "quoted"
+          }
+        ],
+        "text": "Muse Image is also very good at character sheets now https://t.co/t6HhJXZzTd https://t.co/U9IkKStt0z"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2133372895057326081"
+          ]
+        },
+        "author_id": "2075707342209929216",
+        "created_at": "2026-12-17T07:46:24.000Z",
+        "edit_history_tweet_ids": [
+          "2133468843234283961"
+        ],
+        "id": "2133468843234283961",
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 30657,
+          "like_count": 63,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 1
+        },
+        "text": "Is this finally the breakout moment for Western video models?  Meta - Muse Video 2 😯😯 https://t.co/6Xr2isFhlS"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2133372895057326081"
+          ]
+        },
+        "author_id": "2375988555",
+        "created_at": "2026-12-17T01:25:26.000Z",
+        "edit_history_tweet_ids": [
+          "2133372969779134661"
+        ],
+        "id": "2133372969779134661",
+        "public_metrics": {
+          "bookmark_count": 60,
+          "impression_count": 108068,
+          "like_count": 293,
+          "quote_count": 7,
+          "reply_count": 8,
+          "retweet_count": 40
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133322476205789280",
+            "type": "quoted"
+          }
+        ],
+        "text": "Dune: The Rise Of Muse \n\nmodel: Higgsfield Muse Video 2 \n\ni don’t know what @alexandr_wang and Meta fed this model with, but it’s insane https://t.co/VkqIxHOf0x https://t.co/zfO5j5E0wV"
+      },
+      {
+        "author_id": "1664080243374821387",
+        "created_at": "2026-12-17T08:54:14.000Z",
+        "edit_history_tweet_ids": [
+          "2133485913196085458"
+        ],
+        "id": "2133485913196085458",
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 6468,
+          "like_count": 27,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133321672648524212",
+            "type": "quoted"
+          }
+        ],
+        "text": "Go give our new model a try! So much fun being part of such an incredible team! https://t.co/7wb1Z8pCMZ"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2133432523896283136"
+          ]
+        },
+        "author_id": "2885934216",
+        "created_at": "2026-12-17T05:23:16.000Z",
+        "edit_history_tweet_ids": [
+          "2133432821146599689"
+        ],
+        "id": "2133432821146599689",
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 8718,
+          "like_count": 50,
+          "quote_count": 2,
+          "reply_count": 3,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133321305361613137",
+            "type": "quoted"
+          }
+        ],
+        "text": "\"Jolly scrolling through Reels of itself, then looking at the camera.\"\n\nThat's the whole prompt. Muse Video 2 handled the scenes, the interface, the voice, and the sound design.\n\nThis is what one sentence can do now. 👇 https://t.co/mBWsQoieH2 https://t.co/6Fu38g5FWP"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2133522351903961088"
+          ]
+        },
+        "author_id": "1909092636474089472",
+        "created_at": "2026-12-17T11:29:33.000Z",
+        "edit_history_tweet_ids": [
+          "2133524998665224526"
+        ],
+        "id": "2133524998665224526",
+        "public_metrics": {
+          "bookmark_count": 40,
+          "impression_count": 15344,
+          "like_count": 65,
+          "quote_count": 3,
+          "reply_count": 18,
+          "retweet_count": 4
+        },
+        "text": "Muse video 2 looks really promising for UGC\n\nthe realism feels a lot like Sora https://t.co/i61AN885sc"
+      },
+      {
+        "author_id": "2389965337",
+        "created_at": "2026-12-17T14:12:15.000Z",
+        "edit_history_tweet_ids": [
+          "2133565945088000021"
+        ],
+        "id": "2133565945088000021",
+        "public_metrics": {
+          "bookmark_count": 23,
+          "impression_count": 13004,
+          "like_count": 145,
+          "quote_count": 1,
+          "reply_count": 11,
+          "retweet_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133321305361613137",
+            "type": "quoted"
+          }
+        ],
+        "text": "🚀 After many months of sleepless nights with a small but incredible team, Muse Image 2 &amp; Muse Video 2 are finally here! Pushing the Pareto frontier, delivering incredible visual quality at just $0.01/image and $0.08/s_video.\n\nTry it out: https://t.co/Lr83Ex7ocA https://t.co/vkxF1Yy5wU"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2133327192797155328"
+          ]
+        },
+        "author_id": "1273019309040648193",
+        "created_at": "2026-12-16T22:24:15.000Z",
+        "edit_history_tweet_ids": [
+          "2133327370157531216"
+        ],
+        "id": "2133327370157531216",
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 21384,
+          "like_count": 129,
+          "quote_count": 2,
+          "reply_count": 8,
+          "retweet_count": 16
+        },
+        "text": "Meet Muse Video 2 and Image 2 models! Made with a lot of attention to detail and a lot of love :) Hope you all enjoy working with them. Posting some of my favorite examples with our models. https://t.co/wnrkmEtTNr"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2133384237642383360"
+          ]
+        },
+        "author_id": "1016912360873824256",
+        "created_at": "2026-12-17T02:10:27.000Z",
+        "edit_history_tweet_ids": [
+          "2133384298048741800"
+        ],
+        "id": "2133384298048741800",
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 14955,
+          "like_count": 21,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133321305361613137",
+            "type": "quoted"
+          }
+        ],
+        "text": "muse video 2 is INSANE for UGC\n\nthis trip never happened https://t.co/uRB6gIoAeb https://t.co/JfXWO0Usla"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2133361325627572224"
+          ]
+        },
+        "author_id": "326994350",
+        "created_at": "2026-12-17T00:39:23.000Z",
+        "edit_history_tweet_ids": [
+          "2133361378908164408"
+        ],
+        "id": "2133361378908164408",
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 10017,
+          "like_count": 35,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 4
+        },
+        "text": "Excited for the team launching Muse Video 2 and Muse Image 2! It’s our most capable video and image generation models yet.\n\nCan’t wait to see what people make: https://t.co/oSslB6Jl9F https://t.co/qHply5trAp"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2012-06-23T02:46:22.000Z",
+        "description": "chief ai officer @meta, founder meta superintelligence labs, founder @scale_ai. give everyone the adulthood they dreamed of in childhood",
+        "id": "615818451",
+        "location": "San Francisco, CA",
+        "name": "Alexandr Wang",
+        "public_metrics": {
+          "followers_count": 985320,
+          "following_count": 932,
+          "like_count": 7750,
+          "listed_count": 4672,
+          "media_count": 604,
+          "tweet_count": 3919
+        },
+        "username": "alexandr_wang",
+        "verified": false
+      }
+    ],
+    "posts": [
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2133565230253051904",
+            "3_2133565240952737793",
+            "3_2133565250977103872",
+            "3_2133565262117117952",
+            "3_2133565273571831808",
+            "3_2133565286188199936",
+            "3_2133565296648884224",
+            "3_2133565308157964288",
+            "3_2133565322712207361"
+          ]
+        },
+        "author_id": "1831298171957350400",
+        "conversation_id": "2133566612544671949",
+        "created_at": "2026-12-17T14:14:54.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T15:14:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_post_ids": [
+          "2133566612544671949"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 39,
+              "id": "615818451",
+              "start": 25,
+              "username": "alexandr_wang"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rZnEnQrdX9",
+              "end": 67,
+              "expanded_url": "https://x.com/notmad42/status/2133566612544671949/photo/1",
+              "media_key": "3_2133565230253051904",
+              "start": 44,
+              "url": "https://t.co/rZnEnQrdX9"
+            },
+            {
+              "display_url": "pic.x.com/rZnEnQrdX9",
+              "end": 67,
+              "expanded_url": "https://x.com/notmad42/status/2133566612544671949/photo/2",
+              "media_key": "3_2133565240952737793",
+              "start": 44,
+              "url": "https://t.co/rZnEnQrdX9"
+            },
+            {
+              "display_url": "pic.x.com/rZnEnQrdX9",
+              "end": 67,
+              "expanded_url": "https://x.com/notmad42/status/2133566612544671949/photo/3",
+              "media_key": "3_2133565250977103872",
+              "start": 44,
+              "url": "https://t.co/rZnEnQrdX9"
+            },
+            {
+              "display_url": "pic.x.com/rZnEnQrdX9",
+              "end": 67,
+              "expanded_url": "https://x.com/notmad42/status/2133566612544671949/photo/4",
+              "media_key": "3_2133565262117117952",
+              "start": 44,
+              "url": "https://t.co/rZnEnQrdX9"
+            },
+            {
+              "display_url": "pic.x.com/rZnEnQrdX9",
+              "end": 67,
+              "expanded_url": "https://x.com/notmad42/status/2133566612544671949/photo/5",
+              "media_key": "3_2133565273571831808",
+              "start": 44,
+              "url": "https://t.co/rZnEnQrdX9"
+            },
+            {
+              "display_url": "pic.x.com/rZnEnQrdX9",
+              "end": 67,
+              "expanded_url": "https://x.com/notmad42/status/2133566612544671949/photo/6",
+              "media_key": "3_2133565286188199936",
+              "start": 44,
+              "url": "https://t.co/rZnEnQrdX9"
+            },
+            {
+              "display_url": "pic.x.com/rZnEnQrdX9",
+              "end": 67,
+              "expanded_url": "https://x.com/notmad42/status/2133566612544671949/photo/7",
+              "media_key": "3_2133565296648884224",
+              "start": 44,
+              "url": "https://t.co/rZnEnQrdX9"
+            },
+            {
+              "display_url": "pic.x.com/rZnEnQrdX9",
+              "end": 67,
+              "expanded_url": "https://x.com/notmad42/status/2133566612544671949/photo/8",
+              "media_key": "3_2133565308157964288",
+              "start": 44,
+              "url": "https://t.co/rZnEnQrdX9"
+            },
+            {
+              "display_url": "pic.x.com/rZnEnQrdX9",
+              "end": 67,
+              "expanded_url": "https://x.com/notmad42/status/2133566612544671949/photo/9",
+              "media_key": "3_2133565322712207361",
+              "start": 44,
+              "url": "https://t.co/rZnEnQrdX9"
+            }
+          ]
+        },
+        "id": "2133566612544671949",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 27,
+          "impression_count": 5537,
+          "like_count": 104,
+          "quote_count": 0,
+          "reply_count": 4,
+          "repost_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "muse 2. in theaters now. @alexandr_wang 😮‍💨 https://t.co/rZnEnQrdX9"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2133332403573985281"
+          ]
+        },
+        "author_id": "1244418065854599170",
+        "conversation_id": "2133333739694604405",
+        "created_at": "2026-12-16T22:49:33.000Z",
+        "display_text_range": [
+          0,
+          149
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T23:49:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_post_ids": [
+          "2133333739694604405"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/c2SxSMXz7U",
+              "end": 173,
+              "expanded_url": "https://x.com/charlieholtz/status/2133333739694604405/video/1",
+              "media_key": "13_2133332403573985281",
+              "start": 150,
+              "url": "https://t.co/c2SxSMXz7U"
+            },
+            {
+              "display_url": "x.com/i/status/21333…",
+              "end": 197,
+              "expanded_url": "https://twitter.com/i/status/2133321672648524212",
+              "start": 174,
+              "url": "https://t.co/zqq6wltFQX"
+            }
+          ]
+        },
+        "id": "2133333739694604405",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 20,
+          "impression_count": 25330,
+          "like_count": 98,
+          "quote_count": 5,
+          "reply_count": 8,
+          "repost_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133321672648524212",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Introducing Muse Video 2\n\nCreate consistent characters, real world physics, and matching audio with a prompt.\n\nAvailable to everyone in Muse Code now https://t.co/c2SxSMXz7U https://t.co/zqq6wltFQX"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2133582384201117696"
+          ]
+        },
+        "author_id": "1931745441348984834",
+        "conversation_id": "2133582633573478731",
+        "created_at": "2026-12-17T15:18:34.000Z",
+        "display_text_range": [
+          0,
+          277
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T16:18:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_post_ids": [
+          "2133582633573478731"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/zqmtugYKiW",
+              "end": 301,
+              "expanded_url": "https://x.com/crowdswin/status/2133582633573478731/video/1",
+              "media_key": "13_2133582384201117696",
+              "start": 278,
+              "url": "https://t.co/zqmtugYKiW"
+            }
+          ]
+        },
+        "id": "2133582633573478731",
+        "lang": "en",
+        "note_tweet": {
+          "text": "Muse Video 2 made this in one go for $1.20. Zero edits.\n\nThe music and sound effects feel a bit generic, but 30 seconds is a long time for an AI video, and I’m impressed by how well this one holds up.\n\nThis was my entire brief to Codex.\n\n“A woman and a man race through a black hole into alternate universes kids would love. Lots of nature, cartoons, LEGO, cotton candy and friendly toy dinosaurs.”\n\nCodex expanded that into the video prompt."
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 14843,
+          "like_count": 14,
+          "quote_count": 1,
+          "reply_count": 0,
+          "repost_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "Muse Video 2 made this in one go for $1.20. Zero edits.\n\nThe music and sound effects feel a bit generic, but 30 seconds is a long time for an AI video, and I’m impressed by how well this one holds up.\n\nThis was my entire brief to Codex.\n\n“A woman and a man race through a black https://t.co/zqmtugYKiW"
+      },
+      {
+        "author_id": "52270982",
+        "conversation_id": "2133626580463505420",
+        "created_at": "2026-12-17T18:13:12.000Z",
+        "display_text_range": [
+          0,
+          252
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T19:13:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_post_ids": [
+          "2133626580463505420"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 221,
+              "id": "98910883",
+              "start": 209,
+              "username": "kakemeister"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/alexandr_wang/…",
+              "end": 276,
+              "expanded_url": "https://twitter.com/alexandr_wang/status/2133624759003001014",
+              "start": 253,
+              "url": "https://t.co/p91sTS85ED"
+            }
+          ]
+        },
+        "id": "2133626580463505420",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 7596,
+          "like_count": 52,
+          "quote_count": 0,
+          "reply_count": 0,
+          "repost_count": 16
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133624759003001014",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Sharing a really exciting launch! Infra stability is critical for a realtime API. A single latency spike or dropped connection breaks the conversation, so reliability is part of the product. \n\nBig shoutout to @kakemeister  for helping make this happen! https://t.co/p91sTS85ED"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2133569243450929152"
+          ]
+        },
+        "author_id": "1717333497990242304",
+        "conversation_id": "2133569318029767067",
+        "created_at": "2026-12-17T14:25:39.000Z",
+        "display_text_range": [
+          0,
+          190
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T15:25:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_post_ids": [
+          "2133569318029767067"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/L3ZnvZtM2F",
+              "end": 214,
+              "expanded_url": "https://x.com/NACHOS2D_/status/2133569318029767067/video/1",
+              "media_key": "13_2133569243450929152",
+              "start": 191,
+              "url": "https://t.co/L3ZnvZtM2F"
+            },
+            {
+              "display_url": "x.com/i/status/21333…",
+              "end": 238,
+              "expanded_url": "https://twitter.com/i/status/2133322476205789280",
+              "start": 215,
+              "url": "https://t.co/ziFYBJ1XIM"
+            }
+          ]
+        },
+        "id": "2133569318029767067",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 36,
+          "impression_count": 17879,
+          "like_count": 53,
+          "quote_count": 2,
+          "reply_count": 1,
+          "repost_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133322476205789280",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "BE CAREFUL WHAT YOU ASK A GODDESS FOR.\n\n$0.04 per second at 720p, and Muse Video 2 changed angles on its own and turned the whole room icy blue at the end.\n\nMade with Higgsfield Muse Video 2 https://t.co/L3ZnvZtM2F https://t.co/ziFYBJ1XIM"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2133624799184445440"
+          ]
+        },
+        "author_id": "615818451",
+        "conversation_id": "2133624759003001014",
+        "created_at": "2026-12-17T18:06:16.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T19:06:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_post_ids": [
+          "2133624834731216907"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BI7DWgA0ll",
+              "end": 162,
+              "expanded_url": "https://x.com/alexandr_wang/status/2133624834731216907/video/1",
+              "media_key": "13_2133624799184445440",
+              "start": 139,
+              "url": "https://t.co/BI7DWgA0ll"
+            }
+          ]
+        },
+        "id": "2133624834731216907",
+        "in_reply_to_user_id": "615818451",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 12046,
+          "like_count": 69,
+          "quote_count": 0,
+          "reply_count": 4,
+          "repost_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133624796722405447",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "3/  it’s built for natural conversation so it waits through brief pauses, and if you cut it off, it picks up from what you actually heard. https://t.co/BI7DWgA0ll"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2133624762622758912"
+          ]
+        },
+        "author_id": "615818451",
+        "conversation_id": "2133624759003001014",
+        "created_at": "2026-12-17T18:06:07.000Z",
+        "display_text_range": [
+          0,
+          244
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T19:06:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_post_ids": [
+          "2133624796722405447"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/YOxQc5q6PU",
+              "end": 268,
+              "expanded_url": "https://x.com/alexandr_wang/status/2133624796722405447/video/1",
+              "media_key": "13_2133624762622758912",
+              "start": 245,
+              "url": "https://t.co/YOxQc5q6PU"
+            }
+          ]
+        },
+        "id": "2133624796722405447",
+        "in_reply_to_user_id": "615818451",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 21,
+          "impression_count": 16274,
+          "like_count": 148,
+          "quote_count": 2,
+          "reply_count": 7,
+          "repost_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133624759003001014",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "2/ the model can talk while it thinks. when a request needs tools or deeper reasoning, it delegates to a muse model or your own agent, all while keeping the conversation with you going. results come in between turns, so it doesn’t talk over you https://t.co/YOxQc5q6PU"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2133624756369076224"
+          ]
+        },
+        "author_id": "615818451",
+        "conversation_id": "2133624759003001014",
+        "created_at": "2026-12-17T18:05:58.000Z",
+        "display_text_range": [
+          0,
+          253
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T19:05:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_post_ids": [
+          "2133624759003001014"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uZiun4GwNn",
+              "end": 277,
+              "expanded_url": "https://x.com/alexandr_wang/status/2133624759003001014/photo/1",
+              "media_key": "3_2133624756369076224",
+              "start": 254,
+              "url": "https://t.co/uZiun4GwNn"
+            }
+          ]
+        },
+        "id": "2133624759003001014",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 337,
+          "impression_count": 134325,
+          "like_count": 1508,
+          "quote_count": 55,
+          "reply_count": 79,
+          "repost_count": 119
+        },
+        "reply_settings": "everyone",
+        "text": "🚨 MODEL LAUNCH ALERT🚨 \n\n1/ we’re bringing muse realtime voice, the model powering voice in muse, to the api! it’s a conversational speech model on the pareto frontier that delegates to reasoning and agentic text backends, to deliver top-tier performance https://t.co/uZiun4GwNn"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2133260285922213888"
+          ]
+        },
+        "author_id": "2052434492263178240",
+        "conversation_id": "2133260934999318640",
+        "created_at": "2026-12-16T18:00:15.000Z",
+        "display_text_range": [
+          0,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T19:00:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_post_ids": [
+          "2133260934999318640"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pqeI33tPXm",
+              "end": 147,
+              "expanded_url": "https://x.com/Muse/status/2133260934999318640/video/1",
+              "media_key": "13_2133260285922213888",
+              "start": 124,
+              "url": "https://t.co/pqeI33tPXm"
+            }
+          ]
+        },
+        "id": "2133260934999318640",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 204,
+          "impression_count": 209294,
+          "like_count": 1821,
+          "quote_count": 98,
+          "reply_count": 174,
+          "repost_count": 157
+        },
+        "reply_settings": "everyone",
+        "text": "Same Muse, new frames. Muse on AI glasses is starting to roll out in Beta (US Only). Want in? Just ask your Muse about it 👀 https://t.co/pqeI33tPXm"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2133532734274641920"
+          ]
+        },
+        "author_id": "872592209710768128",
+        "conversation_id": "2133532763026554928",
+        "created_at": "2026-12-17T12:00:24.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T13:00:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_post_ids": [
+          "2133532763026554928"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 120,
+              "start": 115,
+              "tag": "Muse"
+            },
+            {
+              "end": 128,
+              "start": 121,
+              "tag": "MuseAI"
+            },
+            {
+              "end": 140,
+              "start": 129,
+              "tag": "MuseVideo2"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/k1kvvgcb7y",
+              "end": 164,
+              "expanded_url": "https://x.com/myukun_hime/status/2133532763026554928/video/1",
+              "media_key": "13_2133532734274641920",
+              "start": 141,
+              "url": "https://t.co/k1kvvgcb7y"
+            }
+          ]
+        },
+        "id": "2133532763026554928",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 20895,
+          "like_count": 67,
+          "quote_count": 3,
+          "reply_count": 8,
+          "repost_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "「勇者Jollyの目覚め⚔️」　\nMuse Video 2で生成。\nもうこれ、映画かゲームのオープニングでは！？音楽もいい！\n簡単なプロンプトでここまで作れるなんて…Muse素敵すぎる✨️\n使用量は1週間の無料枠の15%でした。\n#Muse #MuseAI #MuseVideo2 https://t.co/k1kvvgcb7y"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2133483489567858688"
+          ]
+        },
+        "author_id": "2084136427076677632",
+        "conversation_id": "2133483505292284401",
+        "created_at": "2026-12-17T08:44:40.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T09:44:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_post_ids": [
+          "2133483505292284401"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 9,
+              "start": 0,
+              "tag": "MUSEと遊ぼ〜"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/7uTLGAESeK",
+              "end": 54,
+              "expanded_url": "https://x.com/AutoProfit_AI/status/2133483505292284401/video/1",
+              "media_key": "13_2133483489567858688",
+              "start": 31,
+              "url": "https://t.co/7uTLGAESeK"
+            },
+            {
+              "display_url": "x.com/autoprofit_ai/…",
+              "end": 78,
+              "expanded_url": "https://twitter.com/autoprofit_ai/status/2132757070114169000",
+              "start": 55,
+              "url": "https://t.co/cS7EoFbvmY"
+            }
+          ]
+        },
+        "id": "2133483505292284401",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 81,
+          "impression_count": 34081,
+          "like_count": 611,
+          "quote_count": 7,
+          "reply_count": 10,
+          "repost_count": 69
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132757070114169000",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "#MUSEと遊ぼ〜 \n生肉たべた！\n相変わらずめちゃくちゃだ https://t.co/7uTLGAESeK https://t.co/cS7EoFbvmY"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2133455352335364096"
+          ]
+        },
+        "author_id": "1950048536764305410",
+        "conversation_id": "2133455664546795916",
+        "created_at": "2026-12-17T06:54:02.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T07:54:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_post_ids": [
+          "2133455664546795916"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Go7Cz0sSGa",
+              "end": 94,
+              "expanded_url": "https://x.com/Bnvt5OdGoe59193/status/2133455664546795916/video/1",
+              "media_key": "13_2133455352335364096",
+              "start": 71,
+              "url": "https://t.co/Go7Cz0sSGa"
+            }
+          ]
+        },
+        "id": "2133455664546795916",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 42,
+          "impression_count": 17083,
+          "like_count": 274,
+          "quote_count": 0,
+          "reply_count": 5,
+          "repost_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "動画作成のクオリティがあがったようなので、昨日大失敗した「カレーを食べる動画」に再チャレンジしてもらいました。\n鼻も眉毛もないぞ～！！🤣🤣🤣 https://t.co/Go7Cz0sSGa"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2133504559276580864"
+          ]
+        },
+        "author_id": "16326178",
+        "conversation_id": "2133504579136528818",
+        "created_at": "2026-12-17T10:08:24.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T11:08:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_post_ids": [
+          "2133504579136528818"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gQVEj1uvHq",
+              "end": 96,
+              "expanded_url": "https://x.com/Jun_A_sakamoto/status/2133504579136528818/video/1",
+              "media_key": "13_2133504559276580864",
+              "start": 73,
+              "url": "https://t.co/gQVEj1uvHq"
+            }
+          ]
+        },
+        "id": "2133504579136528818",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 390,
+          "impression_count": 75363,
+          "like_count": 1256,
+          "quote_count": 38,
+          "reply_count": 12,
+          "repost_count": 154
+        },
+        "reply_settings": "everyone",
+        "text": "Museで弾き語りができるらしいから動画を作ってもらったんだけど、めちゃめちゃいいものができてしまった…\n時代が大きく変わる音を聞いた気がする… https://t.co/gQVEj1uvHq"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2133428975435202560"
+          ]
+        },
+        "author_id": "2885934216",
+        "conversation_id": "2133428987523154370",
+        "created_at": "2026-12-17T05:08:02.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T06:08:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_post_ids": [
+          "2133428987523154370"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/t6HhJXZzTd",
+              "end": 76,
+              "expanded_url": "https://x.com/baaadas/status/2133428987523154370/photo/1",
+              "media_key": "3_2133428975435202560",
+              "start": 53,
+              "url": "https://t.co/t6HhJXZzTd"
+            },
+            {
+              "display_url": "x.com/baaadas/status…",
+              "end": 100,
+              "expanded_url": "https://twitter.com/baaadas/status/2133399296716480770",
+              "start": 77,
+              "url": "https://t.co/U9IkKStt0z"
+            }
+          ]
+        },
+        "id": "2133428987523154370",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 17,
+          "impression_count": 9803,
+          "like_count": 85,
+          "quote_count": 0,
+          "reply_count": 7,
+          "repost_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133399296716480770",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Muse Image is also very good at character sheets now https://t.co/t6HhJXZzTd https://t.co/U9IkKStt0z"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2133372895057326081"
+          ],
+          "media_source_tweet_id": [
+            "2133372969779134661"
+          ]
+        },
+        "author_id": "2075707342209929216",
+        "conversation_id": "2133468843234283961",
+        "created_at": "2026-12-17T07:46:24.000Z",
+        "display_text_range": [
+          0,
+          109
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T08:46:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_post_ids": [
+          "2133468843234283961"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6Xr2isFhlS",
+              "end": 109,
+              "expanded_url": "https://x.com/maxxmalist/status/2133372969779134661/video/1",
+              "media_key": "13_2133372895057326081",
+              "start": 86,
+              "url": "https://t.co/6Xr2isFhlS"
+            }
+          ]
+        },
+        "id": "2133468843234283961",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 30665,
+          "like_count": 63,
+          "quote_count": 1,
+          "reply_count": 4,
+          "repost_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "Is this finally the breakout moment for Western video models?  Meta - Muse Video 2 😯😯 https://t.co/6Xr2isFhlS"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2133372895057326081"
+          ]
+        },
+        "author_id": "2375988555",
+        "conversation_id": "2133372969779134661",
+        "created_at": "2026-12-17T01:25:26.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T02:25:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_post_ids": [
+          "2133372969779134661"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 90,
+              "id": "615818451",
+              "start": 76,
+              "username": "alexandr_wang"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/VkqIxHOf0x",
+              "end": 160,
+              "expanded_url": "https://x.com/maxxmalist/status/2133372969779134661/video/1",
+              "media_key": "13_2133372895057326081",
+              "start": 137,
+              "url": "https://t.co/VkqIxHOf0x"
+            },
+            {
+              "display_url": "x.com/higgsfield/sta…",
+              "end": 184,
+              "expanded_url": "https://twitter.com/higgsfield/status/2133322476205789280",
+              "start": 161,
+              "url": "https://t.co/zfO5j5E0wV"
+            }
+          ]
+        },
+        "id": "2133372969779134661",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 60,
+          "impression_count": 108084,
+          "like_count": 293,
+          "quote_count": 7,
+          "reply_count": 8,
+          "repost_count": 40
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133322476205789280",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Dune: The Rise Of Muse \n\nmodel: Higgsfield Muse Video 2 \n\ni don’t know what @alexandr_wang and Meta fed this model with, but it’s insane https://t.co/VkqIxHOf0x https://t.co/zfO5j5E0wV"
+      },
+      {
+        "author_id": "1664080243374821387",
+        "conversation_id": "2133485913196085458",
+        "created_at": "2026-12-17T08:54:14.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T09:54:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_post_ids": [
+          "2133485913196085458"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/alexandr_wang/…",
+              "end": 103,
+              "expanded_url": "https://twitter.com/alexandr_wang/status/2133321672648524212",
+              "start": 80,
+              "url": "https://t.co/7wb1Z8pCMZ"
+            }
+          ]
+        },
+        "id": "2133485913196085458",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 6469,
+          "like_count": 27,
+          "quote_count": 0,
+          "reply_count": 2,
+          "repost_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133321672648524212",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Go give our new model a try! So much fun being part of such an incredible team! https://t.co/7wb1Z8pCMZ"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2133432523896283136"
+          ]
+        },
+        "author_id": "2885934216",
+        "conversation_id": "2133432821146599689",
+        "created_at": "2026-12-17T05:23:16.000Z",
+        "display_text_range": [
+          0,
+          218
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T06:23:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_post_ids": [
+          "2133432821146599689"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mBWsQoieH2",
+              "end": 242,
+              "expanded_url": "https://x.com/baaadas/status/2133432821146599689/video/1",
+              "media_key": "13_2133432523896283136",
+              "start": 219,
+              "url": "https://t.co/mBWsQoieH2"
+            },
+            {
+              "display_url": "x.com/finkd/status/2…",
+              "end": 266,
+              "expanded_url": "https://twitter.com/finkd/status/2133321305361613137",
+              "start": 243,
+              "url": "https://t.co/6Fu38g5FWP"
+            }
+          ]
+        },
+        "id": "2133432821146599689",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 8723,
+          "like_count": 50,
+          "quote_count": 2,
+          "reply_count": 3,
+          "repost_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133321305361613137",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "\"Jolly scrolling through Reels of itself, then looking at the camera.\"\n\nThat's the whole prompt. Muse Video 2 handled the scenes, the interface, the voice, and the sound design.\n\nThis is what one sentence can do now. 👇 https://t.co/mBWsQoieH2 https://t.co/6Fu38g5FWP"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2133522351903961088"
+          ]
+        },
+        "author_id": "1909092636474089472",
+        "conversation_id": "2133524998665224526",
+        "created_at": "2026-12-17T11:29:33.000Z",
+        "display_text_range": [
+          0,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T12:29:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_post_ids": [
+          "2133524998665224526"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/i61AN885sc",
+              "end": 102,
+              "expanded_url": "https://x.com/lukecarry_/status/2133524998665224526/video/1",
+              "media_key": "13_2133522351903961088",
+              "start": 79,
+              "url": "https://t.co/i61AN885sc"
+            }
+          ]
+        },
+        "id": "2133524998665224526",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 40,
+          "impression_count": 15345,
+          "like_count": 65,
+          "quote_count": 3,
+          "reply_count": 18,
+          "repost_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "Muse video 2 looks really promising for UGC\n\nthe realism feels a lot like Sora https://t.co/i61AN885sc"
+      },
+      {
+        "author_id": "2389965337",
+        "card_uri": "https://t.co/Lr83Ex7ocA",
+        "conversation_id": "2133565945088000021",
+        "created_at": "2026-12-17T14:12:15.000Z",
+        "display_text_range": [
+          0,
+          265
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T15:12:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_post_ids": [
+          "2133565945088000021"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "Turn an idea into a film, in Muse or with your agent.",
+              "display_url": "research.meta.ai/blog/muse-vide…",
+              "end": 265,
+              "expanded_url": "https://research.meta.ai/blog/muse-video2-and-image2",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2133323461153976320/snIUCV2_?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2133323461153976320/snIUCV2_?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 242,
+              "status": 200,
+              "title": "Introducing Muse Video 2 and Muse Image 2",
+              "unwound_url": "https://research.meta.ai/blog/muse-video2-and-image2",
+              "url": "https://t.co/Lr83Ex7ocA"
+            },
+            {
+              "display_url": "x.com/i/status/21333…",
+              "end": 289,
+              "expanded_url": "https://twitter.com/i/status/2133321305361613137",
+              "start": 266,
+              "url": "https://t.co/vkxF1Yy5wU"
+            }
+          ]
+        },
+        "id": "2133565945088000021",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 23,
+          "impression_count": 13004,
+          "like_count": 145,
+          "quote_count": 1,
+          "reply_count": 11,
+          "repost_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133321305361613137",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "🚀 After many months of sleepless nights with a small but incredible team, Muse Image 2 &amp; Muse Video 2 are finally here! Pushing the Pareto frontier, delivering incredible visual quality at just $0.01/image and $0.08/s_video.\n\nTry it out: https://t.co/Lr83Ex7ocA https://t.co/vkxF1Yy5wU"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2133327192797155328"
+          ]
+        },
+        "author_id": "1273019309040648193",
+        "conversation_id": "2133327370157531216",
+        "created_at": "2026-12-16T22:24:15.000Z",
+        "display_text_range": [
+          0,
+          189
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T23:24:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_post_ids": [
+          "2133327370157531216"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/wnrkmEtTNr",
+              "end": 213,
+              "expanded_url": "https://x.com/imisra_/status/2133327370157531216/photo/1",
+              "media_key": "3_2133327192797155328",
+              "start": 190,
+              "url": "https://t.co/wnrkmEtTNr"
+            }
+          ]
+        },
+        "id": "2133327370157531216",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 21385,
+          "like_count": 129,
+          "quote_count": 2,
+          "reply_count": 8,
+          "repost_count": 16
+        },
+        "reply_settings": "everyone",
+        "text": "Meet Muse Video 2 and Image 2 models! Made with a lot of attention to detail and a lot of love :) Hope you all enjoy working with them. Posting some of my favorite examples with our models. https://t.co/wnrkmEtTNr"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2133384237642383360"
+          ]
+        },
+        "author_id": "1016912360873824256",
+        "conversation_id": "2133384298048741800",
+        "created_at": "2026-12-17T02:10:27.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T03:10:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_post_ids": [
+          "2133384298048741800"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uRB6gIoAeb",
+              "end": 80,
+              "expanded_url": "https://x.com/eIycamara/status/2133384298048741800/video/1",
+              "media_key": "13_2133384237642383360",
+              "start": 57,
+              "url": "https://t.co/uRB6gIoAeb"
+            },
+            {
+              "display_url": "x.com/i/status/21333…",
+              "end": 104,
+              "expanded_url": "https://twitter.com/i/status/2133321305361613137",
+              "start": 81,
+              "url": "https://t.co/JfXWO0Usla"
+            }
+          ]
+        },
+        "id": "2133384298048741800",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 14956,
+          "like_count": 21,
+          "quote_count": 1,
+          "reply_count": 3,
+          "repost_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133321305361613137",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "muse video 2 is INSANE for UGC\n\nthis trip never happened https://t.co/uRB6gIoAeb https://t.co/JfXWO0Usla"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2133361325627572224"
+          ]
+        },
+        "author_id": "326994350",
+        "conversation_id": "2133361378908164408",
+        "created_at": "2026-12-17T00:39:23.000Z",
+        "display_text_range": [
+          0,
+          183
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T01:39:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_post_ids": [
+          "2133361378908164408"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "Turn an idea into a film, in Muse or with your agent.",
+              "display_url": "research.meta.ai/blog/muse-vide…",
+              "end": 183,
+              "expanded_url": "https://research.meta.ai/blog/muse-video2-and-image2",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2133323461153976320/snIUCV2_?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2133323461153976320/snIUCV2_?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 160,
+              "status": 200,
+              "title": "Introducing Muse Video 2 and Muse Image 2",
+              "unwound_url": "https://research.meta.ai/blog/muse-video2-and-image2",
+              "url": "https://t.co/oSslB6Jl9F"
+            },
+            {
+              "display_url": "pic.x.com/qHply5trAp",
+              "end": 207,
+              "expanded_url": "https://x.com/naomigleit/status/2133361378908164408/video/1",
+              "media_key": "13_2133361325627572224",
+              "start": 184,
+              "url": "https://t.co/qHply5trAp"
+            }
+          ]
+        },
+        "id": "2133361378908164408",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 10017,
+          "like_count": 35,
+          "quote_count": 0,
+          "reply_count": 6,
+          "repost_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "Excited for the team launching Muse Video 2 and Muse Image 2! It’s our most capable video and image generation models yet.\n\nCan’t wait to see what people make: https://t.co/oSslB6Jl9F https://t.co/qHply5trAp"
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2133705388696756293",
+    "next_token": "b26v89c19zqg8o3juzrwdj9p4sn1ztec5y9y99ywfp56l",
+    "oldest_id": "2133486635719516186",
+    "result_count": 25
+  },
+  "errors": []
+}

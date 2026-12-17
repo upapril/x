@@ -1,7 +1,14 @@
 # @taresky chronological index
 
-33442 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+33449 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2133588773695095057` | 2026-12-17 23:42:58 GMT+8 | reply | https://x.com/taresky/status/2133588773695095057 | @passluo 可以送我吗
+- `2133456419357941880` | 2026-12-17 14:57:02 GMT+8 | reply | https://x.com/taresky/status/2133456419357941880 | @daidaibtc 我用人民币挣不到钱，所以肯定是应急够用就行了
+- `2133451192663740642` | 2026-12-17 14:36:16 GMT+8 | reply | https://x.com/taresky/status/2133451192663740642 | 年化 5~6 也没渠道的话就买美债呗。不会做推荐的，承担不起这个因果…
+- `2133403356915962060` | 2026-12-17 11:26:11 GMT+8 | quote | https://x.com/taresky/status/2133403356915962060 | 只有一个赛道啊。有一门开天辟地就存在的学科：如何更好地奴役其他人类。  现在这门学科叫政治。  还是那句话，人类社会是排位制，而非分数制。哪怕硅基觉醒，生活质量更好的也是碳奸，而非碳奴。 https://t.co/HAh9vNOCzI
+- `2133402645042004240` | 2026-12-17 11:23:21 GMT+8 | reply | https://x.com/taresky/status/2133402645042004240 | @ecrivaine_k @otterpal24 因为普通游泳教练的金钱价值太低，AI 成本太高而无法威胁。  换做是“顶级游泳运动员的游泳教练”，他就有危机感了，并且大概率已经高强度使用 AI。
+- `2133365755014225953` | 2026-12-17 08:56:46 GMT+8 | reply | https://x.com/taresky/status/2133365755014225953 | @AndyJYGood68 是的
+- `2133357144707838318` | 2026-12-17 08:22:33 GMT+8 | original | https://x.com/taresky/status/2133357144707838318 | #投资   此时我 90% 以上的资产是美元现金，放在年化 5%~6% 的活期理财。剩下是应急储备的人民币现金。  看人民币涨这么多，让 AI 帮我算算，是不是换美元亏麻了。结果并不是吧。  抛开运气的影响，如果你从不同时间点，选择人民币买国债，或者美元买美债，到今天的收益差异。  其中 3/4 的时间下手去换，还是赚
 - `2133178162028900778` | 2026-12-16 20:31:21 GMT+8 | reply | https://x.com/taresky/status/2133178162028900778 | @1ittlecup 中正评测
 - `2133094535664427194` | 2026-12-16 14:59:02 GMT+8 | reply | https://x.com/taresky/status/2133094535664427194 | @mev15_eth 就那么点第三方模型的额度，随便了。
 - `2133066390873817512` | 2026-12-16 13:07:12 GMT+8 | reply | https://x.com/taresky/status/2133066390873817512 | @missuo 感受如何

@@ -19,10 +19,10 @@ from zoneinfo import ZoneInfo
 
 HANDLES = ("alexandr_wang", "iiiinvest", "silverfang88", "taresky", "thankUcrypto")
 EXPECTED_POSTS = {
-    "alexandr_wang": 3860,
-    "iiiinvest": 4930,
-    "silverfang88": 20017,
-    "taresky": 33442,
+    "alexandr_wang": 3909,
+    "iiiinvest": 4935,
+    "silverfang88": 20023,
+    "taresky": 33449,
     "thankUcrypto": 8265,
 }
 URL_LINE_RE = re.compile(r"^- url: https://x\.com/\S+/status/(\d+)\s*$", re.I | re.M)
@@ -359,8 +359,8 @@ def validate(root: Path | None = None) -> dict:
         if missing:
             errors.append(f"{name} cites missing ids {missing[:8]}")
 
-    if summary["total_posts"] != 70514:
-        errors.append(f"total posts {summary['total_posts']} != 70514")
+    if summary["total_posts"] != 70581:
+        errors.append(f"total posts {summary['total_posts']} != 70581")
     return {"ok": not errors, "error_count": len(errors), "errors": errors, "summary": summary}
 
 

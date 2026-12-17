@@ -104816,8 +104816,56 @@
       "type_counts": {},
       "errors_count": 0,
       "collected_at_utc": "2026-12-16T23:59:50Z"
+    },
+    {
+      "page": 1759,
+      "file": "page_1759_search_posts_all.json",
+      "tool": "search_posts_all",
+      "result_count": 7,
+      "returned": 7,
+      "added": 7,
+      "duplicates_in_page": 0,
+      "newest_id": "2133588773695095057",
+      "oldest_id": "2133357144707838318",
+      "newest_created_at": "2026-12-17T15:42:58.000Z",
+      "oldest_created_at": "2026-12-17T00:22:33.000Z",
+      "next_token": "b26v89c19zqg8o3juzrwdh42no40hsdpxu37xcvc3dmrh",
+      "input_token": null,
+      "query": "from:taresky",
+      "start_time": "2026-12-16T23:53:29Z",
+      "end_time": "2026-12-17T23:50:46Z",
+      "window_label": "day21-inc",
+      "type_counts": {
+        "reply": 5,
+        "quote": 1,
+        "original": 1
+      },
+      "errors_count": 0,
+      "collected_at_utc": "2026-12-17T23:53:46Z"
+    },
+    {
+      "page": 1760,
+      "file": "page_1760_search_posts_all.json",
+      "tool": "search_posts_all",
+      "result_count": 0,
+      "returned": 0,
+      "added": 0,
+      "duplicates_in_page": 0,
+      "newest_id": null,
+      "oldest_id": null,
+      "newest_created_at": null,
+      "oldest_created_at": null,
+      "next_token": null,
+      "input_token": "b26v89c19zqg8o3juzrwdh42no40hsdpxu37xcvc3dmrh",
+      "query": "from:taresky",
+      "start_time": "2026-12-16T23:53:29Z",
+      "end_time": "2026-12-17T23:50:46Z",
+      "window_label": "day21-inc",
+      "type_counts": {},
+      "errors_count": 0,
+      "collected_at_utc": "2026-12-17T23:53:48Z"
     }
   ],
   "latest_next_token": null,
-  "updated_at_utc": "2026-12-16T23:59:50Z"
+  "updated_at_utc": "2026-12-17T23:53:48Z"
 }

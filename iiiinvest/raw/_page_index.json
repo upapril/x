@@ -11545,8 +11545,56 @@
       "type_counts": {},
       "errors_count": 0,
       "collected_at_utc": "2026-12-16T23:59:48Z"
+    },
+    {
+      "page": 313,
+      "file": "page_0313_search_posts_all.json",
+      "tool": "search_posts_all",
+      "result_count": 5,
+      "returned": 5,
+      "added": 5,
+      "duplicates_in_page": 0,
+      "newest_id": "2133586287068393839",
+      "oldest_id": "2133432062007025864",
+      "newest_created_at": "2026-12-17T15:33:05.000Z",
+      "oldest_created_at": "2026-12-17T05:20:15.000Z",
+      "next_token": "b26v89c19zqg8o3juzrwdj870jzxpl0a3c2x2xerz9i7x",
+      "input_token": null,
+      "query": "from:iiiinvest",
+      "start_time": "2026-12-16T23:53:29Z",
+      "end_time": "2026-12-17T23:50:46Z",
+      "window_label": "day21-inc",
+      "type_counts": {
+        "original": 2,
+        "reply": 2,
+        "quote": 1
+      },
+      "errors_count": 0,
+      "collected_at_utc": "2026-12-17T23:53:45Z"
+    },
+    {
+      "page": 314,
+      "file": "page_0314_search_posts_all.json",
+      "tool": "search_posts_all",
+      "result_count": 0,
+      "returned": 0,
+      "added": 0,
+      "duplicates_in_page": 0,
+      "newest_id": null,
+      "oldest_id": null,
+      "newest_created_at": null,
+      "oldest_created_at": null,
+      "next_token": null,
+      "input_token": "b26v89c19zqg8o3juzrwdj870jzxpl0a3c2x2xerz9i7x",
+      "query": "from:iiiinvest",
+      "start_time": "2026-12-16T23:53:29Z",
+      "end_time": "2026-12-17T23:50:46Z",
+      "window_label": "day21-inc",
+      "type_counts": {},
+      "errors_count": 0,
+      "collected_at_utc": "2026-12-17T23:53:45Z"
     }
   ],
   "latest_next_token": null,
-  "updated_at_utc": "2026-12-16T23:59:48Z"
+  "updated_at_utc": "2026-12-17T23:53:45Z"
 }

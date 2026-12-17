@@ -1,27 +1,27 @@
 {
-  "written_at_shanghai": "2026-12-17 08:00:23 GMT+8",
-  "written_at_utc": "2026-12-17T00:00:23.796514+00:00",
-  "pass": "data-collection-day20-2026-12-17",
-  "stop_reason": "day20_increment_finished",
-  "authoritative_footer": "X reads left for this user: 999 of 1000 today after the first of 10 day-20 search calls (resets at 2026-12-17T00:00:00.000Z); 11 reads this run in total (10 search pages, 1 get_posts_by_ids lookup to restore fields the search pages omitted for 8 posts); one extra search call was refused with HTTP 429 by the shared X rate limit and used no read; last footer read 989 of 1000 today. Footer text is not stored in the connector result object.",
+  "written_at_shanghai": "2026-12-18 07:54:16 GMT+8",
+  "written_at_utc": "2026-12-17T23:54:16.510497+00:00",
+  "pass": "data-collection-day21-2026-12-18",
+  "stop_reason": "day21_increment_finished",
+  "authoritative_footer": "X reads left for this user: 999 of 1000 today after the first of 10 day-21 search calls (resets at 2026-12-18T00:00:00.000Z); 11 reads this run in total (10 search pages, 1 get_posts_by_ids lookup to restore fields the search pages omitted for 25 alexandr_wang posts); last footer read 989 of 1000 today. Footer text is not stored in the connector result object.",
   "daily_remaining": 989,
-  "daily_reset_utc": "2026-12-17T00:00:00.000Z",
-  "daily_reset_shanghai": "2026-12-17 08:00:00 GMT+8",
+  "daily_reset_utc": "2026-12-18T00:00:00.000Z",
+  "daily_reset_shanghai": "2026-12-18 08:00:00 GMT+8",
   "reserve": 75,
   "usable": 914,
   "budget_malfunction": false,
-  "expand_jobs_calls_this_pass": 3974,
+  "expand_jobs_calls_this_pass": 3985,
   "calls_this_chunk": 11,
   "unique_posts": {
-    "silverfang88": 20017,
-    "iiiinvest": 4930,
-    "alexandr_wang": 3860,
-    "taresky": 33442,
+    "silverfang88": 20023,
+    "iiiinvest": 4935,
+    "alexandr_wang": 3909,
+    "taresky": 33449,
     "thankUcrypto": 8265
   },
-  "unique_total": 70514,
+  "unique_total": 70581,
   "packaged_in_latest_zip": 70267,
-  "added_on_disk_vs_latest_zip": 247,
+  "added_on_disk_vs_latest_zip": 314,
   "do_not_reuse_stalled_tokens": [
     {
       "handle": "silverfang88",
@@ -96,7 +96,8 @@
     "Do not open silverfang88 pending 2026-11 (overlaps exhausted 2026-11-01to08 and 2026-11-08to25).",
     "Never reuse stalled parent tokens or reopen exhausted windows, including day19-inc and earlier increments. Read current expand_jobs.json and remaining_jobs_day18.json for exact job/token status.",
     "Data-collection only; no analysis/archive rebuild, no new zip, no Meta refetch, no GitHub writes.",
-    "Do not reopen exhausted day20-inc."
+    "Do not reopen exhausted day20-inc.",
+    "Do not reopen exhausted day21-inc."
   ],
   "added_this_day14": 12,
   "added_this_day14_by_handle": {
@@ -106,8 +107,8 @@
     "taresky": 8,
     "thankUcrypto": 2
   },
-  "next_forward_start": "2026-12-16T23:53:29Z",
-  "next_forward_label_hint": "day21-inc starting at 2026-12-16T23:53:29Z",
+  "next_forward_start": "2026-12-17T23:50:46Z",
+  "next_forward_label_hint": "day22-inc starting at 2026-12-17T23:50:46Z",
   "added_this_day15": 20,
   "added_this_day15_by_handle": {
     "silverfang88": 9,
@@ -155,5 +156,13 @@
     "alexandr_wang": 24,
     "taresky": 6,
     "thankUcrypto": 1
+  },
+  "added_this_day21": 67,
+  "added_this_day21_by_handle": {
+    "silverfang88": 6,
+    "iiiinvest": 5,
+    "alexandr_wang": 49,
+    "taresky": 7,
+    "thankUcrypto": 0
   }
 }
