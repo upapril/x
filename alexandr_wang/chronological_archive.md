@@ -1,7 +1,23 @@
 # @alexandr_wang chronological index
 
-3909 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+3925 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2134042874048078155` | 2026-12-19 05:47:24 GMT+8 | quote | https://x.com/alexandr_wang/status/2134042874048078155 | now this movie i would actually watch https://t.co/RON317yEc0
+- `2134042561472049573` | 2026-12-19 05:46:09 GMT+8 | quote | https://x.com/alexandr_wang/status/2134042561472049573 | muse glimmer 1.5. heavy lifting. light footprint. https://t.co/tOGRTK5kQ4 https://t.co/KWfXfCkY1q
+- `2134039051460075812` | 2026-12-19 05:32:13 GMT+8 | quote | https://x.com/alexandr_wang/status/2134039051460075812 | if only SF could be like this (japan) https://t.co/jQcKNC7NRd
+- `2134038422780035093` | 2026-12-19 05:29:43 GMT+8 | quote | https://x.com/alexandr_wang/status/2134038422780035093 | ever wonder what your muse is up to while you're away?  just ask your muse to make a video of what it's up to! https://t.co/mCpvYW31nM
+- `2134034491010134394` | 2026-12-19 05:14:05 GMT+8 | quote | https://x.com/alexandr_wang/status/2134034491010134394 | muse glimmer 1.5 can really save you in a pickle  [made with muse video 2] https://t.co/AYJT9OZceJ https://t.co/KWfXfCkqbS
+- `2134033548860620803` | 2026-12-19 05:10:21 GMT+8 | reply | https://x.com/alexandr_wang/status/2134033548860620803 | 3/ dflash-2 speeds up generation, and we built muse-inference to make glimmer easier to run locally. weights are on https://t.co/G3uoRmwR8M and hugging face und
+- `2134033545391681651` | 2026-12-19 05:10:20 GMT+8 | reply | https://x.com/alexandr_wang/status/2134033545391681651 | 2/ it uses shorter reasoning traces and makes fewer tool calls. with 4-bit weights and a compressed kv cache, it fits 1m+ tokens of context in 32 gb on supporte
+- `2134033542409601057` | 2026-12-19 05:10:19 GMT+8 | original | https://x.com/alexandr_wang/status/2134033542409601057 | 🚨 OPEN MODEL ALERT 🚨   1/ muse glimmer 1.5 is here as our next open model!  same 30b architecture as glimmer 1.0, but with a massive leap in performance. it can
+- `2134025396416901307` | 2026-12-19 04:37:57 GMT+8 | quote | https://x.com/alexandr_wang/status/2134025396416901307 | excited to partner with @microsoft on this one. go build! https://t.co/InxdVHpE0Q
+- `2134009740258652189` | 2026-12-19 03:35:44 GMT+8 | original | https://x.com/alexandr_wang/status/2134009740258652189 | muse video 2 has been an overnight success, 18 months in the making  when we were founding msl in june 2025 and thinking through what we wanted to build, @_tim_
+- `2134009379884331071` | 2026-12-19 03:34:18 GMT+8 | original | https://x.com/alexandr_wang/status/2134009379884331071 | muse video 2 has been an overnight success, 18 months in the making  when we were founding msl in june 2025 and thinking through what we wanted to build, @_tim_
+- `2133838966403309776` | 2026-12-18 16:17:09 GMT+8 | quote | https://x.com/alexandr_wang/status/2133838966403309776 | uh *looks around* it wasn’t us  [made with muse video 2] https://t.co/rFwh7zn2Km https://t.co/j2R4dyGNWe
+- `2133818288644001849` | 2026-12-18 14:54:59 GMT+8 | quote | https://x.com/alexandr_wang/status/2133818288644001849 | spoonful of sugar https://t.co/Gw0y7CL1tO
+- `2133817998431662473` | 2026-12-18 14:53:49 GMT+8 | quote | https://x.com/alexandr_wang/status/2133817998431662473 | “Fully blown away. This is my new favorite model.” https://t.co/bFi2r1Jlur
+- `2133817255981203598` | 2026-12-18 14:50:52 GMT+8 | quote | https://x.com/alexandr_wang/status/2133817255981203598 | tbh giving alysa liu a run for her money https://t.co/6lQiy54A7U
+- `2133735278481383932` | 2026-12-18 09:25:07 GMT+8 | quote | https://x.com/alexandr_wang/status/2133735278481383932 | honestly great https://t.co/1tYZAfvsAo
 - `2133705388696756293` | 2026-12-18 07:26:21 GMT+8 | repost | https://x.com/alexandr_wang/status/2133705388696756293 | RT @notmad42: muse 2. in theaters now. @alexandr_wang 😮‍💨 https://t.co/rZnEnQrdX9
 - `2133634944564125849` | 2026-12-18 02:46:26 GMT+8 | quote | https://x.com/alexandr_wang/status/2133634944564125849 | you can also use muse video 2 directly in muse code! https://t.co/OFXyhw8Xt1
 - `2133634681463791818` | 2026-12-18 02:45:23 GMT+8 | quote | https://x.com/alexandr_wang/status/2133634681463791818 | beautiful https://t.co/i7zFJaW3NX

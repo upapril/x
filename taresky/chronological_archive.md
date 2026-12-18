@@ -1,7 +1,16 @@
 # @taresky chronological index
 
-33449 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+33458 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2133871810479596025` | 2026-12-18 18:27:39 GMT+8 | reply | https://x.com/taresky/status/2133871810479596025 | @Jason_Young1231 光靠动嘴
+- `2133871732591341787` | 2026-12-18 18:27:21 GMT+8 | reply | https://x.com/taresky/status/2133871732591341787 | @missuo 那是额外的😆
+- `2133861668040159247` | 2026-12-18 17:47:21 GMT+8 | quote | https://x.com/taresky/status/2133861668040159247 | #AI 我已经两小时没碰鼠标键盘了，有点牛逼啊 https://t.co/YjyPInOnBR
+- `2133844552570359916` | 2026-12-18 16:39:20 GMT+8 | quote | https://x.com/taresky/status/2133844552570359916 | 感觉商业模式是走通的，扩大影响力提纯粉丝，总能找到几个傻有钱的，梭哈赚管理费。赌赢了还能赚分润。 https://t.co/ZRg8Jf2npK
+- `2133843802033197170` | 2026-12-18 16:36:21 GMT+8 | original | https://x.com/taresky/status/2133843802033197170 | 网红基金经理的实际投资水平如图 ⬇️ https://t.co/dQIhOYAlhk
+- `2133822786602926587` | 2026-12-18 15:12:51 GMT+8 | original | https://x.com/taresky/status/2133822786602926587 | #AI ChatGPT 这个 Skydive 的速度真是有点牛逼了。
+- `2133795603511681115` | 2026-12-18 13:24:50 GMT+8 | original | https://x.com/taresky/status/2133795603511681115 | 呦， X 适配 iPhone Duo 了。 https://t.co/U10zoUX6yB
+- `2133794408327959025` | 2026-12-18 13:20:05 GMT+8 | original | https://x.com/taresky/status/2133794408327959025 | 一些薅羊毛手法 😬 https://t.co/fUgGP7XBqb
+- `2133724548961067196` | 2026-12-18 08:42:29 GMT+8 | reply | https://x.com/taresky/status/2133724548961067196 | @sofish 很好用，常开着，把任务丢给它就不用管了。
 - `2133588773695095057` | 2026-12-17 23:42:58 GMT+8 | reply | https://x.com/taresky/status/2133588773695095057 | @passluo 可以送我吗
 - `2133456419357941880` | 2026-12-17 14:57:02 GMT+8 | reply | https://x.com/taresky/status/2133456419357941880 | @daidaibtc 我用人民币挣不到钱，所以肯定是应急够用就行了
 - `2133451192663740642` | 2026-12-17 14:36:16 GMT+8 | reply | https://x.com/taresky/status/2133451192663740642 | 年化 5~6 也没渠道的话就买美债呗。不会做推荐的，承担不起这个因果…

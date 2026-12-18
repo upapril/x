@@ -1,3 +1,15 @@
+# Five-account public X archive — day22 forward increment, explicitly partial
+
+**19 Dec 2026, Asia/Shanghai (GMT+8).** 70,618 unique posts. The increment `day22-inc` (`2026-12-17T23:50:46Z` through `2026-12-18T23:45:55Z`) is exhausted. Day21 had 70,581 posts; day22 adds 37 (silverfang88 +7, iiiinvest +5, alexandr_wang +16, taresky +9, thankUcrypto +0). Last footer: 990 of 1000 daily reads remaining, usable 915. Not a 75-read reserve stop. Reset: 2026-12-19 08:00 Asia/Shanghai.
+
+Stored now: silverfang88 20,030; iiiinvest 4,940; alexandr_wang 3,925; taresky 33,458; thankUcrypto 8,265. Profile `post_count` is not a missing-post census.
+
+This is still explicitly partial. No complete-history claim. @alexandr_wang is an operator, not a presumed trader. Exhausted windows, stalled parents, and the silverfang88 `2026-11` parent were not reopened.
+
+Exact state: `logs/remaining_jobs_day22.json`.
+
+The day21 README text follows as a historical snapshot.
+
 # Five-account public X archive — day21 forward increment, explicitly partial
 
 **18 Dec 2026, Asia/Shanghai (GMT+8).** 70,581 unique posts. The increment `day21-inc` (`2026-12-16T23:53:29Z` through `2026-12-17T23:50:46Z`) is exhausted. Day20 had 70,514 posts; day21 adds 67 (silverfang88 +6, iiiinvest +5, alexandr_wang +49, taresky +7, thankUcrypto +0). Last footer: 989 of 1000 daily reads remaining, usable 914. Not a 75-read reserve stop. Reset: 2026-12-18 08:00 Asia/Shanghai.

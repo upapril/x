@@ -1,7 +1,12 @@
 # @iiiinvest chronological index
 
-4935 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+4940 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2133939295593652293` | 2026-12-18 22:55:49 GMT+8 | original | https://x.com/iiiinvest/status/2133939295593652293 | 别问了，10.5万股半导体SOXL，一股没卖！ https://t.co/AWO3PNm4MW
+- `2133748948800327826` | 2026-12-18 10:19:27 GMT+8 | original | https://x.com/iiiinvest/status/2133748948800327826 | 不要做空 $ANT   其一，半导体整体处于反弹阶段。 其二，AI 带来的变革正在真实发生。 其三，ANT 是 AI 应用龙头。  人的偏见是一座大山！
+- `2133747319317365245` | 2026-12-18 10:12:58 GMT+8 | reply | https://x.com/iiiinvest/status/2133747319317365245 | @waalllawamos 你真会黑人
+- `2133747164019097694` | 2026-12-18 10:12:21 GMT+8 | reply | https://x.com/iiiinvest/status/2133747164019097694 | @zhaoyun0001 牛市结束和中间反弹矛盾吗，不清楚可以去看看22年，当然每一次每一轮都不会绝对复刻。
+- `2133742035127714228` | 2026-12-18 09:51:58 GMT+8 | original | https://x.com/iiiinvest/status/2133742035127714228 | 说几个判断  1、美光这波反弹，抢跑其他半导体太多，财报后下跌属于正常调整。同时美光证明了一件事：半导体还在猛赚。我希望以点带面，带动其他半导体SOXL继续反弹。  2、英伟达的底差不多了，第二波跌破前低没加速，说明基本没卖压了。  3、纳指（主要是半导体）本周抗跌领涨，叠加强加息预期下的反弹，说明市场在高息背景下，还
 - `2133586287068393839` | 2026-12-17 23:33:05 GMT+8 | original | https://x.com/iiiinvest/status/2133586287068393839 | 不用谢！
 - `2133554406964818166` | 2026-12-17 21:26:24 GMT+8 | reply | https://x.com/iiiinvest/status/2133554406964818166 | @torchalon 滚
 - `2133547276178276506` | 2026-12-17 20:58:04 GMT+8 | quote | https://x.com/iiiinvest/status/2133547276178276506 | 最近如果你一直盯盘，是很难拿住仓位的。  这几天市场多割裂？周一和周二连续的高开低走，早盘美滋滋尾盘妈卖批。你怎么拿，你盯盘会盯到崩溃。  直到周三继续高开，你会想会不会又低走？然后就涨上去了。然后周四又涨2%，半导体也悄悄摸回40。  这时候，技术面是失效的，你只能看准大方向，死拿一段时间。  未来，我们都不知道，但

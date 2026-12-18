@@ -1,10 +1,10 @@
 # @taresky coverage — day12 forward-increment close
 
-Written 2026-12-08T18:10:36.279626+08:00 (Asia/Shanghai). **Explicitly partial.** 33,449 unique posts. Profile lookup lifetime count 34,003 is not a missing-count proof. Profile not refreshed on day3–day12.
+Written 2026-12-08T18:10:36.279626+08:00 (Asia/Shanghai). **Explicitly partial.** 33,458 unique posts. Profile lookup lifetime count 34,003 is not a missing-count proof. Profile not refreshed on day3–day12.
 
-Stored span: 2012-01-31 15:10:24 GMT+8 → 2026-12-17 23:42:58 GMT+8.
+Stored span: 2012-01-31 15:10:24 GMT+8 → 2026-12-18 18:27:39 GMT+8.
 
-Types: {'reply': 18243, 'quote': 2812, 'original': 11460, 'repost': 934}.
+Types: {'reply': 18246, 'quote': 2814, 'original': 11464, 'repost': 934}.
 
 ## UTC year indexes
 
@@ -24,7 +24,7 @@ Types: {'reply': 18243, 'quote': 2812, 'original': 11460, 'repost': 934}.
 | 2023 | 5117 | [full text](archives/2023.md) |
 | 2024 | 5168 | [full text](archives/2024.md) |
 | 2025 | 3794 | [full text](archives/2025.md) |
-| 2026 | 3295 | [full text](archives/2026.md) |
+| 2026 | 3304 | [full text](archives/2026.md) |
 
 ## Exact open / blocked / deferred / stalled windows
 
@@ -33,6 +33,8 @@ Types: {'reply': 18243, 'quote': 2812, 'original': 11460, 'repost': 934}.
 | _(none for this handle)_ | | | | |
 
 ## Notes
+
+- Day22 forward increment is exhausted. The archive stays explicitly partial.
 
 - Day21 forward increment is exhausted. The archive stays explicitly partial.
 
