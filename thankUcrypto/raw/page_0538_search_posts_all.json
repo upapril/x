@@ -1,0 +1,85 @@
+{
+  "collected_at_utc": "2026-12-11T02:34:25Z",
+  "collected_at_shanghai": "2026-12-11T10:34:25+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "/workspace/x-research/logs/day14_raw_thankUcrypto_p1.json",
+  "request": {
+    "query": "from:thankUcrypto",
+    "start_time": "2026-12-10T23:52:00Z",
+    "end_time": "2026-12-11T02:33:00Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": null,
+    "window_label": "day14-inc"
+  },
+  "data": [
+    {
+      "author_id": "705564530936418304",
+      "conversation_id": "2131209836625039560",
+      "created_at": "2026-12-11T02:09:55.000Z",
+      "edit_history_tweet_ids": [
+        "2131209836625039560"
+      ],
+      "id": "2131209836625039560",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 6,
+        "impression_count": 22766,
+        "like_count": 125,
+        "quote_count": 6,
+        "reply_count": 54,
+        "retweet_count": 1
+      },
+      "text": "我觉得英伟达是政治斗争博弈品而不是牺牲品，毕竟ai仍然是世界前沿科技发展主线，只是看价格是否足够便宜。该有的利空出也出完了，美股也是关键位置，这里再跌经受不了资产大额回撤了，真在这东西上亏1000万我可接受不了。\n最高137没跑，124损了。再观察一段时间。",
+      "url": "https://x.com/thankUcrypto/status/2131209836625039560"
+    },
+    {
+      "author_id": "705564530936418304",
+      "conversation_id": "2131208354546815160",
+      "created_at": "2026-12-11T02:04:02.000Z",
+      "edit_history_tweet_ids": [
+        "2131208354546815160"
+      ],
+      "id": "2131208354546815160",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 28989,
+        "like_count": 129,
+        "quote_count": 2,
+        "reply_count": 83,
+        "retweet_count": 0
+      },
+      "text": "一觉醒来亏一千万。\n天塌了。",
+      "url": "https://x.com/thankUcrypto/status/2131208354546815160"
+    }
+  ],
+  "includes": {
+    "users": [
+      {
+        "created_at": "2016-03-04T01:24:27.000Z",
+        "description": "我有一只春秋蝉，还有一个月光宝盒和一个魔幻手机一本百世书。\n恭喜宿主爆仓 10000 次成功解锁超级交易者系统，抽取奖励SSS级天赋 赛亚人血统\n助理:@xiaoweio9983 (群不收费)",
+        "id": "705564530936418304",
+        "location": "你就是你自己的交易之神。",
+        "name": "allincrypto 熬鹰资本 🇨🇳",
+        "public_metrics": {
+          "followers_count": 269922,
+          "following_count": 619,
+          "like_count": 5423,
+          "listed_count": 2796,
+          "media_count": 2412,
+          "tweet_count": 8327
+        },
+        "username": "thankUcrypto",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2131209836625039560",
+    "next_token": "b26v89c19zqg8o3juzrvj3pyrmbsrgb1en5zfb93xbkhp",
+    "oldest_id": "2131208354546815160",
+    "result_count": 2
+  },
+  "errors": []
+}

@@ -1,0 +1,1391 @@
+{
+  "collected_at_utc": "2026-12-12T23:49:58Z",
+  "collected_at_shanghai": "2026-12-13T07:49:58+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "logs/day16_raw_taresky_p1.json",
+  "request": {
+    "query": "from:taresky",
+    "start_time": "2026-12-11T23:48:00Z",
+    "end_time": "2026-12-12T23:48:31Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": null,
+    "window_label": "day16-inc"
+  },
+  "data": [
+    {
+      "author_id": "368245720",
+      "conversation_id": "2131724400596865311",
+      "created_at": "2026-12-12T12:16:53.000Z",
+      "edit_history_tweet_ids": [
+        "2131724970065797410"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 8,
+            "id": "282522910",
+            "start": 0,
+            "username": "passluo"
+          }
+        ]
+      },
+      "id": "2131724970065797410",
+      "in_reply_to_user_id": "282522910",
+      "lang": "ja",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 364,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2131724400596865311",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@passluo 耍起",
+      "url": "https://x.com/taresky/status/2131724970065797410"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2131723333226189241",
+      "created_at": "2026-12-12T12:10:22.000Z",
+      "edit_history_tweet_ids": [
+        "2131723333226189241"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/bitfish/status…",
+            "end": 30,
+            "expanded_url": "https://twitter.com/bitfish/status/2131722551672062046",
+            "start": 7,
+            "url": "https://t.co/zMW9ihpvDR"
+          }
+        ]
+      },
+      "id": "2131723333226189241",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 3,
+        "impression_count": 7719,
+        "like_count": 11,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2131722551672062046",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "太神了神鱼。 https://t.co/zMW9ihpvDR",
+      "url": "https://x.com/taresky/status/2131723333226189241"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2131721344958316652",
+      "created_at": "2026-12-12T12:02:28.000Z",
+      "edit_history_tweet_ids": [
+        "2131721344958316652"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 4,
+            "start": 0,
+            "tag": "iOS"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "x.com/Lakr233/status…",
+            "end": 54,
+            "expanded_url": "https://twitter.com/Lakr233/status/2130368244049731853",
+            "start": 31,
+            "url": "https://t.co/07lOPxb2bx"
+          }
+        ]
+      },
+      "id": "2131721344958316652",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 14,
+        "impression_count": 6812,
+        "like_count": 13,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2130368244049731853",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "#iOS \n\n测了一下，还真是这样，各处细节都更顺滑了... https://t.co/07lOPxb2bx",
+      "url": "https://x.com/taresky/status/2131721344958316652"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2131680187331076384",
+      "created_at": "2026-12-12T10:38:20.000Z",
+      "edit_history_tweet_ids": [
+        "2131700171855777871"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "879596730563477509",
+            "start": 0,
+            "username": "BitDanceUp"
+          },
+          {
+            "end": 24,
+            "id": "1775547255585673216",
+            "start": 12,
+            "username": "LumaoDoggie"
+          }
+        ]
+      },
+      "id": "2131700171855777871",
+      "in_reply_to_user_id": "879596730563477509",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 524,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2131699487613780271",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@BitDanceUp @LumaoDoggie 得知机会还在，我就放心多了",
+      "url": "https://x.com/taresky/status/2131700171855777871"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2131645884878438869",
+      "created_at": "2026-12-12T10:38:02.000Z",
+      "edit_history_tweet_ids": [
+        "2131700095292973487"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 8,
+            "id": "12643262",
+            "start": 0,
+            "username": "choicky"
+          }
+        ]
+      },
+      "id": "2131700095292973487",
+      "in_reply_to_user_id": "12643262",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 373,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2131653169386336408",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@choicky 你老号被封了吗？",
+      "url": "https://x.com/taresky/status/2131700095292973487"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2131664361957842949",
+      "created_at": "2026-12-12T08:16:02.000Z",
+      "edit_history_tweet_ids": [
+        "2131664361957842949"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "126880447",
+            "start": 3,
+            "username": "miantiao_me"
+          }
+        ],
+        "urls": [
+          {
+            "description": "Use ready-made tools or build native desktop mini-apps with AI for your menu bar, notch, widgets, or windows. macOS, Windows, and experimental Linux support.",
+            "display_url": "Metrix.Bar",
+            "end": 61,
+            "expanded_url": "https://Metrix.Bar",
+            "images": [
+              {
+                "height": 630,
+                "url": "https://pbs.twimg.com/news_img/2130129748236132352/itDPz0W9?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130129748236132352/itDPz0W9?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 38,
+            "status": 200,
+            "title": "Build native desktop mini-apps with AI · Metrix.Bar",
+            "unwound_url": "https://Metrix.Bar",
+            "url": "https://t.co/xVlDbml0PU"
+          },
+          {
+            "description": "Use ready-made tools or build native desktop mini-apps with AI for your menu bar, notch, widgets, or windows. macOS, Windows, and experimental Linux support.",
+            "display_url": "Metrix.Bar",
+            "end": 132,
+            "expanded_url": "https://Metrix.Bar",
+            "images": [
+              {
+                "height": 630,
+                "url": "https://pbs.twimg.com/news_img/2130129748236132352/itDPz0W9?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130129748236132352/itDPz0W9?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 109,
+            "status": 200,
+            "title": "Build native desktop mini-apps with AI · Metrix.Bar",
+            "unwound_url": "https://Metrix.Bar",
+            "url": "https://t.co/xVlDbml0PU"
+          }
+        ]
+      },
+      "id": "2131664361957842949",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 266,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "2131655851597267182",
+          "type": "retweeted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "RT @miantiao_me: 我使用 GPT 6.3 Astra 基于 https://t.co/xVlDbml0PU 给 Bark 做了一个桌面客户端，可以 macOS 和 Windows 使用。 \n\n使用的是 https://t.co/xVlDbml0PU  的 Inb…",
+      "url": "https://x.com/taresky/status/2131664361957842949"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2131645884878438869",
+      "created_at": "2026-12-12T07:02:37.000Z",
+      "edit_history_tweet_ids": [
+        "2131645884878438869"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 3,
+            "start": 0,
+            "tag": "AI"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "x.com/riverleaf88/st…",
+            "end": 136,
+            "expanded_url": "https://twitter.com/riverleaf88/status/2131367611720139026",
+            "start": 113,
+            "url": "https://t.co/wMv26v5WbT"
+          }
+        ]
+      },
+      "id": "2131645884878438869",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 16,
+        "impression_count": 9982,
+        "like_count": 45,
+        "quote_count": 1,
+        "reply_count": 6,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2131367611720139026",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "#AI \n\n直接关联的，大概只有十几万美金吧。\n\n间接关联的，应该至少省了大几十万美金。帮我踩坑或者快速验证（证明我是错的），而不是雇佣几个顶级工程师才能证明。\n\n这些都只是经济角度，如果是时间角度，可以说节约了几个月寿命。 https://t.co/wMv26v5WbT",
+      "url": "https://x.com/taresky/status/2131645884878438869"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2131629847181135992",
+      "created_at": "2026-12-12T06:59:33.000Z",
+      "edit_history_tweet_ids": [
+        "2131645111838859692"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "27817880",
+            "start": 0,
+            "username": "MapleShadow"
+          }
+        ]
+      },
+      "id": "2131645111838859692",
+      "in_reply_to_user_id": "27817880",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 710,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2131642630023115154",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@MapleShadow 我记得谷歌应该是允许同一个人拥有多个账号的。",
+      "url": "https://x.com/taresky/status/2131645111838859692"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2131628840887926784",
+          "3_2131629435036295168"
+        ]
+      },
+      "author_id": "368245720",
+      "conversation_id": "2131629847181135992",
+      "created_at": "2026-12-12T05:58:53.000Z",
+      "edit_history_tweet_ids": [
+        "2131629847181135992"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 3,
+            "start": 0,
+            "tag": "AI"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/SLS93xGc8S",
+            "end": 130,
+            "expanded_url": "https://x.com/taresky/status/2131629847181135992/photo/1",
+            "media_key": "3_2131628840887926784",
+            "start": 107,
+            "url": "https://t.co/SLS93xGc8S"
+          },
+          {
+            "display_url": "pic.x.com/SLS93xGc8S",
+            "end": 130,
+            "expanded_url": "https://x.com/taresky/status/2131629847181135992/photo/2",
+            "media_key": "3_2131629435036295168",
+            "start": 107,
+            "url": "https://t.co/SLS93xGc8S"
+          },
+          {
+            "display_url": "x.com/missuo/status/…",
+            "end": 154,
+            "expanded_url": "https://twitter.com/missuo/status/2130928032210886917",
+            "start": 131,
+            "url": "https://t.co/vv4pTcu0sJ"
+          }
+        ]
+      },
+      "id": "2131629847181135992",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 82,
+        "impression_count": 11319,
+        "like_count": 52,
+        "quote_count": 0,
+        "reply_count": 6,
+        "retweet_count": 2
+      },
+      "referenced_tweets": [
+        {
+          "id": "2130928032210886917",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "#AI \n\n切换非常丝滑。\n\n而且是完全无缝的，上一个账号的会话记录、Swarm 消息板和 Live Board 都保存在本地。\n\n甚至 agy cli 自己也推荐用 agyx 来切号，而不是 /logout 😆 https://t.co/SLS93xGc8S https://t.co/vv4pTcu0sJ",
+      "url": "https://x.com/taresky/status/2131629847181135992"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "author_id": "368245720",
+        "conversation_id": "2131724400596865311",
+        "created_at": "2026-12-12T12:16:53.000Z",
+        "edit_history_tweet_ids": [
+          "2131724970065797410"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "282522910",
+              "start": 0,
+              "username": "passluo"
+            }
+          ]
+        },
+        "id": "2131724970065797410",
+        "in_reply_to_user_id": "282522910",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 364,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131724400596865311",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@passluo 耍起"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2131724381462380544"
+          ]
+        },
+        "author_id": "282522910",
+        "conversation_id": "2131724400596865311",
+        "created_at": "2026-12-12T12:14:37.000Z",
+        "edit_history_tweet_ids": [
+          "2131724400596865311"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/nJBYjI1tkY",
+              "end": 46,
+              "expanded_url": "https://x.com/passluo/status/2131724400596865311/photo/1",
+              "media_key": "3_2131724381462380544",
+              "start": 23,
+              "url": "https://t.co/nJBYjI1tkY"
+            }
+          ]
+        },
+        "id": "2131724400596865311",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 3699,
+          "like_count": 33,
+          "quote_count": 0,
+          "reply_count": 10,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "笑死我了，成都人精神状况 be like 😂 https://t.co/nJBYjI1tkY"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "2131723333226189241",
+        "created_at": "2026-12-12T12:10:22.000Z",
+        "edit_history_tweet_ids": [
+          "2131723333226189241"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/bitfish/status…",
+              "end": 30,
+              "expanded_url": "https://twitter.com/bitfish/status/2131722551672062046",
+              "start": 7,
+              "url": "https://t.co/zMW9ihpvDR"
+            }
+          ]
+        },
+        "id": "2131723333226189241",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 7719,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131722551672062046",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "太神了神鱼。 https://t.co/zMW9ihpvDR"
+      },
+      {
+        "author_id": "843686211264823298",
+        "conversation_id": "2131722551672062046",
+        "created_at": "2026-12-12T12:07:16.000Z",
+        "edit_history_tweet_ids": [
+          "2131722551672062046"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/i/status/21317…",
+              "end": 129,
+              "expanded_url": "https://twitter.com/i/status/2131721228360851693",
+              "start": 106,
+              "url": "https://t.co/uIpoib9Dht"
+            }
+          ]
+        },
+        "id": "2131722551672062046",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 263,
+          "impression_count": 514580,
+          "like_count": 793,
+          "quote_count": 79,
+          "reply_count": 213,
+          "retweet_count": 111
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131721228360851693",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "今天下午真的吓死我了……我的 Agent 直接在链上抢救了 3700 万美金回来！\n\n我刷新一看，热钱包里躺着快 4000 万，吓我一大跳。\n\n最离谱的是它比我还淡定，转头提醒我一句：“你赶紧转冷钱包里去吧。” https://t.co/uIpoib9Dht"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "2131721344958316652",
+        "created_at": "2026-12-12T12:02:28.000Z",
+        "edit_history_tweet_ids": [
+          "2131721344958316652"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 4,
+              "start": 0,
+              "tag": "iOS"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/Lakr233/status…",
+              "end": 54,
+              "expanded_url": "https://twitter.com/Lakr233/status/2130368244049731853",
+              "start": 31,
+              "url": "https://t.co/07lOPxb2bx"
+            }
+          ]
+        },
+        "id": "2131721344958316652",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 14,
+          "impression_count": 6812,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130368244049731853",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "#iOS \n\n测了一下，还真是这样，各处细节都更顺滑了... https://t.co/07lOPxb2bx"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2130368236642562048"
+          ]
+        },
+        "author_id": "741127492614950913",
+        "conversation_id": "2130368244049731853",
+        "created_at": "2026-12-08T18:25:44.000Z",
+        "edit_history_tweet_ids": [
+          "2130368244049731853"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/v9ginsU5mf",
+              "end": 164,
+              "expanded_url": "https://x.com/Lakr233/status/2130368244049731853/photo/1",
+              "media_key": "3_2130368236642562048",
+              "start": 141,
+              "url": "https://t.co/v9ginsU5mf"
+            }
+          ]
+        },
+        "id": "2130368244049731853",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 183,
+          "impression_count": 52874,
+          "like_count": 310,
+          "quote_count": 6,
+          "reply_count": 29,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "上周花了 4 个号 2 个 reset 让 Opus 5.5 和 Neon 把 AirBuild 从 100% SwiftUI 换成了 100% UIKit/AppKit 主程序 性能好多了 各种疑难杂症也都治好了 心情舒畅多了…\n\n你看 现在 SwiftUI 还有什么优势呢.. https://t.co/v9ginsU5mf"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "2131680187331076384",
+        "created_at": "2026-12-12T10:38:20.000Z",
+        "edit_history_tweet_ids": [
+          "2131700171855777871"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "879596730563477509",
+              "start": 0,
+              "username": "BitDanceUp"
+            },
+            {
+              "end": 24,
+              "id": "1775547255585673216",
+              "start": 12,
+              "username": "LumaoDoggie"
+            }
+          ]
+        },
+        "id": "2131700171855777871",
+        "in_reply_to_user_id": "879596730563477509",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 524,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131699487613780271",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BitDanceUp @LumaoDoggie 得知机会还在，我就放心多了"
+      },
+      {
+        "author_id": "879596730563477509",
+        "conversation_id": "2131680187331076384",
+        "created_at": "2026-12-12T10:35:37.000Z",
+        "edit_history_tweet_ids": [
+          "2131699487613780271"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1775547255585673216",
+              "start": 0,
+              "username": "LumaoDoggie"
+            }
+          ]
+        },
+        "id": "2131699487613780271",
+        "in_reply_to_user_id": "1775547255585673216",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1476,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131699007181517129",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LumaoDoggie 那可太担心了，得知机会还在，我就放心多了"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "2131645884878438869",
+        "created_at": "2026-12-12T10:38:02.000Z",
+        "edit_history_tweet_ids": [
+          "2131700095292973487"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "12643262",
+              "start": 0,
+              "username": "choicky"
+            }
+          ]
+        },
+        "id": "2131700095292973487",
+        "in_reply_to_user_id": "12643262",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 373,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131653169386336408",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@choicky 你老号被封了吗？"
+      },
+      {
+        "author_id": "12643262",
+        "conversation_id": "2131645884878438869",
+        "created_at": "2026-12-12T07:31:34.000Z",
+        "edit_history_tweet_ids": [
+          "2131653169386336408"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "2131653169386336408",
+        "in_reply_to_user_id": "368245720",
+        "lang": "ja",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 670,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131645884878438869",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@taresky 仰慕大佬。"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "2131664361957842949",
+        "created_at": "2026-12-12T08:16:02.000Z",
+        "edit_history_tweet_ids": [
+          "2131664361957842949"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "126880447",
+              "start": 3,
+              "username": "miantiao_me"
+            }
+          ],
+          "urls": [
+            {
+              "description": "Use ready-made tools or build native desktop mini-apps with AI for your menu bar, notch, widgets, or windows. macOS, Windows, and experimental Linux support.",
+              "display_url": "Metrix.Bar",
+              "end": 61,
+              "expanded_url": "https://Metrix.Bar",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2130129748236132352/itDPz0W9?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2130129748236132352/itDPz0W9?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 38,
+              "status": 200,
+              "title": "Build native desktop mini-apps with AI · Metrix.Bar",
+              "unwound_url": "https://Metrix.Bar",
+              "url": "https://t.co/xVlDbml0PU"
+            },
+            {
+              "description": "Use ready-made tools or build native desktop mini-apps with AI for your menu bar, notch, widgets, or windows. macOS, Windows, and experimental Linux support.",
+              "display_url": "Metrix.Bar",
+              "end": 132,
+              "expanded_url": "https://Metrix.Bar",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2130129748236132352/itDPz0W9?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2130129748236132352/itDPz0W9?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 109,
+              "status": 200,
+              "title": "Build native desktop mini-apps with AI · Metrix.Bar",
+              "unwound_url": "https://Metrix.Bar",
+              "url": "https://t.co/xVlDbml0PU"
+            }
+          ]
+        },
+        "id": "2131664361957842949",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 266,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131655851597267182",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @miantiao_me: 我使用 GPT 6.3 Astra 基于 https://t.co/xVlDbml0PU 给 Bark 做了一个桌面客户端，可以 macOS 和 Windows 使用。 \n\n使用的是 https://t.co/xVlDbml0PU  的 Inb…"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2131655849265221632",
+            "3_2131655849265295360"
+          ]
+        },
+        "author_id": "126880447",
+        "conversation_id": "2131655851597267182",
+        "created_at": "2026-12-12T07:42:13.000Z",
+        "edit_history_tweet_ids": [
+          "2131655851597267182"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "Use ready-made tools or build native desktop mini-apps with AI for your menu bar, notch, widgets, or windows. macOS, Windows, and experimental Linux support.",
+              "display_url": "Metrix.Bar",
+              "end": 44,
+              "expanded_url": "https://Metrix.Bar",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2130129748236132352/itDPz0W9?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2130129748236132352/itDPz0W9?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 21,
+              "status": 200,
+              "title": "Build native desktop mini-apps with AI · Metrix.Bar",
+              "unwound_url": "https://Metrix.Bar",
+              "url": "https://t.co/xVlDbml0PU"
+            },
+            {
+              "description": "Use ready-made tools or build native desktop mini-apps with AI for your menu bar, notch, widgets, or windows. macOS, Windows, and experimental Linux support.",
+              "display_url": "Metrix.Bar",
+              "end": 115,
+              "expanded_url": "https://Metrix.Bar",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2130129748236132352/itDPz0W9?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2130129748236132352/itDPz0W9?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 92,
+              "status": 200,
+              "title": "Build native desktop mini-apps with AI · Metrix.Bar",
+              "unwound_url": "https://Metrix.Bar",
+              "url": "https://t.co/xVlDbml0PU"
+            },
+            {
+              "display_url": "pic.x.com/lMNWh4OD5b",
+              "end": 230,
+              "expanded_url": "https://x.com/miantiao_me/status/2131655851597267182/photo/1",
+              "media_key": "3_2131655849265221632",
+              "start": 207,
+              "url": "https://t.co/lMNWh4OD5b"
+            },
+            {
+              "display_url": "pic.x.com/lMNWh4OD5b",
+              "end": 230,
+              "expanded_url": "https://x.com/miantiao_me/status/2131655851597267182/photo/2",
+              "media_key": "3_2131655849265295360",
+              "start": 207,
+              "url": "https://t.co/lMNWh4OD5b"
+            }
+          ]
+        },
+        "id": "2131655851597267182",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 3062,
+          "like_count": 12,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "我使用 GPT 6.3 Astra 基于 https://t.co/xVlDbml0PU 给 Bark 做了一个桌面客户端，可以 macOS 和 Windows 使用。 \n\n使用的是 https://t.co/xVlDbml0PU  的 Inbox Webhook 功能，适配 Bark 的服务端接口协议，可以不走 Bark 自己的服务器，独立运行。\n\nGPT 6.3 Astra 的设计能力这次真不错，我很喜欢 https://t.co/lMNWh4OD5b"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "2131645884878438869",
+        "created_at": "2026-12-12T07:02:37.000Z",
+        "edit_history_tweet_ids": [
+          "2131645884878438869"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 3,
+              "start": 0,
+              "tag": "AI"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/riverleaf88/st…",
+              "end": 136,
+              "expanded_url": "https://twitter.com/riverleaf88/status/2131367611720139026",
+              "start": 113,
+              "url": "https://t.co/wMv26v5WbT"
+            }
+          ]
+        },
+        "id": "2131645884878438869",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 16,
+          "impression_count": 9982,
+          "like_count": 45,
+          "quote_count": 1,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131367611720139026",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "#AI \n\n直接关联的，大概只有十几万美金吧。\n\n间接关联的，应该至少省了大几十万美金。帮我踩坑或者快速验证（证明我是错的），而不是雇佣几个顶级工程师才能证明。\n\n这些都只是经济角度，如果是时间角度，可以说节约了几个月寿命。 https://t.co/wMv26v5WbT"
+      },
+      {
+        "author_id": "20484009",
+        "conversation_id": "2131367611720139026",
+        "created_at": "2026-12-11T12:36:52.000Z",
+        "edit_history_tweet_ids": [
+          "2131367611720139026"
+        ],
+        "id": "2131367611720139026",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 19173,
+          "like_count": 7,
+          "quote_count": 4,
+          "reply_count": 10,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "2026年最后一个月了，快讲讲你今年用AI赚到了多少钱？"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "2131629847181135992",
+        "created_at": "2026-12-12T06:59:33.000Z",
+        "edit_history_tweet_ids": [
+          "2131645111838859692"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "27817880",
+              "start": 0,
+              "username": "MapleShadow"
+            }
+          ]
+        },
+        "id": "2131645111838859692",
+        "in_reply_to_user_id": "27817880",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 710,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131642630023115154",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MapleShadow 我记得谷歌应该是允许同一个人拥有多个账号的。"
+      },
+      {
+        "author_id": "27817880",
+        "conversation_id": "2131629847181135992",
+        "created_at": "2026-12-12T06:49:41.000Z",
+        "edit_history_tweet_ids": [
+          "2131642630023115154"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "2131642630023115154",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 846,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131629847181135992",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@taresky 就怕被封号"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2131628840887926784",
+            "3_2131629435036295168"
+          ]
+        },
+        "author_id": "368245720",
+        "conversation_id": "2131629847181135992",
+        "created_at": "2026-12-12T05:58:53.000Z",
+        "edit_history_tweet_ids": [
+          "2131629847181135992"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 3,
+              "start": 0,
+              "tag": "AI"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/SLS93xGc8S",
+              "end": 130,
+              "expanded_url": "https://x.com/taresky/status/2131629847181135992/photo/1",
+              "media_key": "3_2131628840887926784",
+              "start": 107,
+              "url": "https://t.co/SLS93xGc8S"
+            },
+            {
+              "display_url": "pic.x.com/SLS93xGc8S",
+              "end": 130,
+              "expanded_url": "https://x.com/taresky/status/2131629847181135992/photo/2",
+              "media_key": "3_2131629435036295168",
+              "start": 107,
+              "url": "https://t.co/SLS93xGc8S"
+            },
+            {
+              "display_url": "x.com/missuo/status/…",
+              "end": 154,
+              "expanded_url": "https://twitter.com/missuo/status/2130928032210886917",
+              "start": 131,
+              "url": "https://t.co/vv4pTcu0sJ"
+            }
+          ]
+        },
+        "id": "2131629847181135992",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 82,
+          "impression_count": 11319,
+          "like_count": 52,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130928032210886917",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "#AI \n\n切换非常丝滑。\n\n而且是完全无缝的，上一个账号的会话记录、Swarm 消息板和 Live Board 都保存在本地。\n\n甚至 agy cli 自己也推荐用 agyx 来切号，而不是 /logout 😆 https://t.co/SLS93xGc8S https://t.co/vv4pTcu0sJ"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2130928016666816512"
+          ]
+        },
+        "author_id": "1206800829950259202",
+        "conversation_id": "2130928032210886917",
+        "created_at": "2026-12-10T07:30:08.000Z",
+        "edit_history_tweet_ids": [
+          "2130928032210886917"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3sGiXPanqH",
+              "end": 304,
+              "expanded_url": "https://x.com/missuo/status/2130928032210886917/photo/1",
+              "media_key": "3_2130928016666816512",
+              "start": 281,
+              "url": "https://t.co/3sGiXPanqH"
+            }
+          ]
+        },
+        "id": "2130928032210886917",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "github.com/missuo/agyx",
+                "end": 313,
+                "expanded_url": "http://github.com/missuo/agyx",
+                "start": 290,
+                "url": "https://t.co/jrY7nPRMXr"
+              }
+            ]
+          },
+          "text": "One Google account's agy (Antigravity CLI) quota not enough? Agyx keeps several and switches between them:\n\n- every account's Gemini/Claude quota in the menu bar\n- one-click switching\n- tell agy \"switch account\": it restarts on the same conversation, or asks which one if you have several\n\nhttps://t.co/jrY7nPRMXr"
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 83,
+          "impression_count": 19572,
+          "like_count": 47,
+          "quote_count": 2,
+          "reply_count": 4,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "One Google account's agy (Antigravity CLI) quota not enough? Agyx keeps several and switches between them:\n\n- every account's Gemini/Claude quota in the menu bar\n- one-click switching\n- tell agy \"switch account\": it restarts on the same conversation, or asks which one if you have https://t.co/3sGiXPanqH"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2011-09-05T09:55:55.000Z",
+        "description": "💰 套利 1~100x | 2021~2025.6\n\n📨 频道 https://t.co/lfDM0SWzw7\n\n🔗 推荐 https://t.co/wd52lPtl1T\n\n🌽 出售 https://t.co/OGndi1dRKb",
+        "id": "368245720",
+        "name": "𝘁𝗮𝗿𝗲𝘀𝗸𝘆",
+        "public_metrics": {
+          "followers_count": 55314,
+          "following_count": 392,
+          "like_count": 33531,
+          "listed_count": 883,
+          "media_count": 3193,
+          "tweet_count": 34130
+        },
+        "username": "taresky",
+        "verified": false
+      },
+      {
+        "created_at": "2011-04-15T11:10:43.000Z",
+        "description": "在所有文化中，对地狱的描述都是重复",
+        "id": "282522910",
+        "name": "𝙋𝙖𝙨𝙨𝙡𝙪𝙤 𝘼𝙄",
+        "public_metrics": {
+          "followers_count": 58244,
+          "following_count": 1595,
+          "like_count": 53877,
+          "listed_count": 349,
+          "media_count": 2938,
+          "tweet_count": 36776
+        },
+        "username": "passluo",
+        "verified": false
+      },
+      {
+        "created_at": "2017-06-27T07:06:17.000Z",
+        "description": "Trader｜MEV Hunter｜Arbitrageur \n加密套利，努力成为科学家，在链上自动捡钱。\n美股交易，试图把套利的成功经验应用到美股。\n没有群。",
+        "id": "879596730563477509",
+        "location": "California, USA",
+        "name": "ArBitCry",
+        "public_metrics": {
+          "followers_count": 8319,
+          "following_count": 417,
+          "like_count": 1558,
+          "listed_count": 226,
+          "media_count": 297,
+          "tweet_count": 2666
+        },
+        "username": "BitDanceUp",
+        "verified": false
+      },
+      {
+        "created_at": "2008-01-24T15:41:59.000Z",
+        "description": "大家好，我回来了。求 fo。\n如发现本账号发表的内容不恰当，请各位DM我",
+        "id": "12643262",
+        "name": "Choicky",
+        "public_metrics": {
+          "followers_count": 470,
+          "following_count": 3680,
+          "like_count": 18472,
+          "listed_count": 110,
+          "media_count": 2053,
+          "tweet_count": 52810
+        },
+        "username": "choicky",
+        "verified": false
+      },
+      {
+        "created_at": "2009-03-31T04:59:50.000Z",
+        "description": "👨🏻‍💻一个苹果开发者 🎙️@fyfyFM 枫言枫语主播 ☕️Just in 迈理 📱Just Focus for Mac/iOS 📻中文播客榜 https://t.co/rRusBB2mSi 📰NewsBot AI科技日报 https://t.co/DnJcA8O5hA",
+        "id": "27817880",
+        "location": "Guangzhou 广州",
+        "name": "枫影 Justin Yan",
+        "public_metrics": {
+          "followers_count": 16246,
+          "following_count": 917,
+          "like_count": 14354,
+          "listed_count": 215,
+          "media_count": 3426,
+          "tweet_count": 63840
+        },
+        "username": "MapleShadow",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2131724970065797410",
+    "next_token": "b26v89c19zqg8o3juzrvjc9gzcly96g8w7bi5v97v8ad9",
+    "oldest_id": "2131629847181135992",
+    "result_count": 9
+  },
+  "errors": []
+}

@@ -1,7 +1,98 @@
 # @taresky chronological index
 
-33367 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
+33458 captured posts, newest first by `created_at_utc`. Full text lives in `archives/<year>.md`.
 
+- `2133871810479596025` | 2026-12-18 18:27:39 GMT+8 | reply | https://x.com/taresky/status/2133871810479596025 | @Jason_Young1231 光靠动嘴
+- `2133871732591341787` | 2026-12-18 18:27:21 GMT+8 | reply | https://x.com/taresky/status/2133871732591341787 | @missuo 那是额外的😆
+- `2133861668040159247` | 2026-12-18 17:47:21 GMT+8 | quote | https://x.com/taresky/status/2133861668040159247 | #AI 我已经两小时没碰鼠标键盘了，有点牛逼啊 https://t.co/YjyPInOnBR
+- `2133844552570359916` | 2026-12-18 16:39:20 GMT+8 | quote | https://x.com/taresky/status/2133844552570359916 | 感觉商业模式是走通的，扩大影响力提纯粉丝，总能找到几个傻有钱的，梭哈赚管理费。赌赢了还能赚分润。 https://t.co/ZRg8Jf2npK
+- `2133843802033197170` | 2026-12-18 16:36:21 GMT+8 | original | https://x.com/taresky/status/2133843802033197170 | 网红基金经理的实际投资水平如图 ⬇️ https://t.co/dQIhOYAlhk
+- `2133822786602926587` | 2026-12-18 15:12:51 GMT+8 | original | https://x.com/taresky/status/2133822786602926587 | #AI ChatGPT 这个 Skydive 的速度真是有点牛逼了。
+- `2133795603511681115` | 2026-12-18 13:24:50 GMT+8 | original | https://x.com/taresky/status/2133795603511681115 | 呦， X 适配 iPhone Duo 了。 https://t.co/U10zoUX6yB
+- `2133794408327959025` | 2026-12-18 13:20:05 GMT+8 | original | https://x.com/taresky/status/2133794408327959025 | 一些薅羊毛手法 😬 https://t.co/fUgGP7XBqb
+- `2133724548961067196` | 2026-12-18 08:42:29 GMT+8 | reply | https://x.com/taresky/status/2133724548961067196 | @sofish 很好用，常开着，把任务丢给它就不用管了。
+- `2133588773695095057` | 2026-12-17 23:42:58 GMT+8 | reply | https://x.com/taresky/status/2133588773695095057 | @passluo 可以送我吗
+- `2133456419357941880` | 2026-12-17 14:57:02 GMT+8 | reply | https://x.com/taresky/status/2133456419357941880 | @daidaibtc 我用人民币挣不到钱，所以肯定是应急够用就行了
+- `2133451192663740642` | 2026-12-17 14:36:16 GMT+8 | reply | https://x.com/taresky/status/2133451192663740642 | 年化 5~6 也没渠道的话就买美债呗。不会做推荐的，承担不起这个因果…
+- `2133403356915962060` | 2026-12-17 11:26:11 GMT+8 | quote | https://x.com/taresky/status/2133403356915962060 | 只有一个赛道啊。有一门开天辟地就存在的学科：如何更好地奴役其他人类。  现在这门学科叫政治。  还是那句话，人类社会是排位制，而非分数制。哪怕硅基觉醒，生活质量更好的也是碳奸，而非碳奴。 https://t.co/HAh9vNOCzI
+- `2133402645042004240` | 2026-12-17 11:23:21 GMT+8 | reply | https://x.com/taresky/status/2133402645042004240 | @ecrivaine_k @otterpal24 因为普通游泳教练的金钱价值太低，AI 成本太高而无法威胁。  换做是“顶级游泳运动员的游泳教练”，他就有危机感了，并且大概率已经高强度使用 AI。
+- `2133365755014225953` | 2026-12-17 08:56:46 GMT+8 | reply | https://x.com/taresky/status/2133365755014225953 | @AndyJYGood68 是的
+- `2133357144707838318` | 2026-12-17 08:22:33 GMT+8 | original | https://x.com/taresky/status/2133357144707838318 | #投资   此时我 90% 以上的资产是美元现金，放在年化 5%~6% 的活期理财。剩下是应急储备的人民币现金。  看人民币涨这么多，让 AI 帮我算算，是不是换美元亏麻了。结果并不是吧。  抛开运气的影响，如果你从不同时间点，选择人民币买国债，或者美元买美债，到今天的收益差异。  其中 3/4 的时间下手去换，还是赚
+- `2133178162028900778` | 2026-12-16 20:31:21 GMT+8 | reply | https://x.com/taresky/status/2133178162028900778 | @1ittlecup 中正评测
+- `2133094535664427194` | 2026-12-16 14:59:02 GMT+8 | reply | https://x.com/taresky/status/2133094535664427194 | @mev15_eth 就那么点第三方模型的额度，随便了。
+- `2133066390873817512` | 2026-12-16 13:07:12 GMT+8 | reply | https://x.com/taresky/status/2133066390873817512 | @missuo 感受如何
+- `2133038318678114460` | 2026-12-16 11:15:39 GMT+8 | reply | https://x.com/taresky/status/2133038318678114460 | @riverleaf88 厉害啊
+- `2133020024688574566` | 2026-12-16 10:02:58 GMT+8 | quote | https://x.com/taresky/status/2133020024688574566 | 有时候觉得 gas war 就是最公平的规则了。 https://t.co/gR402RSiUH
+- `2132996091834667249` | 2026-12-16 08:27:52 GMT+8 | reply | https://x.com/taresky/status/2132996091834667249 | @mattecho233 现在差很多了啊
+- `2132884104148627596` | 2026-12-16 01:02:52 GMT+8 | reply | https://x.com/taresky/status/2132884104148627596 | @keyahayek 你这种需求，赌狗没跟他们提过。
+- `2132878885746548813` | 2026-12-16 00:42:07 GMT+8 | quote | https://x.com/taresky/status/2132878885746548813 | 之前我以为发姐最多 10% 的资产在股市，这么说可能不止？赌的有点大呀… https://t.co/uO3dvrEdRC
+- `2132865868329787887` | 2026-12-15 23:50:24 GMT+8 | reply | https://x.com/taresky/status/2132865868329787887 | @geekdada 能做的有效抵抗就是避税。
+- `2132791890642973022` | 2026-12-15 18:56:26 GMT+8 | original | https://x.com/taresky/status/2132791890642973022 | 这个项目好！  通过 MITM 重定向国行 Siri 的请求，接入自定义大模型。  https://t.co/KEh09OBEMJ
+- `2132716902489460913` | 2026-12-15 13:58:28 GMT+8 | reply | https://x.com/taresky/status/2132716902489460913 | @kevinzhow 除了中国，其他大部分国家都无障碍吧
+- `2132683018540331179` | 2026-12-15 11:43:49 GMT+8 | original | https://x.com/taresky/status/2132683018540331179 | 大厂大头兵，年入40万，想攒钱到 40 岁攒够 500 万退休。  相亲想要鞠婧祎那一挂的美女，还要提供大量情绪价值，并且通过金钱掌控对方（？？？）  😁 杰哥相亲和勇哥餐饮，都是吃饭时候看的好内容。 https://t.co/bQqDhgMwpS
+- `2132622018503962996` | 2026-12-15 07:41:26 GMT+8 | reply | https://x.com/taresky/status/2132622018503962996 | @brucexu_eth 其实自己挣就好了…
+- `2132618500015554881` | 2026-12-15 07:27:27 GMT+8 | quote | https://x.com/taresky/status/2132618500015554881 | 非常赞同。  你不需要成为创作者。  AI 可以帮你提升生产力，而不是创造能力。  往往 AI 帮你提升生产力的时候，你就离创作者越来越远了。因为你只想偷偷摸摸地提升生产力，不会拿大喇叭说自己创作了啥。  我读到原推也觉得他在居高临下地 diss。后面点开头像，他补充了，说的是自己。  建议下次可以准确地使用代词。  
+- `2132369056930136203` | 2026-12-14 14:56:15 GMT+8 | quote | https://x.com/taresky/status/2132369056930136203 | 没那么复杂，也不需要区分，本质上没有区别。  只需要统计结果就可以了，这世界只看结果。  而且样本越多，结论越明确。这就是为什么大家都说要 Fail fast，Fail early。 https://t.co/eDdWkH9pK5
+- `2132367156113477694` | 2026-12-14 14:48:42 GMT+8 | quote | https://x.com/taresky/status/2132367156113477694 | 确实 https://t.co/J6qxeD8ri0
+- `2132337944791032307` | 2026-12-14 12:52:37 GMT+8 | original | https://x.com/taresky/status/2132337944791032307 | 自己人生的题都解不明白，怎么就那么就想解全人类的题呢？  修身齐家治国平天下，不是叫你月薪几千的时候去思考 AI 对全人类的利弊。
+- `2132152129888592371` | 2026-12-14 00:34:15 GMT+8 | quote | https://x.com/taresky/status/2132152129888592371 | 这篇文章勾起了我一些回忆。  大概是 2015 年。我和同届的一些老乡初到上海，住在偏远郊区的公寓。  其中有一个非常优秀的老乡，各种意义上，从小到大，无限光环。  聊起希拉里和川普的竞选。当时斯诺登事件已经曝光。我说希拉里是伪君子，川普是真小人，伪君子比真小人坏多了。  她是希拉里的粉丝，强烈不同意我的说法。  到今
+- `2132132348456321150` | 2026-12-13 23:15:39 GMT+8 | reply | https://x.com/taresky/status/2132132348456321150 | @lyricwai 反正用小号做测试呗。
+- `2131958743898415190` | 2026-12-13 11:45:49 GMT+8 | reply | https://x.com/taresky/status/2131958743898415190 | @perryyeh 为啥便宜，不都是原价 100 刀吗
+- `2131724970065797410` | 2026-12-12 20:16:53 GMT+8 | reply | https://x.com/taresky/status/2131724970065797410 | @passluo 耍起
+- `2131723333226189241` | 2026-12-12 20:10:22 GMT+8 | quote | https://x.com/taresky/status/2131723333226189241 | 太神了神鱼。 https://t.co/zMW9ihpvDR
+- `2131721344958316652` | 2026-12-12 20:02:28 GMT+8 | quote | https://x.com/taresky/status/2131721344958316652 | #iOS   测了一下，还真是这样，各处细节都更顺滑了... https://t.co/07lOPxb2bx
+- `2131700171855777871` | 2026-12-12 18:38:20 GMT+8 | reply | https://x.com/taresky/status/2131700171855777871 | @BitDanceUp @LumaoDoggie 得知机会还在，我就放心多了
+- `2131700095292973487` | 2026-12-12 18:38:02 GMT+8 | reply | https://x.com/taresky/status/2131700095292973487 | @choicky 你老号被封了吗？
+- `2131664361957842949` | 2026-12-12 16:16:02 GMT+8 | repost | https://x.com/taresky/status/2131664361957842949 | RT @miantiao_me: 我使用 GPT 6.3 Astra 基于 https://t.co/xVlDbml0PU 给 Bark 做了一个桌面客户端，可以 macOS 和 Windows 使用。   使用的是 https://t.co/xVlDbml0PU  的 Inb…
+- `2131645884878438869` | 2026-12-12 15:02:37 GMT+8 | quote | https://x.com/taresky/status/2131645884878438869 | #AI   直接关联的，大概只有十几万美金吧。  间接关联的，应该至少省了大几十万美金。帮我踩坑或者快速验证（证明我是错的），而不是雇佣几个顶级工程师才能证明。  这些都只是经济角度，如果是时间角度，可以说节约了几个月寿命。 https://t.co/wMv26v5WbT
+- `2131645111838859692` | 2026-12-12 14:59:33 GMT+8 | reply | https://x.com/taresky/status/2131645111838859692 | @MapleShadow 我记得谷歌应该是允许同一个人拥有多个账号的。
+- `2131629847181135992` | 2026-12-12 13:58:53 GMT+8 | quote | https://x.com/taresky/status/2131629847181135992 | #AI   切换非常丝滑。  而且是完全无缝的，上一个账号的会话记录、Swarm 消息板和 Live Board 都保存在本地。  甚至 agy cli 自己也推荐用 agyx 来切号，而不是 /logout 😆 https://t.co/SLS93xGc8S https://t.co/vv4pTcu0sJ
+- `2131407702593253536` | 2026-12-11 23:16:10 GMT+8 | reply | https://x.com/taresky/status/2131407702593253536 | @RealAkemiHomura 用的 U 卡 Apple Pay。
+- `2131365483958112377` | 2026-12-11 20:28:24 GMT+8 | quote | https://x.com/taresky/status/2131365483958112377 | #AI   我的 REX + agy cli + claude cli 用法：  /swarm 进入持续迭代模式：我作为 PM 会不断向你补充新需求和 Bug 反馈，你作为 Tech Lead 负责接单、排优先级和调度，不要打断正在执行中的 worker。 规则： 1. 复杂需求通过 Rex 让 Claude 介入讨论
+- `2131346789991383465` | 2026-12-11 19:14:07 GMT+8 | quote | https://x.com/taresky/status/2131346789991383465 | 哈哈哈哈哈哈哈哈 #创业者私信现状 https://t.co/7g3I5NAtys
+- `2131338544136507804` | 2026-12-11 18:41:21 GMT+8 | reply | https://x.com/taresky/status/2131338544136507804 | @shengxj1 这个真的不错，解决了污染问题。
+- `2131333845530431599` | 2026-12-11 18:22:41 GMT+8 | original | https://x.com/taresky/status/2131333845530431599 | #Apple   Gift Card 很多人付款被风控吗？  我测了一下很好买啊 🤔 谁知道啥情况？ https://t.co/gmRkO5tbJA
+- `2131277939455209719` | 2026-12-11 14:40:32 GMT+8 | reply | https://x.com/taresky/status/2131277939455209719 | @kevinzhow 非常好玩
+- `2131203980223225906` | 2026-12-11 09:46:39 GMT+8 | reply | https://x.com/taresky/status/2131203980223225906 | @ecrivaine_k @aezaumi 私信了，看看🙏
+- `2131202141574594736` | 2026-12-11 09:39:21 GMT+8 | reply | https://x.com/taresky/status/2131202141574594736 | @ecrivaine_k @aezaumi 继续精简 following 😆
+- `2131201292404228553` | 2026-12-11 09:35:58 GMT+8 | reply | https://x.com/taresky/status/2131201292404228553 | @aezaumi @ecrivaine_k 哎恶心，我删了减少流量
+- `2131197662049546465` | 2026-12-11 09:21:33 GMT+8 | reply | https://x.com/taresky/status/2131197662049546465 | @gangg2021 好事啊，恭喜啊。
+- `2131196581324193837` | 2026-12-11 09:17:15 GMT+8 | reply | https://x.com/taresky/status/2131196581324193837 | @zaotang18 @ryolu_ 有人的地方就有恶臭。
+- `2131191475367272841` | 2026-12-11 08:56:58 GMT+8 | original | https://x.com/taresky/status/2131191475367272841 | #AI   agy 的 Swarm 非常好用啊，直接让它作为需求和反馈池，有什么任务一股脑丢过去，它自己会统筹安排、分批处理和发版。
+- `2131190661533864119` | 2026-12-11 08:53:43 GMT+8 | reply | https://x.com/taresky/status/2131190661533864119 | @zk7hao 喜欢什么功能都可以自己实现啊。 https://t.co/e273kavFpa
+- `2131189461748986058` | 2026-12-11 08:48:57 GMT+8 | original | https://x.com/taresky/status/2131189461748986058 | 只看正经的 Timeline，不看算法推送。通知页只看 At，信息量明显骤减。 https://t.co/O2lodpSakc
+- `2131169084058583244` | 2026-12-11 07:27:59 GMT+8 | quote | https://x.com/taresky/status/2131169084058583244 | 好像只有德国人享受全球美誉了。 https://t.co/z8I3slMhAb
+- `2131046036668125453` | 2026-12-10 23:19:02 GMT+8 | reply | https://x.com/taresky/status/2131046036668125453 | 感受到为什么说 iCloud 就是一坨屎了。
+- `2130974449977716864` | 2026-12-10 18:34:35 GMT+8 | reply | https://x.com/taresky/status/2130974449977716864 | @kevinzhow 男人故事😁
+- `2130971574107082803` | 2026-12-10 18:23:09 GMT+8 | reply | https://x.com/taresky/status/2130971574107082803 | @GoldenSoil88 外地人的意思，WD。
+- `2130968729404219879` | 2026-12-10 18:11:51 GMT+8 | original | https://x.com/taresky/status/2130968729404219879 | macOS 最近浏览 iCloud 里的文件巨慢巨卡（比如 iCloud 桌面和文稿），你们有遇到类似问题吗？
+- `2130962336647455172` | 2026-12-10 17:46:27 GMT+8 | repost | https://x.com/taresky/status/2130962336647455172 | RT @0xTodd: 尽管我心里早有准备，但今天得知麻枝准去世，依然感到难受。  他企划的《Clannad》堪称改变我一生的二次元作品。  说起来有些矫情，它改变了我对“幸福”这件事的定义。  当然，除了三部曲，AB! 和 SP 也都很不错。  很长时间里，我最大的梦想就是成…
+- `2130938439097086322` | 2026-12-10 16:11:29 GMT+8 | quote | https://x.com/taresky/status/2130938439097086322 | 好耶 https://t.co/vv4pTcu0sJ
+- `2130938175279493215` | 2026-12-10 16:10:26 GMT+8 | quote | https://x.com/taresky/status/2130938175279493215 | #移民   某种程度上，我赞同中国和日本对待穆斯林跟黑人的方式。  所以，我这个做了一辈子硬盘的人，如果遭受到什么本地人歧视，也属正常。正常说的是，我预测可能出现，并且理解这种现状的原因。  理解，不代表接受，我会以暴制暴对待所有对我不友好的个体。  英文里面 personal 这个词很精准，我想一下中文叫私人恩怨比较
+- `2130926309413159201` | 2026-12-10 15:23:17 GMT+8 | reply | https://x.com/taresky/status/2130926309413159201 | @JenniferLi2017 现在主要靠要饭。
+- `2130922150391681284` | 2026-12-10 15:06:45 GMT+8 | quote | https://x.com/taresky/status/2130922150391681284 | 你看看犹太人的好莱坞，会讨论梁杰财的死亡吗？ https://t.co/3ZNNhnHhht
+- `2130889918230724919` | 2026-12-10 12:58:41 GMT+8 | reply | https://x.com/taresky/status/2130889918230724919 | @hongkongdoll @hongkongdoll 这个长尾太长了…
+- `2130876306825084980` | 2026-12-10 12:04:35 GMT+8 | quote | https://x.com/taresky/status/2130876306825084980 | 没有这种受虐倾向哈。 https://t.co/Y4pZhoxY8e
+- `2130869186583003504` | 2026-12-10 11:36:18 GMT+8 | reply | https://x.com/taresky/status/2130869186583003504 | @PermaBondBull 没法推荐，我最后都弃用了。
+- `2130868418199081401` | 2026-12-10 11:33:15 GMT+8 | reply | https://x.com/taresky/status/2130868418199081401 | @G_Z_Y 对我来说是 iOS4 Tweetbot2 这个版本哈哈
+- `2130868301731631148` | 2026-12-10 11:32:47 GMT+8 | quote | https://x.com/taresky/status/2130868301731631148 | #投资   为了避免直接谈论智力差距时产生挫败感，我们还会发明很多分支词汇：比如情商、执行力、勤奋、认知等等。  涨脑子最好的方法是去研究那些聪明人到底做了什么，从看不懂到看到鸿沟般的智力差距，悲叹向前。 https://t.co/nkhCeIL4DW
+- `2130858828275257795` | 2026-12-10 10:55:08 GMT+8 | reply | https://x.com/taresky/status/2130858828275257795 | @jyrnan 是的
+- `2130858781982724213` | 2026-12-10 10:54:57 GMT+8 | reply | https://x.com/taresky/status/2130858781982724213 | @ixiaowenz 哈哈哈，尚未变现
+- `2130856489791418714` | 2026-12-10 10:45:51 GMT+8 | original | https://x.com/taresky/status/2130856489791418714 | #AI  在尝试了主流所有 Harness、模型直接互相协作的产品之后。  我认为 REX（或者Herdr） + 官方 CLI 才是最好的。  轻薄、无损、安全、高效、兼容性最强。
+- `2130842114770813399` | 2026-12-10 09:48:43 GMT+8 | reply | https://x.com/taresky/status/2130842114770813399 | @dingyi @lu_works 让 AI 配好了，我试试 🙏
+- `2130831003631616100` | 2026-12-10 09:04:34 GMT+8 | reply | https://x.com/taresky/status/2130831003631616100 | @dingyi @lu_works 你的几家模型分别干什么，需要额外指定吗。
+- `2130698088784478249` | 2026-12-10 00:16:25 GMT+8 | reply | https://x.com/taresky/status/2130698088784478249 | @hwwaanng 避免版权问题，就自己玩了😆
+- `2130685906424328427` | 2026-12-09 23:28:00 GMT+8 | quote | https://x.com/taresky/status/2130685906424328427 | 自己复刻喜欢的 App，然后加喜欢的功能，好爽  ~\(≥▽≤)/~ https://t.co/BMKLI39BmJ https://t.co/U9lbWoigI9
+- `2130510813169692820` | 2026-12-09 11:52:15 GMT+8 | reply | https://x.com/taresky/status/2130510813169692820 | @web3bithou 是，就是段永平说的 懂
+- `2130510675986559043` | 2026-12-09 11:51:42 GMT+8 | reply | https://x.com/taresky/status/2130510675986559043 | @liuxiao63287062 是靠研究、学习的，不是靠悟的
+- `2130509263118442880` | 2026-12-09 11:46:05 GMT+8 | quote | https://x.com/taresky/status/2130509263118442880 | #投资  我对投资的理解，和这条内容基本完全相反...  1. “最好的投资方式，每个人都已经知道” —— 不是的，大部分人这辈子都没机会知道，终其一生未曾入门。  2. “知行合一，难的是付诸行动。” —— 我认为难的是“知”，而不是“行”。  行，只是最后一步，一定会顺其自然，非常轻松。  如果认为“行”很难，恰是
+- `2130488580187496610` | 2026-12-09 10:23:54 GMT+8 | original | https://x.com/taresky/status/2130488580187496610 | 很多人进币圈之前是搞收费社区的。  来币圈学了几年，撸毛、套利、投资、AI 都学了点，兜兜转转又去搞社区。  这就是不忘初心，方得始终。  我进币圈就是为了造印钞机的，兜兜转转，还是在琢磨怎么造印钞机。  这也是不忘初心 ❤️
+- `2130484079066042759` | 2026-12-09 10:06:01 GMT+8 | quote | https://x.com/taresky/status/2130484079066042759 | https://t.co/NkkcsMymEo https://t.co/cmB9u00umM
+- `2130481781451403289` | 2026-12-09 09:56:53 GMT+8 | original | https://x.com/taresky/status/2130481781451403289 | testflight 挂了？
+- `2130472389427523996` | 2026-12-09 09:19:34 GMT+8 | reply | https://x.com/taresky/status/2130472389427523996 | @Lucius_Chen 我也是这样实现的，还是有点担心封号，多观察观察。
+- `2130448646294630743` | 2026-12-09 07:45:13 GMT+8 | original | https://x.com/taresky/status/2130448646294630743 | #iOS4   如果没有右上角的前置摄像头，iPhone Duo 会是 iPhone 4 的比例，也用不着右侧浪费空间的动作栏。 https://t.co/P4cUQ8CXkJ
+- `2130277187517583731` | 2026-12-08 20:23:54 GMT+8 | original | https://x.com/taresky/status/2130277187517583731 | #银行   年底了，记得顺手把香港银行的钱转去美国哦。
+- `2130265567718428950` | 2026-12-08 19:37:44 GMT+8 | reply | https://x.com/taresky/status/2130265567718428950 | @isunnyyoung Gemini 做的
 - `2130163002301383029` | 2026-12-08 12:50:10 GMT+8 | reply | https://x.com/taresky/status/2130163002301383029 | @riverleaf88 自建节点加速作用如何呢？（虽然都是国外在用，没有连国内设备）
 - `2130153171708465629` | 2026-12-08 12:11:07 GMT+8 | reply | https://x.com/taresky/status/2130153171708465629 | @zk7hao 默认都是多方 review 了，我觉得差异不大。
 - `2130137090528870735` | 2026-12-08 11:07:13 GMT+8 | reply | https://x.com/taresky/status/2130137090528870735 | @yanngxi cli
@@ -18593,7 +18684,7 @@
 - `1555608820767789056` | 2022-08-06 01:36:59 GMT+8 | reply | https://x.com/taresky/status/1555608820767789056 | @copperfieldd111 按200w-300w算吧
 - `1555608566031007750` | 2022-08-06 01:35:58 GMT+8 | reply | https://x.com/taresky/status/1555608566031007750 | @xxlbxxlb 自己的卡
 - `1555593596191260673` | 2022-08-06 00:36:29 GMT+8 | original | https://x.com/taresky/status/1555593596191260673 | 最近一张 3080 还是可以覆盖全家电费。 https://t.co/HHAaCDshoR
-- `1555507805108736000` | 2022-08-05 18:55:35 GMT+8 | repost | https://x.com/taresky/status/1555507805108736000 | RT @qyzooou: @taresky 聚氨酯发泡填缝剂现场打包填充膨胀泡沫胶PU发泡胶包装发泡材料  老哥可以看看这种 应该是类似的呢～ https://t.co/tu5uHvG2vv
+- `1555507805108736000` | 2022-08-05 18:55:35 GMT+8 | repost | https://x.com/taresky/status/1555507805108736000 | RT @qyzooou: @taresky 聚氨酯发泡填缝剂现场打包填充膨胀泡沫胶PU发泡胶包装发泡材料
 - `1555507797206646785` | 2022-08-05 18:55:33 GMT+8 | reply | https://x.com/taresky/status/1555507797206646785 | @qyzooou 感谢！
 - `1555504469353570305` | 2022-08-05 18:42:20 GMT+8 | quote | https://x.com/taresky/status/1555504469353570305 | 求关键词？ https://t.co/xxgwE1c45K
 - `1555497558713470976` | 2022-08-05 18:14:52 GMT+8 | reply | https://x.com/taresky/status/1555497558713470976 | @isJackeroo 如果你起诉的慢了，他说的可能是真的，先起诉吧。

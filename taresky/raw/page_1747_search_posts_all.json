@@ -1,0 +1,823 @@
+{
+  "collected_at_utc": "2026-12-11T23:48:53Z",
+  "collected_at_shanghai": "2026-12-12T07:48:53+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "logs/day15_raw_taresky_p1.json",
+  "request": {
+    "query": "from:taresky",
+    "start_time": "2026-12-11T02:33:00Z",
+    "end_time": "2026-12-11T23:48:00Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": null,
+    "window_label": "day15-inc"
+  },
+  "data": [
+    {
+      "author_id": "368245720",
+      "conversation_id": "2131333845530431599",
+      "created_at": "2026-12-11T15:16:10.000Z",
+      "edit_history_tweet_ids": [
+        "2131407702593253536"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 16,
+            "id": "751359726898688000",
+            "start": 0,
+            "username": "RealAkemiHomura"
+          }
+        ]
+      },
+      "id": "2131407702593253536",
+      "in_reply_to_user_id": "751359726898688000",
+      "lang": "ja",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 171,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2131399926764704050",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@RealAkemiHomura 用的 U 卡 Apple Pay。",
+      "url": "https://x.com/taresky/status/2131407702593253536"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2131365469387108352"
+        ]
+      },
+      "author_id": "368245720",
+      "conversation_id": "2131365483958112377",
+      "created_at": "2026-12-11T12:28:24.000Z",
+      "edit_history_tweet_ids": [
+        "2131365483958112377"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 3,
+            "start": 0,
+            "tag": "AI"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/8GHjxauNtL",
+            "end": 205,
+            "expanded_url": "https://x.com/taresky/status/2131365483958112377/photo/1",
+            "media_key": "3_2131365469387108352",
+            "start": 182,
+            "url": "https://t.co/8GHjxauNtL"
+          },
+          {
+            "display_url": "x.com/taresky/status…",
+            "end": 229,
+            "expanded_url": "https://twitter.com/taresky/status/2130856489791418714",
+            "start": 206,
+            "url": "https://t.co/EgKM56Q8uE"
+          }
+        ]
+      },
+      "id": "2131365483958112377",
+      "lang": "zh",
+      "note_tweet": {
+        "entities": {
+          "hashtags": [
+            {
+              "end": 3,
+              "start": 0,
+              "tag": "AI"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 275,
+              "id": "33840519",
+              "start": 266,
+              "username": "verifier"
+            }
+          ]
+        },
+        "text": "#AI \n\n我的 REX + agy cli + claude cli 用法：\n\n/swarm 进入持续迭代模式：我作为 PM 会不断向你补充新需求和 Bug 反馈，你作为 Tech Lead 负责接单、排优先级和调度，不要打断正在执行中的 worker。\n规则：\n1. 复杂需求通过 Rex 让 Claude 介入讨论后再执行，双方无法达成共识我再介入；\n2. 你来决定开发顺序或排期，并行或串行；\n3. 同时活跃的编码 worker 不超过 2~3 个；会改到同一文件的需求严格串行或隔离工作副本后合并；\n3. 改完必须先经 \n@verifier\n 审查并跑测；复杂需求通过 Rex 让 Claude 介入 Review；\n4. 由你按波次验收汇总后再统一提交、推送、打包或部署。"
+      },
+      "public_metrics": {
+        "bookmark_count": 270,
+        "impression_count": 13195,
+        "like_count": 162,
+        "quote_count": 0,
+        "reply_count": 9,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "2130856489791418714",
+          "type": "quoted"
+        }
+      ],
+      "text": "#AI \n\n我的 REX + agy cli + claude cli 用法：\n\n/swarm 进入持续迭代模式：我作为 PM 会不断向你补充新需求和 Bug 反馈，你作为 Tech Lead 负责接单、排优先级和调度，不要打断正在执行中的 worker。\n规则：\n1. 复杂需求通过 Rex 让 Claude 介入讨论后再执行，双方无法达成共识我再介入；\n2. https://t.co/8GHjxauNtL https://t.co/EgKM56Q8uE",
+      "url": "https://x.com/taresky/status/2131365483958112377"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2131346789991383465",
+      "created_at": "2026-12-11T11:14:07.000Z",
+      "edit_history_tweet_ids": [
+        "2131346789991383465"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 17,
+            "start": 9,
+            "tag": "创业者私信现状"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "x.com/ohyishi/status…",
+            "end": 41,
+            "expanded_url": "https://twitter.com/ohyishi/status/2131346582452977705",
+            "start": 18,
+            "url": "https://t.co/7g3I5NAtys"
+          }
+        ]
+      },
+      "id": "2131346789991383465",
+      "lang": "ja",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4344,
+        "like_count": 6,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2131346582452977705",
+          "type": "quoted"
+        }
+      ],
+      "text": "哈哈哈哈哈哈哈哈 #创业者私信现状 https://t.co/7g3I5NAtys",
+      "url": "https://x.com/taresky/status/2131346789991383465"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2131324141395640330",
+      "created_at": "2026-12-11T10:41:21.000Z",
+      "edit_history_tweet_ids": [
+        "2131338544136507804"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "975329340",
+            "start": 0,
+            "username": "shengxj1"
+          }
+        ]
+      },
+      "id": "2131338544136507804",
+      "in_reply_to_user_id": "975329340",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1145,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2131324141395640330",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@shengxj1 这个真的不错，解决了污染问题。",
+      "url": "https://x.com/taresky/status/2131338544136507804"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2131333702412328960"
+        ]
+      },
+      "author_id": "368245720",
+      "conversation_id": "2131333845530431599",
+      "created_at": "2026-12-11T10:22:41.000Z",
+      "edit_history_tweet_ids": [
+        "2131333845530431599"
+      ],
+      "entities": {
+        "hashtags": [
+          {
+            "end": 6,
+            "start": 0,
+            "tag": "Apple"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/gmRkO5tbJA",
+            "end": 74,
+            "expanded_url": "https://x.com/taresky/status/2131333845530431599/photo/1",
+            "media_key": "3_2131333702412328960",
+            "start": 51,
+            "url": "https://t.co/gmRkO5tbJA"
+          }
+        ]
+      },
+      "id": "2131333845530431599",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 6168,
+        "like_count": 7,
+        "quote_count": 0,
+        "reply_count": 9,
+        "retweet_count": 0
+      },
+      "text": "#Apple \n\nGift Card 很多人付款被风控吗？\n\n我测了一下很好买啊 🤔 谁知道啥情况？ https://t.co/gmRkO5tbJA",
+      "url": "https://x.com/taresky/status/2131333845530431599"
+    },
+    {
+      "author_id": "368245720",
+      "conversation_id": "2131267349366079947",
+      "created_at": "2026-12-11T06:40:32.000Z",
+      "edit_history_tweet_ids": [
+        "2131277939455209719"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "22938360",
+            "start": 0,
+            "username": "kevinzhow"
+          }
+        ]
+      },
+      "id": "2131277939455209719",
+      "in_reply_to_user_id": "22938360",
+      "lang": "ja",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 305,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2131267349366079947",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@kevinzhow 非常好玩",
+      "url": "https://x.com/taresky/status/2131277939455209719"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "author_id": "368245720",
+        "conversation_id": "2131333845530431599",
+        "created_at": "2026-12-11T15:16:10.000Z",
+        "edit_history_tweet_ids": [
+          "2131407702593253536"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "751359726898688000",
+              "start": 0,
+              "username": "RealAkemiHomura"
+            }
+          ]
+        },
+        "id": "2131407702593253536",
+        "in_reply_to_user_id": "751359726898688000",
+        "lang": "ja",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 171,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131399926764704050",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@RealAkemiHomura 用的 U 卡 Apple Pay。"
+      },
+      {
+        "author_id": "751359726898688000",
+        "conversation_id": "2131333845530431599",
+        "created_at": "2026-12-11T14:45:16.000Z",
+        "edit_history_tweet_ids": [
+          "2131399926764704050"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "368245720",
+              "start": 0,
+              "username": "taresky"
+            }
+          ]
+        },
+        "id": "2131399926764704050",
+        "in_reply_to_user_id": "368245720",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 247,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131333845530431599",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@taresky 你用什么付款啊，我用招行visa卡失败了"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2131365469387108352"
+          ]
+        },
+        "author_id": "368245720",
+        "conversation_id": "2131365483958112377",
+        "created_at": "2026-12-11T12:28:24.000Z",
+        "edit_history_tweet_ids": [
+          "2131365483958112377"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 3,
+              "start": 0,
+              "tag": "AI"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/8GHjxauNtL",
+              "end": 205,
+              "expanded_url": "https://x.com/taresky/status/2131365483958112377/photo/1",
+              "media_key": "3_2131365469387108352",
+              "start": 182,
+              "url": "https://t.co/8GHjxauNtL"
+            },
+            {
+              "display_url": "x.com/taresky/status…",
+              "end": 229,
+              "expanded_url": "https://twitter.com/taresky/status/2130856489791418714",
+              "start": 206,
+              "url": "https://t.co/EgKM56Q8uE"
+            }
+          ]
+        },
+        "id": "2131365483958112377",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 3,
+                "start": 0,
+                "tag": "AI"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 275,
+                "id": "33840519",
+                "start": 266,
+                "username": "verifier"
+              }
+            ]
+          },
+          "text": "#AI \n\n我的 REX + agy cli + claude cli 用法：\n\n/swarm 进入持续迭代模式：我作为 PM 会不断向你补充新需求和 Bug 反馈，你作为 Tech Lead 负责接单、排优先级和调度，不要打断正在执行中的 worker。\n规则：\n1. 复杂需求通过 Rex 让 Claude 介入讨论后再执行，双方无法达成共识我再介入；\n2. 你来决定开发顺序或排期，并行或串行；\n3. 同时活跃的编码 worker 不超过 2~3 个；会改到同一文件的需求严格串行或隔离工作副本后合并；\n3. 改完必须先经 \n@verifier\n 审查并跑测；复杂需求通过 Rex 让 Claude 介入 Review；\n4. 由你按波次验收汇总后再统一提交、推送、打包或部署。"
+        },
+        "public_metrics": {
+          "bookmark_count": 270,
+          "impression_count": 13195,
+          "like_count": 162,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130856489791418714",
+            "type": "quoted"
+          }
+        ],
+        "text": "#AI \n\n我的 REX + agy cli + claude cli 用法：\n\n/swarm 进入持续迭代模式：我作为 PM 会不断向你补充新需求和 Bug 反馈，你作为 Tech Lead 负责接单、排优先级和调度，不要打断正在执行中的 worker。\n规则：\n1. 复杂需求通过 Rex 让 Claude 介入讨论后再执行，双方无法达成共识我再介入；\n2. https://t.co/8GHjxauNtL https://t.co/EgKM56Q8uE"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "2130856489791418714",
+        "created_at": "2026-12-10T02:45:51.000Z",
+        "edit_history_tweet_ids": [
+          "2130856489791418714"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 3,
+              "start": 0,
+              "tag": "AI"
+            }
+          ]
+        },
+        "id": "2130856489791418714",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 97,
+          "impression_count": 34731,
+          "like_count": 140,
+          "quote_count": 4,
+          "reply_count": 39,
+          "retweet_count": 6
+        },
+        "text": "#AI\n\n在尝试了主流所有 Harness、模型直接互相协作的产品之后。\n\n我认为 REX（或者Herdr） + 官方 CLI 才是最好的。\n\n轻薄、无损、安全、高效、兼容性最强。"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "2131346789991383465",
+        "created_at": "2026-12-11T11:14:07.000Z",
+        "edit_history_tweet_ids": [
+          "2131346789991383465"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 17,
+              "start": 9,
+              "tag": "创业者私信现状"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/ohyishi/status…",
+              "end": 41,
+              "expanded_url": "https://twitter.com/ohyishi/status/2131346582452977705",
+              "start": 18,
+              "url": "https://t.co/7g3I5NAtys"
+            }
+          ]
+        },
+        "id": "2131346789991383465",
+        "lang": "ja",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4344,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131346582452977705",
+            "type": "quoted"
+          }
+        ],
+        "text": "哈哈哈哈哈哈哈哈 #创业者私信现状 https://t.co/7g3I5NAtys"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2131346538110795777"
+          ]
+        },
+        "author_id": "258156475",
+        "conversation_id": "2131346582452977705",
+        "created_at": "2026-12-11T11:13:18.000Z",
+        "edit_history_tweet_ids": [
+          "2131346582452977705"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2Ozx4E9E0q",
+              "end": 23,
+              "expanded_url": "https://x.com/ohyishi/status/2131346582452977705/photo/1",
+              "media_key": "3_2131346538110795777",
+              "start": 0,
+              "url": "https://t.co/2Ozx4E9E0q"
+            }
+          ]
+        },
+        "id": "2131346582452977705",
+        "lang": "zxx",
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 44554,
+          "like_count": 159,
+          "quote_count": 4,
+          "reply_count": 72,
+          "retweet_count": 1
+        },
+        "text": "https://t.co/2Ozx4E9E0q"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "2131324141395640330",
+        "created_at": "2026-12-11T10:41:21.000Z",
+        "edit_history_tweet_ids": [
+          "2131338544136507804"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "975329340",
+              "start": 0,
+              "username": "shengxj1"
+            }
+          ]
+        },
+        "id": "2131338544136507804",
+        "in_reply_to_user_id": "975329340",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1145,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131324141395640330",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@shengxj1 这个真的不错，解决了污染问题。"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2131324089466044416",
+            "13_2131324102107656192"
+          ]
+        },
+        "author_id": "975329340",
+        "conversation_id": "2131324141395640330",
+        "created_at": "2026-12-11T09:44:08.000Z",
+        "edit_history_tweet_ids": [
+          "2131324141395640330"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/sijzeA2t38",
+              "end": 54,
+              "expanded_url": "https://x.com/shengxj1/status/2131324141395640330/video/1",
+              "media_key": "3_2131324089466044416",
+              "start": 31,
+              "url": "https://t.co/sijzeA2t38"
+            },
+            {
+              "display_url": "pic.x.com/sijzeA2t38",
+              "end": 54,
+              "expanded_url": "https://x.com/shengxj1/status/2131324141395640330/video/2",
+              "media_key": "13_2131324102107656192",
+              "start": 31,
+              "url": "https://t.co/sijzeA2t38"
+            }
+          ]
+        },
+        "id": "2131324141395640330",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 14,
+          "impression_count": 55919,
+          "like_count": 62,
+          "quote_count": 1,
+          "reply_count": 56,
+          "retweet_count": 1
+        },
+        "text": "一把年纪还是被pdd戏耍了\n看到这个加湿器觉得不错买了一个😂 https://t.co/sijzeA2t38"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2131333702412328960"
+          ]
+        },
+        "author_id": "368245720",
+        "conversation_id": "2131333845530431599",
+        "created_at": "2026-12-11T10:22:41.000Z",
+        "edit_history_tweet_ids": [
+          "2131333845530431599"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 6,
+              "start": 0,
+              "tag": "Apple"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/gmRkO5tbJA",
+              "end": 74,
+              "expanded_url": "https://x.com/taresky/status/2131333845530431599/photo/1",
+              "media_key": "3_2131333702412328960",
+              "start": 51,
+              "url": "https://t.co/gmRkO5tbJA"
+            }
+          ]
+        },
+        "id": "2131333845530431599",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6168,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 0
+        },
+        "text": "#Apple \n\nGift Card 很多人付款被风控吗？\n\n我测了一下很好买啊 🤔 谁知道啥情况？ https://t.co/gmRkO5tbJA"
+      },
+      {
+        "author_id": "368245720",
+        "conversation_id": "2131267349366079947",
+        "created_at": "2026-12-11T06:40:32.000Z",
+        "edit_history_tweet_ids": [
+          "2131277939455209719"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "22938360",
+              "start": 0,
+              "username": "kevinzhow"
+            }
+          ]
+        },
+        "id": "2131277939455209719",
+        "in_reply_to_user_id": "22938360",
+        "lang": "ja",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 305,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131267349366079947",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@kevinzhow 非常好玩"
+      },
+      {
+        "author_id": "22938360",
+        "conversation_id": "2131267349366079947",
+        "created_at": "2026-12-11T05:58:27.000Z",
+        "edit_history_tweet_ids": [
+          "2131267349366079947"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/gyakuten_capco…",
+              "end": 34,
+              "expanded_url": "https://twitter.com/gyakuten_capcom/status/2131240530969612676",
+              "start": 11,
+              "url": "https://t.co/8Pvca4NQWT"
+            }
+          ]
+        },
+        "id": "2131267349366079947",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1273,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131240530969612676",
+            "type": "quoted"
+          }
+        ],
+        "text": "最近才开始玩逆转裁判 https://t.co/8Pvca4NQWT"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2011-09-05T09:55:55.000Z",
+        "description": "💰 套利 1~100x | 2021~2025.6\n\n📨 频道 https://t.co/lfDM0SWzw7\n\n🔗 推荐 https://t.co/wd52lPtl1T\n\n🌽 出售 https://t.co/OGndi1dRKb",
+        "id": "368245720",
+        "name": "𝘁𝗮𝗿𝗲𝘀𝗸𝘆",
+        "public_metrics": {
+          "followers_count": 55312,
+          "following_count": 391,
+          "like_count": 33521,
+          "listed_count": 883,
+          "media_count": 3192,
+          "tweet_count": 34122
+        },
+        "username": "taresky",
+        "verified": false
+      },
+      {
+        "created_at": "2016-07-08T10:18:13.000Z",
+        "description": "",
+        "id": "751359726898688000",
+        "name": "Akemi Homua",
+        "public_metrics": {
+          "followers_count": 5782,
+          "following_count": 685,
+          "like_count": 77853,
+          "listed_count": 37,
+          "media_count": 5573,
+          "tweet_count": 34335
+        },
+        "username": "RealAkemiHomura",
+        "verified": false
+      },
+      {
+        "created_at": "2012-11-28T04:19:05.000Z",
+        "description": "不爱上班的程序员, 靠谱的前端讲师， 卖课为生，前端 Web3  程序员英语 私教, 独立开发\n努力做最好的程序员讲师\n油管主页：https://t.co/kEcslLszl0\n加入电报群:  https://t.co/HPf3zxrxHM\n合作微信：itdasheng168",
+        "id": "975329340",
+        "location": "Remote",
+        "name": "花果山大圣",
+        "public_metrics": {
+          "followers_count": 54687,
+          "following_count": 1312,
+          "like_count": 2474,
+          "listed_count": 430,
+          "media_count": 2792,
+          "tweet_count": 14321
+        },
+        "username": "shengxj1",
+        "verified": false
+      },
+      {
+        "created_at": "2009-03-05T16:20:19.000Z",
+        "description": "💻 Maker | Making Japanese Learning App | KanaOrigin | Oyomi｜Miraa 👀 @miraa_app",
+        "id": "22938360",
+        "location": "埼玉 越谷市",
+        "name": "kevinzhow",
+        "public_metrics": {
+          "followers_count": 40801,
+          "following_count": 2411,
+          "like_count": 38352,
+          "listed_count": 516,
+          "media_count": 3200,
+          "tweet_count": 43454
+        },
+        "username": "kevinzhow",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2131407702593253536",
+    "next_token": "b26v89c19zqg8o3juzrvj3s294lvkawd7aosds0jbo29p",
+    "oldest_id": "2131277939455209719",
+    "result_count": 6
+  },
+  "errors": []
+}

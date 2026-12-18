@@ -1,0 +1,193 @@
+{
+  "collected_at_utc": "2026-12-12T23:49:58Z",
+  "collected_at_shanghai": "2026-12-13T07:49:58+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "logs/day16_raw_iiiinvest_p1.json",
+  "request": {
+    "query": "from:iiiinvest",
+    "start_time": "2026-12-11T23:48:00Z",
+    "end_time": "2026-12-12T23:48:31Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": null,
+    "window_label": "day16-inc"
+  },
+  "data": [
+    {
+      "author_id": "1589763597705437184",
+      "conversation_id": "2131646803644932383",
+      "created_at": "2026-12-12T07:06:16.000Z",
+      "edit_history_tweet_ids": [
+        "2131646803644932383"
+      ],
+      "id": "2131646803644932383",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 12,
+        "impression_count": 52520,
+        "like_count": 431,
+        "quote_count": 1,
+        "reply_count": 87,
+        "retweet_count": 4
+      },
+      "reply_settings": "everyone",
+      "text": "周末兄弟们好好休息，不要焦虑。\n\n周五晚上美股很强势，下周无忧。",
+      "url": "https://x.com/iiiinvest/status/2131646803644932383"
+    },
+    {
+      "author_id": "1589763597705437184",
+      "conversation_id": "2131605656616808824",
+      "created_at": "2026-12-12T04:22:46.000Z",
+      "edit_history_tweet_ids": [
+        "2131605656616808824"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/45brothers/sta…",
+            "end": 97,
+            "expanded_url": "https://twitter.com/45brothers/status/2131321979592741106",
+            "start": 74,
+            "url": "https://t.co/LPHpGFOtsX"
+          }
+        ]
+      },
+      "id": "2131605656616808824",
+      "lang": "zh",
+      "note_tweet": {
+        "text": "关于止损，这个位置我主观认为很难破前低，但为什么设止损点？\n\n因为我经历过很多次黑天鹅。作为交易员，设置止损，有时会让你损失一些，但不会让你死掉。\n\n我懂贴主所说的观点，你太看得起我了，我代表不了主流。你要思考现在买卖双方的心理，这个位置还没走的会什么时候走？欢迎一切有价值的讨论和交流。❤️"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 17,
+        "impression_count": 42275,
+        "like_count": 226,
+        "quote_count": 1,
+        "reply_count": 42,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "2131321979592741106",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "关于止损，这个位置我主观认为很难破前低，但为什么设止损点？\n\n因为我经历过很多次黑天鹅。作为交易员，设置止损，有时会让你损失一些，但不会让你死掉。 https://t.co/LPHpGFOtsX",
+      "url": "https://x.com/iiiinvest/status/2131605656616808824"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "author_id": "1589763597705437184",
+        "conversation_id": "2131646803644932383",
+        "created_at": "2026-12-12T07:06:16.000Z",
+        "edit_history_tweet_ids": [
+          "2131646803644932383"
+        ],
+        "id": "2131646803644932383",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 52520,
+          "like_count": 431,
+          "quote_count": 1,
+          "reply_count": 87,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "周末兄弟们好好休息，不要焦虑。\n\n周五晚上美股很强势，下周无忧。"
+      },
+      {
+        "author_id": "1589763597705437184",
+        "conversation_id": "2131605656616808824",
+        "created_at": "2026-12-12T04:22:46.000Z",
+        "edit_history_tweet_ids": [
+          "2131605656616808824"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/45brothers/sta…",
+              "end": 97,
+              "expanded_url": "https://twitter.com/45brothers/status/2131321979592741106",
+              "start": 74,
+              "url": "https://t.co/LPHpGFOtsX"
+            }
+          ]
+        },
+        "id": "2131605656616808824",
+        "lang": "zh",
+        "note_tweet": {
+          "text": "关于止损，这个位置我主观认为很难破前低，但为什么设止损点？\n\n因为我经历过很多次黑天鹅。作为交易员，设置止损，有时会让你损失一些，但不会让你死掉。\n\n我懂贴主所说的观点，你太看得起我了，我代表不了主流。你要思考现在买卖双方的心理，这个位置还没走的会什么时候走？欢迎一切有价值的讨论和交流。❤️"
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 17,
+          "impression_count": 42275,
+          "like_count": 226,
+          "quote_count": 1,
+          "reply_count": 42,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131321979592741106",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "关于止损，这个位置我主观认为很难破前低，但为什么设止损点？\n\n因为我经历过很多次黑天鹅。作为交易员，设置止损，有时会让你损失一些，但不会让你死掉。 https://t.co/LPHpGFOtsX"
+      },
+      {
+        "author_id": "574254593",
+        "conversation_id": "2131321979592741106",
+        "created_at": "2026-12-11T09:35:32.000Z",
+        "edit_history_tweet_ids": [
+          "2131321979592741106"
+        ],
+        "id": "2131321979592741106",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 49595,
+          "like_count": 41,
+          "quote_count": 1,
+          "reply_count": 16,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "今早看电鱼哥把止损设在前低点，让我想起他9月底开空，10月初因为新高而止损。虽然后来又追空。但是让我在本次下跌不看新低的观点形成动摇，  此次下跌我对价格是否新低的观点权重调低，下周中旬见短期底部的时间权重调高\n\n总结：时间&gt;空间"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2022-11-07T23:36:06.000Z",
+        "description": "10万到6000万，实盘冲亿！质疑我相信我成为我！\n币安实盘排名第二，注册后搜“电鱼哥实盘” → https://t.co/geSlYrKGuF",
+        "id": "1589763597705437184",
+        "name": "电鱼哥",
+        "public_metrics": {
+          "followers_count": 58264,
+          "following_count": 38,
+          "like_count": 4048,
+          "listed_count": 547,
+          "media_count": 439,
+          "tweet_count": 4935
+        },
+        "username": "iiiinvest",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2131646803644932383",
+    "next_token": "b26v89c19zqg8o3juzrvjc8v8exzbywyotpxmis2y7fct",
+    "oldest_id": "2131605656616808824",
+    "result_count": 2
+  },
+  "errors": []
+}

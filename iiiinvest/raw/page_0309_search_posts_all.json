@@ -1,0 +1,99 @@
+{
+  "collected_at_utc": "2026-12-15T23:56:18Z",
+  "collected_at_shanghai": "2026-12-16T07:56:18+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "logs/day19_raw_iiiinvest_p1.json",
+  "request": {
+    "query": "from:iiiinvest",
+    "start_time": "2026-12-14T23:51:44Z",
+    "end_time": "2026-12-15T23:55:15Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": null,
+    "window_label": "day19-inc"
+  },
+  "data": [
+    {
+      "author_id": "1589763597705437184",
+      "created_at": "2026-12-15T01:05:41.000Z",
+      "edit_history_tweet_ids": [
+        "2132643222811992534"
+      ],
+      "id": "2132643222811992534",
+      "public_metrics": {
+        "bookmark_count": 17,
+        "impression_count": 77498,
+        "like_count": 444,
+        "quote_count": 5,
+        "reply_count": 104,
+        "retweet_count": 3
+      },
+      "referenced_tweets": [
+        {
+          "id": "2132411728894050518",
+          "type": "quoted"
+        }
+      ],
+      "text": "昨晚半导体SOXL很差的原因\n\n三大指数集体-1%多，要知道纳指是从开盘+1%多跌下来的，所以跌幅挺大了。消息面没有更多利空，主要原因是我认为是美元指数。\n\n美元指数昨晚继续新高了，从105.7到105.9。上周四总结过美元只是结果，加息才是原因。所以这波下跌，核心还是加息预期。 https://t.co/7XfSuXfT2F",
+      "url": "https://x.com/iiiinvest/status/2132643222811992534"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "author_id": "1589763597705437184",
+        "created_at": "2026-12-15T01:05:41.000Z",
+        "edit_history_tweet_ids": [
+          "2132643222811992534"
+        ],
+        "id": "2132643222811992534",
+        "public_metrics": {
+          "bookmark_count": 17,
+          "impression_count": 77498,
+          "like_count": 444,
+          "quote_count": 5,
+          "reply_count": 104,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132411728894050518",
+            "type": "quoted"
+          }
+        ],
+        "text": "昨晚半导体SOXL很差的原因\n\n三大指数集体-1%多，要知道纳指是从开盘+1%多跌下来的，所以跌幅挺大了。消息面没有更多利空，主要原因是我认为是美元指数。\n\n美元指数昨晚继续新高了，从105.7到105.9。上周四总结过美元只是结果，加息才是原因。所以这波下跌，核心还是加息预期。 https://t.co/7XfSuXfT2F"
+      },
+      {
+        "author_id": "1589763597705437184",
+        "created_at": "2026-12-14T09:45:49.000Z",
+        "edit_history_tweet_ids": [
+          "2132411728894050518"
+        ],
+        "id": "2132411728894050518",
+        "public_metrics": {
+          "bookmark_count": 23,
+          "impression_count": 129435,
+          "like_count": 474,
+          "quote_count": 3,
+          "reply_count": 91,
+          "retweet_count": 5
+        },
+        "text": "这周宏观影响比较小，是观察的主要窗口。\n\n从11月20开始的反弹，半导体SOXL第一波从25涨到12月3日49，然后随着OPENAI和英伟达的利空砸了下来。\n\n期间又经历了加息的利空，现在SOXL 34附近，也就是市场在更多利空的情况下，股价没有再创新低。"
+      }
+    ],
+    "users": [
+      {
+        "id": "1589763597705437184",
+        "name": "电鱼哥",
+        "username": "iiiinvest"
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2132643222811992534",
+    "next_token": "b26v89c19zqg8o3juzrvyhw084canylzroo1jbkfvxugt",
+    "oldest_id": "2132643222811992534",
+    "result_count": 1
+  },
+  "errors": []
+}

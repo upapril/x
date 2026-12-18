@@ -1,0 +1,431 @@
+{
+  "collected_at_utc": "2026-12-17T23:53:45Z",
+  "collected_at_shanghai": "2026-12-18T07:53:45+08:00",
+  "tool": "x.search_posts_all",
+  "source_file": "logs/day21_raw_iiiinvest_p1.json",
+  "request": {
+    "query": "from:iiiinvest",
+    "start_time": "2026-12-16T23:53:29Z",
+    "end_time": "2026-12-17T23:50:46Z",
+    "sort_order": "recency",
+    "max_results": 25,
+    "input_token": null,
+    "window_label": "day21-inc"
+  },
+  "data": [
+    {
+      "author_id": "1589763597705437184",
+      "conversation_id": "2133586287068393839",
+      "created_at": "2026-12-17T15:33:05.000Z",
+      "display_text_range": [
+        0,
+        4
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-17T16:33:05.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2133586287068393839"
+      ],
+      "id": "2133586287068393839",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 4,
+        "impression_count": 51465,
+        "like_count": 439,
+        "quote_count": 1,
+        "reply_count": 121,
+        "retweet_count": 0
+      },
+      "reply_settings": "everyone",
+      "text": "不用谢！",
+      "url": "https://x.com/iiiinvest/status/2133586287068393839"
+    },
+    {
+      "author_id": "1589763597705437184",
+      "conversation_id": "2133547276178276506",
+      "created_at": "2026-12-17T13:26:24.000Z",
+      "display_text_range": [
+        11,
+        12
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-17T14:26:24.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2133554406964818166"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "2020747748304465920",
+            "start": 0,
+            "username": "torchalon"
+          }
+        ]
+      },
+      "id": "2133554406964818166",
+      "in_reply_to_user_id": "2020747748304465920",
+      "lang": "ja",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4330,
+        "like_count": 61,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133550239189745879",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@torchalon 滚",
+      "url": "https://x.com/iiiinvest/status/2133554406964818166"
+    },
+    {
+      "author_id": "1589763597705437184",
+      "conversation_id": "2133547276178276506",
+      "created_at": "2026-12-17T12:58:04.000Z",
+      "display_text_range": [
+        0,
+        117
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-17T13:58:04.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2133547276178276506"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/iiiinvest/stat…",
+            "end": 141,
+            "expanded_url": "https://twitter.com/iiiinvest/status/2133164972201201970",
+            "start": 118,
+            "url": "https://t.co/QMIXwqhrNE"
+          }
+        ]
+      },
+      "id": "2133547276178276506",
+      "lang": "zh",
+      "note_tweet": {
+        "text": "最近如果你一直盯盘，是很难拿住仓位的。\n\n这几天市场多割裂？周一和周二连续的高开低走，早盘美滋滋尾盘妈卖批。你怎么拿，你盯盘会盯到崩溃。\n\n直到周三继续高开，你会想会不会又低走？然后就涨上去了。然后周四又涨2%，半导体也悄悄摸回40。\n\n这时候，技术面是失效的，你只能看准大方向，死拿一段时间。\n\n未来，我们都不知道，但既然选择了远方，那就别半途而废。❤️"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 28,
+        "impression_count": 53735,
+        "like_count": 431,
+        "quote_count": 1,
+        "reply_count": 90,
+        "retweet_count": 8
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133164972201201970",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "最近如果你一直盯盘，是很难拿住仓位的。\n\n这几天市场多割裂？周一和周二连续的高开低走，早盘美滋滋尾盘妈卖批。你怎么拿，你盯盘会盯到崩溃。\n\n直到周三继续高开，你会想会不会又低走？然后就涨上去了。然后周四又涨2%，半导体也悄悄摸回40。 https://t.co/QMIXwqhrNE",
+      "url": "https://x.com/iiiinvest/status/2133547276178276506"
+    },
+    {
+      "author_id": "1589763597705437184",
+      "conversation_id": "2133432062007025864",
+      "created_at": "2026-12-17T07:20:39.000Z",
+      "display_text_range": [
+        11,
+        23
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-17T08:20:39.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2133462362313351502"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "804921991958581249",
+            "start": 0,
+            "username": "Matt_9419"
+          }
+        ]
+      },
+      "id": "2133462362313351502",
+      "in_reply_to_user_id": "804921991958581249",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 7220,
+        "like_count": 12,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2133438250442445088",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@Matt_9419 我不是所谓的“长期主义”",
+      "url": "https://x.com/iiiinvest/status/2133462362313351502"
+    },
+    {
+      "author_id": "1589763597705437184",
+      "conversation_id": "2133432062007025864",
+      "created_at": "2026-12-17T05:20:15.000Z",
+      "display_text_range": [
+        0,
+        66
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-17T06:20:15.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2133432062007025864"
+      ],
+      "id": "2133432062007025864",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 23,
+        "impression_count": 83361,
+        "like_count": 585,
+        "quote_count": 1,
+        "reply_count": 97,
+        "retweet_count": 6
+      },
+      "reply_settings": "everyone",
+      "text": "很多兄弟锲而不舍的给我建议，首先说声谢谢。\n\n但，我很珍惜，现在能够满仓的机会。\n\n大资金和小资金是不一样的。\n\n你以后会懂的。❤️",
+      "url": "https://x.com/iiiinvest/status/2133432062007025864"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "author_id": "2020747748304465920",
+        "conversation_id": "2133547276178276506",
+        "created_at": "2026-12-17T13:09:51.000Z",
+        "display_text_range": [
+          11,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T14:09:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133550239189745879"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1589763597705437184",
+              "start": 0,
+              "username": "iiiinvest"
+            }
+          ]
+        },
+        "id": "2133550239189745879",
+        "in_reply_to_user_id": "1589763597705437184",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3869,
+          "like_count": 22,
+          "quote_count": 2,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133547276178276506",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@iiiinvest 你无限子弹当然无所谓"
+      },
+      {
+        "author_id": "1589763597705437184",
+        "conversation_id": "2133164972201201970",
+        "created_at": "2026-12-16T11:38:56.000Z",
+        "display_text_range": [
+          0,
+          133
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T12:38:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133164972201201970"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/iiiinvest/stat…",
+              "end": 157,
+              "expanded_url": "https://twitter.com/iiiinvest/status/2129862455933435994",
+              "start": 134,
+              "url": "https://t.co/Gb9CJGEdBZ"
+            }
+          ]
+        },
+        "id": "2133164972201201970",
+        "lang": "zh",
+        "note_tweet": {
+          "text": "拿住秘籍\n\n之前发过一篇让大家做“聪明小孩”，很多兄弟知其道不知其术，那我再赠一程。\n\n想要不沉迷行情，可以看红果短剧，顺手给你推荐几个剧：“持械入宋”、“墨战”、“归墟、“秦殇”和“反相之地”，剧情和品质都在线。刷上根本停不下来，看盘遇上短剧，属于以毒攻毒，邪修。\n\n一方面，让自己远离K线焦虑。另一方面，还能看看AI正在改变的各行各业。\n\n电鱼哥，你亲哥。❤️"
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 55,
+          "impression_count": 117050,
+          "like_count": 476,
+          "quote_count": 2,
+          "reply_count": 102,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129862455933435994",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "拿住秘籍\n\n之前发过一篇让大家做“聪明小孩”，很多兄弟知其道不知其术，那我再赠一程。\n\n想要不沉迷行情，可以看红果短剧，顺手给你推荐几个剧：“持械入宋”、“墨战”、“归墟、“秦殇”和“反相之地”，剧情和品质都在线。刷上根本停不下来，看盘遇上短剧，属于以毒攻毒，邪修。 https://t.co/Gb9CJGEdBZ"
+      },
+      {
+        "author_id": "804921991958581249",
+        "conversation_id": "2133432062007025864",
+        "created_at": "2026-12-17T05:44:50.000Z",
+        "display_text_range": [
+          11,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T06:44:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133438250442445088"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1589763597705437184",
+              "start": 0,
+              "username": "iiiinvest"
+            }
+          ]
+        },
+        "id": "2133438250442445088",
+        "in_reply_to_user_id": "1589763597705437184",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7355,
+          "like_count": 2,
+          "quote_count": 2,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133432062007025864",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@iiiinvest 鱼哥成长期主义了😇"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2022-11-07T23:36:06.000Z",
+        "description": "10万到6000万，实盘冲亿！质疑我相信我成为我！\n币安实盘排名第二，注册后搜“电鱼哥实盘” → https://t.co/geSlYrKGuF",
+        "id": "1589763597705437184",
+        "name": "电鱼哥",
+        "public_metrics": {
+          "followers_count": 58366,
+          "following_count": 39,
+          "like_count": 4054,
+          "listed_count": 551,
+          "media_count": 439,
+          "tweet_count": 4943
+        },
+        "username": "iiiinvest",
+        "verified": false
+      },
+      {
+        "created_at": "2026-02-09T06:33:22.000Z",
+        "description": "期权玩家",
+        "id": "2020747748304465920",
+        "name": "Alon",
+        "public_metrics": {
+          "followers_count": 54,
+          "following_count": 87,
+          "like_count": 234,
+          "listed_count": 0,
+          "media_count": 47,
+          "tweet_count": 792
+        },
+        "username": "torchalon",
+        "verified": false
+      },
+      {
+        "created_at": "2016-12-03T05:35:32.000Z",
+        "description": "交易员 | 长期持有纳指 | 分享交易心得和生活碎碎念",
+        "id": "804921991958581249",
+        "name": "Matt",
+        "public_metrics": {
+          "followers_count": 20,
+          "following_count": 59,
+          "like_count": 120,
+          "listed_count": 1,
+          "media_count": 4,
+          "tweet_count": 144
+        },
+        "username": "Matt_9419",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2133586287068393839",
+    "next_token": "b26v89c19zqg8o3juzrwdj870jzxpl0a3c2x2xerz9i7x",
+    "oldest_id": "2133432062007025864",
+    "result_count": 5
+  },
+  "errors": []
+}
